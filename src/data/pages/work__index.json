@@ -68,6 +68,12 @@
         },
         {
           "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h2>لیانا</h2> <p class=\"work-label\">قالب دادمور · فروشگاه اینترنتی لوازم آرایشی و زیبایی</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <p class=\"work-label\">کاتالوگ ۲۰ محصول از ۱۵ برند بین المللی با فیلتر دسته و برند، جستجو و مرتب سازی، و انتخاب تناژ روی صفحه هر محصول</p> <p class=\"work-label\">سبد خرید و تسویه کامل، با کد پیگیری برای هر سفارش و صفحه پیگیری سفارش با شماره موبایل</p> <p class=\"work-label\">بخش لوک های آرایشی و مجله زیبایی لیانا، راهنمای روتین مراقبت پوست و پرسش های پرتکرار</p> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-home.webp\" type=\"image/webp\"><img src=\"/img/liana-home.jpg\" alt=\"صفحه اصلی لیانا، فروشگاه اینترنتی لوازم آرایشی و زیبایی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-shop.webp\" type=\"image/webp\"><img src=\"/img/liana-shop.jpg\" alt=\"فروشگاه لیانا، فهرست محصولات با برند، تناژ و قیمت\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-product.webp\" type=\"image/webp\"><img src=\"/img/liana-product.jpg\" alt=\"صفحه محصول در لیانا، انتخاب تناژ و افزودن به سبد خرید\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
           "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h2>نمونه کار بیشتر</h2> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
           "class": "work-item work-placeholder",
           "tag": "article"
