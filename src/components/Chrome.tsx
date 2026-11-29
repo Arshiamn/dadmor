@@ -100,7 +100,7 @@ function MenuIcon({ open }: { open: boolean }) {
    vertical layout), so the wording stays identical in both places. */
 export const CHANNEL_CAPTIONS: Record<Lang, { email: string; telegram: string; whatsapp: string }> = {
   fa: {
-    email: 'برای بریف، فایل و هر چیزی که باید مکتوب بماند.',
+    email: 'برای Brief، فایل و هر چیزی که باید مکتوب بماند.',
     telegram: 'برای پرسش کوتاه.',
     whatsapp: 'برای پرسش کوتاه و هماهنگی زمان گفت وگو.',
   },
