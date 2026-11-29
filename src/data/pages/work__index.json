@@ -80,6 +80,12 @@
         },
         {
           "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h2>دیبا</h2> <p class=\"work-label\">قالب دادمور · آتلیه عروس و استودیو عکس و فیلم</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <p class=\"work-label\">ورودی تمام صفحه با فیلم عروس و لوک بوک تعاملی سه لاین مزون یاس، پرنیان و شیدا، با اجاره لباس، سایزها و قیمت اجاره هر لاین</p> <p class=\"work-label\">نمونه کار عروسی های واقعی با اسلایدر قبل و بعد درجه بندی رنگ روی یک قاب، تایم لاین روز عروس و نامه های عروس ها</p> <p class=\"work-label\">پکیج های عکاسی و فیلم برداری، رزرو جلسه پرو و مشاوره با شمارش معکوس تا روز عروسی و کد پیگیری، و صفحه پیگیری رزرو</p> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.jpg\" alt=\"صفحه اصلی دیبا، ورودی تمام صفحه با فیلم عروس\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-word.webp\" type=\"image/webp\"><img src=\"/img/diba-word.jpg\" alt=\"واژه عروس با حروف بسیار بزرگ در صفحه اصلی دیبا\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-lookbook.webp\" type=\"image/webp\"><img src=\"/img/diba-lookbook.jpg\" alt=\"لوک بوک مزون دیبا، لاین یاس با تور دانتل در قاب طلایی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-booking.webp\" type=\"image/webp\"><img src=\"/img/diba-booking.jpg\" alt=\"رزرو جلسه در دیبا، شمارش معکوس تا روز عروسی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
           "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h2>نمونه کار بیشتر</h2> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
           "class": "work-item work-placeholder",
           "tag": "article"
