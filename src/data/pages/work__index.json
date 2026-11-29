@@ -62,6 +62,12 @@
         },
         {
           "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h2>ماهور</h2> <p class=\"work-label\">قالب دادمور · سامانه رزرو و نوبت دهی برای سالن و کلینیک</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <p class=\"work-label\">رزرو آنلاین نوبت در پنج قدم: انتخاب خدمت، متخصص، روز در تقویم جلالی، ساعت های خالی واقعی و مشخصات مشتری، با کد پیگیری برای هر رزرو</p> <p class=\"work-label\">صفحه خدمات و متخصصان با قیمت و مدت هر خدمت، و صفحه پیگیری رزرو با شماره موبایل و کد پیگیری</p> <p class=\"work-label\">پنل مدیریت رزروها برای سالن: فهرست رزروها، فیلتر وضعیت و تاریخ، تایید، لغو و ثبت انجام</p> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-home.webp\" type=\"image/webp\"><img src=\"/img/mahoor-home.jpg\" alt=\"صفحه اصلی ماهور، سامانه رزرو نوبت سالن زیبایی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-booking.webp\" type=\"image/webp\"><img src=\"/img/mahoor-booking.jpg\" alt=\"رزرو نوبت در ماهور، قدم اول: انتخاب خدمت\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-specialists.webp\" type=\"image/webp\"><img src=\"/img/mahoor-specialists.jpg\" alt=\"متخصصان سالن در صفحه اصلی ماهور\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
           "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h2>نمونه کار بیشتر</h2> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
           "class": "work-item work-placeholder",
           "tag": "article"
