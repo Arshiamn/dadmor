@@ -74,6 +74,12 @@
         },
         {
           "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h2>شکوفه</h2> <p class=\"work-label\">قالب دادمور · بوتیک گل و اشتراک گل هفتگی</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <p class=\"work-label\">فروشگاه گل با فیلتر دسته و مناسبت: تولد، سالگرد، عروسی، عذرخواهی و بقیه مناسبت ها، با مرتب سازی و قیمت هر دسته گل</p> <p class=\"work-label\">اشتراک گل هفتگی در سه پلن اقتصادی، کلاسیک و لوکس، با تحویل در روز و ساعت ثابت دلخواه و یک هفته توقف رایگان در ماه</p> <p class=\"work-label\">ساخت دسته گل دلخواه شاخه به شاخه با پیش نمایش و قیمت لحظه ای، سفارش عروسی و مراسم، سبد خرید و تسویه کامل و پیگیری سفارش با شماره موبایل و کد پیگیری</p> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"صفحه اصلی شکوفه، بوتیک گل در تهران\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-shop.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-shop.jpg\" alt=\"فروشگاه شکوفه، دسته گل ها با فیلتر مناسبت و قیمت\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-subscription.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-subscription.jpg\" alt=\"پلن های اشتراک گل هفتگی شکوفه: اقتصادی، کلاسیک و لوکس\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
           "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h2>نمونه کار بیشتر</h2> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
           "class": "work-item work-placeholder",
           "tag": "article"

@@ -74,6 +74,12 @@
         },
         {
           "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>Verified and handed over</span> <h2>Shokoufeh</h2> <p class=\"work-label\">Dadmor template · Flower boutique and weekly flower subscription</p> <p class=\"work-label\">Our role: Design and build</p> <p class=\"work-label\">A flower shop with category and occasion filters: birthday, anniversary, wedding, apology and more, with sorting and the price of every bouquet</p> <p class=\"work-label\">Weekly flower subscription in three plans, Essentielle, Classique and Signature, delivered on a fixed day and time of your choice with one free pause week every month</p> <p class=\"work-label\">A build your own bouquet tool, stem by stem with a live preview and price, wedding and events orders, full cart and checkout, and order tracking by mobile number and tracking code</p> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"Shokoufeh home page, a flower boutique in Tehran\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-shop.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-shop.jpg\" alt=\"The Shokoufeh shop, bouquets with occasion filters and prices\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-subscription.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-subscription.jpg\" alt=\"Shokoufeh weekly flower subscription plans: Essentielle, Classique and Signature\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
           "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>Idea</span> <h2>More work</h2> <p class=\"work-label\">To be added here.</p> </article>",
           "class": "work-item work-placeholder",
           "tag": "article"
