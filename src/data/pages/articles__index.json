@@ -2,7 +2,7 @@
   "path": "articles/index.html",
   "lang": "fa",
   "title": "مقالات | dadmor",
-  "description": "مقاله های دادمور برای فروشگاه های اینستاگرامی و کسب و کارهای کوچک: چرا پیج اجاره ای است، هزینه طراحی سایت دقیقا چه می خرد و قالب واقعی اسکوپ پروژه. بدون قول رتبه.",
+  "description": "مقاله های دادمور برای فروشگاه های اینستاگرامی و کسب و کارهای کوچک: چرا پیج اجاره ای است، هزینه طراحی سایت دقیقا چه می خرد و قالب واقعی Scope پروژه. بدون قول رتبه.",
   "canonical": "https://dadmor.netlify.app/articles/",
   "hreflang": {
     "fa": "https://dadmor.netlify.app/articles/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "مقالات | dadmor",
-    "description": "مقاله های دادمور برای فروشگاه های اینستاگرامی و کسب و کارهای کوچک: چرا پیج اجاره ای است، هزینه طراحی سایت دقیقا چه می خرد و قالب واقعی اسکوپ پروژه. بدون قول رتبه.",
+    "description": "مقاله های دادمور برای فروشگاه های اینستاگرامی و کسب و کارهای کوچک: چرا پیج اجاره ای است، هزینه طراحی سایت دقیقا چه می خرد و قالب واقعی Scope پروژه. بدون قول رتبه.",
     "url": "https://dadmor.netlify.app/articles/",
     "image": "https://dadmor.netlify.app/og.png",
     "image:width": "1200",
@@ -42,7 +42,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "اسکوپ پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
+          "name": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
           "url": "https://dadmor.netlify.app/articles/project-scope/"
         },
         {
@@ -104,7 +104,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2>از کجا شروع کنم؟</h2><p>اگر هنوز نمی دانید قدم اولتان چیست، این ترتیب را بروید. هر سه قدم رایگان اند و هیچ کدامشان شما را مشتری ما نمی کند.</p><ol class=\"art-path-list\"><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۱</span><span class=\"art-path-body\"><h3>اسکوپ را بنویسید</h3><p>با قالب مقاله سوم، پروژه تان را روی یک صفحه کاغذ ثابت کنید؛ حتی اگر قرار نیست با ما کار کنید.</p></span><a class=\"art-path-link\" href=\"/articles/project-scope/\">خواندن قالب اسکوپ ←</a></li><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۲</span><span class=\"art-path-body\"><h3>عدد بگیرید</h3><p>برآوردگر پروژه بر اساس قابلیت هایی که انتخاب می کنید، در چند دقیقه یک بریف و یک بازه تقریبی می دهد.</p></span><a class=\"art-path-link\" href=\"/tools/estimator/\">برآوردگر پروژه ←</a></li><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۳</span><span class=\"art-path-body\"><h3>امنیت را بسنجید</h3><p>خودارزیابی امنیت رایگان نشان می دهد سایت یا سامانه فعلی تان کجاها آسیب پذیر است، قبل از این که دیر شود.</p></span><a class=\"art-path-link\" href=\"/tools/security-check/\">شروع خودارزیابی ←</a></li></ol>",
+          "html": "<h2>از کجا شروع کنم؟</h2><p>اگر هنوز نمی دانید قدم اولتان چیست، این ترتیب را بروید. هر سه قدم رایگان اند و هیچ کدامشان شما را مشتری ما نمی کند.</p><ol class=\"art-path-list\"><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۱</span><span class=\"art-path-body\"><h3>Scope را بنویسید</h3><p>با قالب مقاله سوم، پروژه تان را روی یک صفحه کاغذ ثابت کنید؛ حتی اگر قرار نیست با ما کار کنید.</p></span><a class=\"art-path-link\" href=\"/articles/project-scope/\">خواندن قالب Scope ←</a></li><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۲</span><span class=\"art-path-body\"><h3>عدد بگیرید</h3><p>برآوردگر پروژه بر اساس قابلیت هایی که انتخاب می کنید، در چند دقیقه یک Brief و یک بازه تقریبی می دهد.</p></span><a class=\"art-path-link\" href=\"/tools/estimator/\">برآوردگر پروژه ←</a></li><li class=\"art-path-row\"><span class=\"art-path-num\" aria-hidden=\"true\">۳</span><span class=\"art-path-body\"><h3>امنیت را بسنجید</h3><p>خودارزیابی امنیت رایگان نشان می دهد سایت یا سامانه فعلی تان کجاها آسیب پذیر است، قبل از این که دیر شود.</p></span><a class=\"art-path-link\" href=\"/tools/security-check/\">شروع خودارزیابی ←</a></li></ol>",
           "class": "",
           "tag": "div"
         }

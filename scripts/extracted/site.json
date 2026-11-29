@@ -157,7 +157,7 @@
   {
    "path": "journal/index.html",
    "lang": "fa",
-   "title": "یادداشت‌ها: اسکوپ، ساخت، امنیت و محتوا | dadmor",
+   "title": "یادداشت‌ها: Scope، ساخت، امنیت و محتوا | dadmor",
    "blocks": 3,
    "hero": false
   },
@@ -206,7 +206,7 @@
   {
    "path": "services/penetration-testing/index.html",
    "lang": "fa",
-   "title": "تست نفوذ دستی با اسکوپ امضاشده و بازتست | dadmor",
+   "title": "تست نفوذ دستی با Scope امضاشده و بازتست | dadmor",
    "blocks": 14,
    "hero": false
   },
@@ -220,14 +220,14 @@
   {
    "path": "services/website-building/index.html",
    "lang": "fa",
-   "title": "ساخت وب‌سایت با اسکوپ و مستند تحویل | dadmor",
+   "title": "ساخت وب‌سایت با Scope و مستند تحویل | dadmor",
    "blocks": 13,
    "hero": false
   },
   {
    "path": "tools/estimator/index.html",
    "lang": "fa",
-   "title": "برآوردگر پروژه: بریف اسکوپ با باند S، M یا L | dadmor",
+   "title": "برآوردگر پروژه: Brief Scope با باند S، M یا L | dadmor",
    "blocks": 5,
    "hero": false
   },
