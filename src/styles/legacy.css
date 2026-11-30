@@ -854,9 +854,6 @@ button.btn[disabled] { opacity: 0.6; }
 .find-result h3 { margin: var(--space-4) 0 var(--space-1); }
 .find-note { color: var(--color-muted-foreground); font-size: var(--text-small); }
 
-/* ---------------------------------------------------------------- journal */
-.journal-list { max-width: var(--measure); padding-inline-start: 1.25em; }
-.journal-list li { margin-block: var(--space-2); }
 .planned-tag {
   display: inline-block;
   font-size: var(--text-caption);
