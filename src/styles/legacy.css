@@ -526,7 +526,7 @@ html.theme-anim::view-transition-new(root) {
 .scroll-progress .prog-dot {
   width: 5px; height: 5px;
   border-radius: 50%;
-  background: var(--color-dot);
+  background: var(--color-live);
 }
 
 /* ---------------------------------------------------------------- page head + sections */
