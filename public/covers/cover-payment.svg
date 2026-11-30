@@ -1,39 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A bank card with a green check beside a trust badge">
-    <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="78%">
-      <stop offset="0%" stop-color="#262052"/>
-      <stop offset="55%" stop-color="#141126"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A bank card flowing into a trust badge with a green check">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#2b2162"/>
+      <stop offset="52%" stop-color="#171331"/>
       <stop offset="100%" stop-color="#0b0a14"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2.4" fill="#8c80ff"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#201b40"/>
+      <stop offset="100%" stop-color="#16132a"/>
+    </linearGradient>
+    <radialGradient id="gg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8c80ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8c80ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="amb" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#8c80ff"/>
     </pattern>
-    <radialGradient id="dotfade" cx="50%" cy="46%" r="62%">
+    <pattern id="ht15" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="4.6" fill="#8c80ff"/>
+    </pattern>
+    <pattern id="ht22" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="7.6" fill="#8c80ff"/>
+    </pattern>
+    <radialGradient id="ambfade" cx="50%" cy="46%" r="63%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </radialGradient>
-    <mask id="dotmask">
-      <rect width="600" height="400" fill="url(#dotfade)"/>
-    </mask>
-  </defs>
-  <rect width="600" height="400" fill="url(#glow)"/>
-  <rect width="600" height="400" fill="url(#dots)" opacity="0.32" mask="url(#dotmask)"/>
-  <!-- bank card -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="96" y="128" width="252" height="158" rx="18" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="96" y1="168" x2="348" y2="168" stroke="#8c80ff" stroke-width="10"/>
-    <rect x="122" y="196" width="46" height="34" rx="6" stroke="#8c80ff" stroke-width="4"/>
-    <circle cx="212" cy="252" r="5" fill="#8c80ff" stroke="none" opacity="0.8"/>
-    <circle cx="240" cy="252" r="5" fill="#8c80ff" stroke="none" opacity="0.8"/>
-    <circle cx="268" cy="252" r="5" fill="#8c80ff" stroke="none" opacity="0.8"/>
-    <circle cx="296" cy="252" r="5" fill="#8c80ff" stroke="none" opacity="0.8"/>
-  </g>
-  <!-- trust badge: rosette with a check -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="408,238 428,300 448,262 468,300 488,238" fill="#16132a" stroke="#8c80ff" stroke-width="5"/>
-    <circle cx="448" cy="182" r="66" fill="#0b0a14" stroke="#b7a6ff" stroke-width="5"/>
-    <circle cx="448" cy="182" r="50" stroke="#8c80ff" stroke-width="3"/>
-    <path d="M420 184 l20 20 l38 -42" stroke="#00ff41" stroke-width="7"/>
-  </g>
-</svg>
+    <mask id="ambmask"><rect width="1200" height="800" fill="url(#ambfade)"/></mask>
+  </defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#amb)" opacity="0.30" mask="url(#ambmask)"/><ellipse cx="880" cy="370" rx="270" ry="250" fill="url(#gg)"/><g transform="rotate(-6 380 400)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="110" y="238" width="540" height="330" rx="34" fill="url(#panel)" stroke="#b7a6ff" stroke-width="9"/>
+      <line x1="120" y1="322" x2="640" y2="322" stroke="#8c80ff" stroke-width="22"/>
+      <rect x="152" y="368" width="92" height="66" rx="10" stroke="#b7a6ff" stroke-width="6"/>
+      <line x1="152" y1="401" x2="244" y2="401" stroke="#b7a6ff" stroke-width="5"/>
+      <line x1="198" y1="368" x2="198" y2="434" stroke="#b7a6ff" stroke-width="5"/>
+    </g><circle cx="168" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="194" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="220" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="246" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="286" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="312" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="338" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="364" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="404" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="430" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="456" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="482" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="522" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="548" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="574" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="600" cy="500" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="586" cy="500" r="9" fill="#00ff41"/><circle cx="668" cy="408" r="4.0" fill="#8c80ff" opacity="0.9"/><circle cx="684" cy="380" r="4.6" fill="#8c80ff" opacity="0.9"/><circle cx="700" cy="353" r="5.1" fill="#8c80ff" opacity="0.9"/><circle cx="716" cy="329" r="5.7" fill="#8c80ff" opacity="0.9"/><circle cx="732" cy="310" r="6.2" fill="#8c80ff" opacity="0.9"/><circle cx="748" cy="297" r="6.8" fill="#8c80ff" opacity="0.9"/><circle cx="764" cy="291" r="7.4" fill="#8c80ff" opacity="0.9"/><circle cx="780" cy="291" r="7.9" fill="#00ff41" opacity="0.9"/><circle cx="796" cy="298" r="8.5" fill="#00ff41" opacity="0.9"/><g><circle cx="1040" cy="356" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1036" cy="390" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1024" cy="422" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1005" cy="451" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="980" cy="475" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="951" cy="492" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="918" cy="502" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="883" cy="504" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="850" cy="498" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="818" cy="484" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="790" cy="464" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="768" cy="437" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="753" cy="407" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="745" cy="373" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="745" cy="339" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="753" cy="305" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="768" cy="275" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="790" cy="248" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="818" cy="228" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="850" cy="214" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="883" cy="208" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="918" cy="210" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="951" cy="220" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="980" cy="237" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1005" cy="261" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1024" cy="290" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1036" cy="322" r="9" fill="#8c80ff" opacity="0.55"/><circle cx="1040" cy="356" r="9" fill="#8c80ff" opacity="0.55"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="806,470 838,586 892,506 946,586 978,470" fill="#16132a" stroke="#8c80ff" stroke-width="7"/>
+      <circle cx="892" cy="356" r="118" fill="#0b0a14" stroke="#b7a6ff" stroke-width="9"/>
+      <circle cx="892" cy="356" r="92" stroke="#8c80ff" stroke-width="4" opacity="0.7"/>
+      <path d="M838 358 l38 38 l72 -82" stroke="#00ff41" stroke-width="15"/>
+    </g></svg>

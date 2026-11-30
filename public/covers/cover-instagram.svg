@@ -1,37 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Locked phone beside a house of your own">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Two doors: a locked rented page on a phone, and your own house with its door open">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="78%">
-      <stop offset="0%" stop-color="#262052"/>
-      <stop offset="55%" stop-color="#141126"/>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#2b2162"/>
+      <stop offset="52%" stop-color="#171331"/>
       <stop offset="100%" stop-color="#0b0a14"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2.4" fill="#8c80ff"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#201b40"/>
+      <stop offset="100%" stop-color="#16132a"/>
+    </linearGradient>
+    <radialGradient id="gg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8c80ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8c80ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="amb" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#8c80ff"/>
     </pattern>
-    <radialGradient id="dotfade" cx="50%" cy="46%" r="62%">
+    <pattern id="ht15" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="4.6" fill="#8c80ff"/>
+    </pattern>
+    <pattern id="ht22" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="7.6" fill="#8c80ff"/>
+    </pattern>
+    <radialGradient id="ambfade" cx="50%" cy="46%" r="63%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </radialGradient>
-    <mask id="dotmask">
-      <rect width="600" height="400" fill="url(#dotfade)"/>
-    </mask>
-  </defs>
-  <rect width="600" height="400" fill="url(#glow)"/>
-  <rect width="600" height="400" fill="url(#dots)" opacity="0.32" mask="url(#dotmask)"/>
-  <!-- phone: the rented page, locked -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="188" y="76" width="118" height="244" rx="20" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="228" y1="98" x2="266" y2="98" stroke="#8c80ff" stroke-width="5"/>
-    <circle cx="247" cy="188" r="17" fill="#8c80ff" stroke="none"/>
-    <path d="M247 196 L234 238 h26 Z" fill="#8c80ff" stroke="none"/>
-    <circle cx="247" cy="292" r="4.5" fill="#8c80ff" stroke="none" opacity="0.7"/>
-  </g>
-  <!-- house: the website you own, green door -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M338 222 L412 156 L486 222" stroke="#b7a6ff" stroke-width="5"/>
-    <rect x="354" y="220" width="116" height="100" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <circle cx="412" cy="196" r="8" stroke="#8c80ff" stroke-width="4"/>
-    <rect x="394" y="264" width="36" height="56" rx="4" fill="#00ff41" stroke="none"/>
-  </g>
-</svg>
+    <mask id="ambmask"><rect width="1200" height="800" fill="url(#ambfade)"/></mask>
+  </defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#amb)" opacity="0.30" mask="url(#ambmask)"/><g><circle cx="790" cy="120" r="0.9" fill="#b7a6ff" opacity="0.50"/><circle cx="820" cy="120" r="1.3" fill="#b7a6ff" opacity="0.50"/><circle cx="850" cy="120" r="1.5" fill="#b7a6ff" opacity="0.50"/><circle cx="880" cy="120" r="1.6" fill="#b7a6ff" opacity="0.50"/><circle cx="910" cy="120" r="1.6" fill="#b7a6ff" opacity="0.50"/><circle cx="940" cy="120" r="1.4" fill="#b7a6ff" opacity="0.50"/><circle cx="970" cy="120" r="1.1" fill="#b7a6ff" opacity="0.50"/><circle cx="1000" cy="120" r="0.7" fill="#b7a6ff" opacity="0.50"/><circle cx="745" cy="146" r="0.9" fill="#b7a6ff" opacity="0.50"/><circle cx="775" cy="146" r="1.5" fill="#b7a6ff" opacity="0.50"/><circle cx="805" cy="146" r="2.0" fill="#b7a6ff" opacity="0.50"/><circle cx="835" cy="146" r="2.4" fill="#b7a6ff" opacity="0.50"/><circle cx="865" cy="146" r="2.6" fill="#b7a6ff" opacity="0.50"/><circle cx="895" cy="146" r="2.7" fill="#b7a6ff" opacity="0.50"/><circle cx="925" cy="146" r="2.6" fill="#b7a6ff" opacity="0.50"/><circle cx="955" cy="146" r="2.3" fill="#b7a6ff" opacity="0.50"/><circle cx="985" cy="146" r="1.9" fill="#b7a6ff" opacity="0.50"/><circle cx="1015" cy="146" r="1.3" fill="#b7a6ff" opacity="0.50"/><circle cx="1045" cy="146" r="0.7" fill="#b7a6ff" opacity="0.50"/><circle cx="700" cy="173" r="0.5" fill="#b7a6ff" opacity="0.50"/><circle cx="730" cy="173" r="1.3" fill="#b7a6ff" opacity="0.50"/><circle cx="760" cy="173" r="2.0" fill="#b7a6ff" opacity="0.50"/><circle cx="790" cy="173" r="2.7" fill="#b7a6ff" opacity="0.50"/><circle cx="820" cy="173" r="3.2" fill="#b7a6ff" opacity="0.50"/><circle cx="850" cy="173" r="3.5" fill="#b7a6ff" opacity="0.50"/><circle cx="880" cy="173" r="3.7" fill="#b7a6ff" opacity="0.50"/><circle cx="910" cy="173" r="3.6" fill="#b7a6ff" opacity="0.50"/><circle cx="940" cy="173" r="3.4" fill="#b7a6ff" opacity="0.50"/><circle cx="970" cy="173" r="3.0" fill="#b7a6ff" opacity="0.50"/><circle cx="1000" cy="173" r="2.5" fill="#b7a6ff" opacity="0.50"/><circle cx="1030" cy="173" r="1.8" fill="#b7a6ff" opacity="0.50"/><circle cx="1060" cy="173" r="1.1" fill="#b7a6ff" opacity="0.50"/><circle cx="715" cy="199" r="1.6" fill="#b7a6ff" opacity="0.50"/><circle cx="745" cy="199" r="2.5" fill="#b7a6ff" opacity="0.50"/><circle cx="775" cy="199" r="3.2" fill="#b7a6ff" opacity="0.50"/><circle cx="805" cy="199" r="3.8" fill="#b7a6ff" opacity="0.50"/><circle cx="835" cy="199" r="4.3" fill="#b7a6ff" opacity="0.50"/><circle cx="865" cy="199" r="4.6" fill="#b7a6ff" opacity="0.50"/><circle cx="895" cy="199" r="4.7" fill="#b7a6ff" opacity="0.50"/><circle cx="925" cy="199" r="4.5" fill="#b7a6ff" opacity="0.50"/><circle cx="955" cy="199" r="4.2" fill="#b7a6ff" opacity="0.50"/><circle cx="985" cy="199" r="3.6" fill="#b7a6ff" opacity="0.50"/><circle cx="1015" cy="199" r="3.0" fill="#b7a6ff" opacity="0.50"/><circle cx="1045" cy="199" r="2.2" fill="#b7a6ff" opacity="0.50"/><circle cx="1075" cy="199" r="1.3" fill="#b7a6ff" opacity="0.50"/><circle cx="700" cy="226" r="1.8" fill="#b7a6ff" opacity="0.50"/><circle cx="730" cy="226" r="2.7" fill="#b7a6ff" opacity="0.50"/><circle cx="760" cy="226" r="3.6" fill="#b7a6ff" opacity="0.50"/><circle cx="790" cy="226" r="4.4" fill="#b7a6ff" opacity="0.50"/><circle cx="820" cy="226" r="5.0" fill="#b7a6ff" opacity="0.50"/><circle cx="850" cy="226" r="5.5" fill="#b7a6ff" opacity="0.50"/><circle cx="880" cy="226" r="5.7" fill="#b7a6ff" opacity="0.50"/><circle cx="910" cy="226" r="5.7" fill="#b7a6ff" opacity="0.50"/><circle cx="940" cy="226" r="5.3" fill="#b7a6ff" opacity="0.50"/><circle cx="970" cy="226" r="4.8" fill="#b7a6ff" opacity="0.50"/><circle cx="1000" cy="226" r="4.1" fill="#b7a6ff" opacity="0.50"/><circle cx="1030" cy="226" r="3.3" fill="#b7a6ff" opacity="0.50"/><circle cx="1060" cy="226" r="2.4" fill="#b7a6ff" opacity="0.50"/><circle cx="715" cy="252" r="2.8" fill="#b7a6ff" opacity="0.50"/><circle cx="745" cy="252" r="3.8" fill="#b7a6ff" opacity="0.50"/><circle cx="775" cy="252" r="4.7" fill="#b7a6ff" opacity="0.50"/><circle cx="805" cy="252" r="5.5" fill="#b7a6ff" opacity="0.50"/><circle cx="835" cy="252" r="6.2" fill="#b7a6ff" opacity="0.50"/><circle cx="865" cy="252" r="6.6" fill="#b7a6ff" opacity="0.50"/><circle cx="895" cy="252" r="6.7" fill="#b7a6ff" opacity="0.50"/><circle cx="925" cy="252" r="6.5" fill="#b7a6ff" opacity="0.50"/><circle cx="955" cy="252" r="6.0" fill="#b7a6ff" opacity="0.50"/><circle cx="985" cy="252" r="5.3" fill="#b7a6ff" opacity="0.50"/><circle cx="1015" cy="252" r="4.4" fill="#b7a6ff" opacity="0.50"/><circle cx="1045" cy="252" r="3.4" fill="#b7a6ff" opacity="0.50"/><circle cx="1075" cy="252" r="2.4" fill="#b7a6ff" opacity="0.50"/><circle cx="700" cy="278" r="2.7" fill="#b7a6ff" opacity="0.50"/><circle cx="730" cy="278" r="3.8" fill="#b7a6ff" opacity="0.50"/><circle cx="760" cy="278" r="4.8" fill="#b7a6ff" opacity="0.50"/><circle cx="790" cy="278" r="5.8" fill="#b7a6ff" opacity="0.50"/><circle cx="820" cy="278" r="6.6" fill="#b7a6ff" opacity="0.50"/><circle cx="850" cy="278" r="7.3" fill="#b7a6ff" opacity="0.50"/><circle cx="880" cy="278" r="7.7" fill="#b7a6ff" opacity="0.50"/><circle cx="910" cy="278" r="7.6" fill="#b7a6ff" opacity="0.50"/><circle cx="940" cy="278" r="7.1" fill="#b7a6ff" opacity="0.50"/><circle cx="970" cy="278" r="6.4" fill="#b7a6ff" opacity="0.50"/><circle cx="1000" cy="278" r="5.5" fill="#b7a6ff" opacity="0.50"/><circle cx="1030" cy="278" r="4.5" fill="#b7a6ff" opacity="0.50"/><circle cx="1060" cy="278" r="3.4" fill="#b7a6ff" opacity="0.50"/><circle cx="715" cy="305" r="3.5" fill="#b7a6ff" opacity="0.50"/><circle cx="745" cy="305" r="4.7" fill="#b7a6ff" opacity="0.50"/><circle cx="775" cy="305" r="5.7" fill="#b7a6ff" opacity="0.50"/><circle cx="805" cy="305" r="6.8" fill="#b7a6ff" opacity="0.50"/><circle cx="835" cy="305" r="7.8" fill="#b7a6ff" opacity="0.50"/><circle cx="865" cy="305" r="8.5" fill="#b7a6ff" opacity="0.50"/><circle cx="895" cy="305" r="8.8" fill="#b7a6ff" opacity="0.50"/><circle cx="925" cy="305" r="8.3" fill="#b7a6ff" opacity="0.50"/><circle cx="955" cy="305" r="7.5" fill="#b7a6ff" opacity="0.50"/><circle cx="985" cy="305" r="6.5" fill="#b7a6ff" opacity="0.50"/><circle cx="1015" cy="305" r="5.4" fill="#b7a6ff" opacity="0.50"/><circle cx="1045" cy="305" r="4.3" fill="#b7a6ff" opacity="0.50"/><circle cx="1075" cy="305" r="3.2" fill="#b7a6ff" opacity="0.50"/></g><ellipse cx="845" cy="520" rx="240" ry="190" fill="url(#gg)"/><circle cx="300" cy="668" r="4.0" fill="#8c80ff" opacity="0.8"/><circle cx="362" cy="660" r="4.8" fill="#8c80ff" opacity="0.8"/><circle cx="424" cy="668" r="5.6" fill="#8c80ff" opacity="0.8"/><circle cx="486" cy="660" r="6.4" fill="#8c80ff" opacity="0.8"/><circle cx="548" cy="668" r="7.2" fill="#8c80ff" opacity="0.8"/><circle cx="610" cy="660" r="8.0" fill="#8c80ff" opacity="0.8"/><circle cx="672" cy="668" r="8.8" fill="#8c80ff" opacity="0.8"/><circle cx="734" cy="660" r="9.6" fill="#8c80ff" opacity="0.8"/><circle cx="796" cy="668" r="10.4" fill="#8c80ff" opacity="0.8"/><circle cx="858" cy="660" r="11.2" fill="#8c80ff" opacity="0.8"/><circle cx="920" cy="668" r="12.0" fill="#00ff41" opacity="0.8"/><line x1="70" y1="676" x2="1130" y2="676" stroke="#8c80ff" stroke-width="4" opacity="0.4"/><g transform="rotate(-3 320 440)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="205" y="196" width="230" height="480" rx="34" fill="url(#panel)" stroke="#8c80ff" stroke-width="8"/>
+      <rect x="233" y="238" width="174" height="396" rx="20" fill="#0b0a14" stroke="#8c80ff" stroke-width="5" opacity="0.9"/>
+      <circle cx="320" cy="392" r="34" fill="#8c80ff" stroke="none" opacity="0.85"/>
+      <path d="M320 406 L296 470 h48 Z" fill="#8c80ff" stroke="none" opacity="0.85"/>
+      <g>
+        <rect x="352" y="486" width="66" height="54" rx="10" fill="#16132a" stroke="#b7a6ff" stroke-width="6"/>
+        <path d="M368 486 v-18 a17 17 0 0 1 34 0 v18" stroke="#b7a6ff" stroke-width="6"/>
+        <circle cx="385" cy="510" r="6" fill="#00ff41" stroke="none"/>
+      </g>
+    </g><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M668 330 L845 168 L1022 330" stroke="#b7a6ff" stroke-width="10"/>
+      <rect x="700" y="326" width="290" height="350" fill="url(#panel)" stroke="#b7a6ff" stroke-width="9"/>
+      <circle cx="845" cy="262" r="17" stroke="#8c80ff" stroke-width="6"/>
+      <polygon points="800,676 906,676 962,560 838,560" fill="#00ff41" opacity="0.16" stroke="none"/>
+      <rect x="800" y="452" width="106" height="224" fill="#00ff41" stroke="none"/>
+      <rect x="800" y="452" width="106" height="224" stroke="#b7a6ff" stroke-width="5"/>
+      <rect x="724" y="380" width="52" height="52" stroke="#8c80ff" stroke-width="6"/>
+    </g></svg>

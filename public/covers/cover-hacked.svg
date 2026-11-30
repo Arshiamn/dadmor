@@ -1,34 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A phone with a cracked shield">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A phone with a cracked shield: a hacked shop page, and what still holds">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="78%">
-      <stop offset="0%" stop-color="#262052"/>
-      <stop offset="55%" stop-color="#141126"/>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#2b2162"/>
+      <stop offset="52%" stop-color="#171331"/>
       <stop offset="100%" stop-color="#0b0a14"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2.4" fill="#8c80ff"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#201b40"/>
+      <stop offset="100%" stop-color="#16132a"/>
+    </linearGradient>
+    <radialGradient id="gg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8c80ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8c80ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="amb" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#8c80ff"/>
     </pattern>
-    <radialGradient id="dotfade" cx="50%" cy="46%" r="62%">
+    <pattern id="ht15" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="4.6" fill="#8c80ff"/>
+    </pattern>
+    <pattern id="ht22" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="7.6" fill="#8c80ff"/>
+    </pattern>
+    <radialGradient id="ambfade" cx="50%" cy="46%" r="63%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </radialGradient>
-    <mask id="dotmask">
-      <rect width="600" height="400" fill="url(#dotfade)"/>
-    </mask>
-  </defs>
-  <rect width="600" height="400" fill="url(#glow)"/>
-  <rect width="600" height="400" fill="url(#dots)" opacity="0.32" mask="url(#dotmask)"/>
-  <!-- phone -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="222" y="66" width="156" height="268" rx="22" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="278" y1="88" x2="322" y2="88" stroke="#8c80ff" stroke-width="5"/>
-    <circle cx="300" cy="308" r="4.5" fill="#8c80ff" stroke="none" opacity="0.7"/>
-  </g>
-  <!-- shield: cracked on one half, holding on the other -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M300 138 L346 156 V204 C346 242 326 264 300 276 C274 264 254 242 254 204 V156 Z" fill="#0b0a14" stroke="#b7a6ff" stroke-width="5"/>
-    <polyline points="282,158 292,184 278,206 290,232" stroke="#8c80ff" stroke-width="4"/>
-    <path d="M306 204 l9 10 l17 -19" stroke="#00ff41" stroke-width="6"/>
-  </g>
-</svg>
+    <mask id="ambmask"><rect width="1200" height="800" fill="url(#ambfade)"/></mask>
+  </defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#amb)" opacity="0.30" mask="url(#ambmask)"/><ellipse cx="600" cy="400" rx="430" ry="400" fill="url(#vg)"/><circle cx="600" cy="400" r="308" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8c80ff" stroke-width="5" stroke-dasharray="4 26" opacity="0.75"/><circle cx="838" cy="208" r="9" fill="#8c80ff" opacity="0.85"/><circle cx="884" cy="172" r="7.5" fill="#8c80ff" opacity="0.85"/><circle cx="926" cy="140" r="6" fill="#8c80ff" opacity="0.85"/><circle cx="962" cy="112" r="4.5" fill="#8c80ff" opacity="0.85"/><circle cx="992" cy="90" r="3.5" fill="#8c80ff" opacity="0.85"/><circle cx="1024" cy="70" r="5" fill="#00ff41"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="428" y="118" width="344" height="566" rx="46" fill="url(#panel)" stroke="#b7a6ff" stroke-width="9"/>
+      <line x1="552" y1="152" x2="648" y2="152" stroke="#8c80ff" stroke-width="8"/>
+      <circle cx="600" cy="646" r="9" fill="#8c80ff" stroke="none" opacity="0.7"/>
+    </g><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M600 252 L702 292 V398 C702 474 656 522 600 546 C544 522 498 474 498 398 V292 Z"
+            fill="#0b0a14" stroke="#b7a6ff" stroke-width="9"/>
+      <path d="M600 252 L702 292 V398 C702 474 656 522 600 546 Z" fill="#8c80ff" opacity="0.14"/>
+      <polyline points="588,282 606,330 584,378 604,428 590,478" stroke="#0b0a14" stroke-width="13"/>
+      <polyline points="588,282 606,330 584,378" stroke="#00ff41" stroke-width="5"/>
+      <polyline points="604,428 590,478" stroke="#8c80ff" stroke-width="5"/>
+      <path d="M622 396 l20 22 l38 -44" stroke="#00ff41" stroke-width="11"/>
+    </g></svg>
