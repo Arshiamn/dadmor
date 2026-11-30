@@ -200,25 +200,39 @@
    a warm paper with a soft violet-souled ink, and the brand violet
    retuned richer and calmer for light. Measured on the new paper
    (#f6f4ef): ink 12.3:1, muted 5.8:1, primary 6.0:1 (white text on
-   primary 6.6:1), primary-bright 4.8:1, live text 6.0:1. */
+   primary 6.6:1), primary-bright 4.8:1, live text 6.0:1.
+   2026-11-30 paper pass (owner, again: the light face still looks
+   "severely fake and artificial" and hurts the eyes). Diagnosis from
+   screenshots: the paper still rendered near-white with pure-white
+   cards (glare, no warm layering), the brand violet stayed at screen
+   saturation in large fills and headings, the glow tokens were still
+   neon halos, and the glass filter boosted saturation 140%. This pass
+   deepens and warms the paper, takes the clinical white off the cards,
+   deepens + desaturates the violet roles, deepens the text roles a
+   step so every measured ratio is >= the 2026-11-23 figures, replaces
+   both glow tokens with warm layered elevation shadows, and calms the
+   glass filter. Measured on the new paper (#f3efe6): ink 12.9:1,
+   muted 6.3:1, primary 7.1:1 (white text on primary 8.2:1),
+   primary-bright 5.7:1, live text 6.8:1. The effect-level fixes
+   (rainbow foil, eye halos, hero canvas strength) live in v5.css. */
 :root[data-theme="light"] {
   color-scheme: light;
-  --color-background: #f6f4ef;
-  --color-surface: #fffefa;
-  --color-foreground: #2e2c3e;
-  --color-muted-foreground: #5f5c72;
-  --color-primary: #5b45c9;
-  --color-primary-bright: #6d54d8;
-  --color-live: #006b43;            /* green as TEXT on light: 6.0 on the paper */
+  --color-background: #f3efe6;
+  --color-surface: #fdfbf5;
+  --color-foreground: #282636;
+  --color-muted-foreground: #58546c;
+  --color-primary: #4f3fa3;
+  --color-primary-bright: #5d4db8;
+  --color-live: #005f3a;            /* green as TEXT on light: 6.8 on the paper */
   --color-live-graphics: #008a5a;   /* green as graphics on light: 4.39 (>=3:1) */
   --color-primary-foreground: #ffffff;
-  --color-primary-soft: #edeafa;
-  --color-border: #e0dbd2;
+  --color-primary-soft: #efe9f4;
+  --color-border: #ded5c4;
   --color-border-control: #7d7a8c;
-  --color-ring: #5b45c9;
+  --color-ring: #4f3fa3;
   --color-error: #b3261e;
-  --color-dot: #6d54d8;
-  --color-selection: #d9d2f8;
+  --color-dot: #6a5cc0;
+  --color-selection: #ddd3f0;
   --lion-ink: #43389b;
   --lion-eyes: #00a651;  /* owner 2026-11-28: the eyes are the signature green in
                             light mode too. The dark #00ff41 measures only 1.24:1
@@ -226,14 +240,18 @@
                             the same green deepened to ~2.9:1 on the paper and
                             ~2.9:1 against the indigo ink; the glow lives in
                             v5.css (lion-eyes-glow-light). */
-  --acc-section: #5b45c9;
+  --acc-section: #4f3fa3;
   --acc-warm: var(--warm-deep);
-  --glass-tint: rgba(250, 248, 243, 0.85);
-  --glass-fallback: #fffefa;
-  --glass-border: #e0dbd2;
-  --shadow-soft: 0 1px 2px rgba(43, 36, 84, 0.05), 0 10px 28px rgba(43, 36, 84, 0.06);
-  --shadow-glow-violet: 0 0 18px rgba(91, 69, 201, 0.3);
-  --shadow-glow-live: 0 0 16px rgba(0, 107, 67, 0.28);
+  --glass-tint: rgba(246, 241, 231, 0.85);
+  --glass-fallback: #fdfbf5;
+  --glass-border: #ded5c4;
+  --glass-filter: blur(12px) saturate(108%);
+  /* Elevation on paper is warm and layered, never a neon halo: the two
+     "glow" tokens keep their names (hover/focus call sites unchanged)
+     but now resolve to soft warm shadows with a whisper of the hue. */
+  --shadow-soft: 0 1px 2px rgba(80, 64, 38, 0.05), 0 6px 16px rgba(80, 64, 38, 0.05), 0 18px 38px rgba(80, 64, 38, 0.06);
+  --shadow-glow-violet: 0 8px 22px rgba(80, 64, 38, 0.14), 0 2px 6px rgba(79, 63, 163, 0.12);
+  --shadow-glow-live: 0 8px 22px rgba(80, 64, 38, 0.12), 0 2px 6px rgba(0, 95, 58, 0.12);
 }
 
 :root[data-theme="dark"] {
