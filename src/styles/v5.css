@@ -991,6 +991,17 @@ html, body {
   border: 1px solid var(--line);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 }
+/* Stacked shots in one work item need air: with margin 0 the screenshots
+   of the multi-shot items (Mahoor, Liana, Shokoufeh, Diba) touched edge
+   to edge. Consecutive shots, and the first shot after a stacked item's
+   text, get --space-5, the same measure as the card's own padding. The
+   featured item is a side-by-side grid, so its shot is exempt. */
+.work-item-shot + .work-item-shot {
+  margin-top: var(--space-5);
+}
+.work-item:not(.work-item-featured) .work-item-text + .work-item-shot {
+  margin-top: var(--space-5);
+}
 @media (max-width: 767.98px) {
   .work-item-featured.work-item-media {
     grid-template-columns: 1fr;
