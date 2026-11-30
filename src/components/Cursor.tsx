@@ -47,7 +47,7 @@ export default function Cursor() {
       }
       const t = e.target as HTMLElement | null
       const text = t?.closest('input, textarea, [contenteditable="true"]')
-      const hot = t?.closest('a, button, select, label, [role="button"], summary')
+      const hot = t?.closest('a, button, select, label, [role="button"], summary, .work-item')
       ring.classList.toggle('cursor-ring-text', !!text)
       ring.classList.toggle('cursor-ring-hot', !text && !!hot)
       dot.classList.toggle('cursor-dot-hot', !text && !!hot)

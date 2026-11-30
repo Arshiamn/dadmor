@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Routes, useLocation, StaticRouter } from 'react-r
 import { PAGES, pagePath, pageForRoute, type Lang } from './lib/site'
 import { useGlitchScheduler } from './lib/glitch'
 import { useScrollStory, scrollToTopImmediate, lenis } from './lib/scroll-story'
+import { useWorkGalleries } from './lib/work-gallery'
 import { Header, Footer } from './components/Chrome'
 import Cursor from './components/Cursor'
 import Home from './pages/Home'
@@ -26,6 +27,7 @@ function Shell() {
 
   useGlitchScheduler(loc.pathname)
   useScrollStory(loc.pathname)
+  useWorkGalleries(loc.pathname, lang)
 
   useEffect(() => {
     document.documentElement.lang = lang
