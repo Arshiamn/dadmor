@@ -123,7 +123,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
       body.set('service', service)
       body.set('message', message.trim())
       if (channel) body.set('channel', channel)
-      const fd = new FormData(e.currentTarget)
+      const fd = new FormData(e.currentTarget as HTMLFormElement)
       body.set('bot-field', String(fd.get('bot-field') || ''))
       const payload = {
         method: 'POST',
