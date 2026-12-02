@@ -132,7 +132,7 @@ export function otherLangPath(path: string, lang: Lang): string {
 export const CONTACT = {
   whatsapp: 'https://wa.me/989391400826',
   whatsappLabel: '+98 939 140 0826',
-  email: 'hello@dadmor.com',
+  email: 'roar@dadmor.com',
   telegram: 'https://t.me/dadmor_ai',
   telegramHandle: '@dadmor_ai',
   siteUrl: 'https://dadmor.netlify.app',
