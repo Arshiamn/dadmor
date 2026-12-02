@@ -26,9 +26,44 @@
    - camera parallax from the pointer (mouse AND touch-drag), lerped
    - pauses off-screen / tab-hidden; DPR capped at 1.25
 */
-import { useMemo, useRef, useState, useEffect } from 'react'
+import { Component, useMemo, useRef, useState, useEffect, type ReactNode } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
+
+/* QA fix (2026-11-30): when WebGL context creation fails (blocked WebGL,
+   old GPU, VM/headless browsers), three throws INSIDE the R3F Canvas
+   commit — before the Canvas onError prop can route it to the `failed`
+   state — and with no error boundary the throw unmounted the whole React
+   tree: the homepage rendered as a blank black page. Two guards restore
+   the designed behaviour ("no-WebGL falls back to the static lion + CSS
+   aurora"): a one-time context probe before the Canvas ever mounts, and
+   an error boundary around it for any later three/R3F throw. */
+let webglProbe: boolean | null = null
+function probeWebGL(): boolean {
+  if (webglProbe !== null) return webglProbe
+  try {
+    const c = document.createElement('canvas')
+    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
+    webglProbe = !!gl
+    if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext()
+  } catch {
+    webglProbe = false
+  }
+  return webglProbe
+}
+
+class CanvasBoundary extends Component<{ onFail: () => void; children: ReactNode }, { bad: boolean }> {
+  state = { bad: false }
+  static getDerivedStateFromError() {
+    return { bad: true }
+  }
+  componentDidCatch() {
+    this.props.onFail()
+  }
+  render() {
+    return this.state.bad ? null : this.props.children
+  }
+}
 
 const TERRAIN_W = 72
 const TERRAIN_H = 42
@@ -324,8 +359,9 @@ export default function HeroCanvas({ dark }: { dark: boolean }) {
       document.removeEventListener('visibilitychange', onVis)
     }
   }, [])
-  if (failed || reduced || typeof window === 'undefined') return null
+  if (failed || reduced || typeof window === 'undefined' || !probeWebGL()) return null
   return (
+    <CanvasBoundary onFail={() => setFailed(true)}>
     <Canvas
       dpr={typeof window === 'undefined' ? 1 : Math.min(1.25, window.devicePixelRatio || 1)}
       camera={{ position: [0, 0.4, 9], fov: CAM_FOV }}
@@ -357,5 +393,6 @@ export default function HeroCanvas({ dark }: { dark: boolean }) {
         <Aurora dark={dark} />
       </ParallaxRig>
     </Canvas>
+    </CanvasBoundary>
   )
 }

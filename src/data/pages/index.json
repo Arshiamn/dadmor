@@ -170,6 +170,30 @@
           "tag": "article"
         },
         {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h3><a href=\"/work/\">ماهور</a></h3> <p class=\"work-label\">قالب دادمور · سامانه رزرو و نوبت دهی برای سالن و کلینیک · نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"/work/\">دیدن نمونه کار ماهور</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-home.webp\" type=\"image/webp\"><img src=\"/img/mahoor-home.jpg\" alt=\"صفحه اصلی ماهور، سامانه رزرو نوبت سالن زیبایی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-featured",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h3><a href=\"/work/\">لیانا</a></h3> <p class=\"work-label\">قالب دادمور · فروشگاه اینترنتی لوازم آرایشی و زیبایی · نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"/work/\">دیدن نمونه کار لیانا</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-home.webp\" type=\"image/webp\"><img src=\"/img/liana-home.jpg\" alt=\"صفحه اصلی لیانا، فروشگاه اینترنتی لوازم آرایشی و زیبایی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-featured",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h3><a href=\"/work/\">شکوفه</a></h3> <p class=\"work-label\">قالب دادمور · بوتیک گل و اشتراک گل هفتگی · نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"/work/\">دیدن نمونه کار شکوفه</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"صفحه اصلی شکوفه، بوتیک گل در تهران\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-featured",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h3><a href=\"/work/\">دیبا</a></h3> <p class=\"work-label\">قالب دادمور · آتلیه عروس و استودیو عکس و فیلم · نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"/work/\">دیدن نمونه کار دیبا</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.jpg\" alt=\"صفحه اصلی دیبا، ورودی تمام صفحه با فیلم عروس\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "class": "work-item work-item-featured",
+          "tag": "article"
+        },
+        {
           "t": "p",
           "html": "نمونه های بیشتر، با انتشار هر کار، اینجا اضافه می شود."
         },

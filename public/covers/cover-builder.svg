@@ -1,47 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A rented market stall beside your own shop">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A rented market stall with a rent tag, and your own shop with its key and open green door">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="78%">
-      <stop offset="0%" stop-color="#262052"/>
-      <stop offset="55%" stop-color="#141126"/>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#2b2162"/>
+      <stop offset="52%" stop-color="#171331"/>
       <stop offset="100%" stop-color="#0b0a14"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2.4" fill="#8c80ff"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#201b40"/>
+      <stop offset="100%" stop-color="#16132a"/>
+    </linearGradient>
+    <radialGradient id="gg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8c80ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8c80ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="amb" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#8c80ff"/>
     </pattern>
-    <radialGradient id="dotfade" cx="50%" cy="46%" r="62%">
+    <pattern id="ht15" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="4.6" fill="#8c80ff"/>
+    </pattern>
+    <pattern id="ht22" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="7.6" fill="#8c80ff"/>
+    </pattern>
+    <radialGradient id="ambfade" cx="50%" cy="46%" r="63%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </radialGradient>
-    <mask id="dotmask">
-      <rect width="600" height="400" fill="url(#dotfade)"/>
-    </mask>
-  </defs>
-  <rect width="600" height="400" fill="url(#glow)"/>
-  <rect width="600" height="400" fill="url(#dots)" opacity="0.32" mask="url(#dotmask)"/>
-  <!-- market stall: the rented spot in someone else's mall -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <line x1="118" y1="168" x2="118" y2="322" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="252" y1="168" x2="252" y2="322" stroke="#b7a6ff" stroke-width="5"/>
-    <path d="M98 172 L138 124 H232 L272 172 Z" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="152" y1="129" x2="140" y2="169" stroke="#8c80ff" stroke-width="5" opacity="0.8"/>
-    <line x1="185" y1="127" x2="185" y2="170" stroke="#8c80ff" stroke-width="5" opacity="0.8"/>
-    <line x1="218" y1="129" x2="230" y2="169" stroke="#8c80ff" stroke-width="5" opacity="0.8"/>
-    <rect x="140" y="206" width="18" height="32" rx="4" fill="#16132a" stroke="#8c80ff" stroke-width="4"/>
-    <rect x="168" y="198" width="22" height="40" rx="4" fill="#16132a" stroke="#8c80ff" stroke-width="4"/>
-    <rect x="205" y="214" width="26" height="24" fill="#16132a" stroke="#8c80ff" stroke-width="4"/>
-    <rect x="112" y="238" width="146" height="12" fill="#16132a" stroke="#b7a6ff" stroke-width="4.5"/>
-    <rect x="124" y="250" width="122" height="72" fill="#16132a" stroke="#b7a6ff" stroke-width="4.5"/>
-  </g>
-  <!-- your own shop: solid, signed, green door -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="336" y="128" width="176" height="36" rx="6" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="396" y1="146" x2="452" y2="146" stroke="#8c80ff" stroke-width="6" opacity="0.7"/>
-    <line x1="352" y1="164" x2="352" y2="182" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="496" y1="164" x2="496" y2="182" stroke="#b7a6ff" stroke-width="5"/>
-    <rect x="348" y="182" width="152" height="140" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <rect x="364" y="206" width="36" height="36" stroke="#8c80ff" stroke-width="4"/>
-    <rect x="424" y="240" width="42" height="82" fill="#00ff41" stroke="none"/>
-  </g>
-  <line x1="84" y1="322" x2="516" y2="322" stroke="#8c80ff" stroke-width="3" opacity="0.45"/>
-</svg>
+    <mask id="ambmask"><rect width="1200" height="800" fill="url(#ambfade)"/></mask>
+  </defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#amb)" opacity="0.30" mask="url(#ambmask)"/><ellipse cx="830" cy="430" rx="280" ry="240" fill="url(#gg)"/><line x1="70" y1="662" x2="1130" y2="662" stroke="#8c80ff" stroke-width="4" opacity="0.4"/><circle cx="520" cy="640" r="3.5" fill="#8c80ff" opacity="0.8"/><circle cx="546" cy="640" r="4.0" fill="#8c80ff" opacity="0.8"/><circle cx="572" cy="640" r="4.6" fill="#8c80ff" opacity="0.8"/><circle cx="598" cy="640" r="5.2" fill="#8c80ff" opacity="0.8"/><circle cx="624" cy="640" r="5.7" fill="#8c80ff" opacity="0.8"/><circle cx="650" cy="640" r="6.2" fill="#00ff41" opacity="0.8"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M108 268 L168 190 H402 L462 268 Z" fill="url(#panel)" stroke="#8c80ff" stroke-width="8"/>
+      <line x1="196" y1="196" x2="182" y2="264" stroke="#8c80ff" stroke-width="7" opacity="0.8"/>
+      <line x1="285" y1="192" x2="285" y2="266" stroke="#8c80ff" stroke-width="7" opacity="0.8"/>
+      <line x1="374" y1="196" x2="388" y2="264" stroke="#8c80ff" stroke-width="7" opacity="0.8"/>
+      <line x1="150" y1="268" x2="150" y2="662" stroke="#8c80ff" stroke-width="8"/>
+      <line x1="420" y1="268" x2="420" y2="662" stroke="#8c80ff" stroke-width="8"/>
+      <rect x="128" y="428" width="314" height="20" fill="#16132a" stroke="#8c80ff" stroke-width="6"/>
+      <rect x="176" y="368" width="40" height="60" rx="5" fill="#16132a" stroke="#8c80ff" stroke-width="5"/>
+      <rect x="232" y="352" width="48" height="76" rx="5" fill="#16132a" stroke="#8c80ff" stroke-width="5"/>
+      <rect x="296" y="382" width="58" height="46" fill="#16132a" stroke="#8c80ff" stroke-width="5"/>
+      <g transform="rotate(10 452 300)">
+        <line x1="452" y1="268" x2="452" y2="292" stroke="#8c80ff" stroke-width="4"/>
+        <path d="M424 292 h56 l20 20 -20 20 h-56 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8 Z" fill="#16132a" stroke="#8c80ff" stroke-width="5"/>
+        <circle cx="434" cy="312" r="5" fill="#0b0a14" stroke="#8c80ff" stroke-width="3"/>
+      </g>
+    </g><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="668" y="176" width="392" height="74" rx="12" fill="url(#panel)" stroke="#b7a6ff" stroke-width="8"/>
+      <circle cx="716" cy="213" r="9" fill="#8c80ff" stroke="none"/>
+      <circle cx="748" cy="213" r="9" fill="#8c80ff" stroke="none"/>
+      <circle cx="780" cy="213" r="9" fill="#00ff41" stroke="none"/>
+      <line x1="822" y1="213" x2="1012" y2="213" stroke="#8c80ff" stroke-width="9" opacity="0.7"/>
+      <line x1="706" y1="250" x2="706" y2="292" stroke="#b7a6ff" stroke-width="7"/>
+      <line x1="1022" y1="250" x2="1022" y2="292" stroke="#b7a6ff" stroke-width="7"/>
+      <rect x="684" y="292" width="360" height="370" fill="url(#panel)" stroke="#b7a6ff" stroke-width="9"/>
+      <rect x="716" y="338" width="104" height="104" stroke="#8c80ff" stroke-width="6"/>
+      <line x1="716" y1="390" x2="820" y2="390" stroke="#8c80ff" stroke-width="5"/>
+      <line x1="768" y1="338" x2="768" y2="442" stroke="#8c80ff" stroke-width="5"/>
+      <polygon points="876,662 972,662 1006,540 902,540" fill="#00ff41" opacity="0.15" stroke="none"/>
+      <path d="M876 470 L972 440 V662 H876 Z" fill="#00ff41" stroke="none"/>
+      <circle cx="884" cy="566" r="17" stroke="#b7a6ff" stroke-width="7"/>
+      <line x1="896" y1="578" x2="934" y2="616" stroke="#b7a6ff" stroke-width="8"/>
+      <line x1="918" y1="600" x2="934" y2="588" stroke="#b7a6ff" stroke-width="7"/>
+      <line x1="930" y1="612" x2="946" y2="600" stroke="#b7a6ff" stroke-width="7"/>
+    </g></svg>

@@ -1,44 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A funnel of visitors and a cart under a magnifier">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Visitors rain into a halftone funnel, leak out of a crack, and the cart below stays empty">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="78%">
-      <stop offset="0%" stop-color="#262052"/>
-      <stop offset="55%" stop-color="#141126"/>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#2b2162"/>
+      <stop offset="52%" stop-color="#171331"/>
       <stop offset="100%" stop-color="#0b0a14"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="2.4" fill="#8c80ff"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#201b40"/>
+      <stop offset="100%" stop-color="#16132a"/>
+    </linearGradient>
+    <radialGradient id="gg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8c80ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8c80ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="amb" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.6" fill="#8c80ff"/>
     </pattern>
-    <radialGradient id="dotfade" cx="50%" cy="46%" r="62%">
+    <pattern id="ht15" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="4.6" fill="#8c80ff"/>
+    </pattern>
+    <pattern id="ht22" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="7.6" fill="#8c80ff"/>
+    </pattern>
+    <radialGradient id="ambfade" cx="50%" cy="46%" r="63%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </radialGradient>
-    <mask id="dotmask">
-      <rect width="600" height="400" fill="url(#dotfade)"/>
-    </mask>
-  </defs>
-  <rect width="600" height="400" fill="url(#glow)"/>
-  <rect width="600" height="400" fill="url(#dots)" opacity="0.32" mask="url(#dotmask)"/>
-  <!-- visitors raining into the funnel -->
-  <g fill="#8c80ff" stroke="none">
-    <circle cx="215" cy="58" r="6" opacity="0.55"/>
-    <circle cx="268" cy="42" r="7" opacity="0.85"/>
-    <circle cx="322" cy="60" r="5.5" opacity="0.65"/>
-    <circle cx="372" cy="42" r="6.5" opacity="0.8"/>
-    <circle cx="300" cy="84" r="5" opacity="0.9"/>
-  </g>
-  <!-- funnel -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M168 108 H432 L334 210 V268 L266 288 V210 Z" fill="#16132a" stroke="#b7a6ff" stroke-width="5"/>
-    <circle cx="300" cy="196" r="5" fill="#8c80ff" stroke="none" opacity="0.8"/>
-  </g>
-  <!-- magnifier over the cart -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="408" cy="292" r="54" fill="#0b0a14" stroke="#b7a6ff" stroke-width="5"/>
-    <line x1="446" y1="330" x2="484" y2="366" stroke="#b7a6ff" stroke-width="7"/>
-    <path d="M382 272 h54 l-7 28 h-40 Z" stroke="#00ff41" stroke-width="4.5"/>
-    <line x1="370" y1="262" x2="380" y2="272" stroke="#00ff41" stroke-width="4.5"/>
-    <circle cx="394" cy="312" r="4.5" fill="#00ff41" stroke="none"/>
-    <circle cx="424" cy="312" r="4.5" fill="#00ff41" stroke="none"/>
-  </g>
-</svg>
+    <mask id="ambmask"><rect width="1200" height="800" fill="url(#ambfade)"/></mask>
+  </defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#amb)" opacity="0.30" mask="url(#ambmask)"/><circle cx="238" cy="96" r="7" fill="#8c80ff" opacity="0.55"/><circle cx="330" cy="72" r="9" fill="#8c80ff" opacity="0.85"/><circle cx="424" cy="100" r="6.5" fill="#8c80ff" opacity="0.65"/><circle cx="520" cy="70" r="8" fill="#8c80ff" opacity="0.8"/><circle cx="618" cy="98" r="6" fill="#8c80ff" opacity="0.6"/><circle cx="712" cy="74" r="8.5" fill="#8c80ff" opacity="0.85"/><circle cx="806" cy="100" r="6.5" fill="#8c80ff" opacity="0.6"/><circle cx="898" cy="78" r="7.5" fill="#8c80ff" opacity="0.75"/><circle cx="372" cy="140" r="5.5" fill="#8c80ff" opacity="0.8"/><circle cx="566" cy="138" r="5" fill="#8c80ff" opacity="0.9"/><circle cx="756" cy="140" r="5.5" fill="#8c80ff" opacity="0.8"/><circle cx="468" cy="128" r="4.5" fill="#8c80ff" opacity="0.7"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M318 196 H882 L676 428 V548 L524 584 V428 Z" fill="url(#ht22)" opacity="0.42"/>
+      <path d="M318 196 H882 L676 428 V548 L524 584 V428 Z" fill="none" stroke="#b7a6ff" stroke-width="9"/>
+      <line x1="318" y1="196" x2="882" y2="196" stroke="#b7a6ff" stroke-width="11"/>
+    </g><g><circle cx="386" cy="252" r="8" fill="#8c80ff" opacity="0.9"/><circle cx="448" cy="252" r="7" fill="#8c80ff" opacity="0.9"/><circle cx="510" cy="252" r="6" fill="#8c80ff" opacity="0.9"/><circle cx="572" cy="252" r="8" fill="#8c80ff" opacity="0.9"/><circle cx="634" cy="252" r="7" fill="#8c80ff" opacity="0.9"/><circle cx="696" cy="252" r="6" fill="#8c80ff" opacity="0.9"/><circle cx="758" cy="252" r="8" fill="#8c80ff" opacity="0.9"/><circle cx="820" cy="252" r="7" fill="#8c80ff" opacity="0.9"/></g><circle cx="600" cy="330" r="8" fill="#8c80ff" opacity="0.85"/><circle cx="578" cy="392" r="6" fill="#8c80ff" opacity="0.8"/><polyline points="754,342 728,378 758,406" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0b0a14" stroke-width="11"/><polyline points="754,342 728,378 758,406" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#b7a6ff" stroke-width="4.5"/><circle cx="792" cy="428" r="8" fill="#8c80ff" opacity="0.9"/><circle cx="838" cy="462" r="7" fill="#8c80ff" opacity="0.9"/><circle cx="880" cy="498" r="6" fill="#8c80ff" opacity="0.9"/><circle cx="918" cy="536" r="5" fill="#8c80ff" opacity="0.9"/><ellipse cx="986" cy="592" rx="70" ry="56" fill="url(#gg)"/><circle cx="958" cy="576" r="10" fill="#00ff41"/><g transform="translate(0,-26)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8c80ff" opacity="0.85">
+      <path d="M492 636 h150 l-16 62 h-118 Z" stroke-width="6" stroke-dasharray="12 10"/>
+      <line x1="472" y1="624" x2="490" y2="636" stroke-width="6"/>
+      <circle cx="528" cy="724" r="9" stroke-width="5"/>
+      <circle cx="606" cy="724" r="9" stroke-width="5"/>
+    </g></svg>

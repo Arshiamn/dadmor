@@ -766,6 +766,54 @@ main section > div:last-child > p:last-child {
   }
 }
 
+/* ---- (12b) QUIET LIFE pass (2026-11-30, owner: the site's effects
+   feel few). Small and cheap, in the site's own language: no new
+   libraries, paint/opacity only, and anything that moves is off
+   under reduced motion. ---- */
+
+/* Route fade: inner pages (no hero of their own) fade in on entry.
+   Hero pages are exempt on purpose: the hero runs its own entrance
+   choreography and GSAP pinning, and an animating opacity on an
+   ancestor turns into a containing block for the pinned hero. */
+@media (prefers-reduced-motion: no-preference) {
+  main:not(:has(.hero)) {
+    animation: route-in 240ms var(--ease-out);
+  }
+}
+@keyframes route-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* The scroll rail's dots are the live green now, so lit dots carry a
+   soft green halo. Unlit dots sit at opacity .25 (scroll-story.ts),
+   which dims their halo with them: only the lit run glows. */
+.scroll-progress .prog-dot {
+  box-shadow: 0 0 7px 1px rgba(0, 230, 118, 0.45);
+}
+:root[data-theme="light"] .scroll-progress .prog-dot {
+  box-shadow: 0 0 7px 1px rgba(0, 107, 67, 0.3);
+}
+
+/* Work cards on hover: a quiet live-green edge joins the tilt, the
+   foil and the sweep that already live here. The .tilt twin selector
+   keeps the tilt's own transform transition from winning and making
+   the border change land instantly on desktop. */
+.work-item,
+.work-item.tilt {
+  transition: transform 150ms var(--ease-out-signature),
+    border-color 250ms var(--ease-out), box-shadow 250ms var(--ease-out);
+}
+.work-item:hover {
+  border-color: color-mix(in srgb, var(--color-live) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-live) 35%, transparent),
+    0 16px 36px rgba(0, 0, 0, 0.35);
+}
+:root[data-theme="light"] .work-item:hover {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-live) 35%, transparent),
+    var(--shadow-soft);
+}
+
 /* ---- (13) MOBILE HORIZONTAL OVERFLOW (QA 2026-11-05 23:28: a 60-70px
    horizontal scrollbar at 390/360px, none at 768/1440). overflow-x: clip
    (not hidden) keeps the sticky header and the fixed scroll rail working.
@@ -990,6 +1038,151 @@ html, body {
   border-radius: 12px;
   border: 1px solid var(--line);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+/* Stacked shots in one work item need air: with margin 0 the screenshots
+   of the multi-shot items (Mahoor, Liana, Shokoufeh, Diba) touched edge
+   to edge. Consecutive shots, and the first shot after a stacked item's
+   text, get --space-5, the same measure as the card's own padding. The
+   featured item is a side-by-side grid, so its shot is exempt. */
+.work-item-shot + .work-item-shot {
+  margin-top: var(--space-5);
+}
+.work-item:not(.work-item-featured) .work-item-text + .work-item-shot {
+  margin-top: var(--space-5);
+}
+
+/* ---- WORK GALLERIES (owner order 2026-11-30): on /work/ each sample's
+   shots live in ONE fixed-ratio frame and page through, instead of a
+   long stack (work-gallery.ts builds the DOM; the rules above stay as
+   the no-JS fallback). The frame carries the border and shadow the
+   shots used to carry individually; slides fill it, tops aligned, and
+   a portrait shot (a mobile frame) is contained, never stretched. ---- */
+.work-gallery {
+  margin-top: var(--space-5);
+}
+.work-item-featured .work-gallery {
+  margin-top: 0;
+}
+.work-gallery:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+.wg-frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  background: var(--color-surface);
+  /* Vertical page scroll keeps working over the frame; horizontal
+     drags stay with the gallery's swipe handler. */
+  touch-action: pan-y;
+}
+.wg-frame .work-item-shot img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+.wg-frame .work-item-shot {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 450ms var(--ease-out);
+}
+.wg-frame .work-item-shot.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+.wg-frame .work-item-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.wg-frame .work-item-shot.wg-contain {
+  background: var(--color-surface);
+}
+.wg-frame .work-item-shot.wg-contain img {
+  object-fit: contain;
+}
+.wg-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+  border: 1px solid var(--glass-border);
+  color: var(--color-foreground);
+  cursor: pointer;
+  transition: color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+}
+.wg-btn:hover {
+  color: var(--color-live);
+  border-color: color-mix(in srgb, var(--color-live) 55%, transparent);
+}
+.wg-btn svg {
+  width: 18px;
+  height: 18px;
+}
+.wg-prev { inset-inline-start: 10px; }
+.wg-next { inset-inline-end: 10px; }
+/* The chevron path points right. LTR: next (right side) keeps it, prev
+   flips it. RTL: the buttons swap sides with the inline direction, so
+   the flips swap too and both arrows keep pointing their way. */
+.wg-prev svg { transform: rotate(180deg); }
+[dir="rtl"] .wg-next svg { transform: rotate(180deg); }
+[dir="rtl"] .wg-prev svg { transform: none; }
+.wg-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-3);
+}
+.wg-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.wg-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-primary) 35%, transparent);
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-out);
+}
+.wg-dot.active {
+  background: var(--color-live);
+  box-shadow: 0 0 6px 1px rgba(0, 230, 118, 0.45);
+}
+:root[data-theme="light"] .wg-dot.active {
+  box-shadow: 0 0 6px 1px rgba(0, 107, 67, 0.3);
+}
+.wg-counter {
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+@media (prefers-reduced-motion: reduce) {
+  .wg-frame .work-item-shot {
+    transition: none;
+  }
 }
 @media (max-width: 767.98px) {
   .work-item-featured.work-item-media {
@@ -2127,17 +2320,24 @@ html, body {
 .contact-lion-open { transition-duration: 300ms; }
 .contact-lion-open { transform: none; }
 @media (max-width: 599.98px) {
+  /* Mobile fix 2026-12-02: the desktop 4.8/1 aspect-ratio squashed the CTA
+     into a ~70px strip, the lion filled it edge to edge and read as cropped
+     by the frame, and the label wrapped. Give the strip real height, keep
+     the whole lion inside the frame, and hold the label on one line. */
   .contact-lion-cta {
-    min-height: 0;
-    grid-template-columns: 32.7% 34px minmax(0, 1fr);
+    aspect-ratio: auto;
+    min-height: 112px;
+    grid-template-columns: 40% 30px minmax(0, 1fr);
   }
   .contact-lion-composition {
     inset: -2px;
   }
-  .contact-lion-art { inset-inline-start: -2.75%; width: 32.7%; height: auto; }
+  .contact-lion-art { inset-inline-start: 0; width: 40%; height: auto; }
+  .contact-lion-state { background-size: contain; }
   .contact-lion-label {
-    padding-inline: 4px;
+    padding-inline: 6px;
     font-size: clamp(1rem, 4.2vw, 1.1rem);
+    white-space: nowrap;
   }
 }
 
@@ -3199,5 +3399,86 @@ html[lang="en"] .art-summary li::before {
 /* Footer: a soft violet-tinted closing band, so the page ends on a
    deliberate surface instead of trailing off into the paper. */
 :root[data-theme="light"] .site-footer {
-  background: #efeaf7;
+  background: #ece5f0;
+}
+
+/* ================================================================
+   Light theme paper pass, 2026-11-30 (owner, again: the light face
+   still looks "severely fake and artificial" and hurts the eyes).
+   Companion to the tokens.css paper pass. The remaining offenders
+   were effect layers that kept their dark-theme screen character on
+   paper: the rainbow foil over the hero lion, the diffraction
+   grating, the neon eye halos, and the additive WebGL hero canvas
+   washing a grey-lavender slab behind the headline. All overrides
+   below are light-only; dark mode is untouched, and nothing here
+   changes geometry or timing.
+   ================================================================ */
+
+/* Foil on paper is a print sheen, not a hologram sticker: the full
+   rainbow gradient and the rainbow diffraction grating are replaced
+   by a quiet violet-to-green duotone wash at print strength, and the
+   specular glint is halved. The wash still follows the pointer via
+   background-position, so the material keeps its life. */
+:root[data-theme="light"] .foil {
+  opacity: 0.5;
+  background: linear-gradient(115deg,
+    rgba(79, 63, 163, 0.16) 0%, rgba(0, 138, 90, 0.05) 42%,
+    rgba(93, 77, 184, 0.10) 68%, rgba(79, 63, 163, 0.14) 100%);
+  background-size: 200% 200%;
+}
+:root[data-theme="light"] .foil::before {
+  background: none;
+  opacity: 0;
+}
+:root[data-theme="light"] .lion-stack:hover .foil::before {
+  opacity: 0;
+}
+:root[data-theme="light"] .foil::after {
+  opacity: 0.35;
+}
+:root[data-theme="light"] .lion-stack:hover .foil::after {
+  opacity: 0.5;
+}
+
+/* Work-card sheen: the same duotone wash instead of the rainbow. */
+:root[data-theme="light"] .work-item::before {
+  background: linear-gradient(115deg,
+    rgba(79, 63, 163, 0.14) 0%, rgba(0, 138, 90, 0.04) 48%,
+    rgba(93, 77, 184, 0.09) 100%);
+  background-size: 250% 250%;
+}
+
+/* Eye glow: the signature green stays, but the halos shrink to a
+   print-tight shimmer (the old 6px/16px stacks smeared neon green
+   across the paper, worst on the big mobile lion). */
+@keyframes lion-eyes-glow-light {
+  0%, 100% {
+    filter: drop-shadow(0 0 1px var(--lion-eyes)) drop-shadow(0 0 3px var(--lion-eyes));
+  }
+  50% {
+    filter: drop-shadow(0 0 2px var(--lion-eyes)) drop-shadow(0 0 7px var(--lion-eyes));
+  }
+}
+
+/* Hero canvas: the WebGL field is drawn in neon violet with additive
+   blending; over paper that washes into a grey-lavender slab behind
+   the headline. On light it runs at reduced strength and saturation,
+   so it reads as a faint printed dot field under the text. */
+:root[data-theme="light"] .hero .hero-canvas {
+  filter: saturate(0.72);
+}
+:root[data-theme="light"] .hero .hero-canvas.is-ready {
+  opacity: 0.45;
+}
+
+/* Hero text scrim: the 0.85 paper radial drew a visible pale patch
+   with a hard falloff edge; softened so the field shows through. */
+:root[data-theme="light"] .hero-text::before {
+  background: radial-gradient(ellipse 90% 80% at 50% 40%, rgba(246, 241, 231, 0.55), rgba(246, 241, 231, 0) 70%);
+}
+
+/* Dot band: one notch quieter on paper (the dots themselves take the
+   calmer --color-dot from tokens.css). */
+:root[data-theme="light"] .dot-stream {
+  background: color-mix(in srgb, var(--color-primary) 4%, transparent);
 }

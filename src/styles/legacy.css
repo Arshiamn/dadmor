@@ -124,11 +124,15 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   align-items: center;
   gap: var(--space-2);
   margin-inline-start: auto;
+  /* Never the squeeze victim: when the EN nav runs long, the actions
+     keep their natural width and the row takes its space elsewhere. */
+  flex-shrink: 0;
 }
 .lang-switch {
   display: inline-flex;
   align-items: center;
   gap: 2px;
+  flex-shrink: 0;
 }
 .lang-switch a {
   display: inline-flex;
@@ -138,13 +142,20 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   font-size: var(--text-small);
   color: var(--color-muted-foreground);
   text-decoration: none;
+  /* The v5 globals (nav/div min-width: 0, a overflow-wrap: anywhere)
+     let a tight header crush each label to one character wide and wrap
+     it letter by letter (F over A, E over N). The labels are two-letter
+     words: unbreakable, on one line, at natural width. */
+  white-space: nowrap;
+  overflow-wrap: normal;
+  flex-shrink: 0;
 }
 .lang-switch a:hover { color: var(--color-primary); }
 .lang-switch a[aria-current] {
   color: var(--color-primary);
   font-weight: var(--weight-emphasis);
 }
-.lang-sep { width: 1px; height: 16px; background: var(--color-border-control); }
+.lang-sep { width: 1px; height: 16px; background: var(--color-border-control); flex-shrink: 0; }
 .theme-toggle {
   position: relative;
   width: 44px;
@@ -526,7 +537,7 @@ html.theme-anim::view-transition-new(root) {
 .scroll-progress .prog-dot {
   width: 5px; height: 5px;
   border-radius: 50%;
-  background: var(--color-dot);
+  background: var(--color-live);
 }
 
 /* ---------------------------------------------------------------- page head + sections */
@@ -843,9 +854,6 @@ button.btn[disabled] { opacity: 0.6; }
 .find-result h3 { margin: var(--space-4) 0 var(--space-1); }
 .find-note { color: var(--color-muted-foreground); font-size: var(--text-small); }
 
-/* ---------------------------------------------------------------- journal */
-.journal-list { max-width: var(--measure); padding-inline-start: 1.25em; }
-.journal-list li { margin-block: var(--space-2); }
 .planned-tag {
   display: inline-block;
   font-size: var(--text-caption);
