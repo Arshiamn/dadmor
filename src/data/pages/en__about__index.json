@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "About dadmor: an independent, technical studio | dadmor",
   "description": "dadmor is an independent, technical studio for founders who want their work scoped clearly, built precisely and maintained honestly.",
-  "canonical": "https://dadmor.netlify.app/en/about/",
+  "canonical": "https://dadmor.com/en/about/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/about/",
-    "en": "https://dadmor.netlify.app/en/about/",
-    "x-default": "https://dadmor.netlify.app/about/"
+    "fa": "https://dadmor.com/about/",
+    "en": "https://dadmor.com/en/about/",
+    "x-default": "https://dadmor.com/about/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "About dadmor: an independent, technical studio | dadmor",
     "description": "dadmor is an independent, technical studio for founders who want their work scoped clearly, built precisely and maintained honestly.",
-    "url": "https://dadmor.netlify.app/en/about/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/about/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",

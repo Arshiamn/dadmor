@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
   "description": "Scope پروژه سندی است که قبل از طراحی سایت همه چیز را روی کاغذ ثابت می کند. دادمور قالب واقعی Scope خودش را کامل منتشر می کند: هر ده بخش، با یک مثال پرشده.",
-  "canonical": "https://dadmor.netlify.app/articles/project-scope/",
+  "canonical": "https://dadmor.com/articles/project-scope/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/project-scope/",
-    "en": "https://dadmor.netlify.app/en/articles/project-scope/",
-    "x-default": "https://dadmor.netlify.app/articles/project-scope/"
+    "fa": "https://dadmor.com/articles/project-scope/",
+    "en": "https://dadmor.com/en/articles/project-scope/",
+    "x-default": "https://dadmor.com/articles/project-scope/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
     "description": "Scope پروژه سندی است که قبل از طراحی سایت همه چیز را روی کاغذ ثابت می کند. دادمور قالب واقعی Scope خودش را کامل منتشر می کند: هر ده بخش، با یک مثال پرشده.",
-    "url": "https://dadmor.netlify.app/articles/project-scope/",
-    "image": "https://dadmor.netlify.app/covers/cover-scope.png",
+    "url": "https://dadmor.com/articles/project-scope/",
+    "image": "https://dadmor.com/covers/cover-scope.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
-      "image": "https://dadmor.netlify.app/covers/cover-scope.png",
+      "image": "https://dadmor.com/covers/cover-scope.png",
       "description": "Scope پروژه سندی است که قبل از طراحی سایت همه چیز را روی کاغذ ثابت می کند. دادمور قالب واقعی Scope خودش را کامل منتشر می کند: هر ده بخش، با یک مثال پرشده.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/project-scope/"
+      "mainEntityOfPage": "https://dadmor.com/articles/project-scope/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
-          "item": "https://dadmor.netlify.app/articles/project-scope/"
+          "item": "https://dadmor.com/articles/project-scope/"
         }
       ]
     }

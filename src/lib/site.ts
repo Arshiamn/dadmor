@@ -135,5 +135,5 @@ export const CONTACT = {
   email: 'roar@dadmor.com',
   telegram: 'https://t.me/dadmor_ai',
   telegramHandle: '@dadmor_ai',
-  siteUrl: 'https://dadmor.netlify.app',
+  siteUrl: 'https://dadmor.com',
 }

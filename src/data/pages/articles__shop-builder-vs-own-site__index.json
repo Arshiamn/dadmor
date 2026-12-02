@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "فروشگاه ساز یا سایت خودت؟ غرفه اجاره ای یا مغازه خودت",
   "description": "فروشگاه ساز یا سایت خودت؟ اجاره ماهانه و قانون پاساژ در برابر هزینه یک باره و مالکیت کامل: فروشگاه ساز دقیقا چه می فروشد و نقطه عوض کردن به مغازه خودت کجاست.",
-  "canonical": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/",
+  "canonical": "https://dadmor.com/articles/shop-builder-vs-own-site/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/",
-    "en": "https://dadmor.netlify.app/en/articles/shop-builder-vs-own-site/",
-    "x-default": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/"
+    "fa": "https://dadmor.com/articles/shop-builder-vs-own-site/",
+    "en": "https://dadmor.com/en/articles/shop-builder-vs-own-site/",
+    "x-default": "https://dadmor.com/articles/shop-builder-vs-own-site/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "فروشگاه ساز یا سایت خودت؟ غرفه اجاره ای یا مغازه خودت",
     "description": "فروشگاه ساز یا سایت خودت؟ اجاره ماهانه و قانون پاساژ در برابر هزینه یک باره و مالکیت کامل: فروشگاه ساز دقیقا چه می فروشد و نقطه عوض کردن به مغازه خودت کجاست.",
-    "url": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/",
-    "image": "https://dadmor.netlify.app/covers/cover-builder.png",
+    "url": "https://dadmor.com/articles/shop-builder-vs-own-site/",
+    "image": "https://dadmor.com/covers/cover-builder.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "فروشگاه ساز یا سایت خودت؟ فرق غرفه اجاره ای در پاساژ با مغازه ای که سندش به نام شماست",
-      "image": "https://dadmor.netlify.app/covers/cover-builder.png",
+      "image": "https://dadmor.com/covers/cover-builder.png",
       "description": "فروشگاه ساز یا سایت خودت؟ اجاره ماهانه و قانون پاساژ در برابر هزینه یک باره و مالکیت کامل: فروشگاه ساز دقیقا چه می فروشد و نقطه عوض کردن به مغازه خودت کجاست.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/"
+      "mainEntityOfPage": "https://dadmor.com/articles/shop-builder-vs-own-site/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "فروشگاه ساز یا سایت خودت؟ فرق غرفه اجاره ای در پاساژ با مغازه ای که سندش به نام شماست",
-          "item": "https://dadmor.netlify.app/articles/shop-builder-vs-own-site/"
+          "item": "https://dadmor.com/articles/shop-builder-vs-own-site/"
         }
       ]
     }

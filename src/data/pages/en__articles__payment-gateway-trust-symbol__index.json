@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Payment gateway and trust symbol: how to connect your shop to real money | dadmor",
   "description": "How to get an online payment gateway and the Iranian trust symbol (eNAMAD) for your shop: direct bank gateway versus payment facilitators, the steps, and the checklist your site must pass first.",
-  "canonical": "https://dadmor.netlify.app/en/articles/payment-gateway-trust-symbol/",
+  "canonical": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/payment-gateway-trust-symbol/",
-    "en": "https://dadmor.netlify.app/en/articles/payment-gateway-trust-symbol/",
-    "x-default": "https://dadmor.netlify.app/articles/payment-gateway-trust-symbol/"
+    "fa": "https://dadmor.com/articles/payment-gateway-trust-symbol/",
+    "en": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
+    "x-default": "https://dadmor.com/articles/payment-gateway-trust-symbol/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "Payment gateway and trust symbol: how to connect your shop to real money | dadmor",
     "description": "How to get an online payment gateway and the Iranian trust symbol (eNAMAD) for your shop: direct bank gateway versus payment facilitators, the steps, and the checklist your site must pass first.",
-    "url": "https://dadmor.netlify.app/en/articles/payment-gateway-trust-symbol/",
-    "image": "https://dadmor.netlify.app/covers/cover-payment.png",
+    "url": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
+    "image": "https://dadmor.com/covers/cover-payment.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Payment gateway and trust symbol: how to connect your shop to real money",
-      "image": "https://dadmor.netlify.app/covers/cover-payment.png",
+      "image": "https://dadmor.com/covers/cover-payment.png",
       "description": "How to get an online payment gateway and the Iranian trust symbol (eNAMAD) for your shop: direct bank gateway versus payment facilitators, the steps, and the checklist your site must pass first.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.netlify.app/en/articles/payment-gateway-trust-symbol/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://dadmor.netlify.app/en/"
+          "item": "https://dadmor.com/en/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Articles",
-          "item": "https://dadmor.netlify.app/en/articles/"
+          "item": "https://dadmor.com/en/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Payment gateway and trust symbol: how to connect your shop to real money",
-          "item": "https://dadmor.netlify.app/en/articles/payment-gateway-trust-symbol/"
+          "item": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/"
         }
       ]
     }

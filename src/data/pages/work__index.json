@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
   "description": "فقط کاری را نشان می دهیم که لینکش باز می شود و نقش ما در آن روشن است. جای خالی ها تا رسیدن اجازه انتشار خالی می ماند.",
-  "canonical": "https://dadmor.netlify.app/work/",
+  "canonical": "https://dadmor.com/work/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/work/",
-    "en": "https://dadmor.netlify.app/en/work/",
-    "x-default": "https://dadmor.netlify.app/work/"
+    "fa": "https://dadmor.com/work/",
+    "en": "https://dadmor.com/en/work/",
+    "x-default": "https://dadmor.com/work/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
     "description": "فقط کاری را نشان می دهیم که لینکش باز می شود و نقش ما در آن روشن است. جای خالی ها تا رسیدن اجازه انتشار خالی می ماند.",
-    "url": "https://dadmor.netlify.app/work/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/work/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",

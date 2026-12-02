@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "UI/UX design based on user tasks | dadmor",
   "description": "Interface design decided by user tasks and evidence, delivered as a design system and a build-ready spec for developers.",
-  "canonical": "https://dadmor.netlify.app/en/services/ui-ux-design/",
+  "canonical": "https://dadmor.com/en/services/ui-ux-design/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/ui-ux-design/",
-    "en": "https://dadmor.netlify.app/en/services/ui-ux-design/",
-    "x-default": "https://dadmor.netlify.app/services/ui-ux-design/"
+    "fa": "https://dadmor.com/services/ui-ux-design/",
+    "en": "https://dadmor.com/en/services/ui-ux-design/",
+    "x-default": "https://dadmor.com/services/ui-ux-design/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "UI/UX design based on user tasks | dadmor",
     "description": "Interface design decided by user tasks and evidence, delivered as a design system and a build-ready spec for developers.",
-    "url": "https://dadmor.netlify.app/en/services/ui-ux-design/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/services/ui-ux-design/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -31,9 +31,9 @@
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
-          "url": "https://dadmor.netlify.app/"
+          "url": "https://dadmor.com/"
         },
-        "url": "https://dadmor.netlify.app/en/services/ui-ux-design/"
+        "url": "https://dadmor.com/en/services/ui-ux-design/"
       },
       {
         "@context": "https://schema.org",
@@ -73,19 +73,19 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Services",
-            "item": "https://dadmor.netlify.app/en/services/"
+            "item": "https://dadmor.com/en/services/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "UI/UX design",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           }
         ]
       }

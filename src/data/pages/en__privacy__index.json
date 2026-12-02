@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Privacy: what is collected and what is not | dadmor",
   "description": "By default this site collects no data and uses no cookies or trackers. The tools run in your browser. The form sends data only when you submit it.",
-  "canonical": "https://dadmor.netlify.app/en/privacy/",
+  "canonical": "https://dadmor.com/en/privacy/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/privacy/",
-    "en": "https://dadmor.netlify.app/en/privacy/",
-    "x-default": "https://dadmor.netlify.app/privacy/"
+    "fa": "https://dadmor.com/privacy/",
+    "en": "https://dadmor.com/en/privacy/",
+    "x-default": "https://dadmor.com/privacy/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Privacy: what is collected and what is not | dadmor",
     "description": "By default this site collects no data and uses no cookies or trackers. The tools run in your browser. The form sends data only when you submit it.",
-    "url": "https://dadmor.netlify.app/en/privacy/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/privacy/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",

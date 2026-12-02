@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "خدمت ها | dadmor",
   "description": "شش خدمت دادمور با یک قالب مشترک: مسئله، مخاطب، خروجی ها، عوامل Scope و محدودیت ها. با یابنده خدمت، از شش سؤال به یک پیشنهاد اصلی و یک پیشنهاد دوم برسید.",
-  "canonical": "https://dadmor.netlify.app/services/",
+  "canonical": "https://dadmor.com/services/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/",
-    "en": "https://dadmor.netlify.app/en/services/",
-    "x-default": "https://dadmor.netlify.app/services/"
+    "fa": "https://dadmor.com/services/",
+    "en": "https://dadmor.com/en/services/",
+    "x-default": "https://dadmor.com/services/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "خدمت ها | dadmor",
     "description": "شش خدمت دادمور با یک قالب مشترک: مسئله، مخاطب، خروجی ها، عوامل Scope و محدودیت ها. با یابنده خدمت، از شش سؤال به یک پیشنهاد اصلی و یک پیشنهاد دوم برسید.",
-    "url": "https://dadmor.netlify.app/services/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/services/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -32,37 +32,37 @@
             "@type": "ListItem",
             "position": 1,
             "name": "ساخت وب سایت",
-            "url": "https://dadmor.netlify.app/services/website-building/"
+            "url": "https://dadmor.com/services/website-building/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "طراحی رابط و تجربه کاربری",
-            "url": "https://dadmor.netlify.app/services/ui-ux-design/"
+            "url": "https://dadmor.com/services/ui-ux-design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "طراحی مدل کسب وکار",
-            "url": "https://dadmor.netlify.app/services/business-model/"
+            "url": "https://dadmor.com/services/business-model/"
           },
           {
             "@type": "ListItem",
             "position": 4,
             "name": "مستندسازی",
-            "url": "https://dadmor.netlify.app/services/documentation/"
+            "url": "https://dadmor.com/services/documentation/"
           },
           {
             "@type": "ListItem",
             "position": 5,
             "name": "تست نفوذ",
-            "url": "https://dadmor.netlify.app/services/penetration-testing/"
+            "url": "https://dadmor.com/services/penetration-testing/"
           },
           {
             "@type": "ListItem",
             "position": 6,
             "name": "بازاریابی و تولید محتوا",
-            "url": "https://dadmor.netlify.app/services/marketing-content/"
+            "url": "https://dadmor.com/services/marketing-content/"
           }
         ]
       },
@@ -74,13 +74,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "خانه",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "خدمت ها",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           }
         ]
       }

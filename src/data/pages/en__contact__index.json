@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Contact: describe your project in a few lines | dadmor",
   "description": "A short form, email, WhatsApp or Telegram. Before any price, we have a scoping conversation.",
-  "canonical": "https://dadmor.netlify.app/en/contact/",
+  "canonical": "https://dadmor.com/en/contact/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/contact/",
-    "en": "https://dadmor.netlify.app/en/contact/",
-    "x-default": "https://dadmor.netlify.app/contact/"
+    "fa": "https://dadmor.com/contact/",
+    "en": "https://dadmor.com/en/contact/",
+    "x-default": "https://dadmor.com/contact/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Contact: describe your project in a few lines | dadmor",
     "description": "A short form, email, WhatsApp or Telegram. Before any price, we have a scoping conversation.",
-    "url": "https://dadmor.netlify.app/en/contact/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/contact/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",

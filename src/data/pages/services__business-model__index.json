@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "طراحی و آزمایش مدل کسب وکار | dadmor",
   "description": "سه مرحله تشخیص، بازطراحی و اعتبارسنجی، هر کدام با خروجی مشخص: فرضیات، منطق درآمد و معیار ادامه یا توقف. نه پیچ دک، نه پیش بینی مالی.",
-  "canonical": "https://dadmor.netlify.app/services/business-model/",
+  "canonical": "https://dadmor.com/services/business-model/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/business-model/",
-    "en": "https://dadmor.netlify.app/en/services/business-model/",
-    "x-default": "https://dadmor.netlify.app/services/business-model/"
+    "fa": "https://dadmor.com/services/business-model/",
+    "en": "https://dadmor.com/en/services/business-model/",
+    "x-default": "https://dadmor.com/services/business-model/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "طراحی و آزمایش مدل کسب وکار | dadmor",
     "description": "سه مرحله تشخیص، بازطراحی و اعتبارسنجی، هر کدام با خروجی مشخص: فرضیات، منطق درآمد و معیار ادامه یا توقف. نه پیچ دک، نه پیش بینی مالی.",
-    "url": "https://dadmor.netlify.app/services/business-model/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/services/business-model/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -31,9 +31,9 @@
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
-          "url": "https://dadmor.netlify.app/"
+          "url": "https://dadmor.com/"
         },
-        "url": "https://dadmor.netlify.app/services/business-model/"
+        "url": "https://dadmor.com/services/business-model/"
       },
       {
         "@context": "https://schema.org",
@@ -73,19 +73,19 @@
             "@type": "ListItem",
             "position": 1,
             "name": "خانه",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "خدمت ها",
-            "item": "https://dadmor.netlify.app/services/"
+            "item": "https://dadmor.com/services/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "طراحی مدل کسب وکار",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           }
         ]
       }

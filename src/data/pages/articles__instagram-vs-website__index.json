@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاهتان به سایت نیاز دارد",
   "description": "صبحی که پیج فروشگاهتان نباشد، چه می شود؟ پیج چه چیزی را اجاره می دهد و سایت چه چیزی را مال شما می کند، و چه زمانی همان پیج به تنهایی کافی است. راهنمای بی پرده دادمور.",
-  "canonical": "https://dadmor.netlify.app/articles/instagram-vs-website/",
+  "canonical": "https://dadmor.com/articles/instagram-vs-website/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/instagram-vs-website/",
-    "en": "https://dadmor.netlify.app/en/articles/instagram-vs-website/",
-    "x-default": "https://dadmor.netlify.app/articles/instagram-vs-website/"
+    "fa": "https://dadmor.com/articles/instagram-vs-website/",
+    "en": "https://dadmor.com/en/articles/instagram-vs-website/",
+    "x-default": "https://dadmor.com/articles/instagram-vs-website/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاهتان به سایت نیاز دارد",
     "description": "صبحی که پیج فروشگاهتان نباشد، چه می شود؟ پیج چه چیزی را اجاره می دهد و سایت چه چیزی را مال شما می کند، و چه زمانی همان پیج به تنهایی کافی است. راهنمای بی پرده دادمور.",
-    "url": "https://dadmor.netlify.app/articles/instagram-vs-website/",
-    "image": "https://dadmor.netlify.app/covers/cover-instagram.png",
+    "url": "https://dadmor.com/articles/instagram-vs-website/",
+    "image": "https://dadmor.com/covers/cover-instagram.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
-      "image": "https://dadmor.netlify.app/covers/cover-instagram.png",
+      "image": "https://dadmor.com/covers/cover-instagram.png",
       "description": "صبحی که پیج فروشگاهتان نباشد، چه می شود؟ پیج چه چیزی را اجاره می دهد و سایت چه چیزی را مال شما می کند، و چه زمانی همان پیج به تنهایی کافی است. راهنمای بی پرده دادمور.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/instagram-vs-website/"
+      "mainEntityOfPage": "https://dadmor.com/articles/instagram-vs-website/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
-          "item": "https://dadmor.netlify.app/articles/instagram-vs-website/"
+          "item": "https://dadmor.com/articles/instagram-vs-website/"
         }
       ]
     }

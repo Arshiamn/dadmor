@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت | dadmor",
   "description": "هزینه طراحی سایت از چه ساخته می شود؟ دادمور ساعت به ساعت باز می کند پول شما چه می خرد و چرا پیش فاکتور پنج میلیونی و پنجاه میلیونی هر دو می توانند صادقانه باشند.",
-  "canonical": "https://dadmor.netlify.app/articles/website-cost/",
+  "canonical": "https://dadmor.com/articles/website-cost/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/website-cost/",
-    "en": "https://dadmor.netlify.app/en/articles/website-cost/",
-    "x-default": "https://dadmor.netlify.app/articles/website-cost/"
+    "fa": "https://dadmor.com/articles/website-cost/",
+    "en": "https://dadmor.com/en/articles/website-cost/",
+    "x-default": "https://dadmor.com/articles/website-cost/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت | dadmor",
     "description": "هزینه طراحی سایت از چه ساخته می شود؟ دادمور ساعت به ساعت باز می کند پول شما چه می خرد و چرا پیش فاکتور پنج میلیونی و پنجاه میلیونی هر دو می توانند صادقانه باشند.",
-    "url": "https://dadmor.netlify.app/articles/website-cost/",
-    "image": "https://dadmor.netlify.app/covers/cover-cost.png",
+    "url": "https://dadmor.com/articles/website-cost/",
+    "image": "https://dadmor.com/covers/cover-cost.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
-      "image": "https://dadmor.netlify.app/covers/cover-cost.png",
+      "image": "https://dadmor.com/covers/cover-cost.png",
       "description": "هزینه طراحی سایت از چه ساخته می شود؟ دادمور ساعت به ساعت باز می کند پول شما چه می خرد و چرا پیش فاکتور پنج میلیونی و پنجاه میلیونی هر دو می توانند صادقانه باشند.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/website-cost/"
+      "mainEntityOfPage": "https://dadmor.com/articles/website-cost/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
-          "item": "https://dadmor.netlify.app/articles/website-cost/"
+          "item": "https://dadmor.com/articles/website-cost/"
         }
       ]
     }

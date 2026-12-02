@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "FAQ: price, time, ownership and security | dadmor",
   "description": "Plain answers to twelve questions asked before starting: how price is set, how long it takes, who owns what, and why we do not guarantee SEO.",
-  "canonical": "https://dadmor.netlify.app/en/faq/",
+  "canonical": "https://dadmor.com/en/faq/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/faq/",
-    "en": "https://dadmor.netlify.app/en/faq/",
-    "x-default": "https://dadmor.netlify.app/faq/"
+    "fa": "https://dadmor.com/faq/",
+    "en": "https://dadmor.com/en/faq/",
+    "x-default": "https://dadmor.com/faq/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "FAQ: price, time, ownership and security | dadmor",
     "description": "Plain answers to twelve questions asked before starting: how price is set, how long it takes, who owns what, and why we do not guarantee SEO.",
-    "url": "https://dadmor.netlify.app/en/faq/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/faq/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -133,13 +133,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "FAQ",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           }
         ]
       }

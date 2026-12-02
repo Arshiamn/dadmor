@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
   "description": "پاسخ روشن به دوازده پرسش پیش از شروع: قیمت چطور مشخص می شود، چقدر طول می کشد، مالکیت با کیست، تست نفوذ چیست و چرا سئو را تضمین نمی کنیم.",
-  "canonical": "https://dadmor.netlify.app/faq/",
+  "canonical": "https://dadmor.com/faq/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/faq/",
-    "en": "https://dadmor.netlify.app/en/faq/",
-    "x-default": "https://dadmor.netlify.app/faq/"
+    "fa": "https://dadmor.com/faq/",
+    "en": "https://dadmor.com/en/faq/",
+    "x-default": "https://dadmor.com/faq/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
     "description": "پاسخ روشن به دوازده پرسش پیش از شروع: قیمت چطور مشخص می شود، چقدر طول می کشد، مالکیت با کیست، تست نفوذ چیست و چرا سئو را تضمین نمی کنیم.",
-    "url": "https://dadmor.netlify.app/faq/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/faq/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -133,13 +133,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "خانه",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "پرسش ها",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           }
         ]
       }

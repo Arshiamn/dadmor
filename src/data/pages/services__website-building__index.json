@@ -1,21 +1,21 @@
 {
   "path": "services/website-building/index.html",
   "lang": "fa",
-  "title": "ساخت وب سایت با Scope و مستند تحویل | dadmor",
+  "title": "طراحی و ساخت وب سایت با Scope و مستند تحویل | dadmor",
   "description": "وب سایتی که مدل سازی، ساخته و با مستند تحویل داده می شود: خروجی ها، عوامل Scope، باند تلاش و محدودیت ها، پیش از شروع روشن است.",
-  "canonical": "https://dadmor.netlify.app/services/website-building/",
+  "canonical": "https://dadmor.com/services/website-building/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/website-building/",
-    "en": "https://dadmor.netlify.app/en/services/website-building/",
-    "x-default": "https://dadmor.netlify.app/services/website-building/"
+    "fa": "https://dadmor.com/services/website-building/",
+    "en": "https://dadmor.com/en/services/website-building/",
+    "x-default": "https://dadmor.com/services/website-building/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "ساخت وب سایت با Scope و مستند تحویل | dadmor",
+    "title": "طراحی و ساخت وب سایت با Scope و مستند تحویل | dadmor",
     "description": "وب سایتی که مدل سازی، ساخته و با مستند تحویل داده می شود: خروجی ها، عوامل Scope، باند تلاش و محدودیت ها، پیش از شروع روشن است.",
-    "url": "https://dadmor.netlify.app/services/website-building/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/services/website-building/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -31,9 +31,9 @@
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
-          "url": "https://dadmor.netlify.app/"
+          "url": "https://dadmor.com/"
         },
-        "url": "https://dadmor.netlify.app/services/website-building/"
+        "url": "https://dadmor.com/services/website-building/"
       },
       {
         "@context": "https://schema.org",
@@ -81,19 +81,19 @@
             "@type": "ListItem",
             "position": 1,
             "name": "خانه",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "خدمت ها",
-            "item": "https://dadmor.netlify.app/services/"
+            "item": "https://dadmor.com/services/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "ساخت وب سایت",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           }
         ]
       }
