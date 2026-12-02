@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند | dadmor",
   "description": "سرعت سایت روی فروش اثر مستقیم دارد: مشتری موبایلی برای باز شدن صفحه صبر نمی کند. شایع ترین دلیل های کندی یک سایت فروشگاهی، راه سنجیدن سرعت با موبایل و ترتیب درست رفع کندی.",
-  "canonical": "https://dadmor.netlify.app/articles/website-speed-and-sales/",
+  "canonical": "https://dadmor.com/articles/website-speed-and-sales/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/website-speed-and-sales/",
-    "en": "https://dadmor.netlify.app/en/articles/website-speed-and-sales/",
-    "x-default": "https://dadmor.netlify.app/articles/website-speed-and-sales/"
+    "fa": "https://dadmor.com/articles/website-speed-and-sales/",
+    "en": "https://dadmor.com/en/articles/website-speed-and-sales/",
+    "x-default": "https://dadmor.com/articles/website-speed-and-sales/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند | dadmor",
     "description": "سرعت سایت روی فروش اثر مستقیم دارد: مشتری موبایلی برای باز شدن صفحه صبر نمی کند. شایع ترین دلیل های کندی یک سایت فروشگاهی، راه سنجیدن سرعت با موبایل و ترتیب درست رفع کندی.",
-    "url": "https://dadmor.netlify.app/articles/website-speed-and-sales/",
-    "image": "https://dadmor.netlify.app/covers/cover-speed.png",
+    "url": "https://dadmor.com/articles/website-speed-and-sales/",
+    "image": "https://dadmor.com/covers/cover-speed.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند",
-      "image": "https://dadmor.netlify.app/covers/cover-speed.png",
+      "image": "https://dadmor.com/covers/cover-speed.png",
       "description": "سرعت سایت روی فروش اثر مستقیم دارد: مشتری موبایلی برای باز شدن صفحه صبر نمی کند. شایع ترین دلیل های کندی یک سایت فروشگاهی، راه سنجیدن سرعت با موبایل و ترتیب درست رفع کندی.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/website-speed-and-sales/"
+      "mainEntityOfPage": "https://dadmor.com/articles/website-speed-and-sales/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند",
-          "item": "https://dadmor.netlify.app/articles/website-speed-and-sales/"
+          "item": "https://dadmor.com/articles/website-speed-and-sales/"
         }
       ]
     }

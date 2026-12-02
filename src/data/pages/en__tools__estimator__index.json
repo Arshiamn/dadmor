@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Project estimator: a scoped brief with an S, M or L band",
   "description": "Answer a few questions and get a printable scoped brief with an effort band and its reason. No price or delivery date; answers never leave your browser.",
-  "canonical": "https://dadmor.netlify.app/en/tools/estimator/",
+  "canonical": "https://dadmor.com/en/tools/estimator/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/tools/estimator/",
-    "en": "https://dadmor.netlify.app/en/tools/estimator/",
-    "x-default": "https://dadmor.netlify.app/tools/estimator/"
+    "fa": "https://dadmor.com/tools/estimator/",
+    "en": "https://dadmor.com/en/tools/estimator/",
+    "x-default": "https://dadmor.com/tools/estimator/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Project estimator: a scoped brief with an S, M or L band",
     "description": "Answer a few questions and get a printable scoped brief with an effort band and its reason. No price or delivery date; answers never leave your browser.",
-    "url": "https://dadmor.netlify.app/en/tools/estimator/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/tools/estimator/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "Project estimator",
-      "url": "https://dadmor.netlify.app/en/tools/estimator/",
+      "url": "https://dadmor.com/en/tools/estimator/",
       "applicationCategory": "BusinessApplication",
       "inLanguage": "en",
       "description": "Answer a few questions and get a printable scoped brief with an effort band and its reason. No price or delivery date; answers never leave your browser.",
@@ -37,7 +37,7 @@
       "provider": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       }
     }
   ],

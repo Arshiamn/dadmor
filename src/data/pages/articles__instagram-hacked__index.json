@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "پیج فروشگاهت هک شد؟ اول این کارها را بکن | dadmor",
   "description": "پیج فروشگاهتان هک شده؟ برگرداندن حساب از مسیر رسمی متا، دام کلاه بردارهای بازیابی پیج و پیشگیری هایی که واقعا جواب می دهند: تایید دو مرحله ای، ایمیل جدا و کدهای پشتیبان.",
-  "canonical": "https://dadmor.netlify.app/articles/instagram-hacked/",
+  "canonical": "https://dadmor.com/articles/instagram-hacked/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/instagram-hacked/",
-    "en": "https://dadmor.netlify.app/en/articles/instagram-hacked/",
-    "x-default": "https://dadmor.netlify.app/articles/instagram-hacked/"
+    "fa": "https://dadmor.com/articles/instagram-hacked/",
+    "en": "https://dadmor.com/en/articles/instagram-hacked/",
+    "x-default": "https://dadmor.com/articles/instagram-hacked/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "پیج فروشگاهت هک شد؟ اول این کارها را بکن | dadmor",
     "description": "پیج فروشگاهتان هک شده؟ برگرداندن حساب از مسیر رسمی متا، دام کلاه بردارهای بازیابی پیج و پیشگیری هایی که واقعا جواب می دهند: تایید دو مرحله ای، ایمیل جدا و کدهای پشتیبان.",
-    "url": "https://dadmor.netlify.app/articles/instagram-hacked/",
-    "image": "https://dadmor.netlify.app/covers/cover-hacked.png",
+    "url": "https://dadmor.com/articles/instagram-hacked/",
+    "image": "https://dadmor.com/covers/cover-hacked.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "پیج فروشگاهت هک شد؟ اول این کارها را بکن",
-      "image": "https://dadmor.netlify.app/covers/cover-hacked.png",
+      "image": "https://dadmor.com/covers/cover-hacked.png",
       "description": "پیج فروشگاهتان هک شده؟ برگرداندن حساب از مسیر رسمی متا، دام کلاه بردارهای بازیابی پیج و پیشگیری هایی که واقعا جواب می دهند: تایید دو مرحله ای، ایمیل جدا و کدهای پشتیبان.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/instagram-hacked/"
+      "mainEntityOfPage": "https://dadmor.com/articles/instagram-hacked/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "پیج فروشگاهت هک شد؟ اول این کارها را بکن",
-          "item": "https://dadmor.netlify.app/articles/instagram-hacked/"
+          "item": "https://dadmor.com/articles/instagram-hacked/"
         }
       ]
     }

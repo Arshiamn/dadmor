@@ -1,21 +1,21 @@
 {
   "path": "index.html",
   "lang": "fa",
-  "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
-  "description": "ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
-  "canonical": "https://dadmor.netlify.app/",
+  "title": "طراحی سایت، ساخت محصول و امنیت | دادمور",
+  "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
+  "canonical": "https://dadmor.com/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/",
-    "en": "https://dadmor.netlify.app/en/",
-    "x-default": "https://dadmor.netlify.app/"
+    "fa": "https://dadmor.com/",
+    "en": "https://dadmor.com/en/",
+    "x-default": "https://dadmor.com/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
-    "description": "ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
-    "url": "https://dadmor.netlify.app/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "title": "طراحی سایت، ساخت محصول و امنیت | دادمور",
+    "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
+    "url": "https://dadmor.com/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -30,8 +30,8 @@
           "ProfessionalService"
         ],
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/",
-        "logo": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg",
+        "url": "https://dadmor.com/",
+        "logo": "https://dadmor.com/img/dadmor-halftone-logo.svg",
         "sameAs": [
           "https://www.instagram.com/dadmor.studio",
           "https://t.me/dadmor_ai"
@@ -51,7 +51,7 @@
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/",
+        "url": "https://dadmor.com/",
         "inLanguage": [
           "fa",
           "en"

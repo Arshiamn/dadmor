@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Process: five steps with inputs and outputs | dadmor",
   "description": "Discover, Plan, Design, Build, Launch and care. For each step we write what goes in, what comes out, and what tends to delay the work.",
-  "canonical": "https://dadmor.netlify.app/en/process/",
+  "canonical": "https://dadmor.com/en/process/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/process/",
-    "en": "https://dadmor.netlify.app/en/process/",
-    "x-default": "https://dadmor.netlify.app/process/"
+    "fa": "https://dadmor.com/process/",
+    "en": "https://dadmor.com/en/process/",
+    "x-default": "https://dadmor.com/process/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Process: five steps with inputs and outputs | dadmor",
     "description": "Discover, Plan, Design, Build, Launch and care. For each step we write what goes in, what comes out, and what tends to delay the work.",
-    "url": "https://dadmor.netlify.app/en/process/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/process/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",

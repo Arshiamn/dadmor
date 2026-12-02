@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
   "description": "این سایت به طور پیش فرض هیچ داده ای جمع نمی کند و کوکی یا ردیاب ندارد. ابزارها در مرورگر شما اجرا می شوند. فرم فقط با ارسال خود شما داده می فرستد.",
-  "canonical": "https://dadmor.netlify.app/privacy/",
+  "canonical": "https://dadmor.com/privacy/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/privacy/",
-    "en": "https://dadmor.netlify.app/en/privacy/",
-    "x-default": "https://dadmor.netlify.app/privacy/"
+    "fa": "https://dadmor.com/privacy/",
+    "en": "https://dadmor.com/en/privacy/",
+    "x-default": "https://dadmor.com/privacy/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
     "description": "این سایت به طور پیش فرض هیچ داده ای جمع نمی کند و کوکی یا ردیاب ندارد. ابزارها در مرورگر شما اجرا می شوند. فرم فقط با ارسال خود شما داده می فرستد.",
-    "url": "https://dadmor.netlify.app/privacy/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/privacy/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",

@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "مستندسازی محصول، API و تحویل | dadmor",
   "description": "مستند محصول، مستند API، راهنمای تحویل و دفتر تصمیم ها، هر کدام با مخاطب، قالب و قانون به روزرسانی مشخص.",
-  "canonical": "https://dadmor.netlify.app/services/documentation/",
+  "canonical": "https://dadmor.com/services/documentation/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/documentation/",
-    "en": "https://dadmor.netlify.app/en/services/documentation/",
-    "x-default": "https://dadmor.netlify.app/services/documentation/"
+    "fa": "https://dadmor.com/services/documentation/",
+    "en": "https://dadmor.com/en/services/documentation/",
+    "x-default": "https://dadmor.com/services/documentation/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "مستندسازی محصول، API و تحویل | dadmor",
     "description": "مستند محصول، مستند API، راهنمای تحویل و دفتر تصمیم ها، هر کدام با مخاطب، قالب و قانون به روزرسانی مشخص.",
-    "url": "https://dadmor.netlify.app/services/documentation/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/services/documentation/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -31,9 +31,9 @@
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
-          "url": "https://dadmor.netlify.app/"
+          "url": "https://dadmor.com/"
         },
-        "url": "https://dadmor.netlify.app/services/documentation/"
+        "url": "https://dadmor.com/services/documentation/"
       },
       {
         "@context": "https://schema.org",
@@ -73,19 +73,19 @@
             "@type": "ListItem",
             "position": 1,
             "name": "خانه",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "خدمت ها",
-            "item": "https://dadmor.netlify.app/services/"
+            "item": "https://dadmor.com/services/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "مستندسازی",
-            "item": "https://dadmor.netlify.app/"
+            "item": "https://dadmor.com/"
           }
         ]
       }

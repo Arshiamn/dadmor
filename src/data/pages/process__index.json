@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "فرایند کار: پنج مرحله با ورودی و خروجی | dadmor",
   "description": "کشف، برنامه ریزی، طراحی، ساخت، لانچ و نگهداری. برای هر مرحله می نویسیم چه چیزی وارد می شود، چه چیزی تحویل می شود و چه چیزی کار را عقب می اندازد.",
-  "canonical": "https://dadmor.netlify.app/process/",
+  "canonical": "https://dadmor.com/process/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/process/",
-    "en": "https://dadmor.netlify.app/en/process/",
-    "x-default": "https://dadmor.netlify.app/process/"
+    "fa": "https://dadmor.com/process/",
+    "en": "https://dadmor.com/en/process/",
+    "x-default": "https://dadmor.com/process/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "فرایند کار: پنج مرحله با ورودی و خروجی | dadmor",
     "description": "کشف، برنامه ریزی، طراحی، ساخت، لانچ و نگهداری. برای هر مرحله می نویسیم چه چیزی وارد می شود، چه چیزی تحویل می شود و چه چیزی کار را عقب می اندازد.",
-    "url": "https://dadmor.netlify.app/process/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/process/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",

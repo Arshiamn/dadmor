@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک | dadmor",
   "description": "سئو چیست و از کجا باید شروعش کرد؟ راهنمای عملی سئو برای فروشگاه های کوچک: کلمه هایی که مشتری واقعا سرچ می کند، صفحه محصول درست، سرچ کنسول گوگل و قدم هایی که اول از همه باید برداشته شود.",
-  "canonical": "https://dadmor.netlify.app/articles/seo-for-small-shops/",
+  "canonical": "https://dadmor.com/articles/seo-for-small-shops/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/seo-for-small-shops/",
-    "en": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/",
-    "x-default": "https://dadmor.netlify.app/articles/seo-for-small-shops/"
+    "fa": "https://dadmor.com/articles/seo-for-small-shops/",
+    "en": "https://dadmor.com/en/articles/seo-for-small-shops/",
+    "x-default": "https://dadmor.com/articles/seo-for-small-shops/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک | dadmor",
     "description": "سئو چیست و از کجا باید شروعش کرد؟ راهنمای عملی سئو برای فروشگاه های کوچک: کلمه هایی که مشتری واقعا سرچ می کند، صفحه محصول درست، سرچ کنسول گوگل و قدم هایی که اول از همه باید برداشته شود.",
-    "url": "https://dadmor.netlify.app/articles/seo-for-small-shops/",
-    "image": "https://dadmor.netlify.app/covers/cover-seo.png",
+    "url": "https://dadmor.com/articles/seo-for-small-shops/",
+    "image": "https://dadmor.com/covers/cover-seo.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک",
-      "image": "https://dadmor.netlify.app/covers/cover-seo.png",
+      "image": "https://dadmor.com/covers/cover-seo.png",
       "description": "سئو چیست و از کجا باید شروعش کرد؟ راهنمای عملی سئو برای فروشگاه های کوچک: کلمه هایی که مشتری واقعا سرچ می کند، صفحه محصول درست، سرچ کنسول گوگل و قدم هایی که اول از همه باید برداشته شود.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/seo-for-small-shops/"
+      "mainEntityOfPage": "https://dadmor.com/articles/seo-for-small-shops/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک",
-          "item": "https://dadmor.netlify.app/articles/seo-for-small-shops/"
+          "item": "https://dadmor.com/articles/seo-for-small-shops/"
         }
       ]
     }

@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "What is SEO? A starter guide for small shops | dadmor",
   "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
-  "canonical": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/",
+  "canonical": "https://dadmor.com/en/articles/seo-for-small-shops/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/seo-for-small-shops/",
-    "en": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/",
-    "x-default": "https://dadmor.netlify.app/articles/seo-for-small-shops/"
+    "fa": "https://dadmor.com/articles/seo-for-small-shops/",
+    "en": "https://dadmor.com/en/articles/seo-for-small-shops/",
+    "x-default": "https://dadmor.com/articles/seo-for-small-shops/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "What is SEO? A starter guide for small shops | dadmor",
     "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
-    "url": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/",
-    "image": "https://dadmor.netlify.app/covers/cover-seo.png",
+    "url": "https://dadmor.com/en/articles/seo-for-small-shops/",
+    "image": "https://dadmor.com/covers/cover-seo.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What is SEO? A starter guide for small shops",
-      "image": "https://dadmor.netlify.app/covers/cover-seo.png",
+      "image": "https://dadmor.com/covers/cover-seo.png",
       "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/seo-for-small-shops/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://dadmor.netlify.app/en/"
+          "item": "https://dadmor.com/en/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Articles",
-          "item": "https://dadmor.netlify.app/en/articles/"
+          "item": "https://dadmor.com/en/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "What is SEO? A starter guide for small shops",
-          "item": "https://dadmor.netlify.app/en/articles/seo-for-small-shops/"
+          "item": "https://dadmor.com/en/articles/seo-for-small-shops/"
         }
       ]
     }

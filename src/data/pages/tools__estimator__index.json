@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "برآوردگر پروژه: Brief Scope با باند L/M/S | dadmor",
   "description": "چند سؤال درباره پروژه، و یک Brief Scope قابل چاپ با باند تلاش و دلیلش. قیمت و تاریخ تحویل نمی دهد و پاسخ ها از مرورگر شما بیرون نمی رود.",
-  "canonical": "https://dadmor.netlify.app/tools/estimator/",
+  "canonical": "https://dadmor.com/tools/estimator/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/tools/estimator/",
-    "en": "https://dadmor.netlify.app/en/tools/estimator/",
-    "x-default": "https://dadmor.netlify.app/tools/estimator/"
+    "fa": "https://dadmor.com/tools/estimator/",
+    "en": "https://dadmor.com/en/tools/estimator/",
+    "x-default": "https://dadmor.com/tools/estimator/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "برآوردگر پروژه: Brief Scope با باند L/M/S | dadmor",
     "description": "چند سؤال درباره پروژه، و یک Brief Scope قابل چاپ با باند تلاش و دلیلش. قیمت و تاریخ تحویل نمی دهد و پاسخ ها از مرورگر شما بیرون نمی رود.",
-    "url": "https://dadmor.netlify.app/tools/estimator/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/tools/estimator/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "برآوردگر پروژه",
-      "url": "https://dadmor.netlify.app/tools/estimator/",
+      "url": "https://dadmor.com/tools/estimator/",
       "applicationCategory": "BusinessApplication",
       "inLanguage": "fa-IR",
       "description": "چند سؤال درباره پروژه، و یک Brief Scope قابل چاپ با باند تلاش و دلیلش. قیمت و تاریخ تحویل نمی دهد و پاسخ ها از مرورگر شما بیرون نمی رود.",
@@ -37,7 +37,7 @@
       "provider": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       }
     }
   ],

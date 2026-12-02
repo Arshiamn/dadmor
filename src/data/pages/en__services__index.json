@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Services | dadmor",
   "description": "dadmor's six services in one format: problem, audience, deliverables, scope factors and limits, plus a finder that suggests a service from six questions.",
-  "canonical": "https://dadmor.netlify.app/en/services/",
+  "canonical": "https://dadmor.com/en/services/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/services/",
-    "en": "https://dadmor.netlify.app/en/services/",
-    "x-default": "https://dadmor.netlify.app/services/"
+    "fa": "https://dadmor.com/services/",
+    "en": "https://dadmor.com/en/services/",
+    "x-default": "https://dadmor.com/services/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Services | dadmor",
     "description": "dadmor's six services in one format: problem, audience, deliverables, scope factors and limits, plus a finder that suggests a service from six questions.",
-    "url": "https://dadmor.netlify.app/en/services/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/services/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -32,37 +32,37 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Website building",
-            "url": "https://dadmor.netlify.app/en/services/website-building/"
+            "url": "https://dadmor.com/en/services/website-building/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "UI/UX design",
-            "url": "https://dadmor.netlify.app/en/services/ui-ux-design/"
+            "url": "https://dadmor.com/en/services/ui-ux-design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Business model design",
-            "url": "https://dadmor.netlify.app/en/services/business-model/"
+            "url": "https://dadmor.com/en/services/business-model/"
           },
           {
             "@type": "ListItem",
             "position": 4,
             "name": "Documentation",
-            "url": "https://dadmor.netlify.app/en/services/documentation/"
+            "url": "https://dadmor.com/en/services/documentation/"
           },
           {
             "@type": "ListItem",
             "position": 5,
             "name": "Penetration testing",
-            "url": "https://dadmor.netlify.app/en/services/penetration-testing/"
+            "url": "https://dadmor.com/en/services/penetration-testing/"
           },
           {
             "@type": "ListItem",
             "position": 6,
             "name": "Marketing and content",
-            "url": "https://dadmor.netlify.app/en/services/marketing-content/"
+            "url": "https://dadmor.com/en/services/marketing-content/"
           }
         ]
       },
@@ -74,13 +74,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Services",
-            "item": "https://dadmor.netlify.app/en/"
+            "item": "https://dadmor.com/en/"
           }
         ]
       }

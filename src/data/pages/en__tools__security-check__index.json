@@ -3,19 +3,19 @@
   "lang": "en",
   "title": "Security self-check: twelve plain questions | dadmor",
   "description": "Twelve questions about your security habits, with a transparent score and next actions in order. It does not test your system or replace a penetration test.",
-  "canonical": "https://dadmor.netlify.app/en/tools/security-check/",
+  "canonical": "https://dadmor.com/en/tools/security-check/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/tools/security-check/",
-    "en": "https://dadmor.netlify.app/en/tools/security-check/",
-    "x-default": "https://dadmor.netlify.app/tools/security-check/"
+    "fa": "https://dadmor.com/tools/security-check/",
+    "en": "https://dadmor.com/en/tools/security-check/",
+    "x-default": "https://dadmor.com/tools/security-check/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "Security self-check: twelve plain questions | dadmor",
     "description": "Twelve questions about your security habits, with a transparent score and next actions in order. It does not test your system or replace a penetration test.",
-    "url": "https://dadmor.netlify.app/en/tools/security-check/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/en/tools/security-check/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "Security self-check",
-      "url": "https://dadmor.netlify.app/en/tools/security-check/",
+      "url": "https://dadmor.com/en/tools/security-check/",
       "applicationCategory": "BusinessApplication",
       "inLanguage": "en",
       "description": "Twelve questions about your security habits, with a transparent score and next actions in order. It does not test your system or replace a penetration test.",
@@ -37,7 +37,7 @@
       "provider": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       }
     }
   ],

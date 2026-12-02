@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "خودارزیابی امنیت: دوازده سؤال ساده | dadmor",
   "description": "دوازده سؤال ساده درباره عادت های امنیتی سایت و تیم تان، با امتیاز شفاف و کارهای بعدی به ترتیب. سیستم شما را تست نمی کند و جای تست نفوذ را نمی گیرد.",
-  "canonical": "https://dadmor.netlify.app/tools/security-check/",
+  "canonical": "https://dadmor.com/tools/security-check/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/tools/security-check/",
-    "en": "https://dadmor.netlify.app/en/tools/security-check/",
-    "x-default": "https://dadmor.netlify.app/tools/security-check/"
+    "fa": "https://dadmor.com/tools/security-check/",
+    "en": "https://dadmor.com/en/tools/security-check/",
+    "x-default": "https://dadmor.com/tools/security-check/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "خودارزیابی امنیت: دوازده سؤال ساده | dadmor",
     "description": "دوازده سؤال ساده درباره عادت های امنیتی سایت و تیم تان، با امتیاز شفاف و کارهای بعدی به ترتیب. سیستم شما را تست نمی کند و جای تست نفوذ را نمی گیرد.",
-    "url": "https://dadmor.netlify.app/tools/security-check/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/tools/security-check/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "خودارزیابی امنیت",
-      "url": "https://dadmor.netlify.app/tools/security-check/",
+      "url": "https://dadmor.com/tools/security-check/",
       "applicationCategory": "BusinessApplication",
       "inLanguage": "fa-IR",
       "description": "دوازده سؤال ساده درباره عادت های امنیتی سایت و تیم تان، با امتیاز شفاف و کارهای بعدی به ترتیب. سیستم شما را تست نمی کند و جای تست نفوذ را نمی گیرد.",
@@ -37,7 +37,7 @@
       "provider": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       }
     }
   ],

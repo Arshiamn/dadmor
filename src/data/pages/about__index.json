@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "درباره dadmor: استودیوی مستقل و فنی | dadmor",
   "description": "دادمور یک استودیوی مستقل و فنی است برای بنیان گذارانی که می خواهند کارشان با Scope روشن، دقیق ساخته و صادقانه نگهداری شود.",
-  "canonical": "https://dadmor.netlify.app/about/",
+  "canonical": "https://dadmor.com/about/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/about/",
-    "en": "https://dadmor.netlify.app/en/about/",
-    "x-default": "https://dadmor.netlify.app/about/"
+    "fa": "https://dadmor.com/about/",
+    "en": "https://dadmor.com/en/about/",
+    "x-default": "https://dadmor.com/about/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "website",
     "title": "درباره dadmor: استودیوی مستقل و فنی | dadmor",
     "description": "دادمور یک استودیوی مستقل و فنی است برای بنیان گذارانی که می خواهند کارشان با Scope روشن، دقیق ساخته و صادقانه نگهداری شود.",
-    "url": "https://dadmor.netlify.app/about/",
-    "image": "https://dadmor.netlify.app/og.png",
+    "url": "https://dadmor.com/about/",
+    "image": "https://dadmor.com/og.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",

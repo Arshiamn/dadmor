@@ -3,19 +3,19 @@
   "lang": "fa",
   "title": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
   "description": "سایتتان بازدید دارد ولی فروش نه؟ هفت جا را به ترتیب چک کنید: اعتماد در ده ثانیه اول، جواب های صفحه محصول، صندوق روی گوشی ارزان، سرعت و پیگیری سبد رها شده.",
-  "canonical": "https://dadmor.netlify.app/articles/traffic-but-no-sales/",
+  "canonical": "https://dadmor.com/articles/traffic-but-no-sales/",
   "hreflang": {
-    "fa": "https://dadmor.netlify.app/articles/traffic-but-no-sales/",
-    "en": "https://dadmor.netlify.app/en/articles/traffic-but-no-sales/",
-    "x-default": "https://dadmor.netlify.app/articles/traffic-but-no-sales/"
+    "fa": "https://dadmor.com/articles/traffic-but-no-sales/",
+    "en": "https://dadmor.com/en/articles/traffic-but-no-sales/",
+    "x-default": "https://dadmor.com/articles/traffic-but-no-sales/"
   },
   "og": {
     "site_name": "dadmor",
     "type": "article",
     "title": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
     "description": "سایتتان بازدید دارد ولی فروش نه؟ هفت جا را به ترتیب چک کنید: اعتماد در ده ثانیه اول، جواب های صفحه محصول، صندوق روی گوشی ارزان، سرعت و پیگیری سبد رها شده.",
-    "url": "https://dadmor.netlify.app/articles/traffic-but-no-sales/",
-    "image": "https://dadmor.netlify.app/covers/cover-nosales.png",
+    "url": "https://dadmor.com/articles/traffic-but-no-sales/",
+    "image": "https://dadmor.com/covers/cover-nosales.png",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,25 +26,25 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
-      "image": "https://dadmor.netlify.app/covers/cover-nosales.png",
+      "image": "https://dadmor.com/covers/cover-nosales.png",
       "description": "سایتتان بازدید دارد ولی فروش نه؟ هفت جا را به ترتیب چک کنید: اعتماد در ده ثانیه اول، جواب های صفحه محصول، صندوق روی گوشی ارزان، سرعت و پیگیری سبد رها شده.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
-        "url": "https://dadmor.netlify.app/"
+        "url": "https://dadmor.com/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "dadmor",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://dadmor.netlify.app/img/dadmor-halftone-logo.svg"
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.netlify.app/articles/traffic-but-no-sales/"
+      "mainEntityOfPage": "https://dadmor.com/articles/traffic-but-no-sales/"
     },
     {
       "@context": "https://schema.org",
@@ -92,19 +92,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "خانه",
-          "item": "https://dadmor.netlify.app/"
+          "item": "https://dadmor.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "مقالات",
-          "item": "https://dadmor.netlify.app/articles/"
+          "item": "https://dadmor.com/articles/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
-          "item": "https://dadmor.netlify.app/articles/traffic-but-no-sales/"
+          "item": "https://dadmor.com/articles/traffic-but-no-sales/"
         }
       ]
     }
