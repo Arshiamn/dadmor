@@ -3,7 +3,9 @@
    fetch and shows an inline success message instead of reloading to an
    empty form. The static HTML in the prerender still carries
    data-netlify="true", so Netlify Forms detection registers it on deploy.
-   No data leaves the browser except the POST to Netlify on submit. */
+   Submit goes to the dadmor admin panel on the VPS (/api/contact) first;
+   on hosts without that endpoint (Netlify) it falls back to the Netlify
+   Forms POST to '/'. No data leaves the browser except that one POST. */
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import type { Lang } from '../lib/site'
@@ -121,11 +123,17 @@ export default function ContactForm({ lang }: { lang: Lang }) {
       body.set('service', service)
       body.set('message', message.trim())
       if (channel) body.set('channel', channel)
-      const res = await fetch('/', {
+      const fd = new FormData(e.currentTarget)
+      body.set('bot-field', String(fd.get('bot-field') || ''))
+      const payload = {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: body.toString(),
-      })
+      }
+      let res = await fetch('/api/contact', payload)
+      if (res.status === 404 || res.status === 405) {
+        res = await fetch('/', payload)
+      }
       if (!res.ok) throw new Error(String(res.status))
       setDone(true)
     } catch {
