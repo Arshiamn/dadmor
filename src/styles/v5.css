@@ -2320,17 +2320,24 @@ html, body {
 .contact-lion-open { transition-duration: 300ms; }
 .contact-lion-open { transform: none; }
 @media (max-width: 599.98px) {
+  /* Mobile fix 2026-12-02: the desktop 4.8/1 aspect-ratio squashed the CTA
+     into a ~70px strip, the lion filled it edge to edge and read as cropped
+     by the frame, and the label wrapped. Give the strip real height, keep
+     the whole lion inside the frame, and hold the label on one line. */
   .contact-lion-cta {
-    min-height: 0;
-    grid-template-columns: 32.7% 34px minmax(0, 1fr);
+    aspect-ratio: auto;
+    min-height: 112px;
+    grid-template-columns: 40% 30px minmax(0, 1fr);
   }
   .contact-lion-composition {
     inset: -2px;
   }
-  .contact-lion-art { inset-inline-start: -2.75%; width: 32.7%; height: auto; }
+  .contact-lion-art { inset-inline-start: 0; width: 40%; height: auto; }
+  .contact-lion-state { background-size: contain; }
   .contact-lion-label {
-    padding-inline: 4px;
+    padding-inline: 6px;
     font-size: clamp(1rem, 4.2vw, 1.1rem);
+    white-space: nowrap;
   }
 }
 
