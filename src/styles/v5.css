@@ -3482,3 +3482,138 @@ html[lang="en"] .art-summary li::before {
 :root[data-theme="light"] .dot-stream {
   background: color-mix(in srgb, var(--color-primary) 4%, transparent);
 }
+
+/* =====================================================================
+   2026-12-03 batch (owner review): work descriptions, mobile rail
+   clearance, gallery-flip isolation, lion CTA reset, services submenu.
+   ===================================================================== */
+
+/* Item 10: the rewritten per-sample description paragraph on /work/ —
+   a real reading line, not another muted label. */
+.work-desc {
+  color: var(--color-foreground);
+  font-size: var(--text-body);
+  line-height: 1.9;
+  margin: var(--space-2) 0 var(--space-3);
+  max-width: 62ch;
+}
+
+/* Item 6a: after a bfcache restore (back from /contact/), the tapped
+   CTA can come back still matching :hover/:focus, leaving the lion's
+   mouth open. The component adds .cta-reset on pageshow; the next real
+   interaction clears it. */
+.contact-lion-cta.cta-reset .contact-lion-open { opacity: 0 !important; }
+.contact-lion-cta.cta-reset .contact-lion-closed { opacity: 1 !important; }
+
+/* Item 13: while the visitor is flipping a sample's gallery, the card's
+   own hover theatre (rainbow foil, sweep, tilt) must not fall over the
+   photos. work-gallery.ts adds .wg-interacting to the article for the
+   duration of the interaction. */
+.work-item.wg-interacting::before,
+.work-item.wg-interacting::after {
+  opacity: 0 !important;
+  animation: none !important;
+}
+.work-item.wg-interacting { transform: none !important; }
+
+/* Item 11: the services FAQ list was the one section not built as a
+   .container, so it ran edge to edge and into the scroll rail. Give it
+   the same centred measure and gutters as every other section. */
+.faq-list {
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  width: 100%;
+}
+
+/* Item 14: services submenu in the header nav. */
+.nav-item-sub { position: relative; }
+.nav-sub-wrap { display: inline-flex; align-items: center; }
+.nav-sub-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  min-height: var(--target-min);
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-muted-foreground);
+  cursor: pointer;
+}
+.nav-sub-toggle svg { transition: transform 180ms var(--ease-out); }
+.nav-item-sub.open .nav-sub-toggle svg { transform: rotate(180deg); }
+.nav-submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: none;
+}
+.nav-item-sub.open .nav-submenu { display: block; }
+@media (min-width: 1024px) {
+  .nav-submenu {
+    position: absolute;
+    top: calc(100% + 6px);
+    inset-inline-start: 0;
+    min-width: 248px;
+    padding: var(--space-2);
+    background: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+    z-index: 60;
+  }
+  .nav-item-sub:hover .nav-submenu,
+  .nav-item-sub:focus-within .nav-submenu { display: block; }
+  .nav-submenu a {
+    display: flex;
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border-bottom: none;
+    white-space: normal;
+  }
+  .nav-submenu a:hover { background: var(--color-primary-soft); }
+  .nav-submenu .nav-sub-all {
+    font-weight: var(--weight-emphasis);
+    border-bottom: var(--border-width) solid var(--color-border);
+    border-radius: 9px 9px 0 0;
+    margin-bottom: 4px;
+  }
+}
+@media (max-width: 1023.98px) {
+  .nav-submenu { padding-inline-start: var(--space-4); }
+  .nav-submenu a { min-height: var(--target-min); }
+  .nav-submenu .nav-sub-all { font-weight: var(--weight-emphasis); }
+}
+
+/* Items 7 + 11 + 6b (mobile first, owner order 2026-12-03): the scroll
+   rail keeps the desktop look, but on phones the content column gains a
+   real safety margin on the rail side, the rail itself slims down and
+   hugs the edge, and the lion contact CTA shrinks to a calm size. */
+@media (max-width: 767.98px) {
+  .scroll-progress {
+    inset-inline-end: 5px;
+    width: 5px;
+  }
+  .scroll-progress .prog-dot {
+    width: 4px;
+    height: 4px;
+    box-shadow: 0 0 4px 1px rgba(0, 230, 118, 0.35);
+  }
+  :root[data-theme="light"] .scroll-progress .prog-dot {
+    box-shadow: 0 0 4px 1px rgba(0, 107, 67, 0.25);
+  }
+  main .container {
+    padding-inline-end: calc(var(--gutter) + 18px);
+  }
+  main .faq-list {
+    padding-inline-end: calc(var(--gutter) + 18px);
+  }
+  /* The home contact CTA: shorter, and its frame never reaches the rail. */
+  .contact-lion-cta {
+    min-height: 96px;
+    grid-template-columns: 36% 26px minmax(0, 1fr);
+  }
+  .contact-lion-art { width: 36%; }
+  .contact-lion-label { font-size: clamp(0.98rem, 4vw, 1.08rem); }
+}

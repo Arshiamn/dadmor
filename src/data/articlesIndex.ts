@@ -36,7 +36,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     articles: [
     {
       href: "/articles/payment-gateway-trust-symbol/",
-      cover: "/covers/cover-payment-card.png",
+      cover: "/covers/cover-payment-card.webp",
       alt: "کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد",
       category: "پرداخت و اعتماد",
       title: "درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی",
@@ -46,7 +46,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/seo-for-small-shops/",
-      cover: "/covers/cover-seo-card.png",
+      cover: "/covers/cover-seo-card.webp",
       alt: "کاور مقاله: ذره بین روی صفحه ای با نمودار و نوشته",
       category: "سئو و دیده شدن",
       title: "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک",
@@ -56,7 +56,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/website-speed-and-sales/",
-      cover: "/covers/cover-speed-card.png",
+      cover: "/covers/cover-speed-card.webp",
       alt: "کاور مقاله: سرعت سنجی با عقربه بالا و یک ساعت کوچک",
       category: "سرعت سایت",
       title: "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند",
@@ -66,7 +66,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/instagram-vs-website/",
-      cover: "/covers/cover-instagram-card.png",
+      cover: "/covers/cover-instagram-card.webp",
       alt: "کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است",
       category: "فروش آنلاین",
       title: "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
@@ -76,7 +76,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/website-cost/",
-      cover: "/covers/cover-cost-card.png",
+      cover: "/covers/cover-cost-card.webp",
       alt: "کاور مقاله: برچسب قیمت و سکه ها",
       category: "هزینه و قیمت",
       title: "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
@@ -86,7 +86,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/project-scope/",
-      cover: "/covers/cover-scope-card.png",
+      cover: "/covers/cover-scope-card.webp",
       alt: "کاور مقاله: سند امضاشده با مهر تایید",
       category: "Scope پروژه",
       title: "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
@@ -96,7 +96,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/shop-builder-vs-own-site/",
-      cover: "/covers/cover-builder-card.png",
+      cover: "/covers/cover-builder-card.webp",
       alt: "کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است",
       category: "فروش آنلاین",
       title: "فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت",
@@ -106,7 +106,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/instagram-hacked/",
-      cover: "/covers/cover-hacked-card.png",
+      cover: "/covers/cover-hacked-card.webp",
       alt: "کاور مقاله: گوشی با سپری ترک خورده و تیک سبز روی نیمه سالم سپر",
       category: "امنیت",
       title: "پیج فروشگاهت هک شد؟ اول این کارها را بکن",
@@ -116,7 +116,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/articles/traffic-but-no-sales/",
-      cover: "/covers/cover-nosales-card.png",
+      cover: "/covers/cover-nosales-card.webp",
       alt: "کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین",
       category: "فروش آنلاین",
       title: "بازدید داری، فروش نداری؟ این هفت جا را چک کن",
@@ -138,7 +138,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     articles: [
     {
       href: "/en/articles/payment-gateway-trust-symbol/",
-      cover: "/covers/cover-payment-card.png",
+      cover: "/covers/cover-payment-card.webp",
       alt: "Article cover: a bank card with a green check beside a trust badge",
       category: "Payments and trust",
       title: "Payment gateway and trust symbol: how to connect your shop to real money",
@@ -148,7 +148,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/seo-for-small-shops/",
-      cover: "/covers/cover-seo-card.png",
+      cover: "/covers/cover-seo-card.webp",
       alt: "Article cover: a magnifier over a page with a chart and lines of text",
       category: "SEO and visibility",
       title: "What is SEO? A starter guide for small shops",
@@ -158,7 +158,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/website-speed-and-sales/",
-      cover: "/covers/cover-speed-card.png",
+      cover: "/covers/cover-speed-card.webp",
       alt: "Article cover: a speedometer with its needle high and a small clock",
       category: "Site speed",
       title: "Why website speed matters for sales, and what makes your site slow",
@@ -168,7 +168,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/instagram-vs-website/",
-      cover: "/covers/cover-instagram-card.png",
+      cover: "/covers/cover-instagram-card.webp",
       alt: "Article cover: a locked phone beside a house of your own",
       category: "Selling online",
       title: "Instagram page or website? Why your Instagram shop needs a website of its own",
@@ -178,7 +178,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/website-cost/",
-      cover: "/covers/cover-cost-card.png",
+      cover: "/covers/cover-cost-card.webp",
       alt: "Article cover: a price tag and coins",
       category: "Cost and pricing",
       title: "How much does a website cost? An honest anatomy of the price",
@@ -188,7 +188,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/project-scope/",
-      cover: "/covers/cover-scope-card.png",
+      cover: "/covers/cover-scope-card.webp",
       alt: "Article cover: a signed document with a seal of approval",
       category: "Project scope",
       title: "What is a project scope? Take dadmor’s real template, free",
@@ -198,7 +198,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/shop-builder-vs-own-site/",
-      cover: "/covers/cover-builder-card.png",
+      cover: "/covers/cover-builder-card.webp",
       alt: "Article cover: a market stall with a striped awning beside your own shop with a green door",
       category: "Selling online",
       title: "Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop",
@@ -208,7 +208,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/instagram-hacked/",
-      cover: "/covers/cover-hacked-card.png",
+      cover: "/covers/cover-hacked-card.webp",
       alt: "Article cover: a phone with a cracked shield and a green check on its intact half",
       category: "Security",
       title: "Your shop page got hacked? Do these things first",
@@ -218,7 +218,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     },
     {
       href: "/en/articles/traffic-but-no-sales/",
-      cover: "/covers/cover-nosales-card.png",
+      cover: "/covers/cover-nosales-card.webp",
       alt: "Article cover: a funnel visitors enter and a shopping cart under a magnifier",
       category: "Selling online",
       title: "Traffic but no sales? Check these seven places",

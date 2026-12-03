@@ -69,7 +69,7 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
     <>
       <section className="art-mast container">
         <p className="art-kicker">{data.kicker}</p>
-        <h1>{data.h1}</h1>
+        <h1 className="glitchable">{data.h1}</h1>
         <p className="art-manifesto" dangerouslySetInnerHTML={{ __html: data.manifesto }} />
         <div className="art-stats">
           {data.stats.map((s) => (
@@ -140,7 +140,7 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
                     <span className="art-card-chip">{a.category}</span>
                   </span>
                   <span className="art-card-body">
-                    <TitleTag className="art-card-title">{a.title}</TitleTag>
+                    <TitleTag className="art-card-title glitchable">{a.title}</TitleTag>
                     <span className="art-card-excerpt">{a.excerpt}</span>
                     <span className="art-card-meta">
                       <span>{a.date}</span>

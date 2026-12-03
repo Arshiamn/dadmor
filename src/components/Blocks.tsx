@@ -13,6 +13,23 @@ function stripH3(html: string): string {
   return html.replace(/<h3[^>]*>.*?<\/h3>/s, '').trim()
 }
 
+/* Title effect everywhere (owner order 2026-12-03): the glitch treatment
+   that the home services heading («شش خدمت، با Scope کتبی برای هر کدام»)
+   carries belongs on EVERY title on the site. Heading blocks get the
+   class in JSX; headings that live inside extracted raw/list/cards HTML
+   (page-head h1s, work-item titles, process step h2s, service-row h3s)
+   get it injected here so no title renders without it. */
+function withGlitch(html: string): string {
+  return html.replace(/<(h[123])((?:\s[^>]*)?)>/g, (m, tag: string, attrs: string) => {
+    if (!attrs) return `<${tag} class="glitchable">`
+    if (/class="[^"]*\bglitchable\b/.test(attrs)) return m
+    if (/class="[^"]*"/.test(attrs)) {
+      return `<${tag}${attrs.replace(/class="([^"]*)"/, 'class="$1 glitchable"')}>`
+    }
+    return `<${tag} class="glitchable"${attrs}>`
+  })
+}
+
 const SERVICE_ICON_MARKS = [
   '<path d="M4 5.5c0-.8.7-1.5 1.5-1.5h13c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5h-13c-.8 0-1.5-.7-1.5-1.5z"/><path d="M4 8.5h16M7 6.2h.01M9.5 6.2h.01M7.5 12h4v5h-4zM13.5 12h4M13.5 14.5h4M13.5 17h2"/><circle data-mark-accent cx="18" cy="6.2" r="1"/>',
   '<path d="M3.8 11.8c2.1-3.4 4.7-5.1 8-5.1s5.9 1.7 8.4 5.1c-2.5 3.6-5.3 5.4-8.4 5.4s-5.9-1.8-8-5.4z"/><circle cx="11.8" cy="11.8" r="2.1"/><path d="m15.4 15.8 4.8 4.1-1.1-6.2"/><circle data-mark-accent cx="12" cy="11.8" r=".7"/>',
@@ -34,7 +51,7 @@ function FaqItem({ q, aHtml }: { q: string; aHtml: string }) {
   // FAQ page is an accordion. Keep it that way.
   return (
     <div className="home-faq-item">
-      <h3>{q}</h3>
+      <h3 className="glitchable">{q}</h3>
       <div dangerouslySetInnerHTML={{ __html: stripH3(aHtml) }} />
     </div>
   )
@@ -55,7 +72,7 @@ function FaqGroup({ cls, inner, lang }: { cls: string; inner: Block[]; lang: Lan
   const answer = inner.filter((b) => b !== heading)
   return (
     <div className={cls}>
-      <h2 className="faq-q">
+      <h2 className="faq-q glitchable">
         <button type="button" aria-expanded={open} aria-controls={answerId} onClick={() => setOpen((v) => !v)}>
           {q}
         </button>
@@ -84,7 +101,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
            it stays on h1, eyebrow, lion AND section headings. */
         return <h2 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
       }
-      return <h3 key={key} dangerouslySetInnerHTML={{ __html: html }} />
+      return <h3 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
     }
     case 'p': {
       const html = (b.html as string) ?? ''
@@ -108,7 +125,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       return (
         <Tag key={key} className={ulClass}>
           {items.map((it, i) => (
-            <li key={i} className={liClass} dangerouslySetInnerHTML={{ __html: isServiceList ? withServiceIcon(it, i) : it }} />
+            <li key={i} className={liClass} dangerouslySetInnerHTML={{ __html: withGlitch(isServiceList ? withServiceIcon(it, i) : it) }} />
           ))}
         </Tag>
       )
@@ -144,7 +161,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       return (
         <div
           key={key}
-          dangerouslySetInnerHTML={{ __html: items.map((i) => i.html).join('') }}
+          dangerouslySetInnerHTML={{ __html: withGlitch(items.map((i) => i.html).join('')) }}
         />
       )
     }
@@ -234,7 +251,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
          class="service-link"> — a pill inside a pill, the "double button"
          the owner reported (also on work-item cards and the copy button).
          The inner element already carries every class it needs. */
-      return <div key={key} dangerouslySetInnerHTML={{ __html: html }} />
+      return <div key={key} dangerouslySetInnerHTML={{ __html: withGlitch(html) }} />
     }
     default:
       return null

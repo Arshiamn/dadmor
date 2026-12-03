@@ -111,7 +111,7 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
         )}
         {score.answered === 12 && (
           <>
-            <h2>{(T.result as string).replace('{score}', faDigits(score.score, lang))}</h2>
+            <h2 className="glitchable">{(T.result as string).replace('{score}', faDigits(score.score, lang))}</h2>
             {/* The band sentence IS the verdict — set it apart so it reads
                 as one, and number the actions by their verified priority so
                 the order (HTTPS 3rd, manual test last) is checkable. */}
@@ -119,7 +119,7 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
             {!actions.length && <p>{T.allYes as string}</p>}
             {actions.length > 0 && (
               <>
-                <h3>{T.actions as string}</h3>
+                <h3 className="glitchable">{T.actions as string}</h3>
                 <ol>
                   {top3.map((a) => (
                     <li key={a.priority}>
@@ -143,7 +143,7 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
             )}
             {score.notSure.length > 0 && (
               <>
-                <h3>{T.checkThis as string}</h3>
+                <h3 className="glitchable">{T.checkThis as string}</h3>
                 <p>{T.checkText as string}</p>
                 <ul>
                   {score.notSure.map((n) => {

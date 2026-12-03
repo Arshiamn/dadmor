@@ -146,7 +146,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
   if (done) {
     return (
       <div className="form-success" role="status">
-        <h3>{T.successH}</h3>
+        <h3 className="glitchable">{T.successH}</h3>
         <p>{T.successP}</p>
         <button
           type="button"

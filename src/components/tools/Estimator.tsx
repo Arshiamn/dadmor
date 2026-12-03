@@ -349,7 +349,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               {allAnswered ? S.d2 : S.d1}
             </p>
             <div className="brief-output">
-              <h3>{S.title}</h3>
+              <h3 className="glitchable">{S.title}</h3>
               <p>
                 {S.service}: {st.service === 'not-sure' ? S.serviceTbd : svc.name}
               </p>
@@ -382,7 +382,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               ) : null}
               {(E.deliverables[st.service] || []).length > 0 && (
                 <>
-                  <h3>{S.deliverables}</h3>
+                  <h3 className="glitchable">{S.deliverables}</h3>
                   <ul>
                     {E.deliverables[st.service].map((d) => (
                       <li key={d}>{d}</li>
@@ -392,13 +392,13 @@ export default function Estimator({ lang }: { lang: Lang }) {
               )}
               {E.inputs[st.service] && (
                 <>
-                  <h3>{S.inputs}</h3>
+                  <h3 className="glitchable">{S.inputs}</h3>
                   <p>{E.inputs[st.service]}</p>
                 </>
               )}
-              <h3>{S.risks}</h3>
+              <h3 className="glitchable">{S.risks}</h3>
               {risks.length ? risks.map((r) => <p key={r}>{r}</p>) : <p>{S.noRisk}</p>}
-              <h3>{S.next}</h3>
+              <h3 className="glitchable">{S.next}</h3>
               <p>{S.nextText}</p>
               <p>{S.disclaimer}</p>
             </div>

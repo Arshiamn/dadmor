@@ -4,24 +4,47 @@ import './styles/tokens.css'
 import './styles/legacy.css'
 import './styles/v5.css'
 import App from './App.tsx'
+import { PAGES_META, metaForRoute, loadPageData } from './lib/site'
 
-// v30 (2026-11-06, owner order: speed up the site as much as possible
-// without lowering quality or removing animations/effects): preload the
-// hero canvas chunk in parallel with hydration. The chunk (three.js,
-// ~924KB raw) is lazy-loaded by Hero.tsx, so it used to start
-// downloading only after the Hero mounted — the interactive background
-// arrived late, especially on mobile. This bare dynamic import starts
-// the download as soon as the main bundle executes; React.lazy in
-// Hero.tsx then resolves from the already-warming module cache. The
-// import is intentionally not awaited. It resolves to the same chunk
-// Vite emits for the lazy import (no duplication). If it fails (offline
-// / blocked), the lazy import in Hero.tsx retries on mount.
-import('./components/HeroCanvas').catch(() => {
-  /* Hero.tsx lazy import retries on mount */
-})
+/* Performance (2026-12-03): two changes from the v30 setup.
+   1. The hero canvas chunk (three.js, ~925 KB raw) is NO LONGER
+      preloaded here. The old bare import ran on every page, so even a
+      visitor reading one article downloaded and parsed three.js for a
+      canvas that only exists on the homepage. Hero.tsx lazy-loads it
+      on mount, on the homepage only, over the instant CSS backdrop.
+   2. Page data is per-route now: the current page's chunk is awaited
+      before the first render (the prerendered HTML is already on
+      screen while it lands), and the remaining pages prefetch in idle
+      time so in-site navigation stays instant. Prefetch is skipped on
+      data-saver connections. */
+const here = metaForRoute(window.location.pathname)
+const notFound = PAGES_META.find((p) => p.path === '404.html')!
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+function prefetchRest() {
+  const conn = (navigator as { connection?: { saveData?: boolean } }).connection
+  if (conn?.saveData) return
+  const idle =
+    window.requestIdleCallback ??
+    ((cb: () => void) => window.setTimeout(cb, 1200))
+  idle(() => {
+    for (const m of PAGES_META) {
+      if (m.path !== '404.html') void loadPageData(m).catch(() => {})
+    }
+  })
+}
+
+async function boot() {
+  try {
+    await loadPageData(here ?? notFound)
+  } catch {
+    /* The shell renders its placeholder; a reload can retry. */
+  }
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  )
+  prefetchRest()
+}
+
+void boot()
