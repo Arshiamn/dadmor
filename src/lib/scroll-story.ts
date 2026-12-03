@@ -1,25 +1,24 @@
-/* Scroll story — Lenis smooth scroll + GSAP ScrollTrigger (motion-site method).
-   - Hero pin (desktop): the hero stays while its text rises out and the lion
-     grows; on mobile the hero simply fades (no pin, shorter travel).
-   - Section h2s: Anime.js word flip-in on enter (anime-fx.ts) — the GSAP
-     word reveal was replaced 2026-11-06 (owner order: animejs research).
-   - E5 scroll-velocity headline warp (feDisplacementMap, max ~4px).
-   - E6 work-card tilt (fine pointer only, max 5 deg) + foil vars.
+/* Scroll story — light half. Everything here is dependency-free and
+   runs immediately, exactly as it did when the scroll story was one
+   module:
+   - Scroll progress: 12-dot vertical rail, lit as you scroll.
    - E2 boot sweep: a 2px scanline over the hero once per load.
+   - E6 work-card tilt (fine pointer only, max 5 deg) + foil vars.
+   - Scroll fade-in: sections fade in on viewport enter
+     (IntersectionObserver; the hidden state is applied by JS only, so
+     without JS everything stays visible).
+   The heavy half (Lenis smooth scroll, GSAP ScrollTrigger hero pin,
+   Anime.js title effects) lives in scroll-story-impl.ts and is
+   dynamic-imported after the page load + idle, so the animation
+   engines never sit on the critical path (performance order
+   2026-12-03). It starts over the already-visible page; on capable
+   devices the motion itself is unchanged.
    Reduced motion: everything skipped, content stays visible. */
 import { useEffect } from 'react'
-import gsap from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import Lenis from 'lenis'
-import { initAnimeFx } from './anime-fx'
-
-gsap.registerPlugin(ScrollTrigger)
-
-let lenis: Lenis | null = null
-
-export { lenis }
+import { getLenis, lenisScrollSubs } from './lenis-ref'
 
 export function scrollToTopImmediate() {
+  const lenis = getLenis()
   if (lenis) lenis.scrollTo(0, { immediate: true })
   else window.scrollTo(0, 0)
 }
@@ -27,19 +26,21 @@ export function scrollToTopImmediate() {
 export function useScrollStory(dep: string) {
   useEffect(() => {
     if (typeof window === 'undefined') return
+    if (!dep) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
-    // v26 (2026-11-06, performance — owner order: the landing page felt
-    // heavy, scrolling stuck and jumped): lerp 0.16 -> 0.2. A higher lerp
-    // follows the wheel more closely, so scrolling feels less laggy / less
-    // like the page is stuck and then jumping. The smooth-scroll feel is
-    // kept. The bigger win is the hero canvas moving to GPU shaders
-    // (HeroCanvas.tsx), which frees the main thread Lenis runs on.
-    lenis = new Lenis({ smoothWheel: true, lerp: 0.2 })
-    lenis.on('scroll', ScrollTrigger.update)
-    const raf = (time: number) => lenis?.raf(time * 1000)
-    gsap.ticker.add(raf)
-    gsap.ticker.lagSmoothing(0)
+    // E2 boot sweep: a 2px scanline over the hero once per load.
+    const hero = document.querySelector('.hero')
+    let sweepTimer: number | undefined
+    if (hero) {
+      const sweep = hero.querySelector('.hero-boot-sweep') as HTMLElement | null
+      if (sweep) {
+        sweepTimer = window.setTimeout(() => {
+          sweep.style.setProperty('--hero-h', `${(hero as HTMLElement).offsetHeight}px`)
+          sweep.classList.add('run')
+        }, 700)
+      }
+    }
 
     // Scroll progress: 12-dot vertical line, lights up as you scroll.
     const progress = document.querySelector('[data-progress]') as HTMLElement | null
@@ -85,124 +86,41 @@ export function useScrollStory(dep: string) {
         }
       }
       window.addEventListener('scroll', onScrollProgress, { passive: true })
-      // Lenis drives the scroll, so paint on its scroll events too (the
-      // native event can lag during smooth scrolling), and on resize —
-      // the mobile toolbar changes innerHeight and scrollHeight.
-      lenis?.on('scroll', onScrollProgress)
+      // Lenis drives the scroll once the motion chunk lands, so paint on
+      // its scroll events too (the native event can lag during smooth
+      // scrolling), and on resize — the mobile toolbar changes
+      // innerHeight and scrollHeight.
+      lenisScrollSubs.add(onScrollProgress)
       window.addEventListener('resize', onScrollProgress)
       paint()
       progressCleanup = () => {
         window.removeEventListener('scroll', onScrollProgress)
         window.removeEventListener('resize', onScrollProgress)
-        lenis?.off('scroll', onScrollProgress)
+        lenisScrollSubs.delete(onScrollProgress)
       }
     }
 
-    const ctx = gsap.context(() => {
-      const isDesktop = window.innerWidth >= 768
-      const hero = document.querySelector('.hero')
-      if (hero) {
-        // E2 boot sweep
-        const sweep = hero.querySelector('.hero-boot-sweep') as HTMLElement | null
-        if (sweep) {
-          window.setTimeout(() => {
-            sweep.style.setProperty('--hero-h', `${(hero as HTMLElement).offsetHeight}px`)
-            sweep.classList.add('run')
-          }, 700)
-        }
-        // Hero pin + text exit (desktop); fade only on mobile.
-        if (isDesktop) {
-          // v12 (2026-11-06, owner order): as the text exits, the lion
-          // also slides to the MIDDLE of the hero block. The offset is
-          // the distance between the hero's centre and the lion's
-          // centre; it is recomputed on refresh (resize / language
-          // switch flips it in RTL/LTR because getBoundingClientRect
-          // is layout-aware). The tilt stays on .lion-stack (a child),
-          // so it never fights this x + scale on .hero-lion.
-          const lionCenterX = () => {
-            const h = document.querySelector('.hero') as HTMLElement | null
-            const l = document.querySelector('.hero-lion') as HTMLElement | null
-            if (!h || !l) return 0
-            const hr = h.getBoundingClientRect()
-            const lr = l.getBoundingClientRect()
-            return hr.left + hr.width / 2 - (lr.left + lr.width / 2)
-          }
-          gsap
-            .timeline({
-              scrollTrigger: {
-                trigger: hero,
-                start: 'top top',
-                end: '+=55%',
-                scrub: 0.9,
-                pin: true,
-                anticipatePin: 1,
-                invalidateOnRefresh: true,
-              },
-            })
-            .to('.hero-text', { y: -80, opacity: 0, ease: 'none' }, 0)
-            // fromTo (v13): the old .to() recorded the lion's CURRENT scale
-            // as its start — at setup the entrance left .hero-lion at
-            // scale 0.92, so at rest it rendered 331px instead of the
-            // 360px box (v12 QA + a live Playwright measurement). The pin
-            // now starts explicitly at scale 1.
-            .fromTo('.hero-lion', { scale: 1, x: 0 }, { scale: 1.12, x: lionCenterX, ease: 'none' }, 0)
-        } else {
-          gsap.to('.hero-text', {
-            y: -40,
-            opacity: 0,
-            ease: 'none',
-            scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true },
-          })
-        }
-      }
-
-      // Section h2s are handled by Anime.js (anime-fx.ts): word-level
-      // kinetic flip-in on scroll-enter. The GSAP word reveal that lived
-      // here was removed 2026-11-06 (owner order: animejs research) —
-      // Anime.js splitText + stagger is the livelier entrance, and the
-      // eyebrow scramble lives there too.
-
-      // E5 scroll-velocity headline warp — REMOVED in v26 (2026-11-06,
-      // performance, owner order). It set an SVG feDisplacementMap filter
-      // on the h1 and re-rendered that filter on every scroll frame,
-      // which is expensive (notably on iOS Safari) for a max-4px wobble
-      // on one heading, and it fought the smooth scroll it was meant to
-      // dress up. The filter def in App.tsx is now unused; the h1 gets
-      // no filter. (It used to warp every h2 too, and during the scroll
-      // fade-in the filter + opacity transition rendered a
-      // chromatic-aberration double-vision on headings — QA 2026-11-05.)
-
-      // E6: work-card tilt (fine pointer only). The tilt also drives the
-      // holographic foil (v5.css .work-item::before): --fx/--fy move the
-      // foil gradient with the rotation, so the card reads as foil when
-      // it turns.
-      if (window.matchMedia('(pointer: fine)').matches) {
-        document.querySelectorAll('.work-item').forEach((card) => {
-          const c = card as HTMLElement
-          c.classList.add('tilt')
-          c.addEventListener('mousemove', (e: MouseEvent) => {
-            const r = c.getBoundingClientRect()
-            const px = (e.clientX - r.left) / r.width - 0.5
-            const py = (e.clientY - r.top) / r.height - 0.5
-            c.style.transform = `perspective(700px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 5).toFixed(2)}deg)`
-            c.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
-            c.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
-          })
-          c.addEventListener('mouseleave', () => {
-            c.style.transform = ''
-          })
+    // E6: work-card tilt (fine pointer only). The tilt also drives the
+    // holographic foil (v5.css .work-item::before): --fx/--fy move the
+    // foil gradient with the rotation, so the card reads as foil when
+    // it turns.
+    if (window.matchMedia('(pointer: fine)').matches) {
+      document.querySelectorAll('.work-item').forEach((card) => {
+        const c = card as HTMLElement
+        c.classList.add('tilt')
+        c.addEventListener('mousemove', (e: MouseEvent) => {
+          const r = c.getBoundingClientRect()
+          const px = (e.clientX - r.left) / r.width - 0.5
+          const py = (e.clientY - r.top) / r.height - 0.5
+          c.style.transform = `perspective(700px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 5).toFixed(2)}deg)`
+          c.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
+          c.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
         })
-      }
-    })
-
-    // Anime.js effects: eyebrow scramble + h2 word flip-in (anime-fx.ts).
-    // Runs per page like the rest of this hook. v20 (2026-11-06): its
-    // cleanup must NOT revert() the split text — revert() restores the
-    // innerHTML from split time (the OLD language), and the cleanup runs
-    // after React has set the NEW language's text, so it overwrote the
-    // new headings with the old ones until a refresh. The cleanup only
-    // disconnects the observer now; see anime-fx.ts.
-    const animeCleanup = initAnimeFx()
+        c.addEventListener('mouseleave', () => {
+          c.style.transform = ''
+        })
+      })
+    }
 
     // Scroll fade-in (owner order 2026-11-05 22:32): every section, text
     // and block fades in as it enters the viewport. IntersectionObserver,
@@ -244,14 +162,48 @@ export function useScrollStory(dep: string) {
       revealCleanup = () => io.disconnect()
     }
 
+    // Heavy motion (Lenis + GSAP + Anime.js): imported only once the
+    // page has loaded and the browser is idle, so it never competes
+    // with first paint or LCP. A 3s fallback timer covers a load event
+    // that somehow never lands; the import is module-cached, so page
+    // changes after the first one set the motion up immediately.
+    let motionCleanup: (() => void) | null = null
+    let cancelled = false
+    const startMotion = () => {
+      if (cancelled || motionCleanup) return
+      void import('./scroll-story-impl')
+        .then((m) => {
+          if (cancelled) return
+          motionCleanup = m.setupScrollStoryMotion()
+        })
+        .catch(() => {
+          /* Motion is an enhancement; the page stays fully usable. */
+        })
+    }
+    const scheduleMotion = () => {
+      if (cancelled) return
+      const ric = (
+        window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }
+      ).requestIdleCallback
+      if (typeof ric === 'function') ric(startMotion, { timeout: 1200 })
+      else window.setTimeout(startMotion, 400)
+    }
+    let fallbackTimer: number | undefined
+    if (document.readyState === 'complete') {
+      scheduleMotion()
+    } else {
+      window.addEventListener('load', scheduleMotion, { once: true })
+      fallbackTimer = window.setTimeout(startMotion, 3000)
+    }
+
     return () => {
-      ctx.revert()
-      animeCleanup()
+      cancelled = true
+      if (sweepTimer !== undefined) window.clearTimeout(sweepTimer)
+      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer)
+      window.removeEventListener('load', scheduleMotion)
+      motionCleanup?.()
       progressCleanup?.()
       revealCleanup?.()
-      gsap.ticker.remove(raf)
-      lenis?.destroy()
-      lenis = null
     }
     // Re-run per page: new sections need their own triggers.
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -13,8 +13,10 @@ import wordmarkSvgRaw from '/img/dadmor-halftone-wordmark.svg?raw'
 /* v33: only d3 is ever rendered (Hero + 404 both pass density="d3").
    d0–d2 were imported via ?raw and sat in the main bundle unused
    (~145KB raw / ~46KB gzip). The SVG files stay in public/img/ for
-   now; only the bundle imports are dropped. */
-import heroD3Raw from '/img/hero-lion-d3.svg?raw'
+   now; only the bundle imports are dropped.
+   The d3 hero lion itself moved to HeroLion.tsx (2026-12-03): only
+   the homepage and the 404 page render it, so its ~48 KB string no
+   longer rides in this shared module. */
 
 /* The generated SVGs carry id="eyes|face|lion-root|wordmark" hooks, and the
    same markup is inlined several times per page (header, footer, hero), so
@@ -25,8 +27,6 @@ const stripIds = (svg: string) =>
   svg.replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
 const iconSvg = stripIds(iconSvgRaw)
 const wordmarkSvg = stripIds(wordmarkSvgRaw)
-
-const HERO = { d3: stripIds(heroD3Raw) } as const
 
 export function LionIcon({
   breathing = false,
@@ -59,28 +59,6 @@ export function LionWordmark({ className = '' }: { className?: string }) {
       className={`lion-inline lion-word ${className}`}
       aria-hidden="true"
       dangerouslySetInnerHTML={{ __html: wordmarkSvg }}
-    />
-  )
-}
-
-export function HeroLion({
-  density = 'd3',
-  breathing = true,
-  className = '',
-  label,
-}: {
-  density?: keyof typeof HERO
-  breathing?: boolean
-  className?: string
-  label?: string
-}) {
-  return (
-    <span
-      className={`hero-lion-svg glitchable lion-glitch${breathing ? ' lion-breathing' : ''} ${className}`}
-      aria-hidden={label ? undefined : true}
-      role={label ? 'img' : undefined}
-      aria-label={label}
-      dangerouslySetInnerHTML={{ __html: HERO[density] }}
     />
   )
 }

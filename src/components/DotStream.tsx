@@ -15,7 +15,19 @@
    answer to "the circles aren't alive". The wave animates the SPAN
    scale; the CSS pulse animates the ::after, so they never fight. */
 import { useEffect, useRef } from 'react'
-import { animate, stagger } from 'animejs'
+
+/* Anime.js is used here for exactly one thing: the pointer-move ripple
+   wave. It is dynamic-imported on the first pointer move that earns a
+   wave (performance order 2026-12-03), so the library is not part of
+   the initial bundle — the strip itself (static field, CSS pulse,
+   pointer glow, scroll velocity) is all vanilla and renders the same
+   with or without it. The module is cached after the first load, and
+   it is the same chunk the scroll-story motion half uses. */
+let animePromise: Promise<typeof import('animejs')> | null = null
+function loadAnime() {
+  animePromise ??= import('animejs')
+  return animePromise
+}
 
 const COLS = 72 // 72 cells x 40px = 2880px of field (covers any viewport)
 const ROWS = 3
@@ -53,12 +65,18 @@ export default function DotStream() {
       lastWave = now
       lastCol = c
       lastRow = rw
-      animate(dots, {
-        scale: [1, 1.5, 1],
-        duration: 500,
-        delay: stagger(18, { grid: [COLS, ROWS], from: [c, rw] }),
-        ease: 'outExpo',
-      })
+      void loadAnime()
+        .then(({ animate, stagger }) => {
+          animate(dots, {
+            scale: [1, 1.5, 1],
+            duration: 500,
+            delay: stagger(18, { grid: [COLS, ROWS], from: [c, rw] }),
+            ease: 'outExpo',
+          })
+        })
+        .catch(() => {
+          /* The wave is decorative; the strip lives without it. */
+        })
     }
     root.addEventListener('pointermove', onMove)
     // Scroll velocity: the dots pulse faster while the page scrolls

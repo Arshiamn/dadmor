@@ -38,6 +38,29 @@ function pagesManifest(): Plugin {
 }
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), pagesManifest()],
-})
+  build: {
+    /* The prerenderer reads the client manifest to modulepreload each
+       page's own component + data chunks in its HTML head, so they
+       download in parallel with the main bundle instead of being
+       discovered only after it executes (scripts/prerender.mjs). */
+    manifest: true,
+  },
+  resolve: {
+    alias: [
+      /* Page components (performance, 2026-12-03): the client build
+         resolves the registry to lazy per-route chunks, so a visitor
+         downloads only the components of the page they are on. The SSR
+         build keeps the synchronous components, because the
+         prerenderer's renderToString cannot await lazy chunks (and the
+         server bundle's size never reaches a browser). */
+      {
+        find: /^#page-impls$/,
+        replacement: fileURLToPath(
+          new URL(isSsrBuild ? './src/pages/impls-sync.ts' : './src/pages/impls-lazy.ts', import.meta.url),
+        ),
+      },
+    ],
+  },
+}))
