@@ -372,6 +372,45 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Sample handover packages"
+        },
+        {
+          "t": "p",
+          "html": "Every documentation project ends with a handover package. We publish these four samples in full, so you can see exactly what this service delivers before any conversation: the project Scope document and the user guide, side by side."
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>Labkhand Dental Clinic</h3> <p class=\"work-desc\">Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list and confirmation texts.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/clinic.png\" alt=\"Pages from the Labkhand clinic appointment system handover package: the Scope document and the reception user guide\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/clinic-package.pdf\" download>Download the handover package (PDF, in Persian)</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>Kandoo Honey and Dry Fruits Shop</h3> <p class=\"work-desc\">Handover package for the Kandoo shop: the project Scope document and the order management user guide, from order placement and payment to packing and courier handoff.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/honey-shop.png\" alt=\"Pages from the Kandoo honey and dry fruits shop handover package: the Scope document and the order management user guide\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/honey-shop-package.pdf\" download>Download the handover package (PDF, in Persian)</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>Morvarid Beauty Salon</h3> <p class=\"work-desc\">Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave and rescheduling.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/salon.png\" alt=\"Pages from the Morvarid beauty salon booking system handover package: the Scope document and the reception user guide\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/salon-package.pdf\" download>Download the handover package (PDF, in Persian)</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>Goyesh Language Institute</h3> <p class=\"work-desc\">Handover package for the Goyesh institute enrolment system: the project Scope document and the admissions user guide, from placement tests and class setup to enrolment and tuition payments.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/language-institute.png\" alt=\"Pages from the Goyesh language institute enrolment system handover package: the Scope document and the admissions user guide\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/language-institute-package.pdf\" download>Download the handover package (PDF, in Persian)</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {

@@ -372,6 +372,45 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه بسته‌های تحویل"
+        },
+        {
+          "t": "p",
+          "html": "هر پروژه مستندسازی با یک بسته تحویل تمام می‌شود. این چهار نمونه را کامل منتشر کرده‌ایم تا پیش از هر گفت‌وگویی ببینید خروجی این خدمت دقیقا چیست: سند Scope پروژه و راهنمای کاربر، کنار هم."
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>کلینیک دندان‌پزشکی لبخند</h3> <p class=\"work-desc\">بسته تحویل سامانه نوبت‌دهی کلینیک لبخند: سند Scope پروژه و راهنمای کاربر پذیرش، از ثبت نوبت و انتخاب پزشک تا لیست انتظار و پیامک تایید.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/clinic.png\" alt=\"برش از بسته تحویل سامانه نوبت‌دهی کلینیک لبخند: سند Scope پروژه و راهنمای کاربر پذیرش\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/clinic-package.pdf\" download>دانلود PDF بسته تحویل</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>فروشگاه عسل و خشکبار کندو</h3> <p class=\"work-desc\">بسته تحویل فروشگاه کندو: سند Scope پروژه و راهنمای کاربر مدیریت سفارش‌ها، از ثبت سفارش و پرداخت تا آماده‌سازی و تحویل به پیک.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/honey-shop.png\" alt=\"برش از بسته تحویل فروشگاه عسل و خشکبار کندو: سند Scope پروژه و راهنمای کاربر مدیریت سفارش‌ها\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/honey-shop-package.pdf\" download>دانلود PDF بسته تحویل</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>سالن زیبایی مروارید</h3> <p class=\"work-desc\">بسته تحویل سامانه رزرو سالن مروارید: سند Scope پروژه و راهنمای کاربر پذیرش سالن، از رزرو نوبت و تقویم متخصص‌ها تا مرخصی و جابه‌جایی نوبت.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/salon.png\" alt=\"برش از بسته تحویل سامانه رزرو سالن زیبایی مروارید: سند Scope پروژه و راهنمای کاربر پذیرش\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/salon-package.pdf\" download>دانلود PDF بسته تحویل</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>آموزشگاه زبان گویش</h3> <p class=\"work-desc\">بسته تحویل سامانه ثبت‌نام آموزشگاه گویش: سند Scope پروژه و راهنمای کاربر کارشناس ثبت‌نام، از تعیین سطح و تشکیل کلاس تا ثبت‌نام و پرداخت شهریه.</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/documentation/language-institute.png\" alt=\"برش از بسته تحویل سامانه ثبت‌نام آموزشگاه زبان گویش: سند Scope پروژه و راهنمای کاربر ثبت‌نام\" loading=\"lazy\" width=\"1560\" height=\"1233\"></figure> <p class=\"doc-sample-dl\"><a class=\"btn btn-ghost\" href=\"/samples/documentation/language-institute-package.pdf\" download>دانلود PDF بسته تحویل</a></p> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {
