@@ -102,13 +102,14 @@ for (const p of site.pages) {
     continue
   }
   let out = template
-  // Font preloads are language-conditional: only each language's
-  // primary text font is preloaded at all (index.html carries the two
-  // of them; Lalezar and JetBrains Mono load through CSS since the
-  // 2026-12-03 performance pass), and an FA page never renders the
-  // Latin text font nor an EN page the Arabic one, so the other
-  // language's preload only competes with real content.
-  const dropFonts = head.lang === 'fa' ? ['inter-latin-var'] : ['vazirmatn-arabic-var']
+  // Font preloads are language-conditional: index.html carries both
+  // languages' text + display faces (Vazirmatn / Inter, Lalezar
+  // Arabic / Latin), and each page keeps only its own language's
+  // pair — an FA page never renders the Latin faces nor an EN page
+  // the Arabic ones, so the other language's preloads would only
+  // compete with real content.
+  const dropFonts =
+    head.lang === 'fa' ? ['inter-latin-var', 'lalezar-latin'] : ['vazirmatn-arabic-var', 'lalezar-arabic']
   for (const f of dropFonts) {
     out = out.replace(new RegExp(` *<link rel="preload" href="/fonts/${f}\\.woff2"[^>]*>\\n?`), '')
   }

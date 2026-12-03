@@ -1,6 +1,6 @@
 /* dadmor v5 — React rebuild. Dark-first NEON FIELD, FA root + /en/,
    35 pages prerendered to static HTML (see scripts/prerender.mjs). */
-import { useEffect, useRef, useState, type ComponentType } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ComponentType } from 'react'
 import { BrowserRouter, useLocation, StaticRouter } from 'react-router-dom'
 import {
   PAGES_META,
@@ -21,13 +21,26 @@ import { getCachedPageComponent, loadPageComponent, type PageKind } from './page
 
 type Theme = 'dark' | 'light'
 
+/* Layout effect on the client, plain effect in the server bundle
+   (renderToString would warn about the layout variant). Used once,
+   for the theme sync below. */
+const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
+
 function Shell() {
   const loc = useLocation()
-  const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof document === 'undefined') return 'dark'
+  /* The initial theme state is ALWAYS the server's ('dark'), so the
+     hydration render matches the prerendered tree node for node even
+     for a returning light-theme reader. The visual theme itself is
+     already correct before React runs — the pre-paint script in
+     index.html set data-theme and the CSS keys off the attribute —
+     so this state only drives the toggle icon and the canvas palette;
+     the layout effect below syncs it from the attribute the moment
+     hydration commits, before the next paint. */
+  const [theme, setTheme] = useState<Theme>('dark')
+  useIsoLayoutEffect(() => {
     const t = document.documentElement.getAttribute('data-theme')
-    return t === 'light' ? 'light' : 'dark'
-  })
+    setTheme(t === 'light' ? 'light' : 'dark')
+  }, [])
 
   const meta = metaForRoute(loc.pathname)
   const lang: Lang = meta?.lang ?? (loc.pathname.startsWith('/en') ? 'en' : 'fa')
@@ -118,10 +131,20 @@ function Shell() {
   useScrollStory(contentPath)
   useWorkGalleries(contentPath, lang)
 
+  /* The scroll reset below is for SPA navigations. On the FIRST run
+     (the hydration commit) it must not fire: the reader may already
+     be scrolling the prerendered page while the bundle lands, and
+     yanking them back to the top mid-scroll reads as another
+     "refresh" (measured in the load repro, 2026-12-03). */
+  const firstRun = useRef(true)
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr'
     if (meta) document.title = meta.title
+    if (firstRun.current) {
+      firstRun.current = false
+      return
+    }
     if (loc.hash) {
       const el = document.getElementById(loc.hash.slice(1))
       if (el) {
