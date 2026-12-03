@@ -4,7 +4,8 @@ import './styles/tokens.css'
 import './styles/legacy.css'
 import './styles/v5.css'
 import App from './App.tsx'
-import { PAGES_META, metaForRoute, loadPageData } from './lib/site'
+import { PAGES_META, metaForRoute, loadPageData, pagePath } from './lib/site'
+import { loadPageComponent, type PageKind } from './pages/registry'
 
 /* Performance (2026-12-03): two changes from the v30 setup.
    1. The hero canvas chunk (three.js, ~925 KB raw) is NO LONGER
@@ -21,8 +22,20 @@ const here = metaForRoute(window.location.pathname)
 const notFound = PAGES_META.find((p) => p.path === '404.html')!
 
 function prefetchRest() {
-  const conn = (navigator as { connection?: { saveData?: boolean } }).connection
-  if (conn?.saveData) return
+  const nav = navigator as {
+    connection?: { saveData?: boolean; effectiveType?: string }
+    hardwareConcurrency?: number
+    deviceMemory?: number
+  }
+  if (nav.connection?.saveData) return
+  /* Weak devices keep every byte for the page they are on
+     (performance order 2026-12-03): no speculative prefetch when the
+     CPU/RAM is minimal or the link is 2G-class. Capable devices keep
+     the instant in-site navigation this prefetch exists for. */
+  if (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2) return
+  if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
+  const et = nav.connection?.effectiveType
+  if (et === 'slow-2g' || et === '2g') return
   const idle =
     window.requestIdleCallback ??
     ((cb: () => void) => window.setTimeout(cb, 1200))
@@ -33,9 +46,22 @@ function prefetchRest() {
   })
 }
 
+/* Which page-component chunk this route needs (mirrors the routing
+   in App.tsx), so boot can fetch it in parallel with the page data
+   and the first render never waits on a lazy chunk. */
+function kindForRoute(): PageKind {
+  if (!here) return 'notfound'
+  const route = pagePath(here.path)
+  if (route === '/' || route === '/en/') return 'home'
+  if (route.endsWith('/tools/estimator/')) return 'estimator'
+  if (route.endsWith('/tools/security-check/')) return 'security'
+  if (route === '/services/' || route === '/en/services/') return 'services'
+  return 'page'
+}
+
 async function boot() {
   try {
-    await loadPageData(here ?? notFound)
+    await Promise.all([loadPageData(here ?? notFound), loadPageComponent(kindForRoute())])
   } catch {
     /* The shell renders its placeholder; a reload can retry. */
   }

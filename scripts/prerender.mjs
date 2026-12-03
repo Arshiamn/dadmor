@@ -23,6 +23,35 @@ function pagePath(rel) {
 
 const template = readFileSync(join(DIST, 'index.html'), 'utf-8')
 
+/* Modulepreload map (performance, 2026-12-03): page components and
+   page data are per-route chunks now, discovered by the client only
+   after the main bundle executes — on a slow link that serial chain
+   cost more than the bytes themselves (measured: the second wave
+   landed ~2.3s after the bundle on the throttled lab profile). The
+   Vite manifest names each route's chunks, so the prerenderer can
+   preload them in the page's own head and they download in parallel
+   with the bundle. The mapping mirrors the router's route families
+   (App.tsx / main.tsx). */
+const manifest = JSON.parse(readFileSync(join(DIST, '.vite/manifest.json'), 'utf-8'))
+function chunkFiles(key, seen = new Set()) {
+  const entry = manifest[key]
+  if (!entry || seen.has(key)) return []
+  seen.add(key)
+  const files = [entry.file]
+  for (const imp of entry.imports ?? []) files.push(...chunkFiles(imp, seen))
+  return files
+}
+function preloadsFor(route, jsonFile) {
+  const kindKey =
+    route === '/' || route === '/en/'
+      ? 'src/pages/Home.tsx'
+      : route.endsWith('/tools/estimator/') || route.endsWith('/tools/security-check/') || route === '/services/' || route === '/en/services/'
+        ? 'src/pages/ToolPage.tsx'
+        : 'src/pages/Page.tsx'
+  const files = new Set([...chunkFiles(kindKey), ...chunkFiles(`src/data/pages/${jsonFile}`)])
+  return [...files].map((f) => `<link rel="modulepreload" href="/${f}" />`).join('\n    ')
+}
+
 function esc(s) {
   return String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -62,7 +91,8 @@ let count = 0
 const failures = []
 for (const p of site.pages) {
   const route = pagePath(p.path)
-  const data = JSON.parse(readFileSync(join(ROOT, 'src/data/pages', p.path.replace(/\//g, '__').replace('.html', '.json')), 'utf-8'))
+  const jsonFile = p.path.replace(/\//g, '__').replace('.html', '.json')
+  const data = JSON.parse(readFileSync(join(ROOT, 'src/data/pages', jsonFile), 'utf-8'))
   const head = headFor(data, route)
   let html
   try {
@@ -72,11 +102,13 @@ for (const p of site.pages) {
     continue
   }
   let out = template
-  // Font preloads are language-conditional: an FA page never renders the
-  // Latin subsets and an EN page never renders the Arabic ones, so the
-  // other language's preloads only compete with real content.
-  const dropFonts =
-    head.lang === 'fa' ? ['inter-latin-var', 'lalezar-latin'] : ['vazirmatn-arabic-var', 'lalezar-arabic']
+  // Font preloads are language-conditional: only each language's
+  // primary text font is preloaded at all (index.html carries the two
+  // of them; Lalezar and JetBrains Mono load through CSS since the
+  // 2026-12-03 performance pass), and an FA page never renders the
+  // Latin text font nor an EN page the Arabic one, so the other
+  // language's preload only competes with real content.
+  const dropFonts = head.lang === 'fa' ? ['inter-latin-var'] : ['vazirmatn-arabic-var']
   for (const f of dropFonts) {
     out = out.replace(new RegExp(` *<link rel="preload" href="/fonts/${f}\\.woff2"[^>]*>\\n?`), '')
   }
@@ -89,16 +121,17 @@ for (const p of site.pages) {
     /<meta name="description" content="[^"]*" \/>/,
     `<meta name="description" content="${head.desc}" />`,
   )
+  const preloads = preloadsFor(route, jsonFile)
   if (route === '/404.html') {
     // The 404 page gets no canonical and no social tags, just noindex.
-    out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n  </head>`)
+    out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n    ${preloads}\n  </head>`)
   } else {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
     const robots = data.noindex ? '    <meta name="robots" content="noindex" />\n' : ''
     out = out.replace(
       '</head>',
-      `${robots}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n  </head>`,
+      `${robots}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
     )
   }
   out = out.replace('<div id="root"></div>', `<div id="root">${html}</div>`)

@@ -6,15 +6,31 @@ import { Fragment, Suspense, lazy, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
-import { HeroLion } from './Lion'
+import { HeroLion } from './HeroLion'
 
-/* The 3D canvas is lazy-loaded: three.js (~1.9 MB) splits out of the main
-   bundle and loads only after the first paint — the v3 build scored
-   PageSpeed Performance 45/53 largely because the whole bundle was
-   render-blocking. The hero still renders fully without it (static lion).
-   The mount is deferred until the browser is idle (or 1.2s), so the
-   canvas chunk never competes with first paint / LCP. */
+/* The 3D canvas is lazy-loaded: three.js splits out of the main bundle
+   into its own chunk. Since the 2026-12-03 performance order it also
+   MOUNTS late and conditionally (see the effect below): the hero text
+   is the LCP element and must paint from the prerendered HTML + CSS
+   alone, so the canvas starts only after the page load + browser idle,
+   over the instant CSS backdrop, and weak devices never fetch it at
+   all — they keep the static lion + CSS aurora hero. On a capable
+   device the canvas, once mounted, is the same scene as always. */
 const HeroCanvas = lazy(() => import('./HeroCanvas'))
+
+/* Cheap WebGL probe, mirroring the one inside HeroCanvas: if no WebGL
+   context can be created, the canvas chunk (the heaviest file on the
+   site) is not even fetched. */
+function probeWebGL(): boolean {
+  try {
+    const c = document.createElement('canvas')
+    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
+    if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext()
+    return !!gl
+  } catch {
+    return false
+  }
+}
 
 export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
@@ -39,15 +55,49 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // in the reduced-motion block in v5.css).
   const [canvasReady, setCanvasReady] = useState(false)
 
-  // Mount the 3D canvas immediately on first paint — the animated
-  // background behind the logo used to appear ~1.2s late (idle callback
-  // + a 1200ms fallback), which read as lag (owner order 2026-11-06).
-  // The chunk is lazy-loaded, so the fetch starts at once; a lightweight
-  // CSS backdrop (.hero-backdrop) covers the hero until it arrives.
-  // Reduced-motion users never get the canvas at all.
+  // Canvas mount (performance order 2026-12-03, superseding the
+  // 2026-11-06 immediate mount): the site must come up at full speed
+  // on the weakest phones first, so the canvas is now gated AND late.
+  // Gates — the canvas never starts when: reduced motion is on, the
+  // connection is data-saver, the device reports <= 2 CPU cores or
+  // <= 2 GB of memory, or WebGL is unavailable. Those visitors keep
+  // the static hero (lion + CSS backdrop), which is the designed
+  // no-WebGL fallback. On a capable device the mount waits for the
+  // window load event plus an idle callback, so the chunk download
+  // and the three.js parse never compete with the hero text's paint;
+  // the CSS backdrop (.hero-backdrop) covers the hero until it fades
+  // in, as it always has during the chunk's arrival.
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    setCanvasReady(true)
+    const nav = navigator as Navigator & {
+      deviceMemory?: number
+      connection?: { saveData?: boolean }
+    }
+    if (nav.connection?.saveData) return
+    if (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2) return
+    if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
+    if (!probeWebGL()) return
+    let on = true
+    let started = false
+    const start = () => {
+      if (!on || started) return
+      started = true
+      setCanvasReady(true)
+    }
+    const schedule = () => {
+      if (!on) return
+      const ric = (
+        window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }
+      ).requestIdleCallback
+      if (typeof ric === 'function') ric(start, { timeout: 2000 })
+      else window.setTimeout(start, 600)
+    }
+    if (document.readyState === 'complete') schedule()
+    else window.addEventListener('load', schedule, { once: true })
+    return () => {
+      on = false
+      window.removeEventListener('load', schedule)
+    }
   }, [])
 
   // Holographic foil + 3D tilt on the lion (owner order 2026-11-06): the

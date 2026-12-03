@@ -6,14 +6,15 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان." />
+    <!-- Font preloads (performance order 2026-12-03): only the primary
+         TEXT font of each language is preloaded. The display font
+         (Lalezar, buttons) and the mono (JetBrains, kickers) are
+         subsetted and load through CSS with font-display: swap, so
+         they no longer compete with the hero text on the critical
+         path. The prerenderer drops the other language's preload from
+         each page (see scripts/prerender.mjs). -->
     <link rel="preload" href="/fonts/vazirmatn-arabic-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/lalezar-arabic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/lalezar-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <!-- v33: JetBrains Mono was the only font not preloaded (112KB); it
-         started ~0.6–0.8s after the others, so hero eyebrow/stats/kickers
-         rendered in fallback then swapped. -->
-    <link rel="preload" href="/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#0b0a14" />
     <title>dadmor | استودیوی کوچک و فنی برای وب‌سایت، محصول و امنیت</title>
     <script>

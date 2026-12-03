@@ -2,7 +2,7 @@
 import { useLocation } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import Blocks from '../components/Blocks'
-import { HeroLion } from '../components/Lion'
+import { HeroLion } from '../components/HeroLion'
 
 export default function Page({ page, lang }: { page: PageData; lang: Lang }) {
   return (

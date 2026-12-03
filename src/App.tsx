@@ -1,6 +1,6 @@
 /* dadmor v5 — React rebuild. Dark-first NEON FIELD, FA root + /en/,
    35 pages prerendered to static HTML (see scripts/prerender.mjs). */
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ComponentType } from 'react'
 import { BrowserRouter, useLocation, StaticRouter } from 'react-router-dom'
 import {
   PAGES_META,
@@ -12,13 +12,12 @@ import {
   type PageData,
 } from './lib/site'
 import { useGlitchScheduler } from './lib/glitch'
-import { useScrollStory, scrollToTopImmediate, lenis } from './lib/scroll-story'
+import { useScrollStory, scrollToTopImmediate } from './lib/scroll-story'
+import { getLenis } from './lib/lenis-ref'
 import { useWorkGalleries } from './lib/work-gallery'
 import { Header, Footer } from './components/Chrome'
 import Cursor from './components/Cursor'
-import Home from './pages/Home'
-import Page, { NotFound } from './pages/Page'
-import { EstimatorPage, SecurityPage, ServicesPage } from './pages/ToolPage'
+import { getCachedPageComponent, loadPageComponent, type PageKind } from './pages/registry'
 
 type Theme = 'dark' | 'light'
 
@@ -46,13 +45,11 @@ function Shell() {
   const [pageData, setPageData] = useState<PageData | null>(
     () => getCachedPageData(targetMeta.path) ?? null,
   )
-  const [contentPath, setContentPath] = useState('')
   useEffect(() => {
     let on = true
     const hit = getCachedPageData(targetMeta.path)
     if (hit) {
       setPageData(hit)
-      setContentPath(loc.pathname)
       return
     }
     setPageData(null)
@@ -60,7 +57,6 @@ function Shell() {
       .then((d) => {
         if (!on) return
         setPageData(d)
-        setContentPath(loc.pathname)
       })
       .catch(() => {
         /* A failed chunk leaves the placeholder; the static prerender
@@ -70,6 +66,53 @@ function Shell() {
       on = false
     }
   }, [loc.pathname, targetMeta])
+
+  /* Page components load per route too (pages/registry.ts): the same
+     cache pattern as the data. Boot primes the landing route, so the
+     first render is complete; on later navigations the body swaps in
+     when BOTH the data and the component chunk have landed.
+     contentPath only advances once the real content is in the DOM
+     (data + component), so the effect hooks below always set up
+     against the real page, never against the loading placeholder. */
+  const route = pagePath(targetMeta.path)
+  const isHome = route === '/' || route === '/en/'
+  const isEstimator = route.endsWith('/tools/estimator/')
+  const isSecurity = route.endsWith('/tools/security-check/')
+  const isServices = route === '/services/' || route === '/en/services/'
+  const kind: PageKind = !meta
+    ? 'notfound'
+    : isHome
+      ? 'home'
+      : isEstimator
+        ? 'estimator'
+        : isSecurity
+          ? 'security'
+          : isServices
+            ? 'services'
+            : 'page'
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const [PageComp, setPageComp] = useState<ComponentType<any> | null>(() => getCachedPageComponent(kind))
+  useEffect(() => {
+    const hit = getCachedPageComponent(kind)
+    if (hit) {
+      // The component is a function: setState would call it as an
+      // updater, so it must be wrapped to be stored as the value.
+      setPageComp(() => hit)
+      return
+    }
+    setPageComp(null)
+    let on = true
+    loadPageComponent(kind).then((c) => {
+      if (on) setPageComp(() => c)
+    })
+    return () => {
+      on = false
+    }
+  }, [kind])
+  const [contentPath, setContentPath] = useState('')
+  useEffect(() => {
+    if (pageData && PageComp) setContentPath(loc.pathname)
+  }, [pageData, PageComp, loc.pathname])
 
   useGlitchScheduler(contentPath)
   useScrollStory(contentPath)
@@ -84,6 +127,7 @@ function Shell() {
       if (el) {
         // let the route render first, then scroll to the anchor
         window.setTimeout(() => {
+          const lenis = getLenis()
           if (lenis) lenis.scrollTo(el, { immediate: false })
           else el.scrollIntoView()
         }, 100)
@@ -174,29 +218,25 @@ function Shell() {
   }
 
   const dark = theme === 'dark'
-  const route = pagePath(targetMeta.path)
-  const isHome = route === '/' || route === '/en/'
-  const isEstimator = route.endsWith('/tools/estimator/')
-  const isSecurity = route.endsWith('/tools/security-check/')
-  const isServices = route === '/services/' || route === '/en/services/'
   return (
     <>
       <Cursor />
       <Header lang={lang} theme={theme} onToggleTheme={toggleTheme} />
-      {!pageData ? (
+      {/* The page body renders once its data AND its component chunk
+          are both in (see the registry note above); until then the
+          same empty main the data loader has always used. */}
+      {!pageData || !PageComp ? (
         <main aria-hidden="true" />
-      ) : !meta ? (
-        <NotFound page={pageData} />
-      ) : isHome ? (
-        <Home page={pageData} lang={meta.lang} dark={dark} />
-      ) : isEstimator ? (
-        <EstimatorPage page={pageData} />
-      ) : isSecurity ? (
-        <SecurityPage page={pageData} />
-      ) : isServices ? (
-        <ServicesPage page={pageData} lang={meta.lang} />
+      ) : kind === 'notfound' ? (
+        <PageComp page={pageData} />
+      ) : kind === 'home' ? (
+        <PageComp page={pageData} lang={meta!.lang} dark={dark} />
+      ) : kind === 'estimator' || kind === 'security' ? (
+        <PageComp page={pageData} />
+      ) : kind === 'services' ? (
+        <PageComp page={pageData} lang={meta!.lang} />
       ) : (
-        <Page page={pageData} lang={meta.lang} />
+        <PageComp page={pageData} lang={meta!.lang} />
       )}
       <Footer lang={lang} />
       <div className="scroll-progress" data-progress aria-hidden="true" />
