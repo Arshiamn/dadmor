@@ -3498,6 +3498,14 @@ html[lang="en"] .art-summary li::before {
   max-width: 62ch;
 }
 
+/* Documentation samples (2026-12-04): the PDF download row under each
+   sample's preview shot on the documentation service page. The shot is
+   the last figure in the card; the download sits directly below it with
+   the same --space-5 air the stacked shots use. */
+.doc-sample-dl {
+  margin: var(--space-5) 0 0;
+}
+
 /* Item 6a: after a bfcache restore (back from /contact/), the tapped
    CTA can come back still matching :hover/:focus, leaving the lion's
    mouth open. The component adds .cta-reset on pageshow; the next real
