@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/domain-and-hosting/",
+      cover: "/covers/cover-domain-and-hosting-card.webp",
+      alt: "کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ",
+      category: "قبل از سفارش سایت",
+      title: "دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد",
+      excerpt: "سازنده سایتتان دیگر جواب تلفن نمی دهد و دامنه به نام اوست. دامنه و هاست را با مثال مغازه یاد بگیرید و ببینید چرا مالکیت هر دو باید از روز اول به نام و حساب خودتان باشد و موقع تحویل چه دسترسی هایی را باید کامل بگیرید.",
+      date: "۱۲ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/payment-gateway-trust-symbol/",
       cover: "/covers/cover-payment-card.webp",
       alt: "کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد",
@@ -136,6 +146,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/domain-and-hosting/",
+      cover: "/covers/cover-domain-and-hosting-card.webp",
+      alt: "Article cover: a small shop with a striped awning and a large golden key",
+      category: "Before you order a website",
+      title: "What are a domain and hosting? And why both must be in your name",
+      excerpt: "Your builder stops answering the phone, and the domain turns out to be in their name. Learn domain and hosting through the shop analogy, why ownership of both must be in your name from day one, and which access to collect in full at handover.",
+      date: "3 December 2026",
+      read: "8 min read",
+    },
     {
       href: "/en/articles/payment-gateway-trust-symbol/",
       cover: "/covers/cover-payment-card.webp",

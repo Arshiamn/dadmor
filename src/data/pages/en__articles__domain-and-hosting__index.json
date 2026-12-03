@@ -1,0 +1,475 @@
+{
+  "path": "en/articles/domain-and-hosting/index.html",
+  "lang": "en",
+  "title": "What are a domain and hosting? And why both must be in your name",
+  "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+  "canonical": "https://dadmor.com/en/articles/domain-and-hosting/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/domain-and-hosting/",
+    "en": "https://dadmor.com/en/articles/domain-and-hosting/",
+    "x-default": "https://dadmor.com/articles/domain-and-hosting/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "What are a domain and hosting? And why both must be in your name",
+    "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+    "url": "https://dadmor.com/en/articles/domain-and-hosting/",
+    "image": "https://dadmor.com/covers/cover-domain-and-hosting.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "What are a domain and hosting? And why both must be in your name",
+      "image": "https://dadmor.com/covers/cover-domain-and-hosting.png",
+      "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/domain-and-hosting/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is an .ir domain better, or a .com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your customers. If your customers are inside Iran, .ir is cheaper, it is registered with your own documents, and its ownership sits under your own IRNIC handle. A .com is international and easier to use if you later want customers outside Iran. Many shops register both so nobody else can take their name. Whichever you pick, the main point stays the same: it must be in your name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I buy the hosting myself, or let the builder get it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Create the account yourself and buy from inside that account. Your builder can advise you on the type and size of hosting and take temporary access for installation and setup. The difference is that when your work with that builder ends, the hosting and everything on it stays with you, and you never have to negotiate to get it back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If the domain is currently in the builder's name, can it be transferred to me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Transferring a domain to your account is a routine job, and it works for both .com and .ir domains. The condition is the current owner's cooperation, because the transfer starts from inside their account. If they refuse to cooperate, follow up with the registrar itself using your business documents, such as your trust symbol and invoices. The sooner and calmer you do this, the simpler it is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who renews the domain and hosting, and what happens if I forget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Renewal is the owner's job, which means yours. Providers usually warn the owner email several times before expiry, which is why the email on the domain must be one you actually read. If a domain expires, the site goes offline and, after a short grace period, the domain can be released and taken by someone else. Put the expiry date in your calendar on the day you buy."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What are a domain and hosting? And why both must be in your name",
+          "item": "https://dadmor.com/en/articles/domain-and-hosting/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Domain and hosting</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Before you order a website</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>What are a domain and hosting? And why both must be in your name</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Your website builder no longer answers the phone, and the domain is in their name. That is the day you learn that what you paid for is not, on paper, yours. This article exists so that day never comes.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>3 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"Article cover: a small shop with a striped awning and a large golden key\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is a domain? Your shop address on the internet</a></li><li><a href=\"#sec-2\">What is hosting? The shop itself, not its address</a></li><li><a href=\"#sec-3\">The real question: in whose name?</a></li><li><a href=\"#sec-4\">What to check when buying a domain and hosting</a></li><li><a href=\"#sec-5\">At handover, which access must be in your hands?</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A domain is your shop address and hosting is the space your site sits on. The two are separate, and each can be bought and moved on its own.</li><li>Ownership is not decided by the name on an invoice; it is decided by the account the domain and hosting are registered in, and the email the passwords go to.</li><li>Before any project starts, put it in writing that the domain and hosting are registered in your name and your account, and at handover, collect every access in full.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Almost every month someone comes to us with the same story: a few years ago someone built them a website, and now that person is either gone or no longer answering the phone after a disagreement, and it turns out the domain is in their name. The site is up and it sells, but the shop owner cannot move it elsewhere, cannot change the builder, cannot even change the panel password. Because on paper, that site is not theirs."
+        },
+        {
+          "t": "p",
+          "html": "The good news is that this problem is preventable from day one, and preventing it takes only a few simple questions. But before those questions, you need to know what a domain and hosting actually are. Most builders use these two words as if you were supposed to already know them. You do not? No problem. This article starts from zero."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is a domain? Your shop address on the internet</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A domain is the address a customer types into the browser to reach your site; dadmor.com, for example. It is like the sign above your shop door and its address: that is how customers find you."
+        },
+        {
+          "t": "p",
+          "html": "Three simple points about domains:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "You do not buy a domain to own it forever; you rent it, usually year by year. As long as you renew it, it is yours, and when you stop renewing, it is released and someone else may take it.",
+            "A domain has two parts: the name (like dadmor) and the suffix (like .com or .ir). The .ir suffix is Iran's national domain and is issued by the national registry (IRNIC). The .com suffix is international and comes from foreign registrars or their local resellers.",
+            "For each name there is only one domain. If someone else has already taken your shop's name, you must pick a different name or a different suffix."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A domain on its own shows no website. It is only an address. The site itself must sit somewhere so that when a customer types the address, there is something to see. That place is hosting."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What is hosting? The shop itself, not its address</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Hosting is an always-on computer that keeps your site's files (texts, photos, the orders database) and shows them to the customer when they type your domain address. If the domain is the shop's address, hosting is the shop building itself: the shelves, the stockroom and the till are all inside it."
+        },
+        {
+          "t": "p",
+          "html": "A few points that help when buying:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Hosting is rented too, monthly or yearly, and renewing it is on you. Its cost is separate from the cost of building the site, and it is almost always the shop owner's to pay.",
+            "The most common type for small shops is shared hosting: one strong computer divided between several sites, like several shops inside one mall. It is cheap and enough for most shops starting out. If your sales and traffic grow a lot, you can later move to a bigger space (a virtual server); that move is doable, and you do not need to pay for it from day one.",
+            "The domain and hosting do not have to be bought from the same place. You can take the domain from one company and the hosting from another. That separation keeps your hands free."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "So far, simple. The real story starts with the next question; the one most buyers never ask."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The real question: in whose name?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "When a builder says, I will get the domain and hosting for you too, most people are happy that one job is off their shoulders. But that sentence hides a question: inside whose account?"
+        },
+        {
+          "t": "p",
+          "html": "Ownership of a domain and hosting is decided neither by the invoice in your hand nor by the builder's word. It is decided by these:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "In whose user account at the registrar the domain is registered.",
+            "What the owner email on the domain is, because the login password, the renewal link and the approval for every transfer go to that email.",
+            "In whose panel the hosting sits, and to whom its renewal bill is issued."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If these three are in the builder's name and email, then as far as those companies are concerned, the owner is them, not you. Now look at the recurring scenarios:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "The builder disappears or abandons the job. You are left with a site you can neither move nor renew. When the domain expires, the site goes down, and a while later your shop's name may end up in someone else's hands.",
+            "You hit a problem over money or a disagreement. The other side has a ready lever of pressure: the access is theirs.",
+            "You want to change the builder or redesign the site. First you have to win the ownership back, which, if the other side does not cooperate, means weeks of correspondence with the registrar and proving that this business is yours."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "This is not pessimism; it is the fixed pattern of the cases that reach us. The important point is this: most builders who register the domain in their own name are not fraudsters; they were in a hurry, or it was simply their habit. But the result for you is the same. Good intentions are no substitute for a document."
+        },
+        {
+          "t": "p",
+          "html": "dadmor's simple rule is this: the domain and hosting are registered from day one inside your own account and with your own email. The builder receives access to do their work, like a key you hand to a repairperson; but the deed of the house stays in your name."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Ownership of a website is not decided by the name on the invoice; <span>it is decided by the account the domain is registered in</span> and the email the passwords go to.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to check when buying a domain and hosting</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If you do not have a site yet and are about to order one, run this checklist right at the start:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>Create the account yourself.</strong> At the domain registrar and the hosting company, sign up with your own email and mobile number, then give the builder access, not the other way round.",
+            "<strong>The owner email must be your own work email.</strong> One you check every day, not the builder's email and not one whose password you have forgotten. Domain renewal warnings arrive at this email.",
+            "<strong>For an .ir domain, the documents must be in your name.</strong> National domains are registered with an IRNIC handle; create that handle yourself so the domain sits under your own handle.",
+            "<strong>Write the expiry date down the same day.</strong> Mark the domain and hosting on your calendar. Most sites that go down are not broken; their renewal was forgotten.",
+            "<strong>Write it into the project Scope.</strong> In the same document that fixes the list of work (we published the template in the project Scope article) add one line: the domain and hosting are registered in the client's name and account, and all access is handed over at delivery. That single line closes most later disputes at the root."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">At handover, which access must be in your hands?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If your site is already ready, check this list for a complete handover. For anything that is not in your hands, ask the builder for it in writing:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Login to the domain registrar account, with your own email.",
+            "Login to the hosting control panel, with the ability to change its password.",
+            "Login to the site's own admin panel (where you change products and prices) with the main admin user.",
+            "A full backup of the site and database, or access that lets you take backups yourself.",
+            "A list of everything that needs renewing and the date of each: the domain, the hosting, and, if you have them, the security certificate and paid plugins."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "And if your domain is currently in the builder's name, it is not the end of the world. Transferring a domain to your account is a routine, doable job, as long as the other side cooperates: they start the transfer from inside their account and you accept it in yours. The best time is right now, while your relationship is good, not in the middle of a dispute. If your builder is not us and keeps putting the transfer off, keep your correspondence in writing; for following up with the registrar, those writings are your documents."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A domain is the address, hosting is the building, and ownership of both is decided by the account they are registered in. Your website is an asset of your business, like holding the key to a physical shop whose deed is in someone else's name. Before ordering, create the account yourself, put your own email as the owner, write ownership into the Scope, and at handover, collect the full list of access. Five minutes of questions today save you weeks of trouble tomorrow."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your site's features, so your brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the domain and hosting are registered in your name and your account from day one, and at handover you receive every access and the maintenance document in full. As always, the final list and number are set by the written Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is an .ir domain better, or a .com?</h3><p>It depends on your customers. If your customers are inside Iran, .ir is cheaper, it is registered with your own documents, and its ownership sits under your own IRNIC handle. A .com is international and easier to use if you later want customers outside Iran. Many shops register both so nobody else can take their name. Whichever you pick, the main point stays the same: it must be in your name.</p></div><div class=\"art-faq-item\"><h3>Should I buy the hosting myself, or let the builder get it?</h3><p>Create the account yourself and buy from inside that account. Your builder can advise you on the type and size of hosting and take temporary access for installation and setup. The difference is that when your work with that builder ends, the hosting and everything on it stays with you, and you never have to negotiate to get it back.</p></div><div class=\"art-faq-item\"><h3>If the domain is currently in the builder's name, can it be transferred to me?</h3><p>Yes. Transferring a domain to your account is a routine job, and it works for both .com and .ir domains. The condition is the current owner's cooperation, because the transfer starts from inside their account. If they refuse to cooperate, follow up with the registrar itself using your business documents, such as your trust symbol and invoices. The sooner and calmer you do this, the simpler it is.</p></div><div class=\"art-faq-item\"><h3>Who renews the domain and hosting, and what happens if I forget?</h3><p>Renewal is the owner's job, which means yours. Providers usually warn the owner email several times before expiry, which is why the email on the domain must be one you actually read. If a domain expires, the site goes offline and, after a short grace period, the domain can be released and taken by someone else. Put the expiry date in your calendar on the day you buy.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
