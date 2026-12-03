@@ -10,12 +10,13 @@ import { HeroLion } from './HeroLion'
 
 /* The 3D canvas is lazy-loaded: three.js splits out of the main bundle
    into its own chunk. Since the 2026-12-03 performance order it also
-   MOUNTS late and conditionally (see the effect below): the hero text
-   is the LCP element and must paint from the prerendered HTML + CSS
-   alone, so the canvas starts only after the page load + browser idle,
-   over the instant CSS backdrop, and weak devices never fetch it at
-   all — they keep the static lion + CSS aurora hero. On a capable
-   device the canvas, once mounted, is the same scene as always. */
+   MOUNTS conditionally (see the effect below): the hero text is the
+   LCP element and must paint from the prerendered HTML + CSS alone,
+   so the canvas starts the moment that paint has happened (LCP
+   trigger), over the instant CSS backdrop, and weak devices never
+   fetch it at all — they keep the static lion + CSS aurora hero. On
+   a capable device the canvas, once mounted, is the same scene as
+   always. */
 const HeroCanvas = lazy(() => import('./HeroCanvas'))
 
 /* Cheap WebGL probe, mirroring the one inside HeroCanvas: if no WebGL
@@ -55,18 +56,26 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // in the reduced-motion block in v5.css).
   const [canvasReady, setCanvasReady] = useState(false)
 
-  // Canvas mount (performance order 2026-12-03, superseding the
-  // 2026-11-06 immediate mount): the site must come up at full speed
-  // on the weakest phones first, so the canvas is now gated AND late.
+  // Canvas mount (performance order 2026-12-03, trigger revised the
+  // same night on owner report): the site must come up at full speed
+  // on the weakest phones first, so the canvas stays gated — but the
+  // first version's trigger (window load + idle callback) landed the
+  // dot field many seconds after the text on a real connection,
+  // which read as broken ("the animations behind the hero load
+  // late"). The trigger is now the hero text's own paint: a buffered
+  // Largest-Contentful-Paint observer fires the moment the subtitle
+  // has painted (for a prerendered page that entry already exists
+  // when this effect runs, so the chunk starts downloading at once —
+  // but never BEFORE the text is on screen, so the three.js download
+  // and parse still never compete with the LCP paint). A 1500ms
+  // backstop covers browsers without the LCP API. The canvas then
+  // fades in over the static lion + CSS backdrop on its first
+  // rendered frame (.is-ready in HeroCanvas), so there is no pop.
   // Gates — the canvas never starts when: reduced motion is on, the
   // connection is data-saver, the device reports <= 2 CPU cores or
   // <= 2 GB of memory, or WebGL is unavailable. Those visitors keep
   // the static hero (lion + CSS backdrop), which is the designed
-  // no-WebGL fallback. On a capable device the mount waits for the
-  // window load event plus an idle callback, so the chunk download
-  // and the three.js parse never compete with the hero text's paint;
-  // the CSS backdrop (.hero-backdrop) covers the hero until it fades
-  // in, as it always has during the chunk's arrival.
+  // no-WebGL fallback.
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const nav = navigator as Navigator & {
@@ -79,24 +88,28 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
     if (!probeWebGL()) return
     let on = true
     let started = false
+    let timer: number | undefined
+    let po: PerformanceObserver | null = null
     const start = () => {
       if (!on || started) return
       started = true
+      if (timer !== undefined) window.clearTimeout(timer)
+      if (po) po.disconnect()
       setCanvasReady(true)
     }
-    const schedule = () => {
-      if (!on) return
-      const ric = (
-        window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }
-      ).requestIdleCallback
-      if (typeof ric === 'function') ric(start, { timeout: 2000 })
-      else window.setTimeout(start, 600)
+    try {
+      po = new PerformanceObserver((list) => {
+        if (list.getEntries().length > 0) start()
+      })
+      po.observe({ type: 'largest-contentful-paint', buffered: true })
+    } catch {
+      po = null
     }
-    if (document.readyState === 'complete') schedule()
-    else window.addEventListener('load', schedule, { once: true })
+    timer = window.setTimeout(start, 1500)
     return () => {
       on = false
-      window.removeEventListener('load', schedule)
+      if (timer !== undefined) window.clearTimeout(timer)
+      if (po) po.disconnect()
     }
   }, [])
 

@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/tokens.css'
 import './styles/legacy.css'
 import './styles/v5.css'
@@ -65,11 +65,28 @@ async function boot() {
   } catch {
     /* The shell renders its placeholder; a reload can retry. */
   }
-  createRoot(document.getElementById('root')!).render(
+  const container = document.getElementById('root')!
+  const tree = (
     <StrictMode>
       <App />
-    </StrictMode>,
+    </StrictMode>
   )
+  /* Hydrate, never re-render (load-jumble fix, 2026-12-03): the
+     prerendered DOM IS the page — the reader has been looking at it
+     since the first paint. The old createRoot() call threw that DOM
+     away and rebuilt the whole tree the moment the bundle landed,
+     so the hero entrance replayed, every section repainted and the
+     layout lurched mid-load (owner report: "the page refreshes
+     several times, things get messed up"). With the caches primed
+     above, the first client render matches the server tree node for
+     node, so hydration adopts the visible DOM in place: no second
+     render, no replayed animations, no repaint. The dev server has
+     no prerendered content, so it keeps the plain createRoot path. */
+  if (container.childElementCount > 0) {
+    hydrateRoot(container, tree)
+  } else {
+    createRoot(container).render(tree)
+  }
   prefetchRest()
 }
 

@@ -9,9 +9,10 @@
      without JS everything stays visible).
    The heavy half (Lenis smooth scroll, GSAP ScrollTrigger hero pin,
    Anime.js title effects) lives in scroll-story-impl.ts and is
-   dynamic-imported after the page load + idle, so the animation
-   engines never sit on the critical path (performance order
-   2026-12-03). It starts over the already-visible page; on capable
+   dynamic-imported as soon as the first content has painted, so the
+   animation engines never sit on the critical path (performance
+   order 2026-12-03) but are armed before the reader starts
+   scrolling. It starts over the already-visible page; on capable
    devices the motion itself is unchanged.
    Reduced motion: everything skipped, content stays visible. */
 import { useEffect } from 'react'
@@ -162,15 +163,29 @@ export function useScrollStory(dep: string) {
       revealCleanup = () => io.disconnect()
     }
 
-    // Heavy motion (Lenis + GSAP + Anime.js): imported only once the
-    // page has loaded and the browser is idle, so it never competes
-    // with first paint or LCP. A 3s fallback timer covers a load event
-    // that somehow never lands; the import is module-cached, so page
+    // Heavy motion (Lenis + GSAP + Anime.js): imported as soon as the
+    // first content has painted, so it never competes with first
+    // paint or LCP — but also never lands minutes later. The first
+    // version waited for window load + an idle callback; on a real
+    // connection that set the pin and the smooth scroll up long after
+    // the reader had started scrolling, and the late setup visibly
+    // yanked the hero back into place mid-scroll (owner report,
+    // 2026-12-03: the hero "is dragged down" while scrolling). A
+    // buffered paint observer fires immediately for an already-
+    // painted prerendered page; a 1600ms backstop covers browsers
+    // without the paint API. The import is module-cached, so page
     // changes after the first one set the motion up immediately.
+    // (scroll-story-impl additionally refuses to arm the hero pin /
+    // fade when the reader is already past the hero, so even a late
+    // setup can no longer displace it.)
     let motionCleanup: (() => void) | null = null
     let cancelled = false
+    let motionPo: PerformanceObserver | null = null
+    let motionTimer: number | undefined
     const startMotion = () => {
       if (cancelled || motionCleanup) return
+      if (motionTimer !== undefined) window.clearTimeout(motionTimer)
+      if (motionPo) motionPo.disconnect()
       void import('./scroll-story-impl')
         .then((m) => {
           if (cancelled) return
@@ -180,27 +195,21 @@ export function useScrollStory(dep: string) {
           /* Motion is an enhancement; the page stays fully usable. */
         })
     }
-    const scheduleMotion = () => {
-      if (cancelled) return
-      const ric = (
-        window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }
-      ).requestIdleCallback
-      if (typeof ric === 'function') ric(startMotion, { timeout: 1200 })
-      else window.setTimeout(startMotion, 400)
+    try {
+      motionPo = new PerformanceObserver((list) => {
+        if (list.getEntries().some((e) => e.name === 'first-contentful-paint')) startMotion()
+      })
+      motionPo.observe({ type: 'paint', buffered: true })
+    } catch {
+      motionPo = null
     }
-    let fallbackTimer: number | undefined
-    if (document.readyState === 'complete') {
-      scheduleMotion()
-    } else {
-      window.addEventListener('load', scheduleMotion, { once: true })
-      fallbackTimer = window.setTimeout(startMotion, 3000)
-    }
+    motionTimer = window.setTimeout(startMotion, 1600)
 
     return () => {
       cancelled = true
       if (sweepTimer !== undefined) window.clearTimeout(sweepTimer)
-      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer)
-      window.removeEventListener('load', scheduleMotion)
+      if (motionTimer !== undefined) window.clearTimeout(motionTimer)
+      if (motionPo) motionPo.disconnect()
       motionCleanup?.()
       progressCleanup?.()
       revealCleanup?.()
