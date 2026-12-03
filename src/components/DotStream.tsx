@@ -13,15 +13,7 @@
    v4 (2026-11-06, animejs research): an Anime.js grid-stagger wave
    ripples out from the cursor as it crosses the strip — the direct
    answer to "the circles aren't alive". The wave animates the SPAN
-   scale; the CSS pulse animates the ::after, so they never fight.
-   Edge variant (2026-12-04, owner pick): the same living stream as a
-   single wavy row forming the header's bottom edge — the bar's border
-   is the wave itself, animated exactly like the section streams (same
-   per-dot pulse, same green-dot cadence, same two travelling comets).
-   The wave shape is only a static `top` offset per dot (a sine over
-   the columns); all motion still comes from the shared CSS/JS above,
-   and the span `top` never fights the anime scale (different
-   properties). */
+   scale; the CSS pulse animates the ::after, so they never fight. */
 import { useEffect, useRef } from 'react'
 
 /* Anime.js is used here for exactly one thing: the pointer-move ripple
@@ -39,20 +31,8 @@ function loadAnime() {
 
 const COLS = 72 // 72 cells x 40px = 2880px of field (covers any viewport)
 const ROWS = 3
-/* Edge variant: the header spans the full viewport width, so the field
-   runs wider (120 cells = 4800px) to stay dense on ultrawide screens.
-   The wave period is 18 cells (720px), amplitude 4px — the gentle
-   swell of the picked preview, at the site's own dot scale. */
-const EDGE_COLS = 120
-const EDGE_WAVE_PERIOD = 18
-const EDGE_WAVE_AMPLITUDE = 4
-const edgeWaveTop = (col: number) =>
-  `${Math.round(Math.sin((col / EDGE_WAVE_PERIOD) * Math.PI * 2) * EDGE_WAVE_AMPLITUDE * 10) / 10}px`
 
-export default function DotStream({ variant = 'band' }: { variant?: 'band' | 'edge' }) {
-  const edge = variant === 'edge'
-  const cols = edge ? EDGE_COLS : COLS
-  const rows = edge ? 1 : ROWS
+export default function DotStream() {
   const rootRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -77,10 +57,10 @@ export default function DotStream({ variant = 'band' }: { variant?: 'band' | 'ed
       const rtl = document.documentElement.dir === 'rtl'
       const x = e.clientX - r.left
       const colRaw = Math.floor(x / 40)
-      const col = rtl ? cols - 1 - colRaw : colRaw
+      const col = rtl ? COLS - 1 - colRaw : colRaw
       const row = Math.floor((e.clientY - r.top) / 16)
-      const c = Math.max(0, Math.min(cols - 1, col))
-      const rw = Math.max(0, Math.min(rows - 1, row))
+      const c = Math.max(0, Math.min(COLS - 1, col))
+      const rw = Math.max(0, Math.min(ROWS - 1, row))
       if (c === lastCol && rw === lastRow) return
       lastWave = now
       lastCol = c
@@ -90,7 +70,7 @@ export default function DotStream({ variant = 'band' }: { variant?: 'band' | 'ed
           animate(dots, {
             scale: [1, 1.5, 1],
             duration: 500,
-            delay: stagger(18, { grid: [cols, rows], from: [c, rw] }),
+            delay: stagger(18, { grid: [COLS, ROWS], from: [c, rw] }),
             ease: 'outExpo',
           })
         })
@@ -115,26 +95,18 @@ export default function DotStream({ variant = 'band' }: { variant?: 'band' | 'ed
       window.removeEventListener('scroll', onScroll)
       window.clearTimeout(idle)
     }
-  }, [cols, rows])
+  }, [])
 
   return (
-    <div className={`dot-divider dot-stream${edge ? ' dot-stream-edge' : ''}`} aria-hidden="true" ref={rootRef}>
+    <div className="dot-divider dot-stream" aria-hidden="true" ref={rootRef}>
       <div className="dot-stream-field">
-        {edge ? (
-          <div className="marquee-row">
-            {Array.from({ length: cols }, (_, col) => (
-              <span key={col} className="marquee-dot" style={{ top: edgeWaveTop(col) }} />
+        {Array.from({ length: ROWS }, (_, row) => (
+          <div key={row} className="marquee-row">
+            {Array.from({ length: COLS }, (_, col) => (
+              <span key={col} className="marquee-dot" />
             ))}
           </div>
-        ) : (
-          Array.from({ length: rows }, (_, row) => (
-            <div key={row} className="marquee-row">
-              {Array.from({ length: cols }, (_, col) => (
-                <span key={col} className="marquee-dot" />
-              ))}
-            </div>
-          ))
-        )}
+        ))}
       </div>
       <div className="marquee-glow" />
       {/* Two bright dots travel the strip so the drift is unmistakable. */}
