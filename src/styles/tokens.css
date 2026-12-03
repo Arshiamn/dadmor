@@ -160,7 +160,10 @@
   --container: 1120px;
   --gutter: var(--space-4);
   --nav-height: 64px;
-  --scroll-offset: calc(var(--nav-height) + var(--space-4));
+  /* +28px: the header's dot-wave edge strip (2026-12-04, .dot-stream-edge
+     in v5.css) hangs below the 64px nav row inside the sticky header,
+     so anchored content must clear the strip too. */
+  --scroll-offset: calc(var(--nav-height) + 28px + var(--space-4));
 
   /* Dot Field */
   --dot-cell: 12px;
