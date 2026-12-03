@@ -253,6 +253,13 @@
       "hero": false
     },
     {
+      "path": "articles/domain-and-hosting/index.html",
+      "lang": "fa",
+      "title": "دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/project-scope/index.html",
       "lang": "fa",
       "title": "Scope پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
@@ -320,6 +327,13 @@
       "lang": "en",
       "title": "How much does a website cost, and what does the price depend on? | dadmor",
       "blocks": 8,
+      "hero": false
+    },
+    {
+      "path": "en/articles/domain-and-hosting/index.html",
+      "lang": "en",
+      "title": "What are a domain and hosting? And why both must be in your name | dadmor",
+      "blocks": 16,
       "hero": false
     },
     {
