@@ -4,7 +4,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
+import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_NAV, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
 
 const ICON_PROPS = {
@@ -227,9 +227,41 @@ function SunIcon() {
   )
 }
 
+function ChevronIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  )
+}
+
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [subOpen, setSubOpen] = useState(false)
+  const subRef = useRef<HTMLLIElement>(null)
   const loc = useLocation()
+  // Route change closes the services submenu (link clicks also close
+  // the mobile menu below).
+  useEffect(() => {
+    setSubOpen(false)
+  }, [loc.pathname])
+  // Desktop: a click anywhere outside the services item closes the
+  // click-opened submenu (hover/focus-within still open it via CSS).
+  useEffect(() => {
+    if (!subOpen) return
+    const onDown = (e: PointerEvent) => {
+      if (subRef.current && !subRef.current.contains(e.target as Node)) setSubOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSubOpen(false)
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [subOpen])
   const menuBtnRef = useRef<HTMLButtonElement>(null)
   // v33: Escape closes the mobile menu and returns focus to the menu
   // button (R-39 — the menu already closed on link click and carried
@@ -259,14 +291,70 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           <LionWordmark />
         </Link>
         <ul className={`nav-links${menuOpen ? ' open' : ''}`} id="nav-links">
-          {NAV[lang].map((l) => (
-            <li key={l.href}>
-              <Link to={l.href} onClick={() => setMenuOpen(false)}>
-                <NavIcon href={l.href} />
-                {l.text}
-              </Link>
-            </li>
-          ))}
+          {NAV[lang].map((l) => {
+            const isServices = l.href.endsWith('/services/')
+            if (!isServices) {
+              return (
+                <li key={l.href}>
+                  <Link to={l.href} onClick={() => setMenuOpen(false)}>
+                    <NavIcon href={l.href} />
+                    {l.text}
+                  </Link>
+                </li>
+              )
+            }
+            /* Services submenu (owner order 2026-12-03): clicking
+               «خدمت ها» opens the six services, each linking straight
+               to its page. Desktop also opens on hover/focus (CSS);
+               the chevron toggles it by click at any size. In the
+               mobile panel there is no hover, so tapping the label
+               itself toggles the list, and «همه خدمت ها» inside it
+               leads to the services index. */
+            return (
+              <li key={l.href} ref={subRef} className={`nav-item-sub${subOpen ? ' open' : ''}`}>
+                <span className="nav-sub-wrap">
+                  <Link
+                    to={l.href}
+                    aria-expanded={subOpen}
+                    onClick={(e) => {
+                      if (window.matchMedia('(max-width: 1023.98px)').matches) {
+                        e.preventDefault()
+                        setSubOpen((v) => !v)
+                      } else {
+                        setMenuOpen(false)
+                      }
+                    }}
+                  >
+                    <NavIcon href={l.href} />
+                    {l.text}
+                  </Link>
+                  <button
+                    type="button"
+                    className="nav-sub-toggle"
+                    aria-expanded={subOpen}
+                    aria-label={lang === 'fa' ? 'زیرمنوی خدمت ها' : 'Services submenu'}
+                    onClick={() => setSubOpen((v) => !v)}
+                  >
+                    <ChevronIcon />
+                  </button>
+                </span>
+                <ul className="nav-submenu">
+                  <li>
+                    <Link className="nav-sub-all" to={l.href} onClick={() => setMenuOpen(false)}>
+                      {lang === 'fa' ? 'همه خدمت ها' : 'All services'}
+                    </Link>
+                  </li>
+                  {SERVICES_NAV[lang].map((s) => (
+                    <li key={s.href}>
+                      <Link to={s.href} onClick={() => setMenuOpen(false)}>
+                        {s.text}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            )
+          })}
           <li className="nav-cta-item">
             <Link className="btn btn-primary btn-small" to={cta.href} onClick={() => setMenuOpen(false)}>
               {cta.text}
@@ -325,7 +413,7 @@ export function Footer({ lang }: { lang: Lang }) {
         <div className="footer-cols">
           {chrome.columns.map((col) => (
             <div key={col.heading}>
-              <h2 className="footer-h">{col.heading}</h2>
+              <h2 className="footer-h glitchable">{col.heading}</h2>
               <ul>
                 {col.links.map((l) => {
                   // Contact links (WhatsApp number, email, Telegram) are
@@ -344,7 +432,7 @@ export function Footer({ lang }: { lang: Lang }) {
           ))}
         </div>
         <div className="footer-contact">
-          <h2 className="footer-h">{lang === 'fa' ? 'ارتباط' : 'Contact'}</h2>
+          <h2 className="footer-h glitchable">{lang === 'fa' ? 'ارتباط' : 'Contact'}</h2>
           {/* Aesthetic fix 2026-11-16: was iconOnly — three bare icons with
               no visible address/handle/number, so visitors had to click
               blind. Show the text labels, stacked vertically. */}

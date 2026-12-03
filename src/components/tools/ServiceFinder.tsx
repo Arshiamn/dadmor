@@ -100,7 +100,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
       if (key === 'security') {
         return (
           <div key={key} className="find-card">
-            <h3>
+            <h3 className="glitchable">
               {heading}: {name}
             </h3>
             <p>
@@ -113,7 +113,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
       }
       return (
         <div key={key} className="find-card">
-          <h3>
+          <h3 className="glitchable">
             {heading}: {name}
           </h3>
           <p>
@@ -132,7 +132,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
       <div className="find-result">
         {card(result.primary, F.result.h3[0])}
         {result.secondary && card(result.secondary, F.result.h3[1])}
-        <h3>{F.why}</h3>
+        <h3 className="glitchable">{F.why}</h3>
         <ul>
           {result.reasons.map((r) => (
             <li key={r}>{r}</li>
@@ -152,7 +152,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
   if (!current) return null
   return (
     <div className="find-q">
-      <h3>
+      <h3 className="glitchable">
         {faDigits(q + 1, lang)}. {t(current.q, lang)}
       </h3>
       <fieldset>

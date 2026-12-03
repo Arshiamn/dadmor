@@ -43,7 +43,12 @@ export function initAnimeFx(): () => void {
   // visually-hidden span (for accessibility), which DUPLICATES the
   // button/link and its aria-controls id. Interactive headings render
   // plain, without the flip-in.
-  const h2s = Array.from(document.querySelectorAll('main h2')).filter((h) => {
+  /* Title effect everywhere (owner order 2026-12-03): the word flip-in
+     that section h2s get belongs on every title, so h1 page heads and
+     h3 sub-titles flip in the same way. Same exclusions as before: the
+     hero (its own choreography) and any heading wrapping interactive
+     content (FAQ buttons, linked card titles). */
+  const h2s = Array.from(document.querySelectorAll('main h1, main h2, main h3')).filter((h) => {
     const el = h as HTMLElement
     if (el.closest('.hero')) return false
     if (el.querySelector('button, a, input, select, textarea')) return false

@@ -26,13 +26,10 @@ export interface SloganChange {
 }
 
 export const SLOGAN_CHANGES: SloganChange[] = [
-  {
-    where: 'hero eyebrow',
-    faBefore: 'استودیوی مستقل و فنی طراحی و ساخت دیجیتال',
-    faAfter: 'ساختار می سازیم، نه فقط سایت',
-    enBefore: 'An independent, technical design-and-build studio',
-    enAfter: 'We build structure, not just websites.',
-  },
+  /* The hero eyebrow override («ساختار می سازیم، نه فقط سایت» / "We build
+     structure, not just websites.") was REMOVED on owner order
+     2026-12-03: the eyebrow renders the page data's own line again
+     («استودیوی مستقل و فنی طراحی و ساخت دیجیتال»). */
   {
     where: 'hero primary CTA',
     faBefore: 'برآورد Scope بگیرید',

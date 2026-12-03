@@ -1,8 +1,16 @@
 /* dadmor v5 — React rebuild. Dark-first NEON FIELD, FA root + /en/,
    35 pages prerendered to static HTML (see scripts/prerender.mjs). */
 import { useEffect, useRef, useState } from 'react'
-import { BrowserRouter, Route, Routes, useLocation, StaticRouter } from 'react-router-dom'
-import { PAGES, pagePath, pageForRoute, type Lang } from './lib/site'
+import { BrowserRouter, useLocation, StaticRouter } from 'react-router-dom'
+import {
+  PAGES_META,
+  pagePath,
+  metaForRoute,
+  getCachedPageData,
+  loadPageData,
+  type Lang,
+  type PageData,
+} from './lib/site'
 import { useGlitchScheduler } from './lib/glitch'
 import { useScrollStory, scrollToTopImmediate, lenis } from './lib/scroll-story'
 import { useWorkGalleries } from './lib/work-gallery'
@@ -22,17 +30,55 @@ function Shell() {
     return t === 'light' ? 'light' : 'dark'
   })
 
-  const page = pageForRoute(loc.pathname)
-  const lang: Lang = page?.lang ?? (loc.pathname.startsWith('/en') ? 'en' : 'fa')
+  const meta = metaForRoute(loc.pathname)
+  const lang: Lang = meta?.lang ?? (loc.pathname.startsWith('/en') ? 'en' : 'fa')
 
-  useGlitchScheduler(loc.pathname)
-  useScrollStory(loc.pathname)
-  useWorkGalleries(loc.pathname, lang)
+  /* Page data loads per route now (performance, 2026-12-03): the shell
+     renders from the metadata immediately (header, footer, title), and
+     the page body swaps in when its data chunk lands — from the cache
+     when the prerenderer or an earlier visit already loaded it. The
+     effect hooks key on contentPath, which only advances once the new
+     page's content is actually in the DOM, so the scroll story, the
+     glitch scheduler and the work galleries always set up against the
+     real page, never against the loading placeholder. */
+  const notFoundMeta = PAGES_META.find((p) => p.path === '404.html')!
+  const targetMeta = meta ?? notFoundMeta
+  const [pageData, setPageData] = useState<PageData | null>(
+    () => getCachedPageData(targetMeta.path) ?? null,
+  )
+  const [contentPath, setContentPath] = useState('')
+  useEffect(() => {
+    let on = true
+    const hit = getCachedPageData(targetMeta.path)
+    if (hit) {
+      setPageData(hit)
+      setContentPath(loc.pathname)
+      return
+    }
+    setPageData(null)
+    loadPageData(targetMeta)
+      .then((d) => {
+        if (!on) return
+        setPageData(d)
+        setContentPath(loc.pathname)
+      })
+      .catch(() => {
+        /* A failed chunk leaves the placeholder; the static prerender
+           still carried the content for the first paint. */
+      })
+    return () => {
+      on = false
+    }
+  }, [loc.pathname, targetMeta])
+
+  useGlitchScheduler(contentPath)
+  useScrollStory(contentPath)
+  useWorkGalleries(contentPath, lang)
 
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr'
-    if (page) document.title = page.title
+    if (meta) document.title = meta.title
     if (loc.hash) {
       const el = document.getElementById(loc.hash.slice(1))
       if (el) {
@@ -45,7 +91,7 @@ function Shell() {
       }
     }
     scrollToTopImmediate()
-  }, [loc.pathname, loc.hash, lang, page])
+  }, [loc.pathname, loc.hash, lang, meta])
 
   // v32 (2026-11-06): the wave animation is RESTORED per owner order
   // ('the wave animation of the colour change MUST be there'). v31
@@ -128,40 +174,30 @@ function Shell() {
   }
 
   const dark = theme === 'dark'
-  const p404 = PAGES.find((p) => p.path === '404.html')!
+  const route = pagePath(targetMeta.path)
+  const isHome = route === '/' || route === '/en/'
+  const isEstimator = route.endsWith('/tools/estimator/')
+  const isSecurity = route.endsWith('/tools/security-check/')
+  const isServices = route === '/services/' || route === '/en/services/'
   return (
     <>
       <Cursor />
       <Header lang={lang} theme={theme} onToggleTheme={toggleTheme} />
-      <Routes>
-        {PAGES.filter((p) => p.path !== '404.html').map((p) => {
-          const route = pagePath(p.path)
-          const isHome = route === '/' || route === '/en/'
-          const isEstimator = route.endsWith('/tools/estimator/')
-          const isSecurity = route.endsWith('/tools/security-check/')
-          const isServices = route === '/services/' || route === '/en/services/'
-          return (
-            <Route
-              key={p.path}
-              path={route === '/' ? '/' : route.slice(0, -1)}
-              element={
-                isHome ? (
-                  <Home page={p} lang={p.lang} dark={dark} />
-                ) : isEstimator ? (
-                  <EstimatorPage page={p} />
-                ) : isSecurity ? (
-                  <SecurityPage page={p} />
-                ) : isServices ? (
-                  <ServicesPage page={p} lang={p.lang} />
-                ) : (
-                  <Page page={p} lang={p.lang} />
-                )
-              }
-            />
-          )
-        })}
-        <Route path="*" element={<NotFound page={p404} />} />
-      </Routes>
+      {!pageData ? (
+        <main aria-hidden="true" />
+      ) : !meta ? (
+        <NotFound page={pageData} />
+      ) : isHome ? (
+        <Home page={pageData} lang={meta.lang} dark={dark} />
+      ) : isEstimator ? (
+        <EstimatorPage page={pageData} />
+      ) : isSecurity ? (
+        <SecurityPage page={pageData} />
+      ) : isServices ? (
+        <ServicesPage page={pageData} lang={meta.lang} />
+      ) : (
+        <Page page={pageData} lang={meta.lang} />
+      )}
       <Footer lang={lang} />
       <div className="scroll-progress" data-progress aria-hidden="true" />
     </>

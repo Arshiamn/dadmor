@@ -103,6 +103,21 @@ function enhance(article: HTMLElement, lang: 'fa' | 'en', rtl: boolean): void {
     gallery.appendChild(bar)
   }
 
+  /* Flipping must not wake the card's own effects (owner report
+     2026-12-03): a tap on the arrows lands :hover on the whole
+     .work-item, so its rainbow foil and sweep fall over the photos and,
+     on touch, stick there. While a gallery interaction is in flight the
+     article carries .wg-interacting, and v5.css silences the foil, the
+     sweep and the tilt for exactly that window. */
+  let interactTimer: ReturnType<typeof setTimeout> | null = null
+  const markInteracting = () => {
+    article.classList.add('wg-interacting')
+    if (interactTimer) clearTimeout(interactTimer)
+    interactTimer = setTimeout(() => article.classList.remove('wg-interacting'), 450)
+  }
+  gallery.addEventListener('pointerdown', markInteracting)
+  gallery.addEventListener('keydown', markInteracting)
+
   let idx = 0
   // Listeners live on the gallery's own elements and die with them on
   // route change, so there is deliberately no teardown: StrictMode's
