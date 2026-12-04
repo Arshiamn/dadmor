@@ -1,0 +1,71 @@
+{
+  "path": "en/work/clinic/index.html",
+  "lang": "en",
+  "title": "Labkhand Dental Clinic | dadmor",
+  "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+  "canonical": "https://dadmor.com/en/work/clinic/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/clinic/",
+    "en": "https://dadmor.com/en/work/clinic/",
+    "x-default": "https://dadmor.com/work/clinic/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Labkhand Dental Clinic | dadmor",
+    "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+    "url": "https://dadmor.com/en/work/clinic/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Labkhand Dental Clinic</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"clinic\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

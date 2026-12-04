@@ -46,7 +46,14 @@ export default function Cursor() {
         ring.style.opacity = '1'
       }
       const t = e.target as HTMLElement | null
-      const text = t?.closest('input, textarea, [contenteditable="true"]')
+      /* Only text-like inputs get the caret bar. A bare `input` selector
+         also matched radios and checkboxes, painting the violet text
+         bar over the native radio disc in the tools (owner report with
+         screenshot, 2026-12-04); those sit inside <label>, which the
+         hot selector below already covers. */
+      const text = t?.closest(
+        'input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="tel"], input[type="number"], input[type="password"], input:not([type]), textarea, [contenteditable="true"]'
+      )
       const hot = t?.closest('a, button, select, label, [role="button"], summary, .work-item')
       ring.classList.toggle('cursor-ring-text', !!text)
       ring.classList.toggle('cursor-ring-hot', !text && !!hot)

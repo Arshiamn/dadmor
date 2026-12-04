@@ -280,6 +280,75 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "نمونه‌کار طراحی"
+        },
+        {
+          "t": "p",
+          "html": "هر پروژه‌ی طراحی تجربه و رابط کاربری با یک زبان بصری کامل تحویل می‌شود، از صفحه‌ی اصلی تا ریزترین فهرست. وب‌سایت دوسالانه‌ی پوستر تهران را کامل منتشر کرده‌ایم تا پیش از هر گفت‌وگویی ببینید خروجی این خدمت دقیقا چیست: هویت بصری و تجربه‌ی دیجیتال یک جشنواره، از سه زاویه."
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/work/tehran-poster-biennale/\">دوسالانه‌ی پوستر تهران</a></h3> <p class=\"work-desc\">هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و نمایه‌ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳.</p> <p class=\"work-label\">صفحه‌ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته‌های جشنواره و تاریخ دوره در همان نگاه اول</p> <p class=\"work-label\">برنامه‌ی روزها و نمایه‌ی هنرمندان با همان زبان گرافیکی طراحی شده‌اند؛ جدول‌ها خوانا می‌مانند و به فرم‌های اداری تبدیل نمی‌شوند</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/hero.png\" alt=\"صفحه‌ی اصلی وب‌سایت دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3528\" height=\"2205\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/programme.png\" alt=\"برنامه‌ی روز اول دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/artists.png\" alt=\"نمایه‌ی هنرمندان دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope برای طراحی رابط",
+              "href": "/tools/estimator/?service=ui-ux-design",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس برای گفت وگوی Scope",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "p",
+          "html": "نمونه طراحی منتشرشده ما ghazalalidoost.art است که در صفحه نمونه کار می بینید. بقیه کارها را سانسورشده و با اجازه مالک، در گفت وگوی Scope نشان می دهیم."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "پرسش های این خدمت"
         },
         {
@@ -368,54 +437,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope برای طراحی رابط",
-              "href": "/tools/estimator/?service=ui-ux-design",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "تماس برای گفت وگوی Scope",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار"
-        },
-        {
-          "t": "p",
-          "html": "نمونه طراحی منتشرشده ما ghazalalidoost.art است که در صفحه نمونه کار می بینید. بقیه کارها را سانسورشده و با اجازه مالک، در گفت وگوی Scope نشان می دهیم."
         }
       ]
     }

@@ -311,7 +311,61 @@
     },
     {
       "t": "group",
-      "class": "service-section container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope برای تست نفوذ",
+              "href": "/tools/estimator/?service=penetration-testing",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "اول خودارزیابی امنیت را انجام دهید",
+              "href": "/tools/security-check/",
+              "class": "btn btn-ghost"
+            },
+            {
+              "t": "cta",
+              "text": "تماس برای گفت وگوی Scope",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "p",
+          "html": "گزارش تست نفوذ محرمانه است و نمونه عمومی ندارد. در گفت وگوی Scope، ساختار یک گزارش سانسورشده را با اجازه مالک می بینید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -431,60 +485,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope برای تست نفوذ",
-              "href": "/tools/estimator/?service=penetration-testing",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "اول خودارزیابی امنیت را انجام دهید",
-              "href": "/tools/security-check/",
-              "class": "btn btn-ghost"
-            },
-            {
-              "t": "cta",
-              "text": "تماس برای گفت وگوی Scope",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار"
-        },
-        {
-          "t": "p",
-          "html": "گزارش تست نفوذ محرمانه است و نمونه عمومی ندارد. در گفت وگوی Scope، ساختار یک گزارش سانسورشده را با اجازه مالک می بینید."
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "path": "work/ghazalalidoost/index.html",
+  "lang": "fa",
+  "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
+  "description": "سایت شخصی غزل علی دوست، تنها سایت مشتری واقعی در این صفحه و همین حالا آنلاین: دو زبانه به فارسی و انگلیسی، با حالت شب و روز و گالری عکس کارها، تا هر کار تازه ای که می…",
+  "canonical": "https://dadmor.com/work/ghazalalidoost/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/ghazalalidoost/",
+    "en": "https://dadmor.com/en/work/ghazalalidoost/",
+    "x-default": "https://dadmor.com/work/ghazalalidoost/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
+    "description": "سایت شخصی غزل علی دوست، تنها سایت مشتری واقعی در این صفحه و همین حالا آنلاین: دو زبانه به فارسی و انگلیسی، با حالت شب و روز و گالری عکس کارها، تا هر کار تازه ای که می…",
+    "url": "https://dadmor.com/work/ghazalalidoost/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">وب‌سایت پورتفولیوی غزل علی‌دوست</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"ghazalalidoost\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "کار شما می تواند مورد بعدی باشد"
+        },
+        {
+          "t": "p",
+          "html": "اول Scope را روشن کنیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآوردگر پروژه",
+              "href": "/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

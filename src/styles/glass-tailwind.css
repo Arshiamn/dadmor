@@ -1,0 +1,15 @@
+/* Liquid Glass search: Tailwind CSS v4, theme + utilities ONLY.
+   No preflight: dadmor's own stylesheets are unlayered and must keep
+   winning over anything here (unlayered CSS beats layered CSS in the
+   cascade), and a global reset would restyle the whole site. This file
+   is imported ONLY by src/components/SiteSearch.tsx, so the generated
+   utilities ship inside the lazy search chunk and load the first time
+   a visitor opens search — the main bundle and the prerendered HTML
+   never see them.
+   The `dark:` variant is rebound to dadmor's own theme switch (the
+   data-theme attribute set by the pre-paint script), not to the OS
+   colour scheme: the kit's fallback chips follow the site theme. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));

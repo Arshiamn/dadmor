@@ -1,0 +1,447 @@
+{
+  "path": "en/articles/wordpress-or-custom-site/index.html",
+  "lang": "en",
+  "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
+  "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+  "canonical": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/wordpress-or-custom-site/",
+    "en": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
+    "x-default": "https://dadmor.com/articles/wordpress-or-custom-site/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
+    "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+    "url": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
+    "image": "https://dadmor.com/covers/cover-wordpress-or-custom.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "WordPress or a custom site? How to choose so you do not regret it later",
+      "image": "https://dadmor.com/covers/cover-wordpress-or-custom.png",
+      "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/wordpress-or-custom-site/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is WordPress good for a shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for a standard shop; WooCommerce is complete for an ordinary shop with normal products and prices. When the selling logic becomes special, for example multi-branch pricing or appointment booking, a ready plugin does it halfway, and that is where a custom site is the right choice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a custom site mean everything is coded from scratch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily from zero; what matters is that the code is written for your needs, not that a ready theme is put on top of it. dadmor uses a light shared engine for its sites, but the design and the logic of each project are written separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I take WordPress, can I move to custom later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, but moving costs time and money; the content moves, but the design and the features are built again. If you know from the start that you will end up with custom, take custom from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much work is maintaining WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Regular updates of the core, the theme and the plugins, plus backups; if this work is not done, the site slowly becomes slow and vulnerable. Before ordering, decide whether this work is yours or your builder's support."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WordPress or a custom site? How to choose so you do not regret it later",
+          "item": "https://dadmor.com/en/articles/wordpress-or-custom-site/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">WordPress or custom</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Before you order a website</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>WordPress or a custom site? How to choose so you do not regret it later</h1>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Before signing the contract, almost everyone asks this question: should I build my site with WordPress or custom? The answer is not “WordPress is better” or “custom is better”; it depends on your work, and a mistake in this very choice is what costs money and time later.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>4 December 2026</span><span aria-hidden=\"true\">·</span><span>9 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-wordpress-or-custom-card.webp\" alt=\"Article cover: two shops side by side, one built from ready-made blocks and the other with a curved roof and a small tower, with a signpost between them\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What WordPress means, and what a custom site means</a></li><li><a href=\"#sec-2\">Getting started: speed, cost and the first hassle</a></li><li><a href=\"#sec-3\">What happens when your work grows</a></li><li><a href=\"#sec-4\">Security and maintenance: who looks after the site</a></li><li><a href=\"#sec-5\">When WordPress is the better choice</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>WordPress is ready and fast, and it works for a standard site; a custom site is built for work that a ready plugin only does halfway.</li><li>The right choice starts from the need, not from what others say; first say what the site must do, then see which path does those things completely.</li><li>Both paths need maintenance; a site left alone after handover, whether WordPress or custom, becomes trouble sooner or later.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "WordPress is the most widely used content management system in the world; in November 2026, according to W3Techs, it runs on about 39% of all websites. That number does not mean WordPress is best for everyone; it means it is enough for many. Your question is not whether WordPress is good or bad; it is whether it is enough for your work."
+        },
+        {
+          "t": "p",
+          "html": "A custom site means a site whose code is written for your needs, not a template that is the same for a thousand others. This article puts the two side by side so your choice is made with open eyes."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What WordPress means, and what a custom site means</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "WordPress is a ready system for managing a site; it is installed, a theme sits on it, and features are added with plugins. A WordPress shop is usually built with WooCommerce, the WordPress shop plugin."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>WordPress means building with ready pieces.</strong> A ready theme, ready plugins and ready settings; like a house built from ready-made blocks, with the layout in your hands.",
+            "<strong>A custom site means building for you.</strong> The pages and features are written for your needs; like a house an architect designed for your land. That is how dadmor builds sites: light and custom, with a shared engine but a different design for each project.",
+            "<strong>The main difference is control.</strong> In WordPress you depend on the theme and the plugins; in a custom site, the site depends on your needs. That one sentence decides most of it."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Neither is bad in itself; the mistake happens when a special need is answered with a general path, or the other way round, a simple job with a heavy path."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Getting started: speed, cost and the first hassle</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "If time matters to you, WordPress is ahead; most of the work is ready, and most of the time goes to content and settings."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>WordPress gets going faster.</strong> For a simple company site or a standard shop, a ready theme and plugins move the work forward within weeks.",
+            "<strong>A custom site takes longer to build.</strong> Every page and every feature must be written; in return, what you receive is exactly what was written in the Scope, not something close to it.",
+            "<strong>The starting cost of WordPress is usually lower.</strong> But the real cost is not the starting cost; it is the maintenance, the paid plugins, and the time spent fixing the theme."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If your budget and time are limited and your need is standard, WordPress is a reasonable choice; if you know from day one that you want something special, waiting for a custom site ends up cheaper than moving later."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What happens when your work grows</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "A good site is one that grows as your work grows; this is where the difference between the two paths shows itself."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>In WordPress, every new feature is usually a new plugin.</strong> Plugins talk to each other, sometimes fight each other, and with every update one of them may break.",
+            "<strong>Special logic stays half-done with a ready plugin.</strong> For example, assigning appointments across several branches, multi-stage pricing or special reporting; a plugin either does not have these or does them halfway, and the rest is patched together.",
+            "<strong>In a custom site, growth means adding code to the same base.</strong> The new feature sits on the same structure, and whoever built the site knows where every piece sits."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If your need is simple today but you know it becomes complex next year, say so when ordering; a site designed for growth is different from a site built only for today."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">The right question is not “which is better”; it is <span>“which is better for my work”</span>. The answer starts from your need, not from what others say.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Security and maintenance: who looks after the site</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "No site ends when it is handed over; security and maintenance are the work after handover, and both paths need them."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>WordPress needs regular updates.</strong> The WordPress core, the theme and every plugin must be kept up to date; a plugin left alone becomes a way in. Either you do this yourself, or someone does it for you.",
+            "<strong>A custom site has fewer moving pieces.</strong> There is no ready theme or plugin asking for updates; but its maintenance needs someone who knows the code.",
+            "<strong>Neither gives complete security.</strong> A site that claims it can never be hacked is promising something that cannot be promised; security means the right layers and constant care, not once and forever."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Before ordering, ask who handles maintenance after handover and what it covers; the answer to that question is half the decision."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">When WordPress is the better choice</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "WordPress is not a bad choice; a choice made without a reason is bad. These are the cases where WordPress genuinely works."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>A simple content or company site.</strong> A blog, a company introduction and fixed pages; WordPress was built exactly for this.",
+            "<strong>A standard shop with ordinary products.</strong> WooCommerce is complete for an ordinary shop; when your prices and shipping have no special formula, there is no need to build from scratch.",
+            "<strong>You want to manage the content yourself.</strong> Many people know the WordPress admin panel, and adding posts and products in it is simple.",
+            "<strong>Budget and time are limited.</strong> If the site must be up this month, WordPress is the fastest way to a working site."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If none of these is your situation and you know from the start that your work logic is special, take the custom site seriously."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "WordPress means fast, ready and enough for a standard need; a custom site means precise, built for your need and ready for growth. Before signing, answer three questions in writing: what exactly must the site do? What will be added to it next year? Who handles maintenance after handover? The answers make the choice clear, and those same answers must go into the written Scope of the contract, so what you receive is what you ordered."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your site's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the site is built light and custom, and its final list is set by the written Scope; if your need is better answered by WordPress, we say so at that point."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is WordPress good for a shop?</h3><p>Yes, for a standard shop; WooCommerce is complete for an ordinary shop with normal products and prices. When the selling logic becomes special, for example multi-branch pricing or appointment booking, a ready plugin does it halfway, and that is where a custom site is the right choice.</p></div><div class=\"art-faq-item\"><h3>Does a custom site mean everything is coded from scratch?</h3><p>Not necessarily from zero; what matters is that the code is written for your needs, not that a ready theme is put on top of it. dadmor uses a light shared engine for its sites, but the design and the logic of each project are written separately.</p></div><div class=\"art-faq-item\"><h3>If I take WordPress, can I move to custom later?</h3><p>You can, but moving costs time and money; the content moves, but the design and the features are built again. If you know from the start that you will end up with custom, take custom from the start.</p></div><div class=\"art-faq-item\"><h3>How much work is maintaining WordPress?</h3><p>Regular updates of the core, the theme and the plugins, plus backups; if this work is not done, the site slowly becomes slow and vulnerable. Before ordering, decide whether this work is yours or your builder's support.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}
