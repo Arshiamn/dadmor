@@ -274,6 +274,20 @@
       "hero": false
     },
     {
+      "path": "articles/start-online-shop/index.html",
+      "lang": "fa",
+      "title": "می‌خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/wordpress-or-custom-site/index.html",
+      "lang": "fa",
+      "title": "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/project-scope/index.html",
       "lang": "fa",
       "title": "Scope پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
@@ -361,6 +375,20 @@
       "path": "en/articles/connect-shop-to-torob/index.html",
       "lang": "en",
       "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/start-online-shop/index.html",
+      "lang": "en",
+      "title": "I want to start an online shop. Where do I begin? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/wordpress-or-custom-site/index.html",
+      "lang": "en",
+      "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
       "blocks": 16,
       "hero": false
     },

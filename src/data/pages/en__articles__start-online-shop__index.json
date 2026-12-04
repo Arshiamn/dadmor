@@ -1,0 +1,447 @@
+{
+  "path": "en/articles/start-online-shop/index.html",
+  "lang": "en",
+  "title": "I want to start an online shop. Where do I begin? | dadmor",
+  "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
+  "canonical": "https://dadmor.com/en/articles/start-online-shop/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/start-online-shop/",
+    "en": "https://dadmor.com/en/articles/start-online-shop/",
+    "x-default": "https://dadmor.com/articles/start-online-shop/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "I want to start an online shop. Where do I begin? | dadmor",
+    "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
+    "url": "https://dadmor.com/en/articles/start-online-shop/",
+    "image": "https://dadmor.com/covers/cover-start-online-shop.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "I want to start an online shop. Where do I begin?",
+      "image": "https://dadmor.com/covers/cover-start-online-shop.png",
+      "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/start-online-shop/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I have to register a company for an online shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No; registering a company is not required. The trust symbol and the payment gateway are given to a natural person too, but your identity documents must be complete and the bank account connected must be in your own name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I build the shop with WordPress or custom?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a standard shop with ordinary products, WordPress with WooCommerce gets going faster and costs less to start. If your selling logic is special, for example multi-branch pricing or appointment booking, a custom site is the right choice; read the full comparison in the article on WordPress or a custom site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to launch a shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how many products there are and whether their photos and descriptions are ready; a standard shop is usually ready within a few weeks, but if the products are not ready, that stage takes longer. Get the exact schedule in writing from the builder before starting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I sell without a site, only on Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, and many people start there; but a page is rented land and its rules are not yours. The site is your own home, and when a customer buys on the site they order without messaging or waiting; the best path is to start on Instagram and gradually bring customers to the site."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "I want to start an online shop. Where do I begin?",
+          "item": "https://dadmor.com/en/articles/start-online-shop/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online shop</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>I want to start an online shop. Where do I begin?</h1>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">You have made the decision: you want to sell online. But between that decision and the first order there is a path: domain, website, payment gateway, trust symbol, products and shipping. This article walks that path step by step, in the right order, so you do not discover halfway that you skipped an important step.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>4 December 2026</span><span aria-hidden=\"true\">·</span><span>9 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What will you sell first?</a></li><li><a href=\"#sec-2\">The shop's name, domain and hosting</a></li><li><a href=\"#sec-3\">How is a shop website built?</a></li><li><a href=\"#sec-4\">Payment and trust: the gateway and the trust symbol</a></li><li><a href=\"#sec-5\">Add the products and get the shop ready for orders</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An online shop starts with the product, not the website; first decide what you sell and to whom, then move on to the domain and the site.</li><li>The domain and hosting must be in your own name, and the payment gateway needs the trust symbol; neither step can be left until after launch.</li><li>A shop is ready when a customer can buy without sending a message: a product with a clear photo and price, a known shipping cost, and a buy button that is easy to find.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "An online shop is a shop that never closes; a customer can walk in at midnight, look at a product and buy it. But like a real shop, it does not open without preparation. Many people start from the end: they go for the website design first, then realise their products are not ready, they have no payment gateway, and someone else registered their domain."
+        },
+        {
+          "t": "p",
+          "html": "The right order makes the work both cheaper and faster. This article gives that order: six steps, from choosing the product to the day the first order arrives."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What will you sell first?</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Before the domain and the site, one decision must be made: exactly what you sell, and to whom. A shop that sells everything usually sells nothing; the customer cannot tell whether this shop is for them."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Start with one product group.</strong> Only scarves, only coffee, only stationery, for example. A small group means fewer photos, less text and an easier decision for the customer.",
+            "<strong>Name your customer.</strong> “Women aged 20 to 35 looking for everyday scarves” is far better than “everyone”; the site text, the photos and the prices are all shaped by that one sentence.",
+            "<strong>Sort out supply before the site.</strong> Know where each product comes from, how many days it takes, and when it returns if it runs out. A shop that does not have its product is only a window display."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If you already sell on Instagram, start there: your best-selling products in DMs are the ones that should go on the site first."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The shop's name, domain and hosting</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "The shop's name, domain and hosting are the first three technical steps, and all three must be in your own name; we covered this in full in the article on domains and hosting."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Pick a name the customer can type.</strong> Short, without difficult letters, and the same as your Instagram page so the customer is not left wandering.",
+            "<strong>Buy the domain yourself, in your own name.</strong> If the site builder registers the domain in their name, the day you part ways they take your shop's address with them.",
+            "<strong>Take hosting to match the size of your shop.</strong> Ordinary hosting is enough to start; when visits and orders grow, you will need stronger hosting. Hosting in Iran usually answers an Iranian customer faster."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Do these three steps before building the site; the site is built on a domain and hosting that are yours, and stay yours from day one."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How is a shop website built?</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "A shop website is usually built in one of two ways: with WordPress and WooCommerce, or custom-built. WordPress gets going faster and works for a standard shop with ordinary products; a custom site becomes necessary when your selling logic is special and a ready plugin only does half of it. The full comparison is in the article on WordPress or a custom site."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Know the shop's main pages:</strong> home, product page, cart, payment, and the “about us” and “contact” pages. These few pages are the skeleton of the shop.",
+            "<strong>Do not pick a ready theme blindly.</strong> A heavy theme slows the shop down, and a slow page drives the customer away.",
+            "<strong>Write a Scope before ordering.</strong> A written list of pages and features states exactly what the builder will deliver and exactly what you are buying; without a Scope, both sides are surprised halfway through."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A shop site is built mobile-first; most Iranian customers buy on their phone, so the shop must be good on a phone first, and on a computer after that."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">An online shop starts with the product, not the website; <span>the site is the home of a ready product</span>, not a replacement for it.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Payment and trust: the gateway and the trust symbol</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "When the customer reaches payment, they have two questions: will my money arrive safely, and is this shop real? They must see the answer to both before paying."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Get a payment gateway.</strong> An online payment gateway connects to a bank account in your own name and the customer pays by bank card; without a gateway, an online shop is only a catalogue.",
+            "<strong>Get the trust symbol.</strong> The electronic trust symbol is a sign that your shop has been identified and can be traced; getting it needs identity documents and an independent domain, and usually takes a few working days.",
+            "<strong>Show the trust signals on the product page.</strong> The trust symbol and the secure gateway must be visible next to the buy button, not only in the site footer where nobody sees them."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Do not leave the gateway and the trust symbol for the last moment; both need time, and a shop without them cannot take orders."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Add the products and get the shop ready for orders</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Now it is the products' turn; this is where the shop turns from a window display into a shop."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Put a real photo on every product.</strong> One clear main photo, two more angles, and one photo of the product in real use; a real photo builds more trust than a stock photo.",
+            "<strong>Write the price and shipping cost clearly.</strong> The customer should not have to wait until the last payment step to learn what shipping costs; a hidden price is the biggest reason carts are abandoned.",
+            "<strong>Show real stock.</strong> If a product is finished, write “out of stock”; a buy button that leads to a dead end is worse than not having one.",
+            "<strong>Place one full test order.</strong> Go through the whole path yourself, as a customer, from picking the product to paying, and see where it gets stuck; wherever you get stuck, the customer gets stuck too."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Before opening the shop, finish the product page of your best-selling product; that one page becomes the standard for the rest."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Starting an online shop has six steps: decide the product and the customer, take the name, domain and hosting in your own name, build the shop website, get the payment gateway and the trust symbol, add the products with clear photos and prices, and place one full test order before opening. After that it is the customers' turn: connect your shop to Torob so customers who compare prices can see you, and gradually bring your Instagram customers to the site; the page is where you start, the site is your home."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your shop's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the shop is built from day one with a proper product page, a payment gateway and the trust symbol, and its final list is set by the written Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Do I have to register a company for an online shop?</h3><p>No; registering a company is not required. The trust symbol and the payment gateway are given to a natural person too, but your identity documents must be complete and the bank account connected must be in your own name.</p></div><div class=\"art-faq-item\"><h3>Should I build the shop with WordPress or custom?</h3><p>For a standard shop with ordinary products, WordPress with WooCommerce gets going faster and costs less to start. If your selling logic is special, for example multi-branch pricing or appointment booking, a custom site is the right choice; read the full comparison in the article on WordPress or a custom site.</p></div><div class=\"art-faq-item\"><h3>How long does it take to launch a shop?</h3><p>It depends on how many products there are and whether their photos and descriptions are ready; a standard shop is usually ready within a few weeks, but if the products are not ready, that stage takes longer. Get the exact schedule in writing from the builder before starting.</p></div><div class=\"art-faq-item\"><h3>Can I sell without a site, only on Instagram?</h3><p>You can, and many people start there; but a page is rented land and its rules are not yours. The site is your own home, and when a customer buys on the site they order without messaging or waiting; the best path is to start on Instagram and gradually bring customers to the site.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/connect-shop-to-torob/\"><span class=\"art-card-media\"><img src=\"/covers/cover-torob-card.webp\" alt=\"Article cover: a row of small shops with price tags and a magnifying glass held over one of them\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I connect my shop to Torob? From requirements to live products</h3><span class=\"art-card-excerpt\">A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. This article walks through the requirements for connecting to Torob, how registration works, how products get listed, and how the cost is calculated.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
