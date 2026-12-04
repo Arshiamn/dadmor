@@ -29,12 +29,15 @@
           "Organization",
           "ProfessionalService"
         ],
-        "name": "dadmor",
+        "name": "دادمور",
+        "alternateName": [
+          "dadmor",
+          "Dadmor"
+        ],
         "url": "https://dadmor.com/",
         "logo": "https://dadmor.com/img/dadmor-halftone-logo.svg",
         "sameAs": [
-          "https://www.instagram.com/dadmor.co",
-          "https://t.me/dadmor_ai"
+          "https://www.instagram.com/dadmor.co"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
