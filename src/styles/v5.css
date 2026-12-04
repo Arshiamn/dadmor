@@ -4116,3 +4116,43 @@ plucked-underline {
     transition: none;
   }
 }
+
+/* =====================================================================
+   2026-12-04: FAQ placement + proportions (owner report: on every page
+   except the homepage the questions section sat in the middle of the
+   page and its proportions were off). The FAQ block is now the LAST
+   block in the page data on every page that has one (the section
+   carries .faq-section; the homepage FAQ is untouched) and its
+   proportions are the homepage FAQ's exactly: the full .container
+   measure instead of the service-section inset, space-6 block padding,
+   the homepage's section-heading treatment, and an accordion spanning
+   the container instead of the 780px .faq-list cap or the 44rem
+   .art-section reading column it used to inherit.
+   ===================================================================== */
+.faq-section {
+  max-width: var(--container);
+  padding-block: var(--space-6);
+}
+.faq-section > h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+  color: var(--acc-section);
+}
+.faq-section .faq-list {
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+/* Article answers picked up the reading column's larger text size from
+   .art-section; FAQ answers everywhere take the homepage accordion's
+   text metrics, in the live accordion and the static fallback alike. */
+.faq-section .dissolve-accordion-content :is(p, ul, ol),
+.faq-section .faq-static-a :is(p, ul, ol) {
+  font-size: var(--text-body);
+  line-height: 1.9;
+}
+.faq-section .dissolve-accordion-content :is(ul, ol),
+.faq-section .faq-static-a :is(ul, ol) {
+  max-width: none;
+}

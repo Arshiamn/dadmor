@@ -273,7 +273,55 @@
     },
     {
       "t": "group",
-      "class": "service-section container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Scope a business model project",
+              "href": "/en/tools/estimator/?service=business-model",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact us for a scoping conversation",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Proof"
+        },
+        {
+          "t": "p",
+          "html": "A business model is the client's confidential document and is not published. In the scoping conversation you can see the structure of a redacted sample."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -366,54 +414,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "Scope a business model project",
-              "href": "/en/tools/estimator/?service=business-model",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "Contact us for a scoping conversation",
-              "href": "/en/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Proof"
-        },
-        {
-          "t": "p",
-          "html": "A business model is the client's confidential document and is not published. In the scoping conversation you can see the structure of a redacted sample."
         }
       ]
     }

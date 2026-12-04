@@ -275,7 +275,55 @@
     },
     {
       "t": "group",
-      "class": "service-section container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Scope a content and SEO plan",
+              "href": "/en/tools/estimator/?service=marketing-content",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact us for a scoping conversation",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Proof"
+        },
+        {
+          "t": "p",
+          "html": "Copy we write for clients is published under their name, not ours. Samples are shown with the owner's permission in the scoping conversation."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -368,54 +416,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "Scope a content and SEO plan",
-              "href": "/en/tools/estimator/?service=marketing-content",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "Contact us for a scoping conversation",
-              "href": "/en/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Proof"
-        },
-        {
-          "t": "p",
-          "html": "Copy we write for clients is published under their name, not ours. Samples are shown with the owner's permission in the scoping conversation."
         }
       ]
     }

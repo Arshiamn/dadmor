@@ -406,23 +406,6 @@
     },
     {
       "t": "group",
-      "class": "service-section container art-section art-faq",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Frequently asked questions"
-        },
-        {
-          "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is WordPress good for a shop?</h3><p>Yes, for a standard shop; WooCommerce is complete for an ordinary shop with normal products and prices. When the selling logic becomes special, for example multi-branch pricing or appointment booking, a ready plugin does it halfway, and that is where a custom site is the right choice.</p></div><div class=\"art-faq-item\"><h3>Does a custom site mean everything is coded from scratch?</h3><p>Not necessarily from zero; what matters is that the code is written for your needs, not that a ready theme is put on top of it. dadmor uses a light shared engine for its sites, but the design and the logic of each project are written separately.</p></div><div class=\"art-faq-item\"><h3>If I take WordPress, can I move to custom later?</h3><p>You can, but moving costs time and money; the content moves, but the design and the features are built again. If you know from the start that you will end up with custom, take custom from the start.</p></div><div class=\"art-faq-item\"><h3>How much work is maintaining WordPress?</h3><p>Regular updates of the core, the theme and the plugins, plus backups; if this work is not done, the site slowly becomes slow and vulnerable. Before ordering, decide whether this work is yours or your builder's support.</p></div></div>",
-          "class": "",
-          "tag": "div"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
@@ -440,6 +423,23 @@
               "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is WordPress good for a shop?</h3><p>Yes, for a standard shop; WooCommerce is complete for an ordinary shop with normal products and prices. When the selling logic becomes special, for example multi-branch pricing or appointment booking, a ready plugin does it halfway, and that is where a custom site is the right choice.</p></div><div class=\"art-faq-item\"><h3>Does a custom site mean everything is coded from scratch?</h3><p>Not necessarily from zero; what matters is that the code is written for your needs, not that a ready theme is put on top of it. dadmor uses a light shared engine for its sites, but the design and the logic of each project are written separately.</p></div><div class=\"art-faq-item\"><h3>If I take WordPress, can I move to custom later?</h3><p>You can, but moving costs time and money; the content moves, but the design and the features are built again. If you know from the start that you will end up with custom, take custom from the start.</p></div><div class=\"art-faq-item\"><h3>How much work is maintaining WordPress?</h3><p>Regular updates of the core, the theme and the plugins, plus backups; if this work is not done, the site slowly becomes slow and vulnerable. Before ordering, decide whether this work is yours or your builder's support.</p></div></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     }
