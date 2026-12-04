@@ -3807,3 +3807,93 @@ html[lang="en"] .art-summary li::before {
 .faq-static-a p:last-child {
   margin-bottom: 0;
 }
+
+/* =====================================================================
+   2026-12-04: site search (owner order: the site had no search at
+   all). The field itself is the Liquid Glass GlassSearch component
+   (components/liquid-glass + components/SiteSearch, a lazy chunk);
+   what lives here is only dadmor's side of it: the header's search
+   button (a bare icon in the same family as the theme toggle), the
+   overlay that summons the field, and the tinted material painted in
+   dadmor's violet. The kit's Tailwind utilities stay in the lazy
+   chunk (styles/glass-tailwind.css) — nothing here depends on them.
+   ===================================================================== */
+.search-toggle {
+  position: relative;
+  width: 44px;
+  min-height: var(--target-min);
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.search-toggle:hover {
+  color: var(--color-primary-bright);
+  text-shadow: 0 0 12px rgba(140, 128, 255, 0.55);
+}
+.search-toggle:hover svg {
+  filter: drop-shadow(0 0 6px rgba(140, 128, 255, 0.8));
+}
+.search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 11vh 16px 16px;
+}
+.search-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 5, 16, 0.55);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+[data-theme="light"] .search-backdrop {
+  background: rgba(43, 34, 96, 0.32);
+}
+.search-panel {
+  position: relative;
+  width: min(92vw, 34rem);
+  font-family: var(--font-sans);
+}
+/* The tinted glass reads the host's own background colour: dadmor's
+   violet, with the token that already pairs with it for text. */
+.dadmor-search-field {
+  width: 100%;
+  color: var(--color-primary-foreground);
+  font-family: var(--font-sans);
+}
+.dadmor-search-field [data-glass-host] {
+  background: var(--color-primary);
+}
+/* The site's global :focus-visible outline (v5.css, accessibility)
+   would draw a box around the search INPUT, mid-field: the kit's
+   field shows focus in the glass itself, so the input's own outline
+   is scoped off here — and only here. */
+.dadmor-search-field input:focus-visible {
+  outline: none;
+}
+/* No Tailwind preflight ships with the search chunk (see
+   glass-tailwind.css), so the field's input and buttons would keep
+   their UA borders — a 2px inset box around the text room and outset
+   rims on the droplets. The kit's design has neither; scoped off
+   here, for these two elements inside the field only. */
+.dadmor-search-field input,
+.dadmor-search-field button {
+  border: none;
+}
+/* The kit's ghost completion (the best match silently completing
+   what you type) assumes short, app-name labels. dadmor's labels are
+   full sentences, so the ghost runs the field's whole width and
+   collides with the droplets at its end. It is hidden here; the
+   ranking, chips and results are untouched. */
+.dadmor-search-field span:has(> [class*="bg-current/15"]) {
+  display: none;
+}
