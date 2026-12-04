@@ -3924,10 +3924,11 @@ html[lang="en"] .art-summary li::before {
   }
   .site-header .nav-links { margin-inline: auto; }
   .site-header .nav-actions { margin-inline-start: 0; }
-  /* The desktop CTA and contact live in the actions group; the
-     copies inside the link list serve the mobile menu only. */
-  .nav-cta-item,
-  .nav-contact-mobile { display: none; }
+  /* The desktop CTA lives in the actions group; the copy inside
+     the link list serves the mobile menu only. «تماس» is a centre
+     link now (owner's written report, 2026-12-04), in the row on
+     every viewport. */
+  .nav-cta-item { display: none; }
 
   /* ---- Centre links: air, and a calmer font (owner complaint:
      the titles were stuck together and the font looked wrong).
@@ -3942,11 +3943,9 @@ html[lang="en"] .art-summary li::before {
   .nav-sub-toggle { min-height: 40px; }
 }
 @media (max-width: 1023.98px) {
-  /* The actions-side contact link, hairline and CTA are desktop
-     furniture; the mobile menu carries its own rows. */
-  .nav-contact-link,
-  .nav-cta-desktop,
-  .nav-actions-sep { display: none; }
+  /* The actions-side CTA is desktop furniture; the mobile menu
+     carries its own CTA row. */
+  .nav-cta-desktop { display: none; }
 }
 .nav-actions { gap: 10px; }
 
@@ -3955,25 +3954,7 @@ html[lang="en"] .art-summary li::before {
    place of the vibe pill + panel. Its styles live in legacy.css
    (.lang-switch / .lang-sep); nothing is needed here. ---- */
 
-/* ---- Actions-side hairline, contact link, CTA ---- */
-.nav-actions-sep {
-  width: 1px;
-  height: 22px;
-  background: var(--color-border-control);
-  flex: none;
-}
-.nav-contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45em;
-  color: var(--color-foreground);
-  text-decoration: none;
-  font-size: 0.9375rem;
-  font-weight: var(--weight-emphasis);
-  white-space: nowrap;
-  padding-inline: 2px;
-}
-.nav-contact-link:hover { color: var(--color-primary); }
+/* ---- Actions-side CTA ---- */
 /* The CTA never wraps or shrinks: the v5 global overflow-wrap on
    links would otherwise let a tight actions row crush it to
    min-content and stack its label letter by letter. */

@@ -404,14 +404,13 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   const otherHref = otherLangPath(loc.pathname === '' ? '/' : loc.pathname, lang) + loc.search
   const cta = CTA_ESTIMATOR[lang]
   const mega = SERVICES_MEGA[lang]
-  /* Vibe navbar test (2026-12-04): the bar follows the locale-bar
-     reference — wordmark, CENTRED text links, then the actions group
-     (search, theme, language pill, hairline, contact link, CTA).
-     «تماس» leaves the centre list for the actions side, exactly where
-     the reference puts its sign-in link; the mobile menu keeps its
-     own contact row (rendered below, desktop-hidden). */
-  const centreLinks = NAV[lang].filter((l) => !l.href.endsWith('/contact/'))
-  const contactLink = NAV[lang].find((l) => l.href.endsWith('/contact/'))
+  /* Nav order (owner's written report, 2026-12-04): «تماس» sits IN
+     the centre links row, directly after «پرسش ها» — NAV already
+     orders it last — with its envelope NavIcon like every other
+     centre link. The actions group carries only the estimator CTA,
+     the search button, the FA | EN switch and the theme toggle, in
+     that order from the links toward the edge. */
+  const centreLinks = NAV[lang]
   const closeAll = () => {
     setMenuOpen(false)
     closePanel()
@@ -531,19 +530,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               </li>
             )
           })}
-          {contactLink && (
-            <li className="nav-contact-mobile">
-              <plucked-underline>
-                <Link to={contactLink.href} data-pluck="" onClick={() => setMenuOpen(false)}>
-                  <NavIcon href={contactLink.href} />
-                  <span className="nav-link-text">
-                    {contactLink.text}
-                    <PluckString />
-                  </span>
-                </Link>
-              </plucked-underline>
-            </li>
-          )}
           <li className="nav-cta-item">
             <Link className="btn btn-primary btn-small" to={cta.href} onClick={() => setMenuOpen(false)}>
               {cta.text}
@@ -551,6 +537,9 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           </li>
         </ul>
         <div className="nav-actions">
+          <Link className="btn btn-primary btn-small nav-cta-desktop" to={cta.href}>
+            {cta.text}
+          </Link>
           <button
             type="button"
             className="search-toggle"
@@ -561,15 +550,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
             onFocus={preloadSiteSearch}
           >
             <SearchIcon />
-          </button>
-          <button
-            type="button"
-            className="theme-toggle"
-            data-state={theme}
-            onClick={onToggleTheme}
-            aria-label={theme === 'dark' ? labels.toLight : labels.toDark}
-          >
-            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
           </button>
           {/* Language switch (owner order 2026-12-04): the plain
               FA | EN text switch of the pre-vibe bar, restored in
@@ -584,16 +564,15 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               EN
             </Link>
           </nav>
-          <span className="nav-actions-sep" aria-hidden="true" />
-          {contactLink && (
-            <Link className="nav-contact-link" to={contactLink.href}>
-              <NavIcon href={contactLink.href} />
-              {contactLink.text}
-            </Link>
-          )}
-          <Link className="btn btn-primary btn-small nav-cta-desktop" to={cta.href}>
-            {cta.text}
-          </Link>
+          <button
+            type="button"
+            className="theme-toggle"
+            data-state={theme}
+            onClick={onToggleTheme}
+            aria-label={theme === 'dark' ? labels.toLight : labels.toDark}
+          >
+            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+          </button>
           <button
             type="button"
             className="menu-btn"
