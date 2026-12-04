@@ -284,20 +284,6 @@ function ChevronIcon() {
   )
 }
 
-/* Globe for the language pill (vibe navbar test, 2026-12-04): same
-   hand-drawn stroke family as the other header icons. */
-function GlobeIcon() {
-  return (
-    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="8.5" />
-      <path d="M3.5 12h17" />
-      <path d="M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5s1.2-6.2 3.6-8.5z" />
-    </svg>
-  )
-}
-
-
-
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
   /* Plucked underline (2026-12-04): the <plucked-underline> element
      exists only in the browser, so it registers after mount; until
@@ -337,11 +323,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
       setHoverOff(false)
     }, 240)
   }
-  /* Language pill panel (vibe navbar test): click toggles, an outside
-     pointer-down or Escape closes. */
-  const [langOpen, setLangOpen] = useState(false)
-  const langRef = useRef<HTMLDivElement>(null)
-  const langBtnRef = useRef<HTMLButtonElement>(null)
   const loc = useLocation()
   const closePanel = () => {
     cancelPanelClose()
@@ -356,26 +337,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     setSubOpen(false)
     setHoverOpen(false)
     setHoverOff(false)
-    setLangOpen(false)
   }, [loc.pathname])
-  useEffect(() => {
-    if (!langOpen) return
-    const onDown = (e: PointerEvent) => {
-      if (langRef.current && !langRef.current.contains(e.target as Node)) setLangOpen(false)
-    }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setLangOpen(false)
-        langBtnRef.current?.focus()
-      }
-    }
-    document.addEventListener('pointerdown', onDown)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('pointerdown', onDown)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [langOpen])
   // A click anywhere outside the services item closes the panel, and
   // Escape closes it from anywhere (returning focus to the toggle
   // when focus was inside the panel).
@@ -609,57 +571,23 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           >
             {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
           </button>
-          {/* Language pill (vibe navbar test, 2026-12-04): the
-              reference's locale group — a bordered pill (globe +
-              current code + chevron) opening a small panel under the
-              bar with the two languages, native name + code, the
-              current one ringed. Replaces the inline FA | EN switch. */}
-          <div className={`lang-menu${langOpen ? ' open' : ''}`} ref={langRef}>
-            <button
-              type="button"
-              className="lang-pill"
-              ref={langBtnRef}
-              aria-expanded={langOpen}
-              aria-haspopup="true"
-              aria-label={lang === 'fa' ? 'انتخاب زبان' : 'Choose language'}
-              onClick={() => setLangOpen((v) => !v)}
-            >
-              <GlobeIcon />
-              <span className="lang-pill-code">{lang === 'fa' ? 'FA' : 'EN'}</span>
-              <span className="lang-chevron">
-                <ChevronIcon />
-              </span>
-            </button>
-            {langOpen && (
-              <div className="lang-panel">
-                <Link
-                  className={`lang-option${lang === 'fa' ? ' current' : ''}`}
-                  to={lang === 'fa' ? loc.pathname + loc.search : otherHref}
-                  hrefLang="fa"
-                  lang="fa"
-                  aria-current={lang === 'fa' ? 'true' : undefined}
-                  onClick={() => setLangOpen(false)}
-                >
-                  <span className="lang-option-name">فارسی</span>
-                  <span className="lang-option-code">FA</span>
-                </Link>
-                <Link
-                  className={`lang-option${lang === 'en' ? ' current' : ''}`}
-                  to={lang === 'en' ? loc.pathname + loc.search : otherHref}
-                  hrefLang="en"
-                  lang="en"
-                  aria-current={lang === 'en' ? 'true' : undefined}
-                  onClick={() => setLangOpen(false)}
-                >
-                  <span className="lang-option-name">English</span>
-                  <span className="lang-option-code">EN</span>
-                </Link>
-              </div>
-            )}
-          </div>
+          {/* Language switch (owner order 2026-12-04): the plain
+              FA | EN text switch of the pre-vibe bar, restored in
+              place of the vibe pill + panel. Its styles never left
+              legacy.css (.lang-switch / .lang-sep). */}
+          <nav className="lang-switch" aria-label={lang === 'fa' ? 'زبان' : 'Language'}>
+            <Link to={lang === 'fa' ? loc.pathname + loc.search : otherHref} hrefLang="fa" lang="fa" aria-current={lang === 'fa' ? 'true' : undefined}>
+              FA
+            </Link>
+            <span className="lang-sep" aria-hidden="true" />
+            <Link to={lang === 'en' ? loc.pathname + loc.search : otherHref} hrefLang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>
+              EN
+            </Link>
+          </nav>
           <span className="nav-actions-sep" aria-hidden="true" />
           {contactLink && (
             <Link className="nav-contact-link" to={contactLink.href}>
+              <NavIcon href={contactLink.href} />
               {contactLink.text}
             </Link>
           )}
