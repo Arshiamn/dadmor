@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/connect-shop-to-torob/",
+      cover: "/covers/cover-torob-card.webp",
+      alt: "کاور مقاله: چند مغازه کنار هم با برچسب قیمت و ذره‌بینی که روی یکی از مغازه‌ها گرفته شده است",
+      category: "فروش آنلاین",
+      title: "چطور فروشگاهم را به ترب وصل کنم؟ از پیش‌نیاز تا نمایش محصول",
+      excerpt: "مشتری اسم محصولتان را در ترب جستجو می‌کند، قیمت‌ها را کنار هم می‌بیند و روی فروشگاهی کلیک می‌کند که انتخابش کرده است. این مقاله قدم‌به‌قدم می‌گوید پیش‌نیازهای اتصال به ترب چیست، ثبت‌نام چطور انجام می‌شود، محصولات چطور وارد ترب می‌شوند و هزینه‌اش چطور حساب می‌شود.",
+      date: "۱۳ آذر ۱۴۰۵",
+      read: "۹ دقیقه خواندن",
+    },
+    {
       href: "/articles/product-page-that-sells/",
       cover: "/covers/cover-product-page-card.webp",
       alt: "کاور مقاله: گوشی با صفحه محصول، برچسب قیمت و سبد خرید",
@@ -156,6 +166,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/connect-shop-to-torob/",
+      cover: "/covers/cover-torob-card.webp",
+      alt: "Article cover: a row of small shops with price tags and a magnifying glass held over one of them",
+      category: "Selling online",
+      title: "How do I connect my shop to Torob? From requirements to live products",
+      excerpt: "A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. This article walks through the requirements for connecting to Torob, how registration works, how products get listed, and how the cost is calculated.",
+      date: "4 December 2026",
+      read: "9 min read",
+    },
     {
       href: "/en/articles/product-page-that-sells/",
       cover: "/covers/cover-product-page-card.webp",

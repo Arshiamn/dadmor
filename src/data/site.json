@@ -267,6 +267,13 @@
       "hero": false
     },
     {
+      "path": "articles/connect-shop-to-torob/index.html",
+      "lang": "fa",
+      "title": "چطور فروشگاهم را به ترب وصل کنم؟ از پیش‌نیاز تا نمایش محصول | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/project-scope/index.html",
       "lang": "fa",
       "title": "Scope پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
@@ -347,6 +354,13 @@
       "path": "en/articles/product-page-that-sells/index.html",
       "lang": "en",
       "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/connect-shop-to-torob/index.html",
+      "lang": "en",
+      "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
       "blocks": 16,
       "hero": false
     },
