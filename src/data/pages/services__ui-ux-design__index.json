@@ -373,6 +373,37 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه‌کار طراحی"
+        },
+        {
+          "t": "p",
+          "html": "هر پروژه‌ی طراحی تجربه و رابط کاربری با یک زبان بصری کامل تحویل می‌شود، از صفحه‌ی اصلی تا ریزترین فهرست. وب‌سایت دوسالانه‌ی پوستر تهران را کامل منتشر کرده‌ایم تا پیش از هر گفت‌وگویی ببینید خروجی این خدمت دقیقا چیست: هویت بصری و تجربه‌ی دیجیتال یک جشنواره، از سه زاویه."
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>دوسالانه‌ی پوستر تهران</h3> <p class=\"work-desc\">هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و نمایه‌ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳.</p> <p class=\"work-label\">صفحه‌ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته‌های جشنواره و تاریخ دوره در همان نگاه اول</p> <p class=\"work-label\">برنامه‌ی روزها و نمایه‌ی هنرمندان با همان زبان گرافیکی طراحی شده‌اند؛ جدول‌ها خوانا می‌مانند و به فرم‌های اداری تبدیل نمی‌شوند</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/hero.png\" alt=\"صفحه‌ی اصلی وب‌سایت دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3528\" height=\"2205\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/programme.png\" alt=\"برنامه‌ی روز اول دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/artists.png\" alt=\"نمایه‌ی هنرمندان دوسالانه‌ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "p",
+          "html": "و این هم برد کامل ارائه‌ی کار، هر سه صفحه کنار هم:"
+        },
+        {
+          "t": "raw",
+          "html": "<figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/board.png\" alt=\"برد کامل دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی، برنامه‌ی روز اول و نمایه‌ی هنرمندان کنار هم\" loading=\"lazy\" width=\"3600\" height=\"4710\"></figure>",
+          "class": "work-item-shot",
+          "tag": "figure"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {
