@@ -64,7 +64,7 @@ h2 { font-size: var(--text-h2); font-weight: var(--weight-h2); }
 h3 { font-size: var(--text-h3); font-weight: var(--weight-h2); }
 p { overflow-wrap: break-word; }
 a { color: var(--color-primary); text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 1px; }
 main a:hover { text-decoration: underline; }
 html[lang="en"] h1, html[lang="en"] h2 { letter-spacing: -0.01em; }
 html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em; }

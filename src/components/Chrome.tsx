@@ -602,13 +602,6 @@ export function Footer({ lang }: { lang: Lang }) {
   return (
     <footer className="site-footer">
       <div className="container">
-        <div className="footer-brand">
-          <span className="footer-lockup">
-            <LionIcon breathing={false} />
-            <LionWordmark />
-          </span>
-          <p className="tagline">{chrome.tagline}</p>
-        </div>
         <div className="footer-cols">
           {chrome.columns.map((col) => (
             <div key={col.heading}>
