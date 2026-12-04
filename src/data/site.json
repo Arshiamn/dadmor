@@ -260,6 +260,13 @@
       "hero": false
     },
     {
+      "path": "articles/product-page-that-sells/index.html",
+      "lang": "fa",
+      "title": "صفحه محصولی که می‌فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/project-scope/index.html",
       "lang": "fa",
       "title": "Scope پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
@@ -333,6 +340,13 @@
       "path": "en/articles/domain-and-hosting/index.html",
       "lang": "en",
       "title": "What are a domain and hosting? And why both must be in your name | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/product-page-that-sells/index.html",
+      "lang": "en",
+      "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
       "blocks": 16,
       "hero": false
     },

@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/product-page-that-sells/",
+      cover: "/covers/cover-product-page-card.webp",
+      alt: "کاور مقاله: گوشی با صفحه محصول، برچسب قیمت و سبد خرید",
+      category: "قبل از سفارش سایت",
+      title: "صفحه محصولی که می‌فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد",
+      excerpt: "مشتری از اینستاگرام به سایتتان می آید، صفحه محصول را باز می کند، چند ثانیه نگاه می کند و می رود. این مقاله می گوید عکس، عنوان، توضیح، قیمت و دکمه خرید چطور باید کنار هم باشند تا همان چند ثانیه به خرید برسد.",
+      date: "۱۳ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/domain-and-hosting/",
       cover: "/covers/cover-domain-and-hosting-card.webp",
       alt: "کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ",
@@ -146,6 +156,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/product-page-that-sells/",
+      cover: "/covers/cover-product-page-card.webp",
+      alt: "Article cover: a phone showing a product page with a price tag and a shopping cart",
+      category: "Before you order a website",
+      title: "The product page that sells: how to present a product on your site so customers buy",
+      excerpt: "A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.",
+      date: "4 December 2026",
+      read: "8 min read",
+    },
     {
       href: "/en/articles/domain-and-hosting/",
       cover: "/covers/cover-domain-and-hosting-card.webp",
