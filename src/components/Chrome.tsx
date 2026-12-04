@@ -6,7 +6,6 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_NAV, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
-import DotStream from './DotStream'
 
 const ICON_PROPS = {
   viewBox: '0 0 24 24',
@@ -395,11 +394,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           </button>
         </div>
       </nav>
-      {/* The bar's bottom edge is the site's living dot stream itself
-          (owner pick 2026-12-04, header variant 2): one wavy row of
-          the same DotStream that separates the sections, animated
-          identically — there is no static border line under the bar. */}
-      <DotStream variant="edge" />
     </header>
   )
 }

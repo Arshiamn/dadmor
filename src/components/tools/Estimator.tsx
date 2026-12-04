@@ -8,7 +8,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { estimatorData, faDigits, type Lang } from '../../lib/tools'
-import { useToolOrb, ToolOrbBadge } from './ToolOrb'
 
 interface State {
   service: string | null
@@ -106,12 +105,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
       (!svc.security || st.security !== null)
     )
   }, [svc, st])
-
-  /* Thinking orb: breathes while answering; the moment every required
-     answer is in (allAnswered) it thinks for a beat and shows the done
-     check, then rests (see ToolOrb.tsx). The brief itself stays live —
-     it is a working document, so only the orb marks the completion. */
-  const { orbState } = useToolOrb(allAnswered)
 
   const risks = useMemo(() => {
     const r: string[] = []
@@ -336,7 +329,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
       )}
       </div>
       <div className="tool-output" aria-live="polite">
-        <ToolOrbBadge state={orbState} />
         {!st.service && (
           <>
             <p className="brief-empty">{S.empty}</p>
