@@ -86,9 +86,16 @@ export function getCachedPageData(path: string): PageData | undefined {
 
 // Admin drafts are intentionally local to this browser; production content
 // continues to come from the checked-in JSON files and the normal build.
+// Drafts apply only in explicit admin mode (?admin in the URL, or the
+// dadmor-admin-enabled flag): without this gate, a leftover local draft
+// silently replaces the published page on every normal visit.
 function applyDraft(data: PageData): void {
   if (typeof window === 'undefined') return
   try {
+    const adminMode =
+      new URLSearchParams(window.location.search).has('admin') ||
+      localStorage.getItem('dadmor-admin-enabled') === '1'
+    if (!adminMode) return
     const drafts = JSON.parse(localStorage.getItem('dadmor-admin-pages-v1') ?? '{}') as Record<string, PageData>
     const draft = drafts[data.path]
     if (draft && draft.lang === data.lang && Array.isArray(draft.blocks)) Object.assign(data, draft)
