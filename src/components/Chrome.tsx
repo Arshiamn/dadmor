@@ -4,7 +4,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_NAV, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
+import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
 
 const ICON_PROPS = {
@@ -235,25 +235,60 @@ function ChevronIcon() {
   )
 }
 
+/* Forward arrow for the mega panel's «همه خدمت ها» link and green
+   band; CSS flips it under RTL so it always points to the inline end. */
+function ArrowIcon() {
+  return (
+    <svg className="mega-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 12h15M13 6l6 6-6 6" />
+    </svg>
+  )
+}
+
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
   const [menuOpen, setMenuOpen] = useState(false)
+  /* Services MEGA panel (owner order 2026-12-04): three open sources —
+     click/keyboard (subOpen), desktop hover (hoverOpen) and the
+     post-Escape suppression of that hover (hoverOff), so Escape can
+     close a hover-opened panel while the pointer is still over the
+     item; the suppression lifts when the pointer leaves the item. */
   const [subOpen, setSubOpen] = useState(false)
+  const [hoverOpen, setHoverOpen] = useState(false)
+  const [hoverOff, setHoverOff] = useState(false)
+  const panelOpen = subOpen || (hoverOpen && !hoverOff)
   const subRef = useRef<HTMLLIElement>(null)
+  const subToggleRef = useRef<HTMLButtonElement>(null)
   const loc = useLocation()
-  // Route change closes the services submenu (link clicks also close
+  const closePanel = () => {
+    setSubOpen(false)
+    setHoverOpen(false)
+    setHoverOff(false)
+  }
+  // Route change closes the services panel (link clicks also close
   // the mobile menu below).
   useEffect(() => {
     setSubOpen(false)
+    setHoverOpen(false)
+    setHoverOff(false)
   }, [loc.pathname])
-  // Desktop: a click anywhere outside the services item closes the
-  // click-opened submenu (hover/focus-within still open it via CSS).
+  // A click anywhere outside the services item closes the panel, and
+  // Escape closes it from anywhere (returning focus to the toggle
+  // when focus was inside the panel).
   useEffect(() => {
-    if (!subOpen) return
+    if (!panelOpen) return
     const onDown = (e: PointerEvent) => {
-      if (subRef.current && !subRef.current.contains(e.target as Node)) setSubOpen(false)
+      if (subRef.current && !subRef.current.contains(e.target as Node)) {
+        setSubOpen(false)
+        setHoverOff(true)
+      }
     }
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSubOpen(false)
+      if (e.key === 'Escape') {
+        const inside = subRef.current?.contains(document.activeElement)
+        setSubOpen(false)
+        setHoverOff(true)
+        if (inside) subToggleRef.current?.focus()
+      }
     }
     document.addEventListener('pointerdown', onDown)
     document.addEventListener('keydown', onKey)
@@ -261,7 +296,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
       document.removeEventListener('pointerdown', onDown)
       document.removeEventListener('keydown', onKey)
     }
-  }, [subOpen])
+  }, [panelOpen])
   const menuBtnRef = useRef<HTMLButtonElement>(null)
   // v33: Escape closes the mobile menu and returns focus to the menu
   // button (R-39 — the menu already closed on link click and carried
@@ -283,6 +318,11 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   // estimator) — the v5 QA caught it being dropped.
   const otherHref = otherLangPath(loc.pathname === '' ? '/' : loc.pathname, lang) + loc.search
   const cta = CTA_ESTIMATOR[lang]
+  const mega = SERVICES_MEGA[lang]
+  const closeAll = () => {
+    setMenuOpen(false)
+    closePanel()
+  }
   return (
     <header className="site-header">
       <nav className="nav container" aria-label={lang === 'fa' ? 'منوی اصلی' : 'Main menu'}>
@@ -303,26 +343,44 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                 </li>
               )
             }
-            /* Services submenu (owner order 2026-12-03): clicking
-               «خدمت ها» opens the six services, each linking straight
-               to its page. Desktop also opens on hover/focus (CSS);
-               the chevron toggles it by click at any size. In the
-               mobile panel there is no hover, so tapping the label
-               itself toggles the list, and «همه خدمت ها» inside it
-               leads to the services index. */
+            /* Services MEGA panel (owner order 2026-12-04, replacing
+               the 2026-12-03 plain submenu): «خدمت ها» no longer
+               navigates — the label and the chevron toggle the wide
+               panel (the services index stays one click away on
+               «همه خدمت ها» inside it). Desktop also opens on hover;
+               keyboard focus opens it and Escape closes it. In the
+               mobile menu the same panel folds in as grouped
+               sections under the item. */
             return (
-              <li key={l.href} ref={subRef} className={`nav-item-sub${subOpen ? ' open' : ''}`}>
+              <li
+                key={l.href}
+                ref={subRef}
+                className={`nav-item-sub${panelOpen ? ' open' : ''}`}
+                onMouseEnter={() => {
+                  if (window.matchMedia('(min-width: 1024px)').matches) {
+                    setHoverOpen(true)
+                    setHoverOff(false)
+                  }
+                }}
+                onMouseLeave={() => {
+                  setHoverOpen(false)
+                  setHoverOff(false)
+                }}
+                onFocus={(e) => {
+                  // Keyboard entry only: a mouse click focuses too,
+                  // and the click handlers below own that toggle.
+                  if ((e.target as HTMLElement).matches(':focus-visible')) setSubOpen(true)
+                }}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget as Node)) setSubOpen(false)
+                }}
+              >
                 <span className="nav-sub-wrap">
                   <Link
                     to={l.href}
-                    aria-expanded={subOpen}
                     onClick={(e) => {
-                      if (window.matchMedia('(max-width: 1023.98px)').matches) {
-                        e.preventDefault()
-                        setSubOpen((v) => !v)
-                      } else {
-                        setMenuOpen(false)
-                      }
+                      e.preventDefault()
+                      setSubOpen((v) => !v)
                     }}
                   >
                     <NavIcon href={l.href} />
@@ -330,28 +388,63 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                   </Link>
                   <button
                     type="button"
+                    ref={subToggleRef}
                     className="nav-sub-toggle"
-                    aria-expanded={subOpen}
+                    aria-expanded={panelOpen}
+                    aria-haspopup="true"
+                    aria-controls="services-mega-panel"
                     aria-label={lang === 'fa' ? 'زیرمنوی خدمت ها' : 'Services submenu'}
                     onClick={() => setSubOpen((v) => !v)}
                   >
                     <ChevronIcon />
                   </button>
                 </span>
-                <ul className="nav-submenu">
-                  <li>
-                    <Link className="nav-sub-all" to={l.href} onClick={() => setMenuOpen(false)}>
-                      {lang === 'fa' ? 'همه خدمت ها' : 'All services'}
+                <div className="nav-mega" id="services-mega-panel">
+                  <div className="mega-groups">
+                    <div className="mega-cols">
+                      {mega.groups.map((g) => (
+                        <section className="mega-group" key={g.heading} aria-label={g.heading}>
+                          <h3 className="mega-group-title">{g.heading}</h3>
+                          <ul className="mega-list">
+                            {g.items.map((s) => (
+                              <li key={s.href}>
+                                <Link className="mega-row" data-acc={s.acc} to={s.href} onClick={closeAll}>
+                                  <span className="mega-tile" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.icon }} />
+                                  <span className="mega-row-main">
+                                    <span className="mega-row-title">{s.text}</span>
+                                    <span className="mega-row-desc">{s.desc}</span>
+                                  </span>
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </section>
+                      ))}
+                    </div>
+                    <Link className="mega-all" to={l.href} onClick={closeAll}>
+                      {mega.allLabel}
+                      <ArrowIcon />
                     </Link>
-                  </li>
-                  {SERVICES_NAV[lang].map((s) => (
-                    <li key={s.href}>
-                      <Link to={s.href} onClick={() => setMenuOpen(false)}>
-                        {s.text}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                  </div>
+                  <aside className="mega-card">
+                    <h3 className="mega-group-title">{mega.toolsHeading}</h3>
+                    <div className="mega-tools">
+                      {mega.tools.map((t) => (
+                        <Link className="mega-tool" data-acc={t.acc} key={t.href} to={t.href} onClick={closeAll}>
+                          <span className="mega-tile" aria-hidden="true" dangerouslySetInnerHTML={{ __html: t.icon }} />
+                          <span className="mega-row-main">
+                            <span className="mega-row-title">{t.text}</span>
+                            <span className="mega-row-desc">{t.desc}</span>
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                    <Link className="mega-band" to={cta.href} onClick={closeAll}>
+                      <span>{mega.bandLabel}</span>
+                      <ArrowIcon />
+                    </Link>
+                  </aside>
+                </div>
               </li>
             )
           })}
