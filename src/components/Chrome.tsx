@@ -2,10 +2,19 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
+
+/* Site search (2026-12-04): a lazy chunk — the Liquid Glass engine
+   and its Tailwind utilities load on the first summon, never with
+   the page. Preloaded when the search button is hovered or focused,
+   so the field still arrives instantly on click. */
+const SiteSearch = lazy(() => import('./SiteSearch'))
+const preloadSiteSearch = () => {
+  void import('./SiteSearch')
+}
 
 const ICON_PROPS = {
   viewBox: '0 0 24 24',
@@ -227,6 +236,15 @@ function SunIcon() {
   )
 }
 
+function SearchIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20.5 20.5-4.6-4.6" />
+    </svg>
+  )
+}
+
 function ChevronIcon() {
   return (
     <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -298,6 +316,24 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     }
   }, [panelOpen])
   const menuBtnRef = useRef<HTMLButtonElement>(null)
+  const [searchOpen, setSearchOpen] = useState(false)
+  const searchBtnRef = useRef<HTMLButtonElement>(null)
+  // Ctrl+K (or Cmd+K) summons the site search from anywhere.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k') {
+        e.preventDefault()
+        setSearchOpen(true)
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [])
+  const closeSearch = () => {
+    setSearchOpen(false)
+    // Focus returns to the button that summoned the search.
+    window.setTimeout(() => searchBtnRef.current?.focus(), 0)
+  }
   // v33: Escape closes the mobile menu and returns focus to the menu
   // button (R-39 — the menu already closed on link click and carried
   // correct aria-expanded/aria-controls, but had no keyboard close).
@@ -324,6 +360,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     closePanel()
   }
   return (
+    <>
     <header className="site-header">
       <nav className="nav container" aria-label={lang === 'fa' ? 'منوی اصلی' : 'Main menu'}>
         <Link className="brand" to={homeHref} aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}>
@@ -455,6 +492,17 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           </li>
         </ul>
         <div className="nav-actions">
+          <button
+            type="button"
+            className="search-toggle"
+            ref={searchBtnRef}
+            aria-label={lang === 'fa' ? 'جستجو در سایت' : 'Search the site'}
+            onClick={() => setSearchOpen(true)}
+            onPointerEnter={preloadSiteSearch}
+            onFocus={preloadSiteSearch}
+          >
+            <SearchIcon />
+          </button>
           <nav className="lang-switch" aria-label={lang === 'fa' ? 'زبان' : 'Language'}>
             <Link to={lang === 'fa' ? loc.pathname + loc.search : otherHref} hrefLang="fa" lang="fa" aria-current={lang === 'fa' ? 'true' : undefined}>
               FA
@@ -488,6 +536,12 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
         </div>
       </nav>
     </header>
+    {searchOpen && (
+      <Suspense fallback={null}>
+        <SiteSearch lang={lang} onClose={closeSearch} />
+      </Suspense>
+    )}
+    </>
   )
 }
 

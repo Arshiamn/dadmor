@@ -1,4 +1,5 @@
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 import { defineConfig, type Plugin } from 'vite'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -39,7 +40,13 @@ function pagesManifest(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig(({ isSsrBuild }) => ({
-  plugins: [react(), pagesManifest()],
+  /* tailwindcss() exists ONLY for the Liquid Glass search component
+     (src/styles/glass-tailwind.css, imported by the lazy SiteSearch
+     chunk): the kit's markup is written in Tailwind utilities. No other
+     stylesheet uses Tailwind directives, so the rest of the site's CSS
+     pipeline is untouched, and the generated utilities land in the
+     search chunk, not in the main bundle. */
+  plugins: [react(), tailwindcss(), pagesManifest()],
   build: {
     /* The prerenderer reads the client manifest to modulepreload each
        page's own component + data chunks in its HTML head, so they
