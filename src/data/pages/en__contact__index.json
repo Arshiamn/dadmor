@@ -32,7 +32,7 @@
     },
     {
       "t": "group",
-      "class": "page-head container",
+      "class": "page-head container contact-head",
       "blocks": [
         {
           "t": "raw",
@@ -43,6 +43,21 @@
         {
           "t": "p",
           "html": "Tell us what you need and by when. If you have a brief from the estimator, paste it into the message."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Other ways to reach us"
+        },
+        {
+          "t": "p",
+          "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
         }
       ]
     },
@@ -99,17 +114,8 @@
         },
         {
           "t": "group",
-          "class": "contact-side",
+          "class": "contact-steps",
           "blocks": [
-            {
-              "t": "heading",
-              "level": 2,
-              "html": "Other ways to reach us"
-            },
-            {
-              "t": "p",
-              "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
-            },
             {
               "t": "heading",
               "level": 2,

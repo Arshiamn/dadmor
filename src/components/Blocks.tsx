@@ -8,7 +8,7 @@ import FaqAccordion, { type FaqEntry } from './FaqAccordion'
 import ArticlesIndex from './ArticlesIndex'
 import { WorkIndex, WorkDetail, WorkSamples } from './Work'
 import type { WorkCategory } from '../data/workIndex'
-import { ChannelLinks, CHANNEL_CAPTIONS } from './Chrome'
+import { ChannelIndex, CHANNEL_CAPTIONS } from './Chrome'
 import HomeLionContactCta from './HomeLionContactCta'
 
 function stripH3(html: string): string {
@@ -248,16 +248,18 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
           </section>
         )
       }
-      /* The contact side column ("other ways") gets the channel pills right
-         after its heading — the contact options are not footer-only.
-         v27 (owner order 2026-11-06): each pill carries its purpose text
-         directly underneath it (no channel name — the pill already names
-         it), and the three items stack VERTICALLY: Email, then Telegram,
-         then WhatsApp. The three purpose sentences that used to sit below
-         the pills are removed from the contact data — the captions carry
-         that text now, so it is not duplicated. */
+      /* The contact page's channels section ("other ways") gets the
+         channel index right after its heading — the contact options are
+         not footer-only. v27 (owner order 2026-11-06) stacked the three
+         channels VERTICALLY (Email, then Telegram, then WhatsApp), each
+         with its purpose caption; the redesign of 2026-12-04 keeps that
+         order and those captions but presents them as an editorial
+         index of large hairline rows (ChannelIndex) instead of pills,
+         which the owner read as AI-generated. The three purpose
+         sentences stay out of the contact data — the captions carry
+         that text, so it is not duplicated. */
       const side = cls.includes('contact-side') ? (
-        <ChannelLinks captions={CHANNEL_CAPTIONS[lang]} layout="vertical" />
+        <ChannelIndex captions={CHANNEL_CAPTIONS[lang]} lang={lang} />
       ) : null
       const isHomeContact = cls.split(' ').includes('home-contact')
       const rendered = inner.map((ib, i) =>

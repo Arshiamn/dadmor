@@ -220,6 +220,82 @@ export function ChannelLinks({
   )
 }
 
+/* The contact page's channel index (redesign 2026-12-04, owner order:
+   the page read as AI-generated with the pill row). The three direct
+   channels are presented as an editorial index instead of pills: one
+   large tappable row per channel with a hairline rule, the designed
+   icon bare (no circle, no chip), the channel name set large, its
+   purpose caption from CHANNEL_CAPTIONS, the address/handle in mono,
+   and a forward arrow at the far end. Used ONLY on the contact page
+   (Blocks.tsx, the contact-side group); the footer and the home strip
+   keep ChannelLinks. */
+export function ChannelIndex({
+  captions,
+  lang,
+}: {
+  captions: { email: string; telegram: string; whatsapp: string }
+  lang: Lang
+}) {
+  const names =
+    lang === 'fa'
+      ? { email: 'ایمیل', telegram: 'تلگرام', whatsapp: 'واتس اپ' }
+      : { email: 'Email', telegram: 'Telegram', whatsapp: 'WhatsApp' }
+  const arrow = lang === 'fa' ? '←' : '→'
+  const rows = [
+    {
+      key: 'email',
+      name: names.email,
+      value: CONTACT.email,
+      caption: captions.email,
+      href: `mailto:${CONTACT.email}`,
+      external: false,
+      icon: <EmailIcon />,
+    },
+    {
+      key: 'telegram',
+      name: names.telegram,
+      value: CONTACT.telegramHandle,
+      caption: captions.telegram,
+      href: CONTACT.telegram,
+      external: true,
+      icon: <TelegramIcon />,
+    },
+    {
+      key: 'whatsapp',
+      name: names.whatsapp,
+      value: CONTACT.whatsappLabel,
+      caption: captions.whatsapp,
+      href: CONTACT.whatsapp,
+      external: true,
+      icon: <WhatsAppIcon />,
+    },
+  ]
+  return (
+    <div className="channel-index">
+      {rows.map((r) => (
+        <a
+          key={r.key}
+          className="channel-index-row"
+          href={r.href}
+          {...(r.external ? { target: '_blank', rel: 'noreferrer' } : {})}
+        >
+          <span className="channel-index-icon">{r.icon}</span>
+          <span className="channel-index-main">
+            <span className="channel-index-name">{r.name}</span>
+            <span className="channel-index-caption">{r.caption}</span>
+          </span>
+          <span className="channel-index-value" dir="ltr">
+            {r.value}
+          </span>
+          <span className="channel-index-arrow" aria-hidden="true">
+            {arrow}
+          </span>
+        </a>
+      ))}
+    </div>
+  )
+}
+
 /* Designed channel icons (hand-drawn for dadmor, inline SVG, no emoji,
    no stock-icon-library look). v5 §5.9. */
 export function TelegramIcon() {
