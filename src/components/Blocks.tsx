@@ -1,10 +1,10 @@
 /* Block renderer — turns the extracted v4 page blocks into React.
    Copy is verbatim (inner HTML preserved). Presentation is v5. */
-import { useId, useState } from 'react'
 import type { Block, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import DotStream from './DotStream'
 import ContactForm from './ContactForm'
+import FaqAccordion, { type FaqEntry } from './FaqAccordion'
 import ArticlesIndex from './ArticlesIndex'
 import { ChannelLinks, CHANNEL_CAPTIONS } from './Chrome'
 import HomeLionContactCta from './HomeLionContactCta'
@@ -47,8 +47,10 @@ function withServiceIcon(html: string, index: number): string {
 }
 
 function FaqItem({ q, aHtml }: { q: string; aHtml: string }) {
-  // The HOME faq is static in v4 (h3 + answer, always visible) — only the
-  // FAQ page is an accordion. Keep it that way.
+  // Fallback for a stray faq-item block outside the home FAQ grid (the
+  // grid itself is intercepted in the group renderer and becomes a
+  // Dissolve accordion, owner order 2026-12-04): static h3 + answer,
+  // always visible, as the home FAQ was in v4.
   return (
     <div className="home-faq-item">
       <h3 className="glitchable">{q}</h3>
@@ -57,33 +59,49 @@ function FaqItem({ q, aHtml }: { q: string; aHtml: string }) {
   )
 }
 
-function FaqGroup({ cls, inner, lang }: { cls: string; inner: Block[]; lang: Lang }) {
-  // The FAQ page items are v4 accordions: h3.faq-q > button + .faq-a,
-  // hidden until opened (the +/- indicator comes from legacy CSS).
-  // v33: the question heading is an h2, not h3 — the FAQ page has no
-  // h2 above the items, so h3 skipped a level (R-39). .faq-q is
-  // class-based (margin 0, body size), so the look is unchanged.
-  // The button now also carries aria-controls + the answer region an
-  // id (useId), so assistive tech can find the panel.
-  const [open, setOpen] = useState(false)
-  const answerId = useId()
-  const heading = inner.find((b) => b.t === 'heading')
-  const q = String((heading?.html as string) ?? '').replace(/<[^>]+>/g, '')
-  const answer = inner.filter((b) => b !== heading)
-  return (
-    <div className={cls}>
-      <h2 className="faq-q glitchable">
-        <button type="button" aria-expanded={open} aria-controls={answerId} onClick={() => setOpen((v) => !v)}>
-          {q}
-        </button>
-      </h2>
-      {open && (
-        <div className="faq-a" id={answerId}>
-          {answer.map((ib, i) => renderBlock(ib, i, lang))}
-        </div>
-      )}
-    </div>
-  )
+/* Q&A sections run on the Dissolve accordion (owner order 2026-12-04,
+   replacing the v4-style FaqGroup toggle). A faq-list group (the FAQ
+   page, the six service pages) becomes ONE accordion: the question is
+   the item's heading text, the answer is the item's remaining blocks,
+   rendered exactly as before. Copy is untouched; only the presentation
+   component changed. */
+function FaqListAccordion({ inner, lang }: { inner: Block[]; lang: Lang }) {
+  const items: FaqEntry[] = inner
+    .filter((b) => b.t === 'group' && ((b.class as string) ?? '').split(' ').includes('faq-item'))
+    .map((item, i) => {
+      const blocks = (item.blocks as Block[]) ?? []
+      const heading = blocks.find((b) => b.t === 'heading')
+      const q = String((heading?.html as string) ?? '').replace(/<[^>]+>/g, '')
+      const answer = blocks.filter((b) => b !== heading)
+      return {
+        value: `q${i + 1}`,
+        title: q,
+        content: <>{answer.map((ab, j) => renderBlock(ab, j, lang))}</>,
+      }
+    })
+  return <FaqAccordion items={items} titleAs="h2" />
+}
+
+/* Article FAQ sections carry their Q&A as one raw HTML list
+   (.art-faq-item > h3 + p..., uniform across all articles, FA and EN):
+   split it back into entries for the same accordion. The answer HTML
+   stays verbatim, only the wrapping presentation changes. */
+function ArticleFaq({ html }: { html: string }) {
+  const items: FaqEntry[] = html
+    .split('<div class="art-faq-item">')
+    .slice(1)
+    .map((part, i) => {
+      const m = part.match(/<h3[^>]*>([\s\S]*?)<\/h3>/)
+      const title = (m ? m[1] : '').replace(/<[^>]+>/g, '')
+      const rest = m ? part.slice((m.index ?? 0) + m[0].length) : part
+      const answerHtml = rest.replace(/(<\/div>\s*)+$/, '').trim()
+      return {
+        value: `q${i + 1}`,
+        title,
+        content: <div dangerouslySetInnerHTML={{ __html: answerHtml }} />,
+      }
+    })
+  return <FaqAccordion items={items} />
 }
 
 export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode {
@@ -179,10 +197,49 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       if (cls.includes('form-fallback') || cls.includes('form-success')) {
         return null
       }
-      // The FAQ page items are group.faq-item (heading + faq-a group), not
-      // faq-item blocks — render them as the same accordion as the home FAQ.
-      if (cls.split(' ').includes('faq-item')) {
-        return <FaqGroup key={key} cls={cls} inner={inner} lang={lang} />
+      // Q&A sections run on the Dissolve accordion (owner order
+      // 2026-12-04). A faq-list (FAQ page, service pages) becomes one
+      // accordion over its faq-item groups; the home FAQ grid becomes
+      // one accordion over its faq-item blocks; an article FAQ section
+      // keeps its heading and turns its raw Q&A list into the same
+      // accordion. A stray faq-item group outside a faq-list (none in
+      // the current data) falls through to the plain section render,
+      // which shows its heading and answer statically.
+      if (cls.split(' ').includes('faq-list')) {
+        return (
+          <section key={key} className={cls}>
+            <FaqListAccordion inner={inner} lang={lang} />
+          </section>
+        )
+      }
+      if (cls.split(' ').includes('home-faq-grid')) {
+        const items: FaqEntry[] = inner
+          .filter((b) => b.t === 'faq-item')
+          .map((b, i) => ({
+            value: `q${i + 1}`,
+            title: b.q as string,
+            content: <div dangerouslySetInnerHTML={{ __html: stripH3(b.a_html as string) }} />,
+          }))
+        if (items.length) {
+          return (
+            <section key={key} className={cls}>
+              <FaqAccordion items={items} />
+            </section>
+          )
+        }
+      }
+      if (cls.split(' ').includes('art-faq')) {
+        return (
+          <section key={key} className={cls}>
+            {inner.map((ib, i) =>
+              ib.t === 'raw' && ((ib.html as string) ?? '').includes('art-faq-list') ? (
+                <ArticleFaq key={i} html={ib.html as string} />
+              ) : (
+                renderBlock(ib, i, lang)
+              ),
+            )}
+          </section>
+        )
       }
       /* The contact side column ("other ways") gets the channel pills right
          after its heading — the contact options are not footer-only.
