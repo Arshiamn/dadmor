@@ -178,7 +178,28 @@ function Shell() {
   // Wave duration (1400ms), origin and preserveDrawingBuffer are
   // unchanged.
   const themeTimers = useRef<ReturnType<typeof setTimeout>[]>([])
+  // v34 (2026-12-04): second-click jump fix. A click landing while the
+  // wave is still running must NOT start a second view transition: the
+  // browser tears the running transition down the instant the new one
+  // starts (measured: VT1 finished at the second click, its 1400ms wave
+  // ~40% shown), flashes the bare intermediate theme until the new
+  // transition is ready, then restarts the wave from zero — the visible
+  // "jump". It also fixes the residual stale-read race: apply() runs
+  // inside the VT update callback, which lands 200-500ms after the
+  // click on this heavy page, so a fast second click read the OLD
+  // data-theme and computed the same target as the first click (two
+  // clicks from dark ended on light). Now a mid-wave click only flips
+  // a pending flag; when the running transition settles, one queued
+  // toggle runs with its own full wave. The wave itself (CSS keyframes,
+  // 1400ms, origin from the toggle button) is untouched.
+  const themeVtInFlight = useRef(false)
+  const themeFlipPending = useRef(false)
+  const themeVtGen = useRef(0)
   const toggleTheme = () => {
+    if (themeVtInFlight.current) {
+      themeFlipPending.current = !themeFlipPending.current
+      return
+    }
     const current: Theme =
       document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'
     const next: Theme = current === 'dark' ? 'light' : 'dark'
@@ -208,6 +229,22 @@ function Shell() {
         }
         document.documentElement.classList.add('theme-anim')
         const vt = doc.startViewTransition(apply)
+        // v34: mark the transition in flight and wire the settle hook
+        // that releases the guard and runs one queued flip, if any.
+        // The generation counter keeps a stale settle (an older
+        // transition's finished / safety net) from releasing the guard
+        // of a newer transition.
+        const vtGen = ++themeVtGen.current
+        themeVtInFlight.current = true
+        const settleVt = () => {
+          if (themeVtGen.current !== vtGen) return
+          themeVtInFlight.current = false
+          if (themeFlipPending.current) {
+            themeFlipPending.current = false
+            toggleTheme()
+          }
+        }
+        vt.finished.then(settleVt, settleVt)
         // Do NOT remove theme-anim on vt.finished: it resolved at
         // ~800ms while the wave is 1400ms, which cut the wave off
         // mid-flight and flickered. Removed by timers instead: 1500ms
@@ -215,7 +252,6 @@ function Shell() {
         // the theme if the transition stalled.
         // v33 race fix: clear any timers from a previous toggle first,
         // so a stale safety net can never revert this toggle.
-        void vt
         themeTimers.current.forEach(clearTimeout)
         themeTimers.current = []
         themeTimers.current.push(
@@ -227,11 +263,19 @@ function Shell() {
           window.setTimeout(() => {
             if (document.documentElement.getAttribute('data-theme') !== next) apply()
             document.documentElement.classList.remove('theme-anim')
+            // v34 safety net for the guard itself: if this transition's
+            // finished promise somehow never settled, release the guard
+            // here so the toggle can never get stuck.
+            settleVt()
           }, 2000),
         )
       } catch {
         themeTimers.current.forEach(clearTimeout)
         themeTimers.current = []
+        // v34: never leave the in-flight guard stuck on the error path.
+        themeVtGen.current++
+        themeVtInFlight.current = false
+        themeFlipPending.current = false
         document.documentElement.classList.remove('theme-anim')
         apply()
       }
