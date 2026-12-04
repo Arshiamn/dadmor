@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "predev": "node scripts/restore-assets.mjs",
+    "predev": "node scripts/bootstrap.mjs",
     "dev": "vite",
     "fetch-assets": "node scripts/restore-assets.mjs",
     "prebuild": "node scripts/restore-assets.mjs",
