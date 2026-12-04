@@ -55,6 +55,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       read: "۹ دقیقه خواندن",
     },
     {
+      href: "/articles/website-maintenance-support/",
+      cover: "/covers/cover-support-card.webp",
+      alt: "کاور مقاله: مغازه‌ای کوچک با آچار خندان و تخته چک‌لیستی که رویش تیک سبز خورده است",
+      category: "بعد از تحویل سایت",
+      title: "پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده",
+      excerpt: "سایت را تحویل گرفته‌اید و ماهانه برای پشتیبانی پول می‌دهید، ولی نمی‌دانید دقیقا چه کاری باید انجام شود. این مقاله فهرست کارهای ثابت پشتیبانی را می‌گوید، مرزش را با کارهای تازه روشن می‌کند و نشان می‌دهد با یک گزارش ساده چطور انجام شدنش را چک کنید.",
+      date: "۱۳ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/connect-shop-to-torob/",
       cover: "/covers/cover-torob-card.webp",
       alt: "کاور مقاله: چند مغازه کنار هم با برچسب قیمت و ذره‌بینی که روی یکی از مغازه‌ها گرفته شده است",
@@ -205,6 +215,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       excerpt: "WordPress gets going fast, and a custom site is built for you; but which one is right for your work? This article puts the two side by side so your choice is made with open eyes.",
       date: "4 December 2026",
       read: "9 min read",
+    },
+    {
+      href: "/en/articles/website-maintenance-support/",
+      cover: "/covers/cover-support-card.webp",
+      alt: "Article cover: a small shop with a smiling wrench and a checklist clipboard with a green checkmark",
+      category: "After your site launches",
+      title: "What does website support include? And how do you know it got done",
+      excerpt: "You took delivery of your site and pay for support every month, but you do not know exactly what work should be done. This article lists the fixed support tasks, draws the line between support and new work, and shows how a simple report lets you check it got done.",
+      date: "4 December 2026",
+      read: "8 min read",
     },
     {
       href: "/en/articles/connect-shop-to-torob/",

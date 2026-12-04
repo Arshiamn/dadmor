@@ -428,6 +428,13 @@
       "hero": false
     },
     {
+      "path": "articles/website-maintenance-support/index.html",
+      "lang": "fa",
+      "title": "پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/project-scope/index.html",
       "lang": "fa",
       "title": "Scope پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
@@ -529,6 +536,13 @@
       "path": "en/articles/wordpress-or-custom-site/index.html",
       "lang": "en",
       "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/website-maintenance-support/index.html",
+      "lang": "en",
+      "title": "What does website support include? And how do you know it got done | dadmor",
       "blocks": 16,
       "hero": false
     },
