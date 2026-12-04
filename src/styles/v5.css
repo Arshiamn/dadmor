@@ -2519,6 +2519,23 @@ pre { overflow: auto; }
   .tool-output { position: static; }
 }
 
+/* Thinking orb (dissolve) at the top of the tools' result column —
+   2026-12-04 (owner request). The orb core reads --dissolve-* custom
+   properties off its host element; map them onto dadmor tokens so the
+   dots are the brand violet, the done check the live graphics green
+   and the (unused-by-tools) error state the error colour, in both
+   themes. */
+.tool-orb-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-4);
+}
+.tool-orb {
+  --dissolve-foreground: var(--color-primary);
+  --dissolve-success: var(--color-live-graphics);
+  --dissolve-danger: var(--color-error);
+}
+
 /* (C) Light-mode hero stats — REMOVED 2026-11-16 at the owner's
    request: she reviewed the screenshot and did not want the chip
    background behind the light-mode hero stats. The stats keep
@@ -3684,91 +3701,4 @@ html[lang="en"] .art-summary li::before {
 }
 :root[data-theme="light"] .dot-stream-edge .marquee-dot:nth-child(24n+1)::after {
   box-shadow: 0 0 8px 2px rgba(0, 107, 67, 0.35);
-}
-
-/* =====================================================================
-   2026-12-04: Dissolve accordion on every Q&A section (owner order:
-   the dissolve.rselmi.com accordion «هرجای سایت که سوال بود و سوال
-   جواب میدیم»). The component (src/components/dissolve) reads its
-   colours from --dissolve-* variables and its base rules use :where(),
-   so the mapping and refinements below win. Both themes follow from
-   the site tokens; the green stays a single sparing signal (the open
-   item's chevron), the violet carries hover and the open title.
-   ===================================================================== */
-.dadmor-faq {
-  --dissolve-border: var(--color-border);
-  --dissolve-foreground: var(--color-foreground);
-  --dissolve-muted: var(--color-muted-foreground);
-  --dissolve-accent: var(--color-primary);
-}
-/* The core hairlines only the gaps between items; the old FAQ lists
-   also ruled the first item's top and the list's bottom. */
-.dadmor-faq .dissolve-accordion-item:first-child {
-  border-top: 1px solid var(--dissolve-border);
-}
-.dadmor-faq {
-  border-bottom: 1px solid var(--dissolve-border);
-}
-.dadmor-faq .dissolve-accordion-trigger {
-  text-align: start;
-}
-.dadmor-faq .dissolve-accordion-title {
-  font-size: var(--text-body);
-  font-weight: 600;
-  line-height: 1.7;
-}
-.dadmor-faq .dissolve-accordion-trigger:hover .dissolve-accordion-title {
-  color: var(--color-primary);
-}
-.dadmor-faq .dissolve-accordion-item[data-state="open"] .dissolve-accordion-title {
-  color: var(--color-primary);
-}
-.dadmor-faq .dissolve-accordion-item[data-state="open"] .dissolve-accordion-chevron {
-  color: var(--color-live);
-}
-.dadmor-faq .dissolve-accordion-content {
-  font-size: var(--text-body);
-  line-height: 1.9;
-}
-.dadmor-faq .dissolve-accordion-content p {
-  margin: 0 0 var(--space-2);
-}
-.dadmor-faq .dissolve-accordion-content p:last-child {
-  margin-bottom: 0;
-}
-/* Service and FAQ-page answers arrive wrapped in the v4 .faq-a group,
-   whose own bottom padding would double the component's. */
-.dadmor-faq .faq-a,
-.faq-static .faq-a {
-  padding-bottom: 0;
-}
-/* The home FAQ was a two-column static grid; as one accordion it is a
-   single column (same specificity as the legacy media-query rule,
-   later in the cascade). */
-.home-faq .home-faq-grid {
-  display: block;
-}
-/* Static fallback (prerender, no-JS, pre-hydration): the same hairline
-   language with every answer visible, so the served HTML keeps the
-   full Q&A text the accordion collapses visually. */
-.faq-static-item {
-  border-top: var(--border-width) solid var(--color-border);
-  padding-block: var(--space-4);
-}
-.faq-static-item:last-child {
-  border-bottom: var(--border-width) solid var(--color-border);
-}
-.faq-static-q {
-  margin: 0 0 var(--space-2);
-  font-size: var(--text-body);
-}
-.faq-static-a {
-  color: var(--color-muted-foreground);
-  line-height: 1.9;
-}
-.faq-static-a p {
-  margin: 0 0 var(--space-2);
-}
-.faq-static-a p:last-child {
-  margin-bottom: 0;
 }

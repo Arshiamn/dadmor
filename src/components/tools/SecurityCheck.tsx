@@ -7,6 +7,7 @@
    - never asks passwords / secret URLs / internal IPs; never diagnoses */
 import { useMemo, useState } from 'react'
 import { securityData, faDigits, t, type Lang } from '../../lib/tools'
+import { useToolOrb, ToolOrbBadge } from './ToolOrb'
 
 const OPTS = [
   { key: 'yes', pts: 2 },
@@ -46,6 +47,11 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
     }
     return list
   }, [answers, SC, T, lang])
+
+  /* Thinking orb: breathes while answering; when the 12th answer lands
+     it thinks for a beat, then the result is revealed with the done
+     check (see ToolOrb.tsx). */
+  const { orbState, revealed } = useToolOrb(score.answered === 12)
 
   const band = score.score >= 20 ? (T.band1 as string[]) : score.score >= 12 ? (T.band2 as string[]) : (T.band3 as string[])
   const top3 = actions.slice(0, 3)
@@ -106,10 +112,11 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
       <p className="tool-hint">{(T.progress as string).replace('{n}', faDigits(score.answered, lang))}</p>
       </div>
       <div className="tool-output" aria-live="polite">
+        <ToolOrbBadge state={orbState} />
         {score.answered < 12 && (
           <p className="brief-empty">{(T.needAll as string).replace('{n}', faDigits(12 - score.answered, lang))}</p>
         )}
-        {score.answered === 12 && (
+        {score.answered === 12 && revealed && (
           <>
             <h2 className="glitchable">{(T.result as string).replace('{score}', faDigits(score.score, lang))}</h2>
             {/* The band sentence IS the verdict — set it apart so it reads
