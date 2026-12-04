@@ -1,0 +1,460 @@
+{
+  "path": "en/articles/connect-shop-to-torob/index.html",
+  "lang": "en",
+  "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
+  "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+  "canonical": "https://dadmor.com/en/articles/connect-shop-to-torob/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/connect-shop-to-torob/",
+    "en": "https://dadmor.com/en/articles/connect-shop-to-torob/",
+    "x-default": "https://dadmor.com/articles/connect-shop-to-torob/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
+    "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+    "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
+    "image": "https://dadmor.com/covers/cover-torob.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How do I connect my shop to Torob? From requirements to live products",
+      "image": "https://dadmor.com/covers/cover-torob.png",
+      "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/connect-shop-to-torob/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does it take to register a shop on Torob?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Torob's experts review your request within 48 working hours at most, and the result arrives by SMS. After approval, once you charge your account and provide sample product links, Torob's guide says products are displayed within 7 to 10 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I sell on Torob without a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Torob has a separate registration route for physical shops, provided customers can visit and buy in person. But the route that turns a price-comparing visitor into an online buyer is an online shop with its own website and independent domain, and that is the route this article covers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Torob take a commission on my sales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The purchase and payment happen on your own website and the money goes directly to your account. Torob only deducts the cost of each session, a non-duplicate click that brings a customer to your site, from your account balance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my account balance runs out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your product links stop being shown on Torob until you charge the account again. Your shop and products stay exactly where they are and nothing is deleted; only the traffic from Torob pauses until the next charge."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How do I connect my shop to Torob? From requirements to live products",
+          "item": "https://dadmor.com/en/articles/connect-shop-to-torob/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "class": "breadcrumb container",
+      "tag": "nav",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Connecting to Torob</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How do I connect my shop to Torob? From requirements to live products</h1>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. If your shop is not there, that customer never learns you exist. Connecting to Torob is not difficult, but it has specific requirements and steps that have to be done in order.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>4 December 2026</span><span aria-hidden=\"true\">·</span><span>9 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-torob-card.webp\" alt=\"Article cover: a row of small shops with price tags and a magnifying glass held over one of them\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">How Torob works, and where the customer comes from</a></li><li><a href=\"#sec-2\">Requirements: have these ready before you register</a></li><li><a href=\"#sec-3\">Registering your shop on Torob, step by step</a></li><li><a href=\"#sec-4\">After approval: the panel, charging your account, and product import</a></li><li><a href=\"#sec-5\">How Torob charges you</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Torob is a shopping search engine: the customer compares your product's price across shops and clicks through to your website; the purchase and payment happen on your own site, and Torob takes no commission on your sales.</li><li>An online shop must have the electronic trust symbol (Enamad) and a website on an independent domain; a shop builder's subdomain is not accepted, and your shop name must match your domain.</li><li>After registration and expert approval, you charge your account and provide sample product links; your products are then read from your site and displayed automatically, and you only pay per session out of your balance.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "When shops launch a website, their first question is usually: where do customers come from? Torob is one of the readiest answers to that question, because a Torob visitor is in the middle of buying, not browsing; they have searched for a product by name and are comparing prices side by side."
+        },
+        {
+          "t": "p",
+          "html": "This article walks the whole path of connecting a shop to Torob: how Torob works, what must be ready before registration, the registration steps themselves, what happens in the panel after approval, and what it actually costs. The steps follow Torob's own guide for sellers."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">How Torob works, and where the customer comes from</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Torob is a search engine for products and services, with thousands of online and physical shops on it. A user searches for a product, sees its price and details across different shops side by side, and clicks the shop they pick. The rest of the path is on your website:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Where does the customer come from?</strong> From the product page on Torob, by clicking your shop's name. This customer has already seen and compared the prices.",
+            "<strong>Where does the purchase happen?</strong> On your own website. The cart, the payment gateway and the delivery are all in your shop, and the money goes directly to your account; Torob plays no part in the transaction itself.",
+            "<strong>How does Torob get paid?</strong> It takes no commission on your sales. For each session, a non-duplicate click that brings a customer to your site, an amount is deducted from your account balance. A user's repeated clicks within a thirty-minute window are not charged again."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "So think of Torob as a very busy signboard on the customer's road: it brings the customer to your shop door, but whether they buy depends on the shop itself; on your price, your product page, and the trust your website builds."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Requirements: have these ready before you register</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Registration itself takes only a few minutes, but if the requirements are not ready, your request comes back at the review stage. Complete these first:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Enamad:</strong> an online shop must hold the electronic trust symbol. If you do not have it yet, or yours has expired, sort that out first; our article on the payment gateway and trust symbol covers the whole path.",
+            "<strong>A website on an independent domain:</strong> your shop's address must be your own domain. Shop builder subdomains, such as myshop.mixin.website, are not accepted. If you use a shop builder, get the independent domain from the same service and connect it to your shop.",
+            "<strong>A name that matches the domain:</strong> the name shown on Torob must be the same name as your website and should recall your domain. Using the word \"Torob\" in the shop name is also forbidden.",
+            "<strong>A shop where the purchase completes:</strong> products must be on the site with real prices and stock, and the customer must be able to go all the way to payment. Since the purchase completes on your site after the Torob click, an active payment gateway on the site is part of this readiness."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Whether your shop runs on WordPress or a shop builder makes no difference to Torob; the criteria are the independent domain and Enamad. What delays the connection is usually the lack of one of those two, not the type of site."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Registering your shop on Torob, step by step</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "The steps below follow Torob's own registration guide:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "Go to torob.com and click \"Shop registration\" in the site footer menu.",
+            "Read the \"Terms of cooperation\", \"Service tariffs\" and \"Frequently asked questions\" sections, then click \"Register shop\".",
+            "Enter your mobile number and submit the verification code sent by SMS.",
+            "When asked how you want to operate on Torob, choose \"I have an online sales website\".",
+            "Complete the form: enter your site address without www and without https, for example mystore.ir, state your Enamad status, and write the approximate number of your products.",
+            "Wait for the review. Torob's experts review the request within 48 working hours at most, and the result arrives by SMS. You can also follow up from the \"Registration history\" item in the site menu."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If your request is rejected, go back to the requirements section first; in most cases the reason is there: Enamad, the domain, or a mismatch between the name and the domain. Fix that one thing and register again."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Torob brings the customer to your shop door; <span>the purchase and the trust</span> are built on your own website.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">After approval: the panel, charging your account, and product import</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "After the approval SMS, your work continues in the shop panel. According to Torob's guide, the final steps are:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "Upload a high-quality shop logo; the size Torob asks for is 512 by 512 pixels.",
+            "Write your shop description: an introduction, your payment terms and your delivery terms.",
+            "Complete the customer support information so buyers have a way to reach you.",
+            "In the \"Official invoice details\" section, specify your business type, then charge your shop account.",
+            "Provide sample product links. After charging, your products are read from your site automatically and, per Torob's guide, are displayed within 7 to 10 days."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "From here on, your main job is keeping prices and stock correct on your own website, because Torob reads product data from there. A wrong price on your site is shown wrong on Torob too, and a customer who arrives expecting one price and sees another usually does not buy."
+        },
+        {
+          "t": "p",
+          "html": "If you get stuck anywhere along the way, Torob's seller support answers through Torob's ticketing system and the phone number 02191078676."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How Torob charges you</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Registration and creating the panel cost nothing. For your products to be displayed on Torob, you must charge your shop account. The minimum charge, according to Torob's service tariff page, is 100,000 tomans, and 10 percent VAT is added to the charge amount."
+        },
+        {
+          "t": "p",
+          "html": "The cost is deducted from your balance per session, and its tariff is tiered; it depends on the number of sessions that day, and each session is charged at its own tier rate, not at the highest tier. Under the tariff Torob has announced from the start of Mehr 1405:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "The first five sessions of each day are free.",
+            "Sessions 6 to 50 cost 800 tomans each; sessions 51 to 100 cost 1,200 tomans each; sessions 101 to 500 cost 1,600 tomans each, and the rate rises in higher tiers.",
+            "A session for an out-of-stock product is charged separately at 250 tomans; one more reason to keep your site's stock accurate."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "When your balance runs out, your links are not shown on Torob until you charge again. So treat the Torob balance like an advertising budget and manage it monthly. Torob announces the tariffs itself and they may change; always check the current figures on the service tariff page in the panel."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrapping up</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Connecting to Torob has three stages: preparing the requirements, meaning Enamad, an independent domain, and a shop where the purchase completes; registering and passing the experts' review; and charging the account so your products are read and displayed. If you do not have a website yet, or your shop sits on a shop builder's subdomain, Torob is not your first step; build your own shop first. A site built from day one with your own domain, a payment gateway, and proper product pages is ready for Torob, and for every other sales channel you add later."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your shop's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the shop is built with an independent domain, the Enamad and payment gateway path, and product pages ready to connect to Torob, and its final list is set by the written Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long does it take to register a shop on Torob?</h3><p>Torob's experts review your request within 48 working hours at most, and the result arrives by SMS. After approval, once you charge your account and provide sample product links, Torob's guide says products are displayed within 7 to 10 days.</p></div><div class=\"art-faq-item\"><h3>Can I sell on Torob without a website?</h3><p>Torob has a separate registration route for physical shops, provided customers can visit and buy in person. But the route that turns a price-comparing visitor into an online buyer is an online shop with its own website and independent domain, and that is the route this article covers.</p></div><div class=\"art-faq-item\"><h3>Does Torob take a commission on my sales?</h3><p>No. The purchase and payment happen on your own website and the money goes directly to your account. Torob only deducts the cost of each session, a non-duplicate click that brings a customer to your site, from your account balance.</p></div><div class=\"art-faq-item\"><h3>What happens if my account balance runs out?</h3><p>Your product links stop being shown on Torob until you charge the account again. Your shop and products stay exactly where they are and nothing is deleted; only the traffic from Torob pauses until the next charge.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
