@@ -472,17 +472,19 @@ h2 {
    box, so the header showed TWO lions and the wordmark squashed to
    "dadn r". The brand now uses LionWordmark (the wordmark-only SVG,
    301x78) next to the icon. ---- */
-.brand .lion-word,
-.footer-lockup .lion-word {
+.brand .lion-word {
   flex: none;
 }
 
 /* ---- (4) LINKS — a special style with its own animation, not plain text.
    Service/about links become pills: bold, soft background, border, and on
    hover they grow (scale 1.05), fill violet and glow, with a
-   direction-aware arrow. In-text links get a bold 2px underline and a
-   tinted background on hover. Footer links get a bolder weight and grow
-   slightly on hover. ---- */
+   direction-aware arrow. In-text links get one continuous thin (1px)
+   underline — skip-ink off so the line runs unbroken under the Persian
+   letterforms (owner report 2026-12-04: the old bold 2px line broke
+   into chunky segments per word; her ruling was a clean thin line or
+   none) — and a tinted background on hover. Footer links get a bolder
+   weight and grow slightly on hover. ---- */
 .service-link {
   display: inline-flex;
   align-items: center;
@@ -529,7 +531,8 @@ main p a:not(.btn):not(.service-link):not(.channel-pill),
 main li a:not(.btn):not(.service-link):not(.channel-pill) {
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: 1px;
+  text-decoration-skip-ink: none;
   text-underline-offset: 4px;
   border-radius: 4px;
   transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
@@ -1489,7 +1492,10 @@ html, body {
   font-size: var(--text-small);
 }
 
-/* Footer — shares the header's container, brand scale, and surface language. */
+/* Footer — shares the header's container and surface language. The
+   brand block (logo lockup + slogan) was removed on the owner's order
+   2026-12-04; the link columns and the contact column now fill the
+   bar and the note row below is unchanged. */
 .site-footer {
   margin-block-start: var(--space-6);
   border-top: 1px solid var(--glass-border);
@@ -1498,29 +1504,13 @@ html, body {
 }
 .site-footer > .container {
   display: grid;
-  grid-template-columns: minmax(180px, 0.9fr) minmax(0, 2.45fr) minmax(195px, 1.1fr);
+  grid-template-columns: minmax(0, 3.35fr) minmax(195px, 1.1fr);
   column-gap: clamp(24px, 3vw, 40px);
   row-gap: 24px;
   align-items: start;
 }
-.footer-brand {
-  grid-column: 1;
-  grid-row: 1;
-  padding-block-start: 2px;
-}
-/* Match the brand lockup's physical scale in the header. */
-.footer-lockup { gap: var(--space-2); }
-.footer-lockup img:first-child { height: 34px; width: auto; }
-.footer-lockup img:last-child { height: 31px; width: auto; min-width: 120px; }
-.footer-brand .tagline {
-  max-width: 24ch;
-  margin-block-start: 8px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  line-height: 1.6;
-}
 .footer-cols {
-  grid-column: 2;
+  grid-column: 1;
   grid-row: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1548,7 +1538,7 @@ html, body {
   text-decoration: underline;
 }
 .footer-contact {
-  grid-column: 3;
+  grid-column: 2;
   grid-row: 1;
   min-width: 0;
 }
@@ -1611,12 +1601,11 @@ html, body {
 }
 @media (max-width: 959.98px) {
   .site-footer > .container {
-    grid-template-columns: minmax(155px, 0.8fr) minmax(0, 2.2fr);
+    grid-template-columns: minmax(0, 1fr);
     column-gap: 24px;
     row-gap: 20px;
   }
-  .footer-brand { grid-column: 1; grid-row: 1; }
-  .footer-cols { grid-column: 2; grid-row: 1; }
+  .footer-cols { grid-column: 1; grid-row: 1; }
   .footer-contact {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -1642,14 +1631,12 @@ html, body {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 16px;
   }
-  .footer-brand,
   .footer-cols,
   .footer-contact,
   .footer-note {
     grid-column: 1;
     grid-row: auto;
   }
-  .footer-brand { padding-block-end: 2px; }
   .footer-cols {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px 20px;
@@ -2841,7 +2828,12 @@ html[lang="en"] .art-kicker {
   margin-top: var(--space-3);
 }
 
-/* ---------------------------------------------------------- index path cards */
+/* ---------------------------------------------------------- index path strip
+   «از کجا شروع کنم؟» set as a printed reader's path, not feature
+   cards: three ledger columns ruled off by hairlines, the step
+   numerals set in display type with a short leader rule, and the
+   links as plain underlined text links. No boxes, no radius, no
+   shadows (owner ruling, 2026-12-04: only this section restyled). */
 .art-path {
   padding-block: var(--space-6) var(--space-8);
 }
@@ -2857,25 +2849,43 @@ html[lang="en"] .art-kicker {
 .art-path-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
+  gap: 0;
   list-style: none;
   margin: var(--space-6) 0 0;
   padding: 0;
+  border-top: var(--border-width) solid var(--color-border);
+  border-bottom: var(--border-width) solid var(--color-border);
 }
 .art-path-row {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-  background: var(--color-surface);
-  border: var(--border-width) solid var(--color-border);
-  border-radius: var(--radius-card-lg);
   padding: var(--space-5);
 }
+.art-path-row:first-child {
+  padding-inline-start: 0;
+}
+.art-path-row:last-child {
+  padding-inline-end: 0;
+}
+.art-path-row + .art-path-row {
+  border-inline-start: var(--border-width) solid var(--color-border);
+}
 .art-path-num {
-  font-size: 1.375rem;
-  font-weight: var(--weight-heading);
-  line-height: 1.3;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-button);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.2;
   color: var(--color-primary);
+}
+.art-path-num::after {
+  content: "";
+  width: 2rem;
+  height: var(--border-width);
+  background: var(--color-border-control);
 }
 .art-path-body {
   display: block;
@@ -2892,9 +2902,25 @@ html[lang="en"] .art-kicker {
 }
 .art-path-link {
   margin-top: auto;
+  padding-top: var(--space-2);
   font-size: var(--text-small);
   font-weight: var(--weight-emphasis);
   white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-color: var(--color-border-control);
+  text-underline-offset: 5px;
+}
+.art-path-link:hover {
+  text-decoration-color: var(--color-primary);
+}
+@media (max-width: 767.98px) {
+  .art-path-row {
+    padding-inline: 0;
+  }
+  .art-path-row + .art-path-row {
+    border-inline-start: none;
+    border-top: var(--border-width) solid var(--color-border);
+  }
 }
 
 /* ------------------------------------- index search + filter (2026-11-25)
@@ -3533,7 +3559,18 @@ html[lang="en"] .art-summary li::before {
   width: 100%;
 }
 
-/* Item 14: services submenu in the header nav. */
+/* Item 14 (rebuilt 2026-12-04, UFO base): the services dropdown in
+   the header nav. UFO Timeline is the base (owner pick): a compact
+   single-column panel hanging under «خدمت ها» — one column of rows,
+   each the service's own homepage mark (bare, in a .row-icon span,
+   dadmor violet, with its live-green accent dot), the title, and its
+   one-line gloss in muted text; row hover is a soft highlight fill.
+   The two free tools close the panel as a slim footer zone behind a
+   hairline. No group headings, no columns, no edge card, no band —
+   the bar's own green estimator CTA stays in the bar. Open state is
+   React-driven (the .open class): hover and click on desktop, tap
+   in the mobile menu, Escape closes. The old plain .nav-submenu and
+   the same-day wide mega panel are both gone. */
 .nav-item-sub { position: relative; }
 .nav-sub-wrap { display: inline-flex; align-items: center; }
 .nav-sub-toggle {
@@ -3550,48 +3587,132 @@ html[lang="en"] .art-summary li::before {
 }
 .nav-sub-toggle svg { transition: transform 180ms var(--ease-out); }
 .nav-item-sub.open .nav-sub-toggle svg { transform: rotate(180deg); }
-.nav-submenu {
+
+.mega-list {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
-.nav-item-sub.open .nav-submenu { display: block; }
+.nav-mega .mega-row,
+.nav-mega .mega-tool {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 10px 12px;
+  border-radius: 12px;
+  border-bottom: none;
+  white-space: normal;
+  text-decoration: none;
+  transition: background-color 150ms var(--ease-out);
+}
+.nav-mega .mega-row:hover,
+.nav-mega .mega-tool:hover { background: var(--color-primary-soft); }
+/* The homepage's own icon presentation: the marks sit BARE — no
+   chip, no border, no background — in a 44px box with the 34px
+   mark, dadmor violet (primary-bright on dark, primary on light),
+   the accent dot in live green. Mirrors the homepage's
+   .service-list > .service-row > .row-icon and .tool-row .row-icon. */
+.nav-mega .row-icon {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  color: var(--color-primary-bright);
+}
+.nav-mega .row-icon svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+  overflow: visible;
+}
+.nav-mega .row-icon [data-mark-accent] { fill: var(--color-live); stroke: none; }
+:root[data-theme="light"] .nav-mega .row-icon { color: var(--color-primary); }
+.mega-row-main { display: block; min-width: 0; }
+.mega-row-title {
+  display: block;
+  font-weight: var(--weight-emphasis);
+  color: var(--color-foreground);
+  line-height: 1.5;
+}
+.mega-row-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-small);
+  line-height: 1.65;
+  color: var(--color-muted-foreground);
+}
+/* The free-tools footer zone: a hairline, then the two slim rows. */
+.mega-foot {
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: var(--border-width) solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Mobile: the dropdown folds into the menu as a simple list of the
+   same rows under the item. */
+.nav-mega { display: none; }
+.nav-item-sub.open .nav-mega { display: block; }
+@media (max-width: 1023.98px) {
+  .nav-links {
+    max-height: calc(100dvh - var(--nav-height));
+    overflow-y: auto;
+  }
+  .nav-item-sub.open .nav-mega {
+    margin-top: var(--space-2);
+  }
+  .nav-mega .mega-row,
+  .nav-mega .mega-tool { padding: 8px; }
+}
+
+/* Desktop: the compact panel hangs under the «خدمت ها» item,
+   aligned to its inline start (UFO's proportions: one narrow
+   column). It stays mounted so the open can glide (opacity and
+   transform on the site's own ease); visibility keeps the closed
+   panel out of the tab order and away from the pointer. */
 @media (min-width: 1024px) {
-  .nav-submenu {
+  .nav-item-sub .nav-mega,
+  .nav-item-sub.open .nav-mega {
     position: absolute;
-    top: calc(100% + 6px);
+    top: calc(100% + 10px);
     inset-inline-start: 0;
-    min-width: 248px;
-    padding: var(--space-2);
+    width: 400px;
+    max-width: calc(100vw - 2 * var(--gutter));
+    max-height: calc(100dvh - var(--nav-height) - 28px);
+    overflow-y: auto;
+    z-index: 60;
+    display: block;
+    padding: var(--space-3);
     background: var(--color-surface);
     border: var(--border-width) solid var(--color-border);
-    border-radius: 14px;
-    box-shadow: var(--shadow-soft);
-    z-index: 60;
+    border-radius: 18px;
+    box-shadow: 0 24px 60px rgba(2, 2, 10, 0.5), var(--shadow-soft);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition:
+      opacity 180ms var(--ease-out),
+      transform 180ms var(--ease-out),
+      visibility 0s linear 180ms;
   }
-  .nav-item-sub:hover .nav-submenu,
-  .nav-item-sub:focus-within .nav-submenu { display: block; }
-  .nav-submenu a {
-    display: flex;
-    width: 100%;
-    padding: 10px 12px;
-    border-radius: 9px;
-    border-bottom: none;
-    white-space: normal;
+  :root[data-theme="light"] .nav-item-sub .nav-mega {
+    box-shadow: 0 24px 60px rgba(80, 64, 38, 0.16), var(--shadow-soft);
   }
-  .nav-submenu a:hover { background: var(--color-primary-soft); }
-  .nav-submenu .nav-sub-all {
-    font-weight: var(--weight-emphasis);
-    border-bottom: var(--border-width) solid var(--color-border);
-    border-radius: 9px 9px 0 0;
-    margin-bottom: 4px;
+  .nav-item-sub.open .nav-mega {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+      opacity 180ms var(--ease-out),
+      transform 180ms var(--ease-out);
   }
-}
-@media (max-width: 1023.98px) {
-  .nav-submenu { padding-inline-start: var(--space-4); }
-  .nav-submenu a { min-height: var(--target-min); }
-  .nav-submenu .nav-sub-all { font-weight: var(--weight-emphasis); }
 }
 
 /* Items 7 + 11 + 6b (mobile first, owner order 2026-12-03): the scroll
@@ -3624,4 +3745,988 @@ html[lang="en"] .art-summary li::before {
   }
   .contact-lion-art { width: 36%; }
   .contact-lion-label { font-size: clamp(0.98rem, 4vw, 1.08rem); }
+}
+
+/* =====================================================================
+   2026-12-04: Dissolve accordion on every Q&A section (owner order:
+   the dissolve.rselmi.com accordion «هرجای سایت که سوال بود و سوال
+   جواب میدیم»). The component (src/components/dissolve) reads its
+   colours from --dissolve-* variables and its base rules use :where(),
+   so the mapping and refinements below win. Both themes follow from
+   the site tokens; the green stays a single sparing signal (the open
+   item's chevron), the violet carries hover and the open title.
+   ===================================================================== */
+.dadmor-faq {
+  --dissolve-border: var(--color-border);
+  --dissolve-foreground: var(--color-foreground);
+  --dissolve-muted: var(--color-muted-foreground);
+  --dissolve-accent: var(--color-primary);
+}
+/* The core hairlines only the gaps between items; the old FAQ lists
+   also ruled the first item's top and the list's bottom. */
+.dadmor-faq .dissolve-accordion-item:first-child {
+  border-top: 1px solid var(--dissolve-border);
+}
+.dadmor-faq {
+  border-bottom: 1px solid var(--dissolve-border);
+}
+.dadmor-faq .dissolve-accordion-trigger {
+  text-align: start;
+}
+.dadmor-faq .dissolve-accordion-title {
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.7;
+}
+.dadmor-faq .dissolve-accordion-trigger:hover .dissolve-accordion-title {
+  color: var(--color-primary);
+}
+.dadmor-faq .dissolve-accordion-item[data-state="open"] .dissolve-accordion-title {
+  color: var(--color-primary);
+}
+.dadmor-faq .dissolve-accordion-item[data-state="open"] .dissolve-accordion-chevron {
+  color: var(--color-live);
+}
+.dadmor-faq .dissolve-accordion-content {
+  font-size: var(--text-body);
+  line-height: 1.9;
+}
+.dadmor-faq .dissolve-accordion-content p {
+  margin: 0 0 var(--space-2);
+}
+.dadmor-faq .dissolve-accordion-content p:last-child {
+  margin-bottom: 0;
+}
+/* Service and FAQ-page answers arrive wrapped in the v4 .faq-a group,
+   whose own bottom padding would double the component's. */
+.dadmor-faq .faq-a,
+.faq-static .faq-a {
+  padding-bottom: 0;
+}
+/* The home FAQ was a two-column static grid; as one accordion it is a
+   single column (same specificity as the legacy media-query rule,
+   later in the cascade). */
+.home-faq .home-faq-grid {
+  display: block;
+}
+/* Static fallback (prerender, no-JS, pre-hydration): the same hairline
+   language with every answer visible, so the served HTML keeps the
+   full Q&A text the accordion collapses visually. */
+.faq-static-item {
+  border-top: var(--border-width) solid var(--color-border);
+  padding-block: var(--space-4);
+}
+.faq-static-item:last-child {
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+.faq-static-q {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-body);
+}
+.faq-static-a {
+  color: var(--color-muted-foreground);
+  line-height: 1.9;
+}
+.faq-static-a p {
+  margin: 0 0 var(--space-2);
+}
+.faq-static-a p:last-child {
+  margin-bottom: 0;
+}
+
+/* =====================================================================
+   2026-12-04: site search (owner order: the site had no search at
+   all). The field itself is the Liquid Glass GlassSearch component
+   (components/liquid-glass + components/SiteSearch, a lazy chunk);
+   what lives here is only dadmor's side of it: the header's search
+   button (a bare icon in the same family as the theme toggle), the
+   overlay that summons the field, and the tinted material painted in
+   dadmor's violet. The kit's Tailwind utilities stay in the lazy
+   chunk (styles/glass-tailwind.css) — nothing here depends on them.
+   ===================================================================== */
+.search-toggle {
+  position: relative;
+  width: 44px;
+  min-height: var(--target-min);
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.search-toggle:hover {
+  color: var(--color-primary-bright);
+  text-shadow: 0 0 12px rgba(140, 128, 255, 0.55);
+}
+.search-toggle:hover svg {
+  filter: drop-shadow(0 0 6px rgba(140, 128, 255, 0.8));
+}
+.search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 11vh 16px 16px;
+}
+.search-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 5, 16, 0.55);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+[data-theme="light"] .search-backdrop {
+  background: rgba(43, 34, 96, 0.32);
+}
+.search-panel {
+  position: relative;
+  width: min(92vw, 34rem);
+  font-family: var(--font-sans);
+}
+/* The tinted glass reads the host's own background colour: dadmor's
+   violet, with the token that already pairs with it for text. */
+.dadmor-search-field {
+  width: 100%;
+  color: var(--color-primary-foreground);
+  font-family: var(--font-sans);
+}
+.dadmor-search-field [data-glass-host] {
+  background: var(--color-primary);
+}
+/* The site's global :focus-visible outline (v5.css, accessibility)
+   would draw a box around the search INPUT, mid-field: the kit's
+   field shows focus in the glass itself, so the input's own outline
+   is scoped off here — and only here. */
+.dadmor-search-field input:focus-visible {
+  outline: none;
+}
+/* No Tailwind preflight ships with the search chunk (see
+   glass-tailwind.css), so the field's input and buttons would keep
+   their UA borders — a 2px inset box around the text room and outset
+   rims on the droplets. The kit's design has neither; scoped off
+   here, for these two elements inside the field only. */
+.dadmor-search-field input,
+.dadmor-search-field button {
+  border: none;
+}
+/* The kit's ghost completion (the best match silently completing
+   what you type) assumes short, app-name labels. dadmor's labels are
+   full sentences, so the ghost runs the field's whole width and
+   collides with the droplets at its end. It is hidden here; the
+   ranking, chips and results are untouched. */
+.dadmor-search-field span:has(> [class*="bg-current/15"]) {
+  display: none;
+}
+
+/* =====================================================================
+   NAVBAR VIBE (TEST ONLY, 2026-12-04 — built locally for screenshot
+   review, NOT pushed). The bar rebuilt on the vibeprompts locale-bar
+   reference Roxana picked: wordmark on one side, the nav titles
+   CENTRED as plain text links with real breathing room, and on the
+   other side the plain FA | EN language switch (the vibe pill that
+   first stood here was reverted on the owner's order, 2026-12-04),
+   a hairline, the contact link and the CTA button at the edge. The services panel goes back to the wide
+   HORIZONTAL mega layout (columns across, tools as a slim bottom
+   strip) and opens on hover with a close delay. All of it stays
+   dadmor: violet/green tokens, Vazirmatn/Inter, the site's own
+   service marks rendered bare. ===================================================== */
+
+/* ---- The bar: three zones (desktop). Wordmark at the start, the
+   link titles centred between the two groups (auto margins split
+   the slack evenly on both sides of the list), the actions group
+   at the end. The header row runs a touch wider than the content
+   container (1280 against 1120) so all three groups fit with air;
+   a true 1fr/auto/1fr centre does not fit this much furniture. ---- */
+@media (min-width: 1024px) {
+  .site-header .nav {
+    max-width: 1280px;
+    position: relative; /* anchor for the full-width services panel */
+  }
+  .site-header .nav-links { margin-inline: auto; }
+  .site-header .nav-actions { margin-inline-start: 0; }
+  /* The desktop CTA lives in the actions group; the copy inside
+     the link list serves the mobile menu only. «تماس» is a centre
+     link now (owner's written report, 2026-12-04), in the row on
+     every viewport. */
+  .nav-cta-item { display: none; }
+
+  /* ---- Centre links: air, and a calmer font (owner complaint:
+     the titles were stuck together and the font looked wrong).
+     15px at weight 500, 26px between items plus the links' own
+     padding — the labels finally read as separate words. ---- */
+  .nav-links { gap: 26px; }
+  .nav-links a {
+    padding-inline: 8px;
+    font-size: 0.9375rem;
+    font-weight: var(--weight-emphasis);
+  }
+  .nav-sub-toggle { min-height: 40px; }
+}
+@media (max-width: 1023.98px) {
+  /* The actions-side CTA is desktop furniture; the mobile menu
+     carries its own CTA row. */
+  .nav-cta-desktop { display: none; }
+}
+.nav-actions { gap: 10px; }
+
+/* ---- Language switch: the plain FA | EN text switch of the
+   pre-vibe bar, restored on the owner's order (2026-12-04) in
+   place of the vibe pill + panel. Its styles live in legacy.css
+   (.lang-switch / .lang-sep); nothing is needed here. ---- */
+
+/* ---- Actions-side CTA ---- */
+/* The CTA never wraps or shrinks: the v5 global overflow-wrap on
+   links would otherwise let a tight actions row crush it to
+   min-content and stack its label letter by letter. */
+.nav-cta-desktop {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  flex: none;
+}
+
+/* ---- Services panel: wide and HORIZONTAL again (desktop).
+   The panel anchors to the bar, not to the item: it spans the
+   bar's content width under it. The six services sit in three
+   columns across; the two free tools close it as a slim strip
+   behind the hairline. Open/close glide is the block above. ---- */
+@media (min-width: 1024px) {
+  .nav-item-sub { position: static; }
+  .nav-item-sub .nav-mega,
+  .nav-item-sub.open .nav-mega {
+    inset-inline: var(--gutter);
+    width: auto;
+    top: calc(100% + 10px);
+    max-height: none;
+    overflow: visible;
+    padding: 24px 26px 16px;
+    border-radius: 20px;
+  }
+  .mega-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px 24px;
+  }
+  .mega-list li { display: flex; }
+  .nav-mega .mega-row {
+    flex: 1;
+    padding: 12px 14px;
+  }
+  .mega-foot {
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 16px;
+    padding-top: 10px;
+  }
+  .mega-foot .mega-tool {
+    flex: 1 1 0;
+    align-items: center;
+    padding: 8px 14px;
+  }
+}
+
+/* =====================================================================
+   PLUCKED UNDERLINE (2026-12-04, owner order — the microinteractions
+   .dev plucked string under the centre nav links). Each centre link
+   carries an inline SVG string inside its .nav-link-text span, so
+   the string spans the TEXT only — it starts where the text starts
+   (after the icon) and ends where the text ends; on the pointer's
+   first real move over the link the string bends at the entry point
+   and rings flat on a damped-oscillation linear() easing. The ring
+   duration is measured per link by plucked-underline-element.ts
+   (13ms per px of string width = text width, clamped 400–1200ms)
+   and stored in --pluck-duration; the bend depth is the width ÷ 24,
+   clamped 1.5–3.5px, and the stroke is a fine 1.25px (owner
+   revision, same day: the first pass read too coarse and too close
+   to the text, so the string now also rests 4px below the text
+   box). The bend lives in the path's `d`, written once per pluck;
+   while it rings only scaleY animates, never the `d`. Driven by the
+   data-plucked / data-ringing attributes the element sets, never
+   by :hover. ==== */
+.nav-links {
+  --pluck-open: 140ms;
+  --pluck-close: 110ms;
+  --pluck-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  /* --pluck-ease is a damped oscillation: past flat, back, and
+     settled in about 2.5 cycles. */
+  --pluck-ease: linear(
+    0, 0.157, 0.424, 0.741, 1.051, 1.304, 1.471, 1.536, 1.506, 1.401, 1.247,
+    1.078, 0.923, 0.804, 0.734, 0.718, 0.749, 0.815, 0.9, 0.989, 1.065, 1.119,
+    1.146, 1.146, 1.122, 1.083, 1.036, 0.991, 0.954, 0.931, 0.922, 0.926,
+    0.942, 0.965, 0.989, 1.012, 1
+  );
+}
+
+/* The element only wires up its link, so the link stays the nav's
+   flex item. */
+plucked-underline {
+  display: contents;
+}
+
+.nav-links a[data-pluck] {
+  --pluck-x: 50%;
+  --pluck-duration: 720ms;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* The string's positioning context: the span wraps the link text
+   exactly, so a string at left:0 / width:100% inside it covers the
+   text and nothing else (not the icon, not the link's padding). */
+.nav-link-text {
+  position: relative;
+}
+
+.pluck-string {
+  position: absolute;
+  /* Hung from the text span's bottom edge, 2px of the 12px box
+     tucked back over the span, so the flat rest line (y = 6, the
+     box's middle) sits 4px below the text. The box's bottom edge
+     lands inside the link's own height, clear of the bar's bottom
+     edge and the mega panel below it. */
+  top: calc(100% - 2px);
+  left: 0;
+  width: 100%;
+  height: 12px;
+  overflow: visible;
+  pointer-events: none;
+  /* Closed into the pluck point. The negative insets leave room for
+     the swing. clip-path inset() sides are physical (top, right,
+     bottom, left), and --pluck-x is measured from the string's left
+     edge, so the open/close math holds unchanged in the RTL layout. */
+  clip-path: inset(-4px calc(100% - var(--pluck-x)) -4px var(--pluck-x));
+  transition: clip-path var(--pluck-close) var(--pluck-ease-out);
+}
+
+.pluck-string path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
+
+/* The -1px sides keep the round caps. */
+.nav-links a[data-plucked] .pluck-string {
+  clip-path: inset(-4px -1px);
+  transition-duration: var(--pluck-open);
+}
+
+/* Flattening the bend with scaleY keeps the path data fixed;
+   scaleY(0) would leave nothing to stroke. */
+.nav-links a[data-ringing] .pluck-string path {
+  transform: scaleY(0.001);
+  transition: transform var(--pluck-duration) var(--pluck-ease);
+}
+
+/* Keyboard focus shows the flat string at once (the site's global
+   :focus-visible rule already draws the focus ring). */
+.nav-links a[data-pluck]:focus-visible .pluck-string {
+  clip-path: inset(-4px -1px);
+  transition: none;
+}
+.nav-links a[data-pluck]:focus-visible .pluck-string path {
+  transform: scaleY(0.001);
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a[data-pluck] .pluck-string,
+  .nav-links a[data-pluck] .pluck-string path {
+    transition: none;
+  }
+}
+
+/* =====================================================================
+   2026-12-04: FAQ placement + proportions (owner report: on every page
+   except the homepage the questions section sat in the middle of the
+   page and its proportions were off). The FAQ block is now the LAST
+   block in the page data on every page that has one (the section
+   carries .faq-section; the homepage FAQ is untouched) and its
+   proportions are the homepage FAQ's exactly: the full .container
+   measure instead of the service-section inset, space-6 block padding,
+   the homepage's section-heading treatment, and an accordion spanning
+   the container instead of the 780px .faq-list cap or the 44rem
+   .art-section reading column it used to inherit.
+   ===================================================================== */
+.faq-section {
+  max-width: var(--container);
+  padding-block: var(--space-6);
+}
+.faq-section > h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+  color: var(--acc-section);
+}
+.faq-section .faq-list {
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+/* Article answers picked up the reading column's larger text size from
+   .art-section; FAQ answers everywhere take the homepage accordion's
+   text metrics, in the live accordion and the static fallback alike. */
+.faq-section .dissolve-accordion-content :is(p, ul, ol),
+.faq-section .faq-static-a :is(p, ul, ol) {
+  font-size: var(--text-body);
+  line-height: 1.9;
+}
+.faq-section .dissolve-accordion-content :is(ul, ol),
+.faq-section .faq-static-a :is(ul, ol) {
+  max-width: none;
+}
+
+/* =====================================================================
+   CONTACT PAGE — editorial redesign (owner order 2026-12-04: the page
+   read as AI-generated). The composition is a studio letter, not a
+   template: a typographic masthead (.contact-head, Lalezar at display
+   scale over a live-green rule), the direct channels as an editorial
+   index of large hairline rows (.channel-index, rendered by
+   ChannelIndex in Chrome.tsx), then the form as a document the visitor
+   fills — a paper surface with ledger fields (hairline row per field,
+   borderless inputs, the active row's line turning violet) — beside
+   the "what happens next" steps as a numbered ledger list. Scoped to
+   the contact page's own classes so no other page moves.
+   ===================================================================== */
+.contact-head {
+  padding-block: var(--space-7) var(--space-6);
+}
+.contact-head::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: var(--color-live);
+  margin-bottom: var(--space-5);
+}
+.contact-head h1 {
+  font-family: var(--font-button);
+  font-weight: 400;
+  font-size: clamp(3.25rem, 8vw, 5rem);
+  line-height: 1.15;
+  margin: 0 0 var(--space-4);
+}
+.contact-head p {
+  font-size: var(--text-lead);
+  max-width: var(--measure);
+  margin: 0;
+}
+
+/* Channels: an index, not a pill row. */
+.contact-side {
+  padding-block: var(--space-6) 0;
+}
+.contact-side > h2 {
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+  color: var(--acc-section);
+  margin: 0 0 var(--space-5);
+}
+.channel-index {
+  border-top: 1px solid var(--color-border);
+}
+.channel-index-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: background-color 150ms var(--ease-out);
+}
+.channel-index-row:hover {
+  background: color-mix(in srgb, var(--color-primary) 8%, transparent);
+}
+.channel-index-icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--color-primary-bright);
+}
+.channel-index-icon svg {
+  width: 26px;
+  height: 26px;
+}
+.channel-index-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.channel-index-name {
+  font-family: var(--font-button);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+.channel-index-caption {
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+.channel-index-value {
+  margin-inline-start: auto;
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+.channel-index-arrow {
+  flex: none;
+  font-size: 1.25rem;
+  color: var(--acc-section);
+  transition: transform 200ms var(--ease-out);
+}
+[dir="rtl"] .channel-index-row:hover .channel-index-arrow {
+  transform: translateX(-4px);
+}
+[dir="ltr"] .channel-index-row:hover .channel-index-arrow {
+  transform: translateX(4px);
+}
+.contact-side > p {
+  margin: var(--space-4) 0 0;
+  max-width: var(--measure);
+  color: var(--color-muted-foreground);
+}
+
+/* The form as a letter: paper surface, ledger fields. */
+.contact-form-col form {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  padding: var(--space-4) var(--space-6) var(--space-6);
+}
+@media (max-width: 640px) {
+  .contact-form-col form {
+    padding-inline: var(--space-4);
+  }
+}
+.contact-form-col .field {
+  margin: 0;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+.contact-form-col .field label,
+.contact-form-col .field legend {
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-muted-foreground);
+  margin-bottom: var(--space-2);
+}
+.contact-form-col .field input[type="text"],
+.contact-form-col .field input[type="email"],
+.contact-form-col .field select,
+.contact-form-col .field textarea {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: var(--space-1) 0;
+  min-height: 40px;
+}
+.contact-form-col .field textarea {
+  min-height: 120px;
+}
+.contact-form-col .field :is(input, select, textarea):focus-visible {
+  outline: none;
+  background: color-mix(in srgb, var(--color-primary) 7%, transparent);
+  box-shadow: inset 0 -2px 0 0 var(--color-ring);
+}
+.contact-form-col .radio {
+  display: inline-flex;
+  margin-inline-end: var(--space-5);
+}
+.contact-form-col form > .btn {
+  margin-top: var(--space-5);
+}
+.contact-form-col form > .field-hint {
+  margin-top: var(--space-3);
+}
+.contact-form-col .form-errors {
+  border: 1px solid var(--color-error);
+  border-radius: var(--radius-button);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-2);
+}
+.contact-form-col .form-success {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-live);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+}
+
+/* "What happens next": a numbered ledger list beside the letter. */
+.contact-steps h2 {
+  font-size: var(--text-h3);
+  margin-top: 0;
+}
+.contact-steps > p {
+  color: var(--color-muted-foreground);
+}
+.contact-steps ol {
+  list-style-type: persian;
+  margin: var(--space-3) 0 0;
+  padding-inline-start: 1.75em;
+}
+html[lang|="en"] .contact-steps ol {
+  list-style-type: decimal-leading-zero;
+}
+.contact-steps ol li {
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  padding-inline-start: var(--space-2);
+}
+.contact-steps ol li::marker {
+  font-family: var(--font-button);
+  font-size: 1.3em;
+  color: var(--acc-section);
+}
+
+/* =====================================================================
+   WORK SAMPLES — one design system (design-quality pass 2026-12-04).
+   The .wk-* rules were lost from this file by a later push, so the
+   /work/ index, the service samples sections and the detail heads
+   rendered unstyled; and the legacy .work-item panels were capped at
+   760px inside the 1120px container, hugging the start edge with a
+   dead void beside them. This block is the single system for every
+   work-sample surface:
+   - one measure: the site .container, panels full width, start edges
+     aligned with the section heading and the page head;
+   - one rhythm: --space-6 between entries, --space-6 panel padding,
+     --space-5 card-body padding;
+   - one type scale: panel/card titles at --text-h3, kind lines small
+     and violet, descriptions muted at body leading;
+   - one media treatment: screenshots fill a 16/10 frame (cover, top);
+     the documentation boards (a taller 1.27 sheet) sit matted in the
+     same frame on the index, and run at natural aspect inside the
+     service panels, where they are the deliverable itself.
+   ===================================================================== */
+
+/* ---------------------------------------------------------- index */
+.wk-index {
+  padding-block: var(--space-2) var(--space-7);
+}
+.wk-note {
+  margin: 0 0 var(--space-6);
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+/* The confidentiality note under the index is a bare <p> block (no
+   container), so it ran the full viewport width while everything
+   around it sits on the container measure. Put it on the measure. */
+.wk-index + p {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+  color: var(--color-muted-foreground);
+}
+.wk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+/* ---------------------------------------------------------- cards */
+.wk-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: transform 250ms var(--ease-out), border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+.wk-card:hover {
+  text-decoration: none;
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-live) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-live) 35%, transparent),
+    0 16px 36px rgba(0, 0, 0, 0.35);
+}
+.wk-card:focus-visible {
+  outline: var(--focus-width) solid var(--color-ring);
+  outline-offset: var(--focus-offset);
+}
+.wk-card-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+.wk-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 450ms var(--ease-out);
+}
+.wk-card:hover .wk-card-media img {
+  transform: scale(1.045);
+}
+/* The documentation boards are tall sheets: matted, never cropped. */
+.wk-card--documentation .wk-card-media {
+  background: var(--color-primary-soft);
+}
+.wk-card--documentation .wk-card-media img {
+  object-fit: contain;
+  box-sizing: border-box;
+  padding: var(--space-4);
+}
+.wk-card--documentation:hover .wk-card-media img {
+  transform: none;
+}
+.wk-card-chip {
+  position: absolute;
+  top: var(--space-3);
+  inset-inline-start: var(--space-3);
+  z-index: 1;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(11, 10, 20, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--glass-border);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-card-view {
+  position: absolute;
+  bottom: var(--space-3);
+  inset-inline-end: var(--space-3);
+  z-index: 1;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 200ms ease, transform 250ms var(--ease-out);
+}
+.wk-card:hover .wk-card-view,
+.wk-card:focus-visible .wk-card-view {
+  opacity: 1;
+  transform: none;
+}
+.wk-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  flex: 1;
+}
+.wk-card-title {
+  margin: 0;
+  font-size: var(--text-h3);
+  line-height: var(--leading-heading);
+  color: var(--color-foreground);
+  transition: color 200ms ease;
+}
+.wk-card:hover .wk-card-title {
+  color: var(--color-primary-bright);
+}
+.wk-card-kind {
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary-bright);
+}
+.wk-card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--color-muted-foreground);
+}
+.wk-card .dot-tag {
+  margin-top: auto;
+  padding-top: var(--space-3);
+}
+/* Featured card (Ghazal, the real client site): a full-width row. */
+.wk-card-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+.wk-card-featured .wk-card-media {
+  flex: 0 0 55%;
+  aspect-ratio: auto;
+}
+.wk-card-featured .wk-card-body {
+  justify-content: center;
+  padding: var(--space-6);
+}
+.wk-card-featured .wk-card-title {
+  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+}
+.wk-card-featured .wk-card-desc {
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+/* ------------------------------------- samples sections in services
+   One arrangement on all three service pages, the documentation page
+   as the reference: a full-width panel per sample — text zone, media
+   zone, action zone — on the section's own rhythm. The website
+   section's cards take the same panel form (media over body). */
+.wk-grid-section {
+  grid-template-columns: 1fr;
+  margin-top: var(--space-6);
+}
+.wk-grid-section .wk-card-featured {
+  flex-direction: column;
+}
+.wk-grid-section .wk-card-featured .wk-card-media {
+  flex: none;
+  aspect-ratio: 16 / 10;
+}
+.wk-grid-section .wk-card-featured .wk-card-body {
+  padding: var(--space-5);
+}
+.wk-grid-section .wk-card-desc {
+  display: block;
+  -webkit-line-clamp: none;
+  line-clamp: none;
+  overflow: visible;
+}
+.service-section .work-item,
+.service-proof .work-item {
+  max-width: none;
+}
+.service-section .work-item {
+  margin: var(--space-6) 0 0;
+  padding: var(--space-6);
+  border-radius: var(--radius-card-lg);
+  background: var(--color-surface);
+}
+.service-section .work-item-text h3 {
+  margin-top: 0;
+  font-size: var(--text-h3);
+}
+.service-section .work-item .work-desc {
+  max-width: var(--measure);
+  color: var(--color-muted-foreground);
+}
+.service-section .work-item-text .work-label {
+  max-width: var(--measure);
+}
+.service-section .doc-sample-dl {
+  margin: var(--space-5) 0 0;
+}
+
+/* --------------------------------------------------- detail pages */
+.wk-back {
+  display: inline-block;
+  margin-bottom: var(--space-5);
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-muted-foreground);
+}
+.wk-back:hover {
+  color: var(--color-primary-bright);
+}
+.wk-head-chip {
+  display: inline-block;
+  margin: 0 0 var(--space-4);
+  padding: 2px 12px;
+  border-radius: 999px;
+  border: var(--border-width) solid var(--color-border-control);
+  color: var(--color-primary-bright);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-head h1 {
+  margin-top: 0;
+}
+.wk-kind {
+  margin: 0 0 var(--space-4);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary-bright);
+}
+.wk-head > p:not([class]) {
+  max-width: var(--measure);
+}
+.wk-labels {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  max-width: var(--measure);
+  border-top: var(--border-width) solid var(--color-border);
+}
+.wk-labels li {
+  position: relative;
+  padding-block: var(--space-3);
+  padding-inline-start: var(--space-5);
+  border-bottom: var(--border-width) solid var(--color-border);
+  line-height: 1.9;
+  color: var(--color-muted-foreground);
+}
+.wk-labels li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 1.05em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-live);
+  box-shadow: 0 0 6px 1px rgba(0, 230, 118, 0.45);
+}
+.wk-head .btn-row {
+  margin-top: var(--space-6);
+}
+.wk-detail {
+  padding-bottom: var(--space-7);
+}
+.wk-detail .work-item {
+  max-width: none;
+  margin: 0;
+  padding: var(--space-6);
+  border-radius: var(--radius-card-lg);
+  background: var(--color-surface);
+}
+.wk-detail .work-gallery {
+  margin-top: 0;
+}
+/* A single shot (the documentation boards) sits centred in the panel
+   at natural aspect instead of stretching to the frame. */
+.wk-detail .work-item > .work-item-shot {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+@media (max-width: 767.98px) {
+  .wk-grid {
+    grid-template-columns: 1fr;
+  }
+  .wk-card-featured {
+    flex-direction: column;
+  }
+  .wk-card-featured .wk-card-media {
+    flex: none;
+    aspect-ratio: 16 / 10;
+  }
+  .service-section .work-item,
+  .wk-detail .work-item {
+    padding: var(--space-5);
+  }
 }

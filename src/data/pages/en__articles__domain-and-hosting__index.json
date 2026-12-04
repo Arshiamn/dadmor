@@ -434,23 +434,6 @@
     },
     {
       "t": "group",
-      "class": "service-section container art-section art-faq",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Frequently asked questions"
-        },
-        {
-          "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is an .ir domain better, or a .com?</h3><p>It depends on your customers. If your customers are inside Iran, .ir is cheaper, it is registered with your own documents, and its ownership sits under your own IRNIC handle. A .com is international and easier to use if you later want customers outside Iran. Many shops register both so nobody else can take their name. Whichever you pick, the main point stays the same: it must be in your name.</p></div><div class=\"art-faq-item\"><h3>Should I buy the hosting myself, or let the builder get it?</h3><p>Create the account yourself and buy from inside that account. Your builder can advise you on the type and size of hosting and take temporary access for installation and setup. The difference is that when your work with that builder ends, the hosting and everything on it stays with you, and you never have to negotiate to get it back.</p></div><div class=\"art-faq-item\"><h3>If the domain is currently in the builder's name, can it be transferred to me?</h3><p>Yes. Transferring a domain to your account is a routine job, and it works for both .com and .ir domains. The condition is the current owner's cooperation, because the transfer starts from inside their account. If they refuse to cooperate, follow up with the registrar itself using your business documents, such as your trust symbol and invoices. The sooner and calmer you do this, the simpler it is.</p></div><div class=\"art-faq-item\"><h3>Who renews the domain and hosting, and what happens if I forget?</h3><p>Renewal is the owner's job, which means yours. Providers usually warn the owner email several times before expiry, which is why the email on the domain must be one you actually read. If a domain expires, the site goes offline and, after a short grace period, the domain can be released and taken by someone else. Put the expiry date in your calendar on the day you buy.</p></div></div>",
-          "class": "",
-          "tag": "div"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
@@ -468,6 +451,23 @@
               "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is an .ir domain better, or a .com?</h3><p>It depends on your customers. If your customers are inside Iran, .ir is cheaper, it is registered with your own documents, and its ownership sits under your own IRNIC handle. A .com is international and easier to use if you later want customers outside Iran. Many shops register both so nobody else can take their name. Whichever you pick, the main point stays the same: it must be in your name.</p></div><div class=\"art-faq-item\"><h3>Should I buy the hosting myself, or let the builder get it?</h3><p>Create the account yourself and buy from inside that account. Your builder can advise you on the type and size of hosting and take temporary access for installation and setup. The difference is that when your work with that builder ends, the hosting and everything on it stays with you, and you never have to negotiate to get it back.</p></div><div class=\"art-faq-item\"><h3>If the domain is currently in the builder's name, can it be transferred to me?</h3><p>Yes. Transferring a domain to your account is a routine job, and it works for both .com and .ir domains. The condition is the current owner's cooperation, because the transfer starts from inside their account. If they refuse to cooperate, follow up with the registrar itself using your business documents, such as your trust symbol and invoices. The sooner and calmer you do this, the simpler it is.</p></div><div class=\"art-faq-item\"><h3>Who renews the domain and hosting, and what happens if I forget?</h3><p>Renewal is the owner's job, which means yours. Providers usually warn the owner email several times before expiry, which is why the email on the domain must be one you actually read. If a domain expires, the site goes offline and, after a short grace period, the domain can be released and taken by someone else. Put the expiry date in your calendar on the day you buy.</p></div></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     }

@@ -64,7 +64,7 @@ h2 { font-size: var(--text-h2); font-weight: var(--weight-h2); }
 h3 { font-size: var(--text-h3); font-weight: var(--weight-h2); }
 p { overflow-wrap: break-word; }
 a { color: var(--color-primary); text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 1px; }
 main a:hover { text-decoration: underline; }
 html[lang="en"] h1, html[lang="en"] h2 { letter-spacing: -0.01em; }
 html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em; }
@@ -929,23 +929,141 @@ button.btn[disabled] { opacity: 0.6; }
 .form-fallback { margin-block: var(--space-4); }
 
 /* ---------------------------------------------------------------- 404 */
+/* v34 (owner order 2026-12-04): the 404 is a designed page of this
+   site, not a centred error card. Editorial composition on the dot
+   field: a folio rule, the verdict set in Lalezar at display scale,
+   the halftone lion as the graphic counterweight, a ghost 404 behind
+   the grid, and the exits as a ruled index (home, services, articles,
+   site search). Semantic tokens only, so both themes hold. */
 .p404-main {
-  min-height: 80dvh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-5);
-  text-align: center;
-  padding: var(--space-6);
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-8) var(--space-9);
   background-image: radial-gradient(circle, var(--color-dot) var(--dot-d0), transparent calc(var(--dot-d0) + 0.5px));
   background-size: var(--dot-cell) var(--dot-cell);
 }
-.p404-lion { width: 140px; height: auto; opacity: 0.9; }
+.p404-ghost {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: -0.1em;
+  transform: translateY(-52%);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: clamp(16rem, 34vw, 28rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--color-primary);
+  opacity: 0.07;
+  pointer-events: none;
+  user-select: none;
+}
+.p404-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-7);
+  align-items: center;
+  width: min(var(--container), 100%);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.p404-main .p404-lion { justify-self: center; width: min(400px, 34vw); }
 .p404-lion svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.p404-lang { max-width: 46ch; }
-.p404-lang h1 { font-size: var(--text-h2); }
-.p404-lang .btn-row { justify-content: center; }
+.p404-folio {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block-end: var(--space-4);
+  border-block-end: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  letter-spacing: 0.06em;
+  color: var(--color-muted-foreground);
+}
+.p404-title {
+  margin-block: var(--space-6) var(--space-5);
+  font-family: var(--font-button);
+  font-weight: 400;
+  font-size: clamp(3.75rem, 9vw, 6.75rem);
+  line-height: 1.15;
+  color: var(--color-foreground);
+}
+.p404-title .p404-accent { color: var(--color-primary-bright); }
+.p404-title .p404-dot { color: var(--color-live); }
+.p404-lede {
+  max-width: 52ch;
+  font-size: var(--text-lead);
+  color: var(--color-muted-foreground);
+}
+.p404-exits {
+  margin-block-start: var(--space-7);
+  border-block-end: 1px solid var(--color-border);
+}
+.p404-exit {
+  display: grid;
+  grid-template-columns: auto minmax(0, auto) 1fr auto;
+  align-items: baseline;
+  gap: var(--space-4);
+  width: 100%;
+  padding-block: var(--space-4);
+  border: 0;
+  border-block-start: 1px solid var(--color-border);
+  background: none;
+  color: var(--color-foreground);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+.p404-exit-num {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--color-primary);
+}
+.p404-exit-label {
+  font-family: var(--font-button);
+  font-size: 1.375rem;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.p404-exit-hint {
+  justify-self: end;
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+.p404-exit-arrow {
+  color: var(--color-primary-bright);
+  transition: transform 0.25s ease;
+}
+.p404-exit:hover .p404-exit-label,
+.p404-exit:focus-visible .p404-exit-label { color: var(--color-primary-bright); }
+.p404-exit:hover .p404-exit-arrow { transform: translateX(-4px); }
+[dir="ltr"] .p404-exit:hover .p404-exit-arrow { transform: translateX(4px); }
+.p404-exit:focus-visible { outline: 2px solid var(--color-ring); outline-offset: 3px; }
+.p404-exit-keys { display: inline-flex; gap: 6px; justify-self: end; }
+.p404-exit-keys kbd {
+  padding: 2px 7px;
+  border: 1px solid var(--color-border);
+  border-block-end-width: 2px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  color: var(--color-muted-foreground);
+}
+@media (max-width: 899.98px) {
+  .p404-main { padding-block: var(--space-7) var(--space-8); }
+  .p404-grid { grid-template-columns: 1fr; gap: var(--space-6); }
+  .p404-main .p404-lion { width: min(240px, 62vw); }
+  .p404-ghost { font-size: clamp(11rem, 52vw, 16rem); }
+}
+@media (max-width: 559.98px) {
+  .p404-exit { grid-template-columns: auto 1fr auto; }
+  .p404-exit-hint { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p404-exit-arrow { transition: none; }
+}
 
 /* ---------------------------------------------------------------- print (estimator brief only) */
 @media print {

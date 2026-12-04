@@ -162,16 +162,22 @@
           "html": "<h1>Frequently asked questions</h1>",
           "class": "",
           "tag": "h1"
-        },
-        {
-          "t": "p",
-          "html": "If your question is not answered here, ask through the contact page."
         }
       ]
     },
     {
       "t": "group",
-      "class": "container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "<a class=\"btn btn-primary\" href=\"/en/contact/\">Ask through the contact page</a>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container faq-section",
       "blocks": [
         {
           "t": "group",
@@ -551,16 +557,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "p",
-          "html": "<a class=\"btn btn-primary\" href=\"/en/contact/\">Ask through the contact page</a>"
         }
       ]
     }

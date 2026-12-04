@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/start-online-shop/",
+      cover: "/covers/cover-start-online-shop-card.webp",
+      alt: "کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه",
+      category: "فروش آنلاین",
+      title: "می‌خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟",
+      excerpt: "تصمیم گرفته‌اید آنلاین بفروشید، ولی نمی‌دانید از کجا شروع کنید. این مقاله قدم‌های راه‌اندازی فروشگاه اینترنتی را به ترتیب درست می‌گوید: از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش.",
+      date: "۱۳ آذر ۱۴۰۵",
+      read: "۹ دقیقه خواندن",
+    },
+    {
+      href: "/articles/wordpress-or-custom-site/",
+      cover: "/covers/cover-wordpress-or-custom-card.webp",
+      alt: "کاور مقاله: دو مغازه کنار هم؛ یکی از بلوک‌های آماده ساخته شده و دیگری با سقف خمیده و برج کوچک، با تابلوی راهنما وسط راه",
+      category: "قبل از سفارش سایت",
+      title: "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+      excerpt: "وردپرس سریع راه می‌افتد و سایت اختصاصی برای شما ساخته می‌شود؛ ولی کدام برای کار شما درست است؟ این مقاله هر دو را کنار هم می‌گذارد تا انتخابتان با چشم باز باشد.",
+      date: "۱۳ آذر ۱۴۰۵",
+      read: "۹ دقیقه خواندن",
+    },
+    {
       href: "/articles/website-maintenance-support/",
       cover: "/covers/cover-support-card.webp",
       alt: "کاور مقاله: مغازه‌ای کوچک با آچار خندان و تخته چک‌لیستی که رویش تیک سبز خورده است",
@@ -176,6 +196,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/start-online-shop/",
+      cover: "/covers/cover-start-online-shop-card.webp",
+      alt: "Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes",
+      category: "Selling online",
+      title: "I want to start an online shop. Where do I begin?",
+      excerpt: "You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.",
+      date: "4 December 2026",
+      read: "9 min read",
+    },
+    {
+      href: "/en/articles/wordpress-or-custom-site/",
+      cover: "/covers/cover-wordpress-or-custom-card.webp",
+      alt: "Article cover: two shops side by side, one built from ready-made blocks and the other with a curved roof and a small tower, with a signpost between them",
+      category: "Before you order a website",
+      title: "WordPress or a custom site? How to choose so you do not regret it later",
+      excerpt: "WordPress gets going fast, and a custom site is built for you; but which one is right for your work? This article puts the two side by side so your choice is made with open eyes.",
+      date: "4 December 2026",
+      read: "9 min read",
+    },
     {
       href: "/en/articles/website-maintenance-support/",
       cover: "/covers/cover-support-card.webp",

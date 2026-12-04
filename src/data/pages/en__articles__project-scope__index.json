@@ -361,23 +361,6 @@
     },
     {
       "t": "group",
-      "class": "service-section container art-section art-faq",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Frequently asked questions"
-        },
-        {
-          "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is a project scope?</h3><p>A short document that says what will be built, for whom, with what content, in what time, and by what measure it counts as finished. It is not a legal contract and not a quote; it is the shared picture both sides hold before money and time get spent.</p></div><div class=\"art-faq-item\"><h3>What is the most important part of a scope?</h3><p>Not the feature list. It is the out of scope section: the things that are explicitly not part of the project. Most fights are about work one side assumed was in and the other assumed was out.</p></div><div class=\"art-faq-item\"><h3>How many sections does the dadmor template have?</h3><p>Ten: project goal, audience and customer, pages, features, content, connections, out of scope, schedule and delivery points, acceptance criteria, and changes after signing. For most website projects, those ten sections are enough.</p></div><div class=\"art-faq-item\"><h3>What happens without a scope?</h3><p>Each side builds the project in their own head, and on delivery day two different products are sitting on the table. Its classic fights are familiar: “Just add one page.”, “I thought payment was included.” and “It was supposed to be ready before the holiday.”</p></div></div>",
-          "class": "",
-          "tag": "div"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
@@ -395,6 +378,23 @@
               "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is a project scope?</h3><p>A short document that says what will be built, for whom, with what content, in what time, and by what measure it counts as finished. It is not a legal contract and not a quote; it is the shared picture both sides hold before money and time get spent.</p></div><div class=\"art-faq-item\"><h3>What is the most important part of a scope?</h3><p>Not the feature list. It is the out of scope section: the things that are explicitly not part of the project. Most fights are about work one side assumed was in and the other assumed was out.</p></div><div class=\"art-faq-item\"><h3>How many sections does the dadmor template have?</h3><p>Ten: project goal, audience and customer, pages, features, content, connections, out of scope, schedule and delivery points, acceptance criteria, and changes after signing. For most website projects, those ten sections are enough.</p></div><div class=\"art-faq-item\"><h3>What happens without a scope?</h3><p>Each side builds the project in their own head, and on delivery day two different products are sitting on the table. Its classic fights are familiar: “Just add one page.”, “I thought payment was included.” and “It was supposed to be ready before the holiday.”</p></div></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     }
