@@ -6,9 +6,12 @@
    display:contents, see v5.css).
 
    A longer string rings longer and lower, so each underline's timing
-   comes from its own width: the ring duration is 13ms per pixel of
-   string width, clamped 400–1200ms, stored in --pluck-duration; the
-   bend depth is the width ÷ 18, clamped 2–5px, with the quadratic
+   comes from its own width: the string's box is the link's TEXT span
+   (.nav-link-text in Chrome.tsx), so the measured width is the text
+   width, and the ring duration is 13ms per pixel of it, clamped
+   400–1200ms, stored in --pluck-duration; the bend depth is the
+   width ÷ 24, clamped 1.5–3.5px (owner revision 2026-12-04: a finer,
+   softer bend than the reference's ÷ 18 / 2–5px), with the quadratic
    control point at y = 6 + 2 × depth. The bend is written into the
    path's `d` once per pluck; while the string rings only scaleY
    animates, never the `d`. The effect is driven by the data-plucked
@@ -60,8 +63,10 @@ class PluckedUnderline extends HTMLElement {
     function pluck(clientX: number) {
       const box = string.getBoundingClientRect();
       const x = Math.min(Math.max(((clientX - box.left) / box.width) * 100, 15), 85);
-      // A longer string deflects further under the same pull.
-      const bend = Math.min(Math.max(box.width / 18, 2), 5);
+      // A longer string deflects further under the same pull, but
+      // only a little: ÷ 24 clamped 1.5–3.5px keeps the bend delicate
+      // against the 15px nav text (owner revision, 2026-12-04).
+      const bend = Math.min(Math.max(box.width / 24, 1.5), 3.5);
       link.removeAttribute('data-plucked');
       link.removeAttribute('data-ringing');
       string.style.transition = path.style.transition = 'none';

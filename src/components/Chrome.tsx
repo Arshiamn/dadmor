@@ -102,16 +102,18 @@ function NavIcon({ href }: { href: string }) {
 }
 
 /* The plucked string (microinteractions.dev, ported 2026-12-04): one
-   quadratic path under each centre nav link, spanning the full link
-   width under icon + text. The path's `d` never changes while it
-   rings — the <plucked-underline> element (plucked-underline-element
-   .ts) bends it once at the pluck point and the CSS in v5.css
-   flattens it with scaleY on a damped-oscillation linear() easing
-   whose duration is measured per link. */
+   quadratic path under each centre nav link's TEXT only — it lives
+   inside the .nav-link-text span, so its box is exactly the text's
+   width and it starts where the text starts, after the icon. The
+   path's `d` never changes while it rings — the
+   <plucked-underline> element (plucked-underline-element.ts) bends
+   it once at the pluck point and the CSS in v5.css flattens it with
+   scaleY on a damped-oscillation linear() easing whose duration is
+   measured per link from that text width. */
 function PluckString() {
   return (
     <svg className="pluck-string" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 6 Q50 16 100 6" />
+      <path d="M0 6 Q50 13 100 6" />
     </svg>
   )
 }
@@ -469,8 +471,10 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                   <plucked-underline>
                     <Link to={l.href} data-pluck="" onClick={() => setMenuOpen(false)}>
                       <NavIcon href={l.href} />
-                      {l.text}
-                      <PluckString />
+                      <span className="nav-link-text">
+                        {l.text}
+                        <PluckString />
+                      </span>
                     </Link>
                   </plucked-underline>
                 </li>
@@ -517,8 +521,10 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                       }}
                     >
                       <NavIcon href={l.href} />
-                      {l.text}
-                      <PluckString />
+                      <span className="nav-link-text">
+                        {l.text}
+                        <PluckString />
+                      </span>
                     </Link>
                   </plucked-underline>
                   <button
@@ -568,8 +574,10 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               <plucked-underline>
                 <Link to={contactLink.href} data-pluck="" onClick={() => setMenuOpen(false)}>
                   <NavIcon href={contactLink.href} />
-                  {contactLink.text}
-                  <PluckString />
+                  <span className="nav-link-text">
+                    {contactLink.text}
+                    <PluckString />
+                  </span>
                 </Link>
               </plucked-underline>
             </li>

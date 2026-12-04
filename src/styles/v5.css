@@ -4085,16 +4085,21 @@ html[lang="en"] .art-summary li::before {
 /* =====================================================================
    PLUCKED UNDERLINE (2026-12-04, owner order — the microinteractions
    .dev plucked string under the centre nav links). Each centre link
-   carries an inline SVG string spanning its full width; on the
-   pointer's first real move over the link the string bends at the
-   entry point and rings flat on a damped-oscillation linear()
-   easing. The ring duration is measured per link by
-   plucked-underline-element.ts (13ms per px of string width,
-   clamped 400–1200ms) and stored in --pluck-duration; the bend
-   depth is the width ÷ 18, clamped 2–5px. The bend lives in the
-   path's `d`, written once per pluck; while it rings only scaleY
-   animates, never the `d`. Driven by the data-plucked /
-   data-ringing attributes the element sets, never by :hover. ==== */
+   carries an inline SVG string inside its .nav-link-text span, so
+   the string spans the TEXT only — it starts where the text starts
+   (after the icon) and ends where the text ends; on the pointer's
+   first real move over the link the string bends at the entry point
+   and rings flat on a damped-oscillation linear() easing. The ring
+   duration is measured per link by plucked-underline-element.ts
+   (13ms per px of string width = text width, clamped 400–1200ms)
+   and stored in --pluck-duration; the bend depth is the width ÷ 24,
+   clamped 1.5–3.5px, and the stroke is a fine 1.25px (owner
+   revision, same day: the first pass read too coarse and too close
+   to the text, so the string now also rests 4px below the text
+   box). The bend lives in the path's `d`, written once per pluck;
+   while it rings only scaleY animates, never the `d`. Driven by the
+   data-plucked / data-ringing attributes the element sets, never
+   by :hover. ==== */
 .nav-links {
   --pluck-open: 140ms;
   --pluck-close: 110ms;
@@ -4121,9 +4126,21 @@ plucked-underline {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* The string's positioning context: the span wraps the link text
+   exactly, so a string at left:0 / width:100% inside it covers the
+   text and nothing else (not the icon, not the link's padding). */
+.nav-link-text {
+  position: relative;
+}
+
 .pluck-string {
   position: absolute;
-  bottom: 4px;
+  /* Hung from the text span's bottom edge, 2px of the 12px box
+     tucked back over the span, so the flat rest line (y = 6, the
+     box's middle) sits 4px below the text. The box's bottom edge
+     lands inside the link's own height, clear of the bar's bottom
+     edge and the mega panel below it. */
+  top: calc(100% - 2px);
   left: 0;
   width: 100%;
   height: 12px;
@@ -4140,7 +4157,7 @@ plucked-underline {
 .pluck-string path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.5;
+  stroke-width: 1.25;
   stroke-linecap: round;
   vector-effect: non-scaling-stroke;
   transform-box: view-box;
