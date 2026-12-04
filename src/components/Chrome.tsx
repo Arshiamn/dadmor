@@ -2,7 +2,7 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
@@ -14,77 +14,6 @@ import { LionIcon, LionWordmark } from './Lion'
 const SiteSearch = lazy(() => import('./SiteSearch'))
 const preloadSiteSearch = () => {
   void import('./SiteSearch')
-}
-
-const ICON_PROPS = {
-  viewBox: '0 0 24 24',
-  fill: 'none',
-  stroke: 'currentColor',
-  strokeWidth: 1.8,
-  strokeLinecap: 'round',
-  strokeLinejoin: 'round',
-} as const
-
-/* Small nav icons (same hand-drawn stroke style as the channel icons).
-   Keyed by the page the link points to; the CTA keeps its button look. */
-function NavIcon({ href }: { href: string }) {
-  const key = href.includes('/services/')
-    ? 'services'
-    : href.includes('/process/')
-      ? 'process'
-      : href.includes('/work/')
-        ? 'work'
-        : href.includes('/about/')
-          ? 'about'
-          : href.includes('/faq/')
-            ? 'faq'
-            : 'contact'
-  const paths: Record<string, ReactNode> = {
-    services: (
-      <>
-        <rect x="4" y="4" width="7" height="7" rx="1.5" />
-        <rect x="13" y="4" width="7" height="7" rx="1.5" />
-        <rect x="4" y="13" width="7" height="7" rx="1.5" />
-        <rect x="13" y="13" width="7" height="7" rx="1.5" />
-      </>
-    ),
-    process: (
-      <>
-        <path d="M8 6h13M8 12h13M8 18h13" />
-        <path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01" />
-      </>
-    ),
-    work: (
-      <>
-        <rect x="3" y="5" width="18" height="14" rx="2" />
-        <circle cx="9" cy="10" r="1.6" />
-        <path d="m4.5 18 5-5 3 3 3.5-3.5 3.5 3.5" />
-      </>
-    ),
-    about: (
-      <>
-        <circle cx="12" cy="12" r="8.5" />
-        <path d="M12 11v5M12 7.5h.01" />
-      </>
-    ),
-    faq: (
-      <>
-        <circle cx="12" cy="12" r="8.5" />
-        <path d="M9.5 9.2a2.6 2.6 0 1 1 3.6 2.4c-.8.4-1.1 1-1.1 1.9M12 17h.01" />
-      </>
-    ),
-    contact: (
-      <>
-        <rect x="3" y="5" width="18" height="14" rx="2" />
-        <path d="m3.5 7 8.5 6 8.5-6" />
-      </>
-    ),
-  }
-  return (
-    <span className="nav-ico" aria-hidden="true">
-      <svg {...ICON_PROPS}>{paths[key]}</svg>
-    </span>
-  )
 }
 
 function MenuIcon({ open }: { open: boolean }) {
@@ -253,6 +182,18 @@ function ChevronIcon() {
   )
 }
 
+/* Globe for the language pill (vibe navbar test, 2026-12-04): same
+   hand-drawn stroke family as the other header icons. */
+function GlobeIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M3.5 12h17" />
+      <path d="M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5s1.2-6.2 3.6-8.5z" />
+    </svg>
+  )
+}
+
 
 
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
@@ -268,8 +209,34 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   const panelOpen = subOpen || (hoverOpen && !hoverOff)
   const subRef = useRef<HTMLLIElement>(null)
   const subToggleRef = useRef<HTMLButtonElement>(null)
+  /* Hover close delay (vibe navbar test, 2026-12-04): leaving the
+     services item does not close the panel at once — a 240ms timer
+     does, and re-entering the item (or its panel, a DOM child of the
+     item) cancels it, so crossing the gap between the bar and the
+     wide panel never flickers it shut. */
+  const panelCloseTimer = useRef<number | null>(null)
+  const cancelPanelClose = () => {
+    if (panelCloseTimer.current !== null) {
+      window.clearTimeout(panelCloseTimer.current)
+      panelCloseTimer.current = null
+    }
+  }
+  const schedulePanelClose = () => {
+    cancelPanelClose()
+    panelCloseTimer.current = window.setTimeout(() => {
+      panelCloseTimer.current = null
+      setHoverOpen(false)
+      setHoverOff(false)
+    }, 240)
+  }
+  /* Language pill panel (vibe navbar test): click toggles, an outside
+     pointer-down or Escape closes. */
+  const [langOpen, setLangOpen] = useState(false)
+  const langRef = useRef<HTMLDivElement>(null)
+  const langBtnRef = useRef<HTMLButtonElement>(null)
   const loc = useLocation()
   const closePanel = () => {
+    cancelPanelClose()
     setSubOpen(false)
     setHoverOpen(false)
     setHoverOff(false)
@@ -277,10 +244,30 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   // Route change closes the services panel (link clicks also close
   // the mobile menu below).
   useEffect(() => {
+    cancelPanelClose()
     setSubOpen(false)
     setHoverOpen(false)
     setHoverOff(false)
+    setLangOpen(false)
   }, [loc.pathname])
+  useEffect(() => {
+    if (!langOpen) return
+    const onDown = (e: PointerEvent) => {
+      if (langRef.current && !langRef.current.contains(e.target as Node)) setLangOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setLangOpen(false)
+        langBtnRef.current?.focus()
+      }
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [langOpen])
   // A click anywhere outside the services item closes the panel, and
   // Escape closes it from anywhere (returning focus to the toggle
   // when focus was inside the panel).
@@ -347,6 +334,14 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   const otherHref = otherLangPath(loc.pathname === '' ? '/' : loc.pathname, lang) + loc.search
   const cta = CTA_ESTIMATOR[lang]
   const mega = SERVICES_MEGA[lang]
+  /* Vibe navbar test (2026-12-04): the bar follows the locale-bar
+     reference — wordmark, CENTRED text links, then the actions group
+     (search, theme, language pill, hairline, contact link, CTA).
+     «تماس» leaves the centre list for the actions side, exactly where
+     the reference puts its sign-in link; the mobile menu keeps its
+     own contact row (rendered below, desktop-hidden). */
+  const centreLinks = NAV[lang].filter((l) => !l.href.endsWith('/contact/'))
+  const contactLink = NAV[lang].find((l) => l.href.endsWith('/contact/'))
   const closeAll = () => {
     setMenuOpen(false)
     closePanel()
@@ -360,28 +355,25 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           <LionWordmark />
         </Link>
         <ul className={`nav-links${menuOpen ? ' open' : ''}`} id="nav-links">
-          {NAV[lang].map((l) => {
+          {centreLinks.map((l) => {
             const isServices = l.href.endsWith('/services/')
             if (!isServices) {
               return (
                 <li key={l.href}>
                   <Link to={l.href} onClick={() => setMenuOpen(false)}>
-                    <NavIcon href={l.href} />
                     {l.text}
                   </Link>
                 </li>
               )
             }
-            /* Services dropdown (owner order 2026-12-04, UFO Timeline
-               as the base, replacing the wide mega panel built the
-               same day and the 2026-12-03 plain submenu before it):
-               «خدمت ها» no longer navigates — the label and the
-               chevron toggle a compact single-column dropdown: the
-               six services as icon + title + one-line gloss rows,
-               then the two free tools in a hairline-separated footer
-               zone. Desktop also opens on hover; keyboard focus opens
-               it and Escape closes it. In the mobile menu the same
-               rows fold in as a simple list under the item. */
+            /* Services panel (vibe navbar test, 2026-12-04): the
+               wide HORIZONTAL mega panel is back — the six services
+               in columns across a full-width panel under the bar,
+               the two free tools as slim rows along its bottom edge.
+               Desktop opens it on HOVER (mouseover in, mouseleave
+               out, with the 240ms close delay above); click and
+               keyboard focus still toggle it and Escape closes it.
+               In the mobile menu the same rows fold in as a list. */
             return (
               <li
                 key={l.href}
@@ -389,14 +381,12 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                 className={`nav-item-sub${panelOpen ? ' open' : ''}`}
                 onMouseEnter={() => {
                   if (window.matchMedia('(min-width: 1024px)').matches) {
+                    cancelPanelClose()
                     setHoverOpen(true)
                     setHoverOff(false)
                   }
                 }}
-                onMouseLeave={() => {
-                  setHoverOpen(false)
-                  setHoverOff(false)
-                }}
+                onMouseLeave={schedulePanelClose}
                 onFocus={(e) => {
                   // Keyboard entry only: a mouse click focuses too,
                   // and the click handlers below own that toggle.
@@ -414,7 +404,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                       setSubOpen((v) => !v)
                     }}
                   >
-                    <NavIcon href={l.href} />
                     {l.text}
                   </Link>
                   <button
@@ -459,6 +448,13 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               </li>
             )
           })}
+          {contactLink && (
+            <li className="nav-contact-mobile">
+              <Link to={contactLink.href} onClick={() => setMenuOpen(false)}>
+                {contactLink.text}
+              </Link>
+            </li>
+          )}
           <li className="nav-cta-item">
             <Link className="btn btn-primary btn-small" to={cta.href} onClick={() => setMenuOpen(false)}>
               {cta.text}
@@ -477,15 +473,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           >
             <SearchIcon />
           </button>
-          <nav className="lang-switch" aria-label={lang === 'fa' ? 'زبان' : 'Language'}>
-            <Link to={lang === 'fa' ? loc.pathname + loc.search : otherHref} hrefLang="fa" lang="fa" aria-current={lang === 'fa' ? 'true' : undefined}>
-              FA
-            </Link>
-            <span className="lang-sep" aria-hidden="true" />
-            <Link to={lang === 'en' ? loc.pathname + loc.search : otherHref} hrefLang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>
-              EN
-            </Link>
-          </nav>
           <button
             type="button"
             className="theme-toggle"
@@ -495,6 +482,63 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           >
             {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
           </button>
+          {/* Language pill (vibe navbar test, 2026-12-04): the
+              reference's locale group — a bordered pill (globe +
+              current code + chevron) opening a small panel under the
+              bar with the two languages, native name + code, the
+              current one ringed. Replaces the inline FA | EN switch. */}
+          <div className={`lang-menu${langOpen ? ' open' : ''}`} ref={langRef}>
+            <button
+              type="button"
+              className="lang-pill"
+              ref={langBtnRef}
+              aria-expanded={langOpen}
+              aria-haspopup="true"
+              aria-label={lang === 'fa' ? 'انتخاب زبان' : 'Choose language'}
+              onClick={() => setLangOpen((v) => !v)}
+            >
+              <GlobeIcon />
+              <span className="lang-pill-code">{lang === 'fa' ? 'FA' : 'EN'}</span>
+              <span className="lang-chevron">
+                <ChevronIcon />
+              </span>
+            </button>
+            {langOpen && (
+              <div className="lang-panel">
+                <Link
+                  className={`lang-option${lang === 'fa' ? ' current' : ''}`}
+                  to={lang === 'fa' ? loc.pathname + loc.search : otherHref}
+                  hrefLang="fa"
+                  lang="fa"
+                  aria-current={lang === 'fa' ? 'true' : undefined}
+                  onClick={() => setLangOpen(false)}
+                >
+                  <span className="lang-option-name">فارسی</span>
+                  <span className="lang-option-code">FA</span>
+                </Link>
+                <Link
+                  className={`lang-option${lang === 'en' ? ' current' : ''}`}
+                  to={lang === 'en' ? loc.pathname + loc.search : otherHref}
+                  hrefLang="en"
+                  lang="en"
+                  aria-current={lang === 'en' ? 'true' : undefined}
+                  onClick={() => setLangOpen(false)}
+                >
+                  <span className="lang-option-name">English</span>
+                  <span className="lang-option-code">EN</span>
+                </Link>
+              </div>
+            )}
+          </div>
+          <span className="nav-actions-sep" aria-hidden="true" />
+          {contactLink && (
+            <Link className="nav-contact-link" to={contactLink.href}>
+              {contactLink.text}
+            </Link>
+          )}
+          <Link className="btn btn-primary btn-small nav-cta-desktop" to={cta.href}>
+            {cta.text}
+          </Link>
           <button
             type="button"
             className="menu-btn"

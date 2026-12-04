@@ -197,22 +197,22 @@ const SVC_ICON = (inner: string) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`
 
 const ICON_WEBSITE = SVC_ICON(
-  '<path d="M4 5.5c0-.8.7-1.5 1.5-1.5h13c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5h-13c-.8 0-1.5-.7-1.5-1.5z"/><path d="M4 8.5h16M7 6.2h.01M9.5 6.2h.01M7.5 12h4v5h-4zM13.5 12h4M13.5 14.5h4M13.5 17h2"/><circle data-mark-accent cx="18" cy="6.2" r="1"/>',
+  '<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 8.5h16\"/><circle cx=\"7\" cy=\"6.25\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"6.25\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"7\" y=\"11.5\" width=\"4\" height=\"6\" rx=\"0.8\"/><path d=\"M13.8 12.5h3.7M13.8 15h3.7M13.8 17.5h2.2\"/><circle data-mark-accent cx=\"17.2\" cy=\"6.25\" r=\"1\"/>',
 )
 const ICON_UIUX = SVC_ICON(
-  '<path d="M3.8 11.8c2.1-3.4 4.7-5.1 8-5.1s5.9 1.7 8.4 5.1c-2.5 3.6-5.3 5.4-8.4 5.4s-5.9-1.8-8-5.4z"/><circle cx="11.8" cy="11.8" r="2.1"/><path d="m15.4 15.8 4.8 4.1-1.1-6.2"/><circle data-mark-accent cx="12" cy="11.8" r=".7"/>',
+  '<path d=\"M3 12c2.6-4 5.7-6 9-6s6.4 2 9 6c-2.6 4-5.7 6-9 6s-6.4-2-9-6z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"0.95\"/>',
 )
 const ICON_BUSINESS = SVC_ICON(
-  '<path d="M4.5 18.5h15M6.5 15.5l4-3.8 3.2 2.2 4.2-7"/><path d="m14.8 6.9 3.1-.3-.1 3.1M6.5 15.5V9"/><circle cx="6.5" cy="8" r="1.4"/><circle cx="10.5" cy="11.7" r="1.4"/><circle data-mark-accent cx="13.7" cy="13.9" r="1.4"/><circle cx="17.9" cy="6.9" r="1.4"/>',
+  '<path d=\"M4.5 19.5h15.5\"/><path d=\"M6.5 15.8l3.8-4 3.3 1.8 4.2-6.4\"/><path d=\"M15 7.2h2.8v2.8\"/><circle cx=\"6.5\" cy=\"15.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10.3\" cy=\"11.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><circle data-mark-accent cx=\"13.6\" cy=\"13.6\" r=\"1.3\"/>',
 )
 const ICON_DOCS = SVC_ICON(
-  '<path d="M7 4.2h7.2l4.1 4.1v10.9c0 .8-.6 1.4-1.4 1.4H7c-.8 0-1.4-.6-1.4-1.4V5.6c0-.8.6-1.4 1.4-1.4z"/><path d="M14 4.5v4.1h4M8.8 12h7M8.8 15.1h5.2"/><path d="M3.5 8.7v10.7c0 .8.6 1.4 1.4 1.4h8.5"/><path d="m8.8 17.8 1.1.9 2.1-2.2"/><circle data-mark-accent cx="16.2" cy="12" r=".8"/>',
+  '<path d=\"M7.5 3.5h6l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5H7.5A1.5 1.5 0 0 1 6 19V5a1.5 1.5 0 0 1 1.5-1.5z\"/><path d=\"M13.5 3.5v5h5\"/><path d=\"M9 12.2h5.2M9 15.2h4\"/><path d=\"M9 17.6l1.6 1.6 2.8-2.9\"/><circle data-mark-accent cx=\"16.3\" cy=\"12.2\" r=\"0.85\"/>',
 )
 const ICON_PENTEST = SVC_ICON(
-  '<path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><path d="M9 11.1v-1a3 3 0 0 1 6 0v1M8.2 11.1h7.6v5.1H8.2z"/><path d="M12 13v1.4"/><circle data-mark-accent cx="12" cy="14.2" r=".55"/>',
+  '<path d=\"M12 3.2l6.8 2.7v5.3c0 4.6-2.8 7.9-6.8 9.6-4-1.7-6.8-5-6.8-9.6V5.9z\"/><path d=\"M9.3 11V9.4a2.7 2.7 0 0 1 5.4 0V11\"/><rect x=\"8\" y=\"11\" width=\"8\" height=\"5.8\" rx=\"1.2\"/><circle data-mark-accent cx=\"12\" cy=\"13.9\" r=\"0.95\"/>',
 )
 const ICON_MARKETING = SVC_ICON(
-  '<path d="M4.2 7.2c0-.8.7-1.5 1.5-1.5h9.6c.8 0 1.5.7 1.5 1.5v6.1c0 .8-.7 1.5-1.5 1.5H9l-3.8 3v-3.3a1.5 1.5 0 0 1-1-1.4z"/><path d="m9.5 9.1 3.4 1.8-3.4 1.8z"/><path d="m18.2 8.4 1.5-1.5M18.8 11h2M18.2 13.7l1.5 1.5"/><circle data-mark-accent cx="6.4" cy="8.2" r=".7"/>',
+  '<path d=\"M5.5 5.5h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-5.6l-3.4 3.4v-3.4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z\"/><path d=\"M9.3 8l4.2 2.5-4.2 2.5z\"/><path d=\"M19.1 7.6l1.7-1.7M19.9 10.5h2.3M19.1 13.4l1.7 1.7\"/><circle data-mark-accent cx=\"6.3\" cy=\"8.1\" r=\"0.75\"/>',
 )
 const ICON_ESTIMATOR =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
