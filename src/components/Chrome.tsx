@@ -2,7 +2,7 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
@@ -14,6 +14,79 @@ import { LionIcon, LionWordmark } from './Lion'
 const SiteSearch = lazy(() => import('./SiteSearch'))
 const preloadSiteSearch = () => {
   void import('./SiteSearch')
+}
+
+const ICON_PROPS = {
+  viewBox: '0 0 24 24',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.8,
+  strokeLinecap: 'round',
+  strokeLinejoin: 'round',
+} as const
+
+/* Small nav icons (same hand-drawn stroke style as the channel icons).
+   Keyed by the page the link points to; the CTA keeps its button look.
+   Restored 2026-12-04 on the owner's order: the vibe bar dropped
+   them, she wants them back next to the centre titles. */
+function NavIcon({ href }: { href: string }) {
+  const key = href.includes('/services/')
+    ? 'services'
+    : href.includes('/process/')
+      ? 'process'
+      : href.includes('/work/')
+        ? 'work'
+        : href.includes('/about/')
+          ? 'about'
+          : href.includes('/faq/')
+            ? 'faq'
+            : 'contact'
+  const paths: Record<string, ReactNode> = {
+    services: (
+      <>
+        <rect x="4" y="4" width="7" height="7" rx="1.5" />
+        <rect x="13" y="4" width="7" height="7" rx="1.5" />
+        <rect x="4" y="13" width="7" height="7" rx="1.5" />
+        <rect x="13" y="13" width="7" height="7" rx="1.5" />
+      </>
+    ),
+    process: (
+      <>
+        <path d="M8 6h13M8 12h13M8 18h13" />
+        <path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01" />
+      </>
+    ),
+    work: (
+      <>
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <circle cx="9" cy="10" r="1.6" />
+        <path d="m4.5 18 5-5 3 3 3.5-3.5 3.5 3.5" />
+      </>
+    ),
+    about: (
+      <>
+        <circle cx="12" cy="12" r="8.5" />
+        <path d="M12 11v5M12 7.5h.01" />
+      </>
+    ),
+    faq: (
+      <>
+        <circle cx="12" cy="12" r="8.5" />
+        <path d="M9.5 9.2a2.6 2.6 0 1 1 3.6 2.4c-.8.4-1.1 1-1.1 1.9M12 17h.01" />
+      </>
+    ),
+    contact: (
+      <>
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3.5 7 8.5 6 8.5-6" />
+      </>
+    ),
+  }
+  return (
+    <span className="nav-ico" aria-hidden="true">
+      <svg {...ICON_PROPS}>{paths[key]}</svg>
+    </span>
+  )
 }
 
 function MenuIcon({ open }: { open: boolean }) {
@@ -361,6 +434,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               return (
                 <li key={l.href}>
                   <Link to={l.href} onClick={() => setMenuOpen(false)}>
+                    <NavIcon href={l.href} />
                     {l.text}
                   </Link>
                 </li>
@@ -404,6 +478,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                       setSubOpen((v) => !v)
                     }}
                   >
+                    <NavIcon href={l.href} />
                     {l.text}
                   </Link>
                   <button
@@ -451,6 +526,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           {contactLink && (
             <li className="nav-contact-mobile">
               <Link to={contactLink.href} onClick={() => setMenuOpen(false)}>
+                <NavIcon href={contactLink.href} />
                 {contactLink.text}
               </Link>
             </li>
