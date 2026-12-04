@@ -19,7 +19,7 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
   const cover = s.images[0]
   const TitleTag = headingLevel === 2 ? 'h2' : 'h3'
   return (
-    <a className={`wk-card${s.featured ? ' wk-card-featured' : ''}`} href={workHref(lang, s.slug)}>
+    <a className={`wk-card wk-card--${s.category}${s.featured ? ' wk-card-featured' : ''}`} href={workHref(lang, s.slug)}>
       <span className="wk-card-media">
         {cover.webp ? (
           <picture>

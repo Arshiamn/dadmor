@@ -4388,3 +4388,345 @@ html[lang|="en"] .contact-steps ol {
   font-size: 1.3em;
   color: var(--acc-section);
 }
+
+/* =====================================================================
+   WORK SAMPLES — one design system (design-quality pass 2026-12-04).
+   The .wk-* rules were lost from this file by a later push, so the
+   /work/ index, the service samples sections and the detail heads
+   rendered unstyled; and the legacy .work-item panels were capped at
+   760px inside the 1120px container, hugging the start edge with a
+   dead void beside them. This block is the single system for every
+   work-sample surface:
+   - one measure: the site .container, panels full width, start edges
+     aligned with the section heading and the page head;
+   - one rhythm: --space-6 between entries, --space-6 panel padding,
+     --space-5 card-body padding;
+   - one type scale: panel/card titles at --text-h3, kind lines small
+     and violet, descriptions muted at body leading;
+   - one media treatment: screenshots fill a 16/10 frame (cover, top);
+     the documentation boards (a taller 1.27 sheet) sit matted in the
+     same frame on the index, and run at natural aspect inside the
+     service panels, where they are the deliverable itself.
+   ===================================================================== */
+
+/* ---------------------------------------------------------- index */
+.wk-index {
+  padding-block: var(--space-2) var(--space-7);
+}
+.wk-note {
+  margin: 0 0 var(--space-6);
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+/* The confidentiality note under the index is a bare <p> block (no
+   container), so it ran the full viewport width while everything
+   around it sits on the container measure. Put it on the measure. */
+.wk-index + p {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+  color: var(--color-muted-foreground);
+}
+.wk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+/* ---------------------------------------------------------- cards */
+.wk-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: transform 250ms var(--ease-out), border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+.wk-card:hover {
+  text-decoration: none;
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-live) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-live) 35%, transparent),
+    0 16px 36px rgba(0, 0, 0, 0.35);
+}
+.wk-card:focus-visible {
+  outline: var(--focus-width) solid var(--color-ring);
+  outline-offset: var(--focus-offset);
+}
+.wk-card-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+.wk-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 450ms var(--ease-out);
+}
+.wk-card:hover .wk-card-media img {
+  transform: scale(1.045);
+}
+/* The documentation boards are tall sheets: matted, never cropped. */
+.wk-card--documentation .wk-card-media {
+  background: var(--color-primary-soft);
+}
+.wk-card--documentation .wk-card-media img {
+  object-fit: contain;
+  box-sizing: border-box;
+  padding: var(--space-4);
+}
+.wk-card--documentation:hover .wk-card-media img {
+  transform: none;
+}
+.wk-card-chip {
+  position: absolute;
+  top: var(--space-3);
+  inset-inline-start: var(--space-3);
+  z-index: 1;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(11, 10, 20, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--glass-border);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-card-view {
+  position: absolute;
+  bottom: var(--space-3);
+  inset-inline-end: var(--space-3);
+  z-index: 1;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 200ms ease, transform 250ms var(--ease-out);
+}
+.wk-card:hover .wk-card-view,
+.wk-card:focus-visible .wk-card-view {
+  opacity: 1;
+  transform: none;
+}
+.wk-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  flex: 1;
+}
+.wk-card-title {
+  margin: 0;
+  font-size: var(--text-h3);
+  line-height: var(--leading-heading);
+  color: var(--color-foreground);
+  transition: color 200ms ease;
+}
+.wk-card:hover .wk-card-title {
+  color: var(--color-primary-bright);
+}
+.wk-card-kind {
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary-bright);
+}
+.wk-card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--color-muted-foreground);
+}
+.wk-card .dot-tag {
+  margin-top: auto;
+  padding-top: var(--space-3);
+}
+/* Featured card (Ghazal, the real client site): a full-width row. */
+.wk-card-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+.wk-card-featured .wk-card-media {
+  flex: 0 0 55%;
+  aspect-ratio: auto;
+}
+.wk-card-featured .wk-card-body {
+  justify-content: center;
+  padding: var(--space-6);
+}
+.wk-card-featured .wk-card-title {
+  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+}
+.wk-card-featured .wk-card-desc {
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+/* ------------------------------------- samples sections in services
+   One arrangement on all three service pages, the documentation page
+   as the reference: a full-width panel per sample — text zone, media
+   zone, action zone — on the section's own rhythm. The website
+   section's cards take the same panel form (media over body). */
+.wk-grid-section {
+  grid-template-columns: 1fr;
+  margin-top: var(--space-6);
+}
+.wk-grid-section .wk-card-featured {
+  flex-direction: column;
+}
+.wk-grid-section .wk-card-featured .wk-card-media {
+  flex: none;
+  aspect-ratio: 16 / 10;
+}
+.wk-grid-section .wk-card-featured .wk-card-body {
+  padding: var(--space-5);
+}
+.wk-grid-section .wk-card-desc {
+  display: block;
+  -webkit-line-clamp: none;
+  line-clamp: none;
+  overflow: visible;
+}
+.service-section .work-item,
+.service-proof .work-item {
+  max-width: none;
+}
+.service-section .work-item {
+  margin: var(--space-6) 0 0;
+  padding: var(--space-6);
+  border-radius: var(--radius-card-lg);
+  background: var(--color-surface);
+}
+.service-section .work-item-text h3 {
+  margin-top: 0;
+  font-size: var(--text-h3);
+}
+.service-section .work-item .work-desc {
+  max-width: var(--measure);
+  color: var(--color-muted-foreground);
+}
+.service-section .work-item-text .work-label {
+  max-width: var(--measure);
+}
+.service-section .doc-sample-dl {
+  margin: var(--space-5) 0 0;
+}
+
+/* --------------------------------------------------- detail pages */
+.wk-back {
+  display: inline-block;
+  margin-bottom: var(--space-5);
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-muted-foreground);
+}
+.wk-back:hover {
+  color: var(--color-primary-bright);
+}
+.wk-head-chip {
+  display: inline-block;
+  margin: 0 0 var(--space-4);
+  padding: 2px 12px;
+  border-radius: 999px;
+  border: var(--border-width) solid var(--color-border-control);
+  color: var(--color-primary-bright);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-head h1 {
+  margin-top: 0;
+}
+.wk-kind {
+  margin: 0 0 var(--space-4);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary-bright);
+}
+.wk-head > p:not([class]) {
+  max-width: var(--measure);
+}
+.wk-labels {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  max-width: var(--measure);
+  border-top: var(--border-width) solid var(--color-border);
+}
+.wk-labels li {
+  position: relative;
+  padding-block: var(--space-3);
+  padding-inline-start: var(--space-5);
+  border-bottom: var(--border-width) solid var(--color-border);
+  line-height: 1.9;
+  color: var(--color-muted-foreground);
+}
+.wk-labels li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 1.05em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-live);
+  box-shadow: 0 0 6px 1px rgba(0, 230, 118, 0.45);
+}
+.wk-head .btn-row {
+  margin-top: var(--space-6);
+}
+.wk-detail {
+  padding-bottom: var(--space-7);
+}
+.wk-detail .work-item {
+  max-width: none;
+  margin: 0;
+  padding: var(--space-6);
+  border-radius: var(--radius-card-lg);
+  background: var(--color-surface);
+}
+.wk-detail .work-gallery {
+  margin-top: 0;
+}
+/* A single shot (the documentation boards) sits centred in the panel
+   at natural aspect instead of stretching to the frame. */
+.wk-detail .work-item > .work-item-shot {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+@media (max-width: 767.98px) {
+  .wk-grid {
+    grid-template-columns: 1fr;
+  }
+  .wk-card-featured {
+    flex-direction: column;
+  }
+  .wk-card-featured .wk-card-media {
+    flex: none;
+    aspect-ratio: 16 / 10;
+  }
+  .service-section .work-item,
+  .wk-detail .work-item {
+    padding: var(--space-5);
+  }
+}
