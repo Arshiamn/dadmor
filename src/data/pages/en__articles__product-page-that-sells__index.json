@@ -1,0 +1,469 @@
+{
+  "path": "en/articles/product-page-that-sells/index.html",
+  "lang": "en",
+  "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
+  "description": "A customer lands on a product page and decides within seconds whether to stay or leave. This article shows how the photo, title, description, price and buy button must sit together so a shop's product page actually sells.",
+  "canonical": "https://dadmor.com/en/articles/product-page-that-sells/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/product-page-that-sells/",
+    "en": "https://dadmor.com/en/articles/product-page-that-sells/",
+    "x-default": "https://dadmor.com/articles/product-page-that-sells/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
+    "description": "A customer lands on a product page and decides within seconds whether to stay or leave. This article shows how the photo, title, description, price and buy button must sit together so a shop's product page actually sells.",
+    "url": "https://dadmor.com/en/articles/product-page-that-sells/",
+    "image": "https://dadmor.com/covers/cover-product-page.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "The product page that sells: how to present a product on your site so customers buy",
+      "image": "https://dadmor.com/covers/cover-product-page.png",
+      "description": "A customer lands on a product page and decides within seconds whether to stay or leave. This article shows how the photo, title, description, price and buy button must sit together so a shop's product page actually sells.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/product-page-that-sells/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many photos are enough for each product?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most products, three to five photos are enough: one clear main photo, two more angles, and one photo of the product in real use. If the product has an important detail, add one close photo of that detail too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should a product description be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Long enough to answer the customer's main questions, and no longer. Write the specifications as a short list and the benefit in a few sentences. If your description grows beyond a few paragraphs, you are probably repeating something."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If the product price varies, how should I show it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show the base price, and when the customer picks a size or colour, the price updates at that moment, on the same page. The customer should not have to wait until the payment step to see the final price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I get customer reviews if I am just starting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask your first buyers to write their opinion after delivery. Even three real reviews are enough to start. Never post fake reviews; a real customer can smell a fake one and loses trust in you."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The product page that sells: how to present a product on your site so customers buy",
+          "item": "https://dadmor.com/en/articles/product-page-that-sells/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Product page</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Before you order a website</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>The product page that sells: how to present a product on your site so customers buy</h1>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">A customer comes from Instagram to your site, opens the product page, looks for a few seconds, and leaves. No message, no purchase. The problem is usually not your product; it is the page that fails to show it.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>4 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a customer is looking for on a product page</a></li><li><a href=\"#sec-2\">Product photos: the first and most important salesperson</a></li><li><a href=\"#sec-3\">Title and description: write so the customer understands what they are buying</a></li><li><a href=\"#sec-4\">Price and discount: clear, with no surprises</a></li><li><a href=\"#sec-5\">Trust and the buy button: the moment the decision is made</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer decides in the first few seconds whether to stay or leave; a clear photo, a plain title and a transparent price are exactly what they are looking for in that first glance.</li><li>A good description talks about the use and the result of the product, not only its material and size; the customer wants to know what this product does for them.</li><li>The page that sells is the one whose buy button is easy to find, whose shipping cost and payment method are clear, and where buying never requires hunting around.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "The product page is the heart of an online shop. Ads, the Instagram page and even the site's home page are all built for one job: bringing the customer to this page. If this page cannot do its job, the rest of the effort does not pay off either."
+        },
+        {
+          "t": "p",
+          "html": "The good news is that a good product page has no complicated formula. A few simple choices about the photo, the text, the price and the buy button are the difference between a page that is only seen and a page that sells. This article goes through those choices one by one."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a customer is looking for on a product page</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "When a customer lands on a product page, three questions run through their mind in a row, and they want the answer to all three within seconds:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>What is this?</strong> In one glance, they should understand what the product is and who it is for.",
+            "<strong>Is it right for me?</strong> They should know its size, material, use and result.",
+            "<strong>How much is it, and how do I buy it?</strong> They should clearly see the price, the shipping cost and the payment method."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If any of these three answers arrives late or cannot be found, the customer leaves. Not because the product is bad, but because the page did not answer them. So before anything else, look at the product page through the customer's eyes: if this were your first time seeing this page, would you understand in five seconds what this is and how much it costs?"
+        },
+        {
+          "t": "p",
+          "html": "One simple rule for the whole page: the most important things sit highest. The main photo, the title, the price and the buy button must be visible without scrolling. Details and the full description come after that."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Product photos: the first and most important salesperson</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "In an online shop the customer cannot pick the product up, so the photo takes the place of touch. Most of the buying decision is made right here."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The main photo should be clear and large.</strong> The product in the centre of the frame, a simple background and enough light. A photo where the product is small or blurry loses the customer right at the start.",
+            "<strong>Show several angles.</strong> Front, back, details and scale. The customer wants to know what the product looks like up close and what its real size is.",
+            "<strong>Show the product in use.</strong> One photo of the product in a hand or in its real place of use answers many questions before they are asked.",
+            "<strong>Photos should be real.</strong> A real photo of your own product, with all its small imperfections, builds more trust than a ready-made, repeated stock photo. Customers can tell a real photo from an advertising one."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A technical note that does not reduce sales but does ruin the site: shrink and compress photos before uploading them. A heavy photo slows the page down, and a slow page, as we said in the article on website speed, drives the customer away."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Title and description: write so the customer understands what they are buying</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "A product title is not a warehouse label; it is the first sentence of the sale. Instead of “Model 42”, write what the product is and who it is for. Reading the title, the customer should be able to picture the product in their mind."
+        },
+        {
+          "t": "p",
+          "html": "The product description also has two parts:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Specifications:</strong> material, size, available colours and the things the customer must know before buying. Keep this part short, precise and in list form so it is easy to read.",
+            "<strong>Benefit:</strong> what this product does for the customer. Instead of only saying “cotton fabric”, say “cotton fabric that stays cool in summer and does not shrink after washing”. The customer buys the benefit, not the list of materials."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Three common mistakes in product descriptions:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "A description copied from another seller or from the manufacturer's site; the customer has seen it and trusts you less.",
+            "A description so short it answers no question; the customer is forced to send a message, and many never message, they just leave.",
+            "A description that is very long and full of adjectives; the customer gets tired halfway. The description should be complete, but every sentence should carry one new piece of information."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">The customer buys the <span>benefit</span>, not the list of materials. The product description must say what this product does for them, not just what it is made of.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Price and discount: clear, with no surprises</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "A hidden price is the biggest reason carts are abandoned. An Iranian customer who cannot see the price does not assume the price is good; they assume they are about to be surprised."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Show the price next to the buy button.</strong> Clear, with the full unit, and no hunting needed. If the price varies, for example by size or colour, it should change right there, at that moment.",
+            "<strong>Show discounts honestly.</strong> Write the price before and the price after together, and say why there is a discount. A permanent, reasonless discount destroys trust after a while.",
+            "<strong>Say the shipping cost early.</strong> The customer should not have to wait until the last payment step to learn what shipping costs. If shipping is free above an amount, write that amount next to the price.",
+            "<strong>Make the payment method clear.</strong> Online payment, card-to-card transfer or cash on delivery; whichever you offer should be obvious on the product page. Before reaching the gateway, the customer should know how they are going to pay."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A high price on its own does not drive the customer away; a vague price does. When the customer knows exactly how much they are paying and what they are getting, the decision becomes easier."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Trust and the buy button: the moment the decision is made</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "The customer likes the product and has seen the price; now they need to believe two things: this shop is real, and buying from it is easy."
+        },
+        {
+          "t": "p",
+          "html": "Trust signals on the product page:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The trust symbol and the secure payment gateway</strong> should be shown on the product page, next to the buy button, not only in the site footer where nobody sees them.",
+            "<strong>Reviews from previous customers</strong> belong under the product. A few real sentences from earlier buyers build more trust than any advertising slogan.",
+            "<strong>Return and exchange terms</strong> should be written briefly and clearly. A customer who knows there is a way back if the product has a problem buys more easily.",
+            "<strong>Show real stock.</strong> If the product is finished, write “out of stock” instead of the buy button and add a notify option for when it returns. A buy button that leads to a dead end is worse than not having one."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "And finally, the buy button itself: large, clear, with plain text such as “Add to cart”, where the eye sees it first. The customer should never have to hunt for the button in order to buy."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "A product page that sells does five things at once: in one glance it says what this is, it shows it with a real photo, with a clear description it says who it is right for, it states the price and shipping cost transparently, and it makes buying easy and safe. If you pick one page of your shop to improve, start with your best-selling product: refresh the photos, write the description around the benefit, make the price and shipping clear, and put the buy button somewhere visible and obvious. That one page becomes the standard for the rest of your products."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your shop's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the product page is built properly from day one, with the photo, description, clear price and secure payment gateway, and its final list is set by the written Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How many photos are enough for each product?</h3><p>For most products, three to five photos are enough: one clear main photo, two more angles, and one photo of the product in real use. If the product has an important detail, add one close photo of that detail too.</p></div><div class=\"art-faq-item\"><h3>How long should a product description be?</h3><p>Long enough to answer the customer's main questions, and no longer. Write the specifications as a short list and the benefit in a few sentences. If your description grows beyond a few paragraphs, you are probably repeating something.</p></div><div class=\"art-faq-item\"><h3>If the product price varies, how should I show it?</h3><p>Show the base price, and when the customer picks a size or colour, the price updates at that moment, on the same page. The customer should not have to wait until the payment step to see the final price.</p></div><div class=\"art-faq-item\"><h3>Where do I get customer reviews if I am just starting?</h3><p>Ask your first buyers to write their opinion after delivery. Even three real reviews are enough to start. Never post fake reviews; a real customer can smell a fake one and loses trust in you.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
