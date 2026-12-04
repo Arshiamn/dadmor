@@ -472,17 +472,19 @@ h2 {
    box, so the header showed TWO lions and the wordmark squashed to
    "dadn r". The brand now uses LionWordmark (the wordmark-only SVG,
    301x78) next to the icon. ---- */
-.brand .lion-word,
-.footer-lockup .lion-word {
+.brand .lion-word {
   flex: none;
 }
 
 /* ---- (4) LINKS — a special style with its own animation, not plain text.
    Service/about links become pills: bold, soft background, border, and on
    hover they grow (scale 1.05), fill violet and glow, with a
-   direction-aware arrow. In-text links get a bold 2px underline and a
-   tinted background on hover. Footer links get a bolder weight and grow
-   slightly on hover. ---- */
+   direction-aware arrow. In-text links get one continuous thin (1px)
+   underline — skip-ink off so the line runs unbroken under the Persian
+   letterforms (owner report 2026-12-04: the old bold 2px line broke
+   into chunky segments per word; her ruling was a clean thin line or
+   none) — and a tinted background on hover. Footer links get a bolder
+   weight and grow slightly on hover. ---- */
 .service-link {
   display: inline-flex;
   align-items: center;
@@ -529,7 +531,8 @@ main p a:not(.btn):not(.service-link):not(.channel-pill),
 main li a:not(.btn):not(.service-link):not(.channel-pill) {
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: 1px;
+  text-decoration-skip-ink: none;
   text-underline-offset: 4px;
   border-radius: 4px;
   transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
@@ -1489,7 +1492,10 @@ html, body {
   font-size: var(--text-small);
 }
 
-/* Footer — shares the header's container, brand scale, and surface language. */
+/* Footer — shares the header's container and surface language. The
+   brand block (logo lockup + slogan) was removed on the owner's order
+   2026-12-04; the link columns and the contact column now fill the
+   bar and the note row below is unchanged. */
 .site-footer {
   margin-block-start: var(--space-6);
   border-top: 1px solid var(--glass-border);
@@ -1498,29 +1504,13 @@ html, body {
 }
 .site-footer > .container {
   display: grid;
-  grid-template-columns: minmax(180px, 0.9fr) minmax(0, 2.45fr) minmax(195px, 1.1fr);
+  grid-template-columns: minmax(0, 3.35fr) minmax(195px, 1.1fr);
   column-gap: clamp(24px, 3vw, 40px);
   row-gap: 24px;
   align-items: start;
 }
-.footer-brand {
-  grid-column: 1;
-  grid-row: 1;
-  padding-block-start: 2px;
-}
-/* Match the brand lockup's physical scale in the header. */
-.footer-lockup { gap: var(--space-2); }
-.footer-lockup img:first-child { height: 34px; width: auto; }
-.footer-lockup img:last-child { height: 31px; width: auto; min-width: 120px; }
-.footer-brand .tagline {
-  max-width: 24ch;
-  margin-block-start: 8px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  line-height: 1.6;
-}
 .footer-cols {
-  grid-column: 2;
+  grid-column: 1;
   grid-row: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1548,7 +1538,7 @@ html, body {
   text-decoration: underline;
 }
 .footer-contact {
-  grid-column: 3;
+  grid-column: 2;
   grid-row: 1;
   min-width: 0;
 }
@@ -1611,12 +1601,11 @@ html, body {
 }
 @media (max-width: 959.98px) {
   .site-footer > .container {
-    grid-template-columns: minmax(155px, 0.8fr) minmax(0, 2.2fr);
+    grid-template-columns: minmax(0, 1fr);
     column-gap: 24px;
     row-gap: 20px;
   }
-  .footer-brand { grid-column: 1; grid-row: 1; }
-  .footer-cols { grid-column: 2; grid-row: 1; }
+  .footer-cols { grid-column: 1; grid-row: 1; }
   .footer-contact {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -1642,14 +1631,12 @@ html, body {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 16px;
   }
-  .footer-brand,
   .footer-cols,
   .footer-contact,
   .footer-note {
     grid-column: 1;
     grid-row: auto;
   }
-  .footer-brand { padding-block-end: 2px; }
   .footer-cols {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px 20px;
