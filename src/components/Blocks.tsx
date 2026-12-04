@@ -6,6 +6,8 @@ import DotStream from './DotStream'
 import ContactForm from './ContactForm'
 import FaqAccordion, { type FaqEntry } from './FaqAccordion'
 import ArticlesIndex from './ArticlesIndex'
+import { WorkIndex, WorkDetail, WorkSamples } from './Work'
+import type { WorkCategory } from '../data/workIndex'
 import { ChannelLinks, CHANNEL_CAPTIONS } from './Chrome'
 import HomeLionContactCta from './HomeLionContactCta'
 
@@ -298,6 +300,22 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
          renders the masthead, controls and cards from ARTICLES_INDEX. */
       if (html.includes('data-articles-index')) {
         return <ArticlesIndex key={key} lang={lang} />
+      }
+      /* The work samples system is React-managed too (owner report
+         2026-12-04): the /work/ index (showcase grid + category
+         filter), each sample's detail page, and the service pages'
+         samples sections all render from WORK_INDEX; the page data
+         carries only the marker. */
+      if (html.includes('data-work-index')) {
+        return <WorkIndex key={key} lang={lang} />
+      }
+      const workDetail = html.match(/data-work-detail="([^"]+)"/)
+      if (workDetail) {
+        return <WorkDetail key={key} lang={lang} slug={workDetail[1]} />
+      }
+      const workSamples = html.match(/data-work-samples="([^"]+)"/)
+      if (workSamples) {
+        return <WorkSamples key={key} lang={lang} category={workSamples[1] as WorkCategory} />
       }
       /* The contact form lives in the data as raw v4 <form> markup. Render
          the React form instead — same field names, same copy, but it

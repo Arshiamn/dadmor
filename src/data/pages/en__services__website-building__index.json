@@ -286,6 +286,25 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Website work samples"
+        },
+        {
+          "t": "p",
+          "html": "Every site we have designed and built is published here with an exact account of what was built. Open any sample to see its full page."
+        },
+        {
+          "t": "raw",
+          "html": "<div data-work-samples=\"website\"></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {

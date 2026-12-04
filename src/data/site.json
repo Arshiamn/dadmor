@@ -134,6 +134,76 @@
       "hero": false
     },
     {
+      "path": "en/work/ghazalalidoost/index.html",
+      "lang": "en",
+      "title": "Ghazal Alidoust's portfolio website | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/mahoor/index.html",
+      "lang": "en",
+      "title": "Mahoor | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/liana/index.html",
+      "lang": "en",
+      "title": "Liana | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/shokoufeh/index.html",
+      "lang": "en",
+      "title": "Shokoufeh | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/diba/index.html",
+      "lang": "en",
+      "title": "Diba | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/tehran-poster-biennale/index.html",
+      "lang": "en",
+      "title": "Tehran Poster Biennale | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/clinic/index.html",
+      "lang": "en",
+      "title": "Labkhand Dental Clinic | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/honey-shop/index.html",
+      "lang": "en",
+      "title": "Kandoo Honey and Dry Fruits Shop | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/salon/index.html",
+      "lang": "en",
+      "title": "Morvarid Beauty Salon | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/language-institute/index.html",
+      "lang": "en",
+      "title": "Goyesh Language Institute | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
       "path": "faq/index.html",
       "lang": "fa",
       "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
@@ -229,6 +299,76 @@
       "lang": "fa",
       "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
       "blocks": 4,
+      "hero": false
+    },
+    {
+      "path": "work/ghazalalidoost/index.html",
+      "lang": "fa",
+      "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/mahoor/index.html",
+      "lang": "fa",
+      "title": "ماهور | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/liana/index.html",
+      "lang": "fa",
+      "title": "لیانا | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/shokoufeh/index.html",
+      "lang": "fa",
+      "title": "شکوفه | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/diba/index.html",
+      "lang": "fa",
+      "title": "دیبا | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/tehran-poster-biennale/index.html",
+      "lang": "fa",
+      "title": "دوسالانه‌ی پوستر تهران | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/clinic/index.html",
+      "lang": "fa",
+      "title": "کلینیک دندان‌پزشکی لبخند | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/honey-shop/index.html",
+      "lang": "fa",
+      "title": "فروشگاه عسل و خشکبار کندو | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/salon/index.html",
+      "lang": "fa",
+      "title": "سالن زیبایی مروارید | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/language-institute/index.html",
+      "lang": "fa",
+      "title": "آموزشگاه زبان گویش | dadmor",
+      "blocks": 3,
       "hero": false
     },
     {

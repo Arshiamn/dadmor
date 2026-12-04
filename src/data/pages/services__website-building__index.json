@@ -286,6 +286,25 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه‌کارهای ساخت وب‌سایت"
+        },
+        {
+          "t": "p",
+          "html": "هر سایتی که طراحی و ساخته‌ایم، این‌جا با شرح دقیق چیزی که ساخته شده منتشر است. روی هر نمونه بزنید تا صفحه‌ی کاملش را ببینید."
+        },
+        {
+          "t": "raw",
+          "html": "<div data-work-samples=\"website\"></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {

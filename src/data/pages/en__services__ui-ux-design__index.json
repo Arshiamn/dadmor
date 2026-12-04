@@ -288,19 +288,9 @@
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3>Tehran Poster Biennale</h3> <p class=\"work-desc\">Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403.</p> <p class=\"work-label\">Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance</p> <p class=\"work-label\">The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/hero.png\" alt=\"Homepage of the Tehran Poster Biennale website\" loading=\"lazy\" width=\"3528\" height=\"2205\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/programme.png\" alt=\"Day one programme of the Tehran Poster Biennale\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/artists.png\" alt=\"Artist index of the Tehran Poster Biennale\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> </article>",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/tehran-poster-biennale/\">Tehran Poster Biennale</a></h3> <p class=\"work-desc\">Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403.</p> <p class=\"work-label\">Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance</p> <p class=\"work-label\">The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/hero.png\" alt=\"Homepage of the Tehran Poster Biennale website\" loading=\"lazy\" width=\"3528\" height=\"2205\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/programme.png\" alt=\"Day one programme of the Tehran Poster Biennale\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/artists.png\" alt=\"Artist index of the Tehran Poster Biennale\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> </article>",
           "class": "work-item work-item-media",
           "tag": "article"
-        },
-        {
-          "t": "p",
-          "html": "And the full presentation board, all three pages side by side:"
-        },
-        {
-          "t": "raw",
-          "html": "<figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/board.png\" alt=\"Full presentation board of the Tehran Poster Biennale: homepage, day one programme and artist index together\" loading=\"lazy\" width=\"3600\" height=\"4710\"></figure>",
-          "class": "work-item-shot",
-          "tag": "figure"
         }
       ]
     },

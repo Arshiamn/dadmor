@@ -2995,6 +2995,225 @@ html[lang="en"] .art-kicker {
   color: var(--color-primary-foreground);
 }
 
+/* ------------------------------------- work showcase (2026-12-04)
+   The /work/ index, the per-sample detail pages and the service
+   pages' samples sections (components/Work.tsx): a design-gallery
+   presentation — the visual leads, the chrome stays quiet, and the
+   whole card is the link to the sample's own page. Hover raises the
+   card and reveals the «دیدن نمونه کار» pill over the shot. */
+.wk-index {
+  padding-block: var(--space-2) var(--space-7);
+}
+.wk-note {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+}
+.wk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.wk-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: transform 250ms var(--ease-out), border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+.wk-card:hover {
+  text-decoration: none;
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-live) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-live) 35%, transparent),
+    0 16px 36px rgba(0, 0, 0, 0.35);
+}
+.wk-card-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0b0a14;
+}
+.wk-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 450ms var(--ease-out);
+}
+.wk-card:hover .wk-card-media img {
+  transform: scale(1.045);
+}
+.wk-card-chip {
+  position: absolute;
+  top: var(--space-3);
+  inset-inline-start: var(--space-3);
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(11, 10, 20, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--glass-border);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-card-view {
+  position: absolute;
+  bottom: var(--space-3);
+  inset-inline-end: var(--space-3);
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 200ms ease, transform 250ms var(--ease-out);
+}
+.wk-card:hover .wk-card-view,
+.wk-card:focus-visible .wk-card-view {
+  opacity: 1;
+  transform: none;
+}
+.wk-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  flex: 1;
+}
+.wk-card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.45;
+  transition: color 200ms ease;
+}
+.wk-card:hover .wk-card-title {
+  color: var(--color-primary);
+}
+.wk-card-kind {
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary);
+}
+.wk-card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-muted-foreground);
+}
+.wk-card .dot-tag {
+  margin-top: auto;
+  padding-top: var(--space-3);
+}
+.wk-card-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+.wk-card-featured .wk-card-media {
+  flex: 0 0 55%;
+  aspect-ratio: auto;
+}
+.wk-card-featured .wk-card-body {
+  justify-content: center;
+  padding: var(--space-6);
+}
+.wk-card-featured .wk-card-title {
+  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+  line-height: 1.4;
+}
+.wk-card-featured .wk-card-desc {
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+/* Samples sections inside service pages: same cards, section scale. */
+.wk-grid-section {
+  margin-top: var(--space-5);
+}
+/* Detail pages: quiet head, the sample itself in full below. */
+.wk-back {
+  display: block;
+  margin-bottom: var(--space-4);
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+}
+.wk-head-chip {
+  display: inline-block;
+  margin: 0 0 var(--space-3);
+  padding: 2px 12px;
+  border-radius: 999px;
+  border: var(--border-width) solid var(--color-border-control);
+  color: var(--color-primary);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-emphasis);
+  line-height: 1.7;
+}
+.wk-head h1 {
+  margin-top: 0;
+}
+.wk-kind {
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary);
+}
+.wk-labels {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.wk-labels li {
+  position: relative;
+  padding-inline-start: var(--space-5);
+  line-height: 1.85;
+  color: var(--color-muted-foreground);
+}
+.wk-labels li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-live);
+  box-shadow: 0 0 6px 1px rgba(0, 230, 118, 0.45);
+}
+.wk-detail {
+  padding-bottom: var(--space-7);
+}
+.wk-detail .work-item {
+  margin: 0;
+}
+@media (max-width: 767.98px) {
+  .wk-grid {
+    grid-template-columns: 1fr;
+  }
+  .wk-card-featured {
+    flex-direction: column;
+  }
+  .wk-card-featured .wk-card-media {
+    flex: none;
+    aspect-ratio: 16 / 10;
+  }
+}
+
 /* ---------------------------------------------------------- article head */
 .art-head {
   padding-block: var(--space-7) var(--space-5);
