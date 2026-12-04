@@ -2,10 +2,22 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type DetailedHTMLProps, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
+
+/* The <plucked-underline> custom element (microinteractions.dev
+   plucked underline, ported 2026-12-04): wraps each centre nav link
+   below and wires its string. Registered client-side only, by the
+   dynamic import in Header. */
+declare module 'react' {
+  namespace JSX {
+    interface IntrinsicElements {
+      'plucked-underline': DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>
+    }
+  }
+}
 
 /* Site search (2026-12-04): a lazy chunk — the Liquid Glass engine
    and its Tailwind utilities load on the first summon, never with
@@ -86,6 +98,21 @@ function NavIcon({ href }: { href: string }) {
     <span className="nav-ico" aria-hidden="true">
       <svg {...ICON_PROPS}>{paths[key]}</svg>
     </span>
+  )
+}
+
+/* The plucked string (microinteractions.dev, ported 2026-12-04): one
+   quadratic path under each centre nav link, spanning the full link
+   width under icon + text. The path's `d` never changes while it
+   rings — the <plucked-underline> element (plucked-underline-element
+   .ts) bends it once at the pluck point and the CSS in v5.css
+   flattens it with scaleY on a damped-oscillation linear() easing
+   whose duration is measured per link. */
+function PluckString() {
+  return (
+    <svg className="pluck-string" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 6 Q50 16 100 6" />
+    </svg>
   )
 }
 
@@ -270,6 +297,12 @@ function GlobeIcon() {
 
 
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
+  /* Plucked underline (2026-12-04): the <plucked-underline> element
+     exists only in the browser, so it registers after mount; until
+     then its wrapper is display:contents and the links are plain. */
+  useEffect(() => {
+    void import('./plucked-underline-element')
+  }, [])
   const [menuOpen, setMenuOpen] = useState(false)
   /* Services MEGA panel (owner order 2026-12-04): three open sources —
      click/keyboard (subOpen), desktop hover (hoverOpen) and the
@@ -433,10 +466,13 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
             if (!isServices) {
               return (
                 <li key={l.href}>
-                  <Link to={l.href} onClick={() => setMenuOpen(false)}>
-                    <NavIcon href={l.href} />
-                    {l.text}
-                  </Link>
+                  <plucked-underline>
+                    <Link to={l.href} data-pluck="" onClick={() => setMenuOpen(false)}>
+                      <NavIcon href={l.href} />
+                      {l.text}
+                      <PluckString />
+                    </Link>
+                  </plucked-underline>
                 </li>
               )
             }
@@ -471,16 +507,20 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                 }}
               >
                 <span className="nav-sub-wrap">
-                  <Link
-                    to={l.href}
-                    onClick={(e) => {
-                      e.preventDefault()
-                      setSubOpen((v) => !v)
-                    }}
-                  >
-                    <NavIcon href={l.href} />
-                    {l.text}
-                  </Link>
+                  <plucked-underline>
+                    <Link
+                      to={l.href}
+                      data-pluck=""
+                      onClick={(e) => {
+                        e.preventDefault()
+                        setSubOpen((v) => !v)
+                      }}
+                    >
+                      <NavIcon href={l.href} />
+                      {l.text}
+                      <PluckString />
+                    </Link>
+                  </plucked-underline>
                   <button
                     type="button"
                     ref={subToggleRef}
@@ -525,10 +565,13 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           })}
           {contactLink && (
             <li className="nav-contact-mobile">
-              <Link to={contactLink.href} onClick={() => setMenuOpen(false)}>
-                <NavIcon href={contactLink.href} />
-                {contactLink.text}
-              </Link>
+              <plucked-underline>
+                <Link to={contactLink.href} data-pluck="" onClick={() => setMenuOpen(false)}>
+                  <NavIcon href={contactLink.href} />
+                  {contactLink.text}
+                  <PluckString />
+                </Link>
+              </plucked-underline>
             </li>
           )}
           <li className="nav-cta-item">
