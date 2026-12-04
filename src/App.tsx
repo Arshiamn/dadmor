@@ -21,6 +21,36 @@ import { getCachedPageComponent, loadPageComponent, type PageKind } from './page
 
 type Theme = 'dark' | 'light'
 
+/* Load-failure recovery (bug fix 2026-12-04): when a route's data or
+   component chunk has failed even after the loaders' retry, fall back
+   to a full document navigation to the same route — the prerendered
+   page then loads fresh (a clean module map, and the current chunk
+   names after a deploy), which is the path that already works. The
+   fallback is guarded to once per route per session so a permanently
+   broken chunk cannot loop the reload, and the guard clears on the
+   next successful load of that route. */
+const NAV_FALLBACK_KEY = 'dadmor-nav-fallback'
+
+function fallbackToDocument(pathname: string): void {
+  try {
+    if (sessionStorage.getItem(NAV_FALLBACK_KEY) === pathname) return
+    sessionStorage.setItem(NAV_FALLBACK_KEY, pathname)
+  } catch {
+    return
+  }
+  window.location.assign(pathname)
+}
+
+function clearNavFallback(pathname: string): void {
+  try {
+    if (sessionStorage.getItem(NAV_FALLBACK_KEY) === pathname) {
+      sessionStorage.removeItem(NAV_FALLBACK_KEY)
+    }
+  } catch {
+    /* storage unavailable — nothing to clear */
+  }
+}
+
 /* Layout effect on the client, plain effect in the server bundle
    (renderToString would warn about the layout variant). Used once,
    for the theme sync below. */
@@ -66,15 +96,28 @@ function Shell() {
       return
     }
     setPageData(null)
-    loadPageData(targetMeta)
-      .then((d) => {
-        if (!on) return
-        setPageData(d)
-      })
-      .catch(() => {
-        /* A failed chunk leaves the placeholder; the static prerender
-           still carried the content for the first paint. */
-      })
+    let attempt = 0
+    const tryLoad = () => {
+      loadPageData(targetMeta)
+        .then((d) => {
+          if (!on) return
+          clearNavFallback(loc.pathname)
+          setPageData(d)
+        })
+        .catch(() => {
+          if (!on) return
+          /* One retry, then the document-navigation fallback above:
+             a failed data chunk must not leave the empty-main
+             placeholder up for the rest of the visit. */
+          attempt += 1
+          if (attempt < 2) {
+            tryLoad()
+            return
+          }
+          fallbackToDocument(loc.pathname)
+        })
+    }
+    tryLoad()
     return () => {
       on = false
     }
@@ -115,9 +158,18 @@ function Shell() {
     }
     setPageComp(null)
     let on = true
-    loadPageComponent(kind).then((c) => {
-      if (on) setPageComp(() => c)
-    })
+    loadPageComponent(kind)
+      .then((c) => {
+        if (!on) return
+        clearNavFallback(loc.pathname)
+        setPageComp(() => c)
+      })
+      .catch(() => {
+        /* The loader already retried the import once; a second
+           failure goes to the document-navigation fallback instead
+           of leaving an empty main up. */
+        if (on) fallbackToDocument(loc.pathname)
+      })
     return () => {
       on = false
     }
