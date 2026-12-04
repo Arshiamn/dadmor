@@ -2,19 +2,10 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
-
-/* Site search (2026-12-04): a lazy chunk — the Liquid Glass engine
-   and its Tailwind utilities load on the first summon, never with
-   the page. Preloaded when the search button is hovered or focused,
-   so the field still arrives instantly on click. */
-const SiteSearch = lazy(() => import('./SiteSearch'))
-const preloadSiteSearch = () => {
-  void import('./SiteSearch')
-}
 
 const ICON_PROPS = {
   viewBox: '0 0 24 24',
@@ -236,15 +227,6 @@ function SunIcon() {
   )
 }
 
-function SearchIcon() {
-  return (
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
-      <circle cx="11" cy="11" r="7" />
-      <path d="m20.5 20.5-4.6-4.6" />
-    </svg>
-  )
-}
-
 function ChevronIcon() {
   return (
     <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -253,15 +235,7 @@ function ChevronIcon() {
   )
 }
 
-/* Forward arrow for the mega panel's «همه خدمت ها» link and green
-   band; CSS flips it under RTL so it always points to the inline end. */
-function ArrowIcon() {
-  return (
-    <svg className="mega-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M4 12h15M13 6l6 6-6 6" />
-    </svg>
-  )
-}
+
 
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -316,24 +290,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     }
   }, [panelOpen])
   const menuBtnRef = useRef<HTMLButtonElement>(null)
-  const [searchOpen, setSearchOpen] = useState(false)
-  const searchBtnRef = useRef<HTMLButtonElement>(null)
-  // Ctrl+K (or Cmd+K) summons the site search from anywhere.
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k') {
-        e.preventDefault()
-        setSearchOpen(true)
-      }
-    }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [])
-  const closeSearch = () => {
-    setSearchOpen(false)
-    // Focus returns to the button that summoned the search.
-    window.setTimeout(() => searchBtnRef.current?.focus(), 0)
-  }
   // v33: Escape closes the mobile menu and returns focus to the menu
   // button (R-39 — the menu already closed on link click and carried
   // correct aria-expanded/aria-controls, but had no keyboard close).
@@ -360,7 +316,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     closePanel()
   }
   return (
-    <>
     <header className="site-header">
       <nav className="nav container" aria-label={lang === 'fa' ? 'منوی اصلی' : 'Main menu'}>
         <Link className="brand" to={homeHref} aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}>
@@ -380,14 +335,16 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                 </li>
               )
             }
-            /* Services MEGA panel (owner order 2026-12-04, replacing
-               the 2026-12-03 plain submenu): «خدمت ها» no longer
-               navigates — the label and the chevron toggle the wide
-               panel (the services index stays one click away on
-               «همه خدمت ها» inside it). Desktop also opens on hover;
-               keyboard focus opens it and Escape closes it. In the
-               mobile menu the same panel folds in as grouped
-               sections under the item. */
+            /* Services dropdown (owner order 2026-12-04, UFO Timeline
+               as the base, replacing the wide mega panel built the
+               same day and the 2026-12-03 plain submenu before it):
+               «خدمت ها» no longer navigates — the label and the
+               chevron toggle a compact single-column dropdown: the
+               six services as icon + title + one-line gloss rows,
+               then the two free tools in a hairline-separated footer
+               zone. Desktop also opens on hover; keyboard focus opens
+               it and Escape closes it. In the mobile menu the same
+               rows fold in as a simple list under the item. */
             return (
               <li
                 key={l.href}
@@ -437,50 +394,30 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
                   </button>
                 </span>
                 <div className="nav-mega" id="services-mega-panel">
-                  <div className="mega-groups">
-                    <div className="mega-cols">
-                      {mega.groups.map((g) => (
-                        <section className="mega-group" key={g.heading} aria-label={g.heading}>
-                          <h3 className="mega-group-title">{g.heading}</h3>
-                          <ul className="mega-list">
-                            {g.items.map((s) => (
-                              <li key={s.href}>
-                                <Link className="mega-row" data-acc={s.acc} to={s.href} onClick={closeAll}>
-                                  <span className="mega-tile" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.icon }} />
-                                  <span className="mega-row-main">
-                                    <span className="mega-row-title">{s.text}</span>
-                                    <span className="mega-row-desc">{s.desc}</span>
-                                  </span>
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </section>
-                      ))}
-                    </div>
-                    <Link className="mega-all" to={l.href} onClick={closeAll}>
-                      {mega.allLabel}
-                      <ArrowIcon />
-                    </Link>
-                  </div>
-                  <aside className="mega-card">
-                    <h3 className="mega-group-title">{mega.toolsHeading}</h3>
-                    <div className="mega-tools">
-                      {mega.tools.map((t) => (
-                        <Link className="mega-tool" data-acc={t.acc} key={t.href} to={t.href} onClick={closeAll}>
-                          <span className="mega-tile" aria-hidden="true" dangerouslySetInnerHTML={{ __html: t.icon }} />
+                  <ul className="mega-list">
+                    {mega.items.map((s) => (
+                      <li key={s.href}>
+                        <Link className="mega-row" to={s.href} onClick={closeAll}>
+                          <span className="row-icon" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.icon }} />
                           <span className="mega-row-main">
-                            <span className="mega-row-title">{t.text}</span>
-                            <span className="mega-row-desc">{t.desc}</span>
+                            <span className="mega-row-title">{s.text}</span>
+                            <span className="mega-row-desc">{s.desc}</span>
                           </span>
                         </Link>
-                      ))}
-                    </div>
-                    <Link className="mega-band" to={cta.href} onClick={closeAll}>
-                      <span>{mega.bandLabel}</span>
-                      <ArrowIcon />
-                    </Link>
-                  </aside>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mega-foot">
+                    {mega.tools.map((t) => (
+                      <Link className="mega-tool" key={t.href} to={t.href} onClick={closeAll}>
+                        <span className="row-icon" aria-hidden="true" dangerouslySetInnerHTML={{ __html: t.icon }} />
+                        <span className="mega-row-main">
+                          <span className="mega-row-title">{t.text}</span>
+                          <span className="mega-row-desc">{t.desc}</span>
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </li>
             )
@@ -492,17 +429,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           </li>
         </ul>
         <div className="nav-actions">
-          <button
-            type="button"
-            className="search-toggle"
-            ref={searchBtnRef}
-            aria-label={lang === 'fa' ? 'جستجو در سایت' : 'Search the site'}
-            onClick={() => setSearchOpen(true)}
-            onPointerEnter={preloadSiteSearch}
-            onFocus={preloadSiteSearch}
-          >
-            <SearchIcon />
-          </button>
           <nav className="lang-switch" aria-label={lang === 'fa' ? 'زبان' : 'Language'}>
             <Link to={lang === 'fa' ? loc.pathname + loc.search : otherHref} hrefLang="fa" lang="fa" aria-current={lang === 'fa' ? 'true' : undefined}>
               FA
@@ -536,12 +462,6 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
         </div>
       </nav>
     </header>
-    {searchOpen && (
-      <Suspense fallback={null}>
-        <SiteSearch lang={lang} onClose={closeSearch} />
-      </Suspense>
-    )}
-    </>
   )
 }
 

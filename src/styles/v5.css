@@ -3533,14 +3533,18 @@ html[lang="en"] .art-summary li::before {
   width: 100%;
 }
 
-/* Item 14 (rebuilt 2026-12-04): the services MEGA panel in the header
-   nav, a combination of the four navbars the owner picked: UFO
-   Timeline's rows (coloured icon tile, title, one-line gloss), Velt's
-   grouped columns under small headings, Featurebase's soft row cards
-   beside a tall edge card, and Ruul's bright brand-colour CTA band —
-   in dadmor green, not lime. Open state is React-driven (the .open
-   class): hover and click on desktop, tap in the mobile menu, Escape
-   closes. The old plain .nav-submenu is gone. */
+/* Item 14 (rebuilt 2026-12-04, UFO base): the services dropdown in
+   the header nav. UFO Timeline is the base (owner pick): a compact
+   single-column panel hanging under «خدمت ها» — one column of rows,
+   each the service's own homepage mark (bare, in a .row-icon span,
+   dadmor violet, with its live-green accent dot), the title, and its
+   one-line gloss in muted text; row hover is a soft highlight fill.
+   The two free tools close the panel as a slim footer zone behind a
+   hairline. No group headings, no columns, no edge card, no band —
+   the bar's own green estimator CTA stays in the bar. Open state is
+   React-driven (the .open class): hover and click on desktop, tap
+   in the mobile menu, Escape closes. The old plain .nav-submenu and
+   the same-day wide mega panel are both gone. */
 .nav-item-sub { position: relative; }
 .nav-sub-wrap { display: inline-flex; align-items: center; }
 .nav-sub-toggle {
@@ -3558,26 +3562,6 @@ html[lang="en"] .art-summary li::before {
 .nav-sub-toggle svg { transition: transform 180ms var(--ease-out); }
 .nav-item-sub.open .nav-sub-toggle svg { transform: rotate(180deg); }
 
-/* Row accents: each tile carries its own, all derived from the brand
-   hues (the violet family, the live green, the single warm accent). */
-.nav-mega [data-acc="violet"] { --acc: var(--color-primary); }
-.nav-mega [data-acc="bright"] { --acc: var(--color-primary-bright); }
-.nav-mega [data-acc="warm"] { --acc: var(--warm); }
-.nav-mega [data-acc="live"] { --acc: var(--live); }
-.nav-mega [data-acc="blend"] { --acc: color-mix(in srgb, var(--color-primary) 55%, var(--live)); }
-.nav-mega [data-acc="mauve"] { --acc: color-mix(in srgb, var(--warm) 50%, var(--color-primary-bright)); }
-:root[data-theme="light"] .nav-mega [data-acc="warm"] { --acc: var(--warm-deep); }
-:root[data-theme="light"] .nav-mega [data-acc="live"] { --acc: var(--color-live-graphics); }
-:root[data-theme="light"] .nav-mega [data-acc="blend"] { --acc: color-mix(in srgb, var(--color-primary) 55%, var(--color-live-graphics)); }
-:root[data-theme="light"] .nav-mega [data-acc="mauve"] { --acc: color-mix(in srgb, var(--warm-deep) 45%, var(--color-primary)); }
-
-.mega-group-title {
-  margin: 0 0 var(--space-3);
-  font-size: var(--text-small);
-  font-weight: var(--weight-emphasis);
-  letter-spacing: 0.06em;
-  color: var(--color-muted-foreground);
-}
 .mega-list {
   list-style: none;
   margin: 0;
@@ -3592,7 +3576,7 @@ html[lang="en"] .art-summary li::before {
   align-items: flex-start;
   gap: var(--space-3);
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: 12px;
   border-bottom: none;
   white-space: normal;
   text-decoration: none;
@@ -3600,20 +3584,28 @@ html[lang="en"] .art-summary li::before {
 }
 .nav-mega .mega-row:hover,
 .nav-mega .mega-tool:hover { background: var(--color-primary-soft); }
-.mega-tile {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
+/* The homepage's own icon presentation: the marks sit BARE — no
+   chip, no border, no background — in a 44px box with the 34px
+   mark, dadmor violet (primary-bright on dark, primary on light),
+   the accent dot in live green. Mirrors the homepage's
+   .service-list > .service-row > .row-icon and .tool-row .row-icon. */
+.nav-mega .row-icon {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  width: 44px;
+  height: 44px;
   flex: none;
-  border-radius: 12px;
-  color: var(--acc, var(--color-primary));
-  background: color-mix(in srgb, var(--acc, var(--color-primary)) 13%, transparent);
-  border: var(--border-width) solid color-mix(in srgb, var(--acc, var(--color-primary)) 32%, transparent);
+  color: var(--color-primary-bright);
 }
-.mega-tile svg { width: 22px; height: 22px; display: block; }
-.mega-tile [data-mark-accent] { fill: var(--color-live); stroke: none; }
+.nav-mega .row-icon svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+  overflow: visible;
+}
+.nav-mega .row-icon [data-mark-accent] { fill: var(--color-live); stroke: none; }
+:root[data-theme="light"] .nav-mega .row-icon { color: var(--color-primary); }
 .mega-row-main { display: block; min-width: 0; }
 .mega-row-title {
   display: block;
@@ -3625,58 +3617,21 @@ html[lang="en"] .art-summary li::before {
   display: block;
   margin-top: 2px;
   font-size: var(--text-small);
-  line-height: 1.8;
+  line-height: 1.65;
   color: var(--color-muted-foreground);
 }
-.nav-mega .mega-all {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: var(--space-4);
-  white-space: normal;
-  border-bottom: none;
-  font-weight: var(--weight-emphasis);
-  color: var(--color-primary);
-}
-.mega-arrow { flex: none; }
-[dir="rtl"] .mega-arrow { transform: scaleX(-1); }
-/* The edge card (Featurebase's tall card, Ruul's band): the two free
-   tools over a faint halftone dot field — dadmor's own texture — with
-   the green band pinned to its foot. */
-.mega-card {
-  background-color: var(--color-primary-soft);
-  background-image: radial-gradient(color-mix(in srgb, var(--color-primary) 20%, transparent) 1px, transparent 1.4px);
-  background-size: 14px 14px;
-  border: var(--border-width) solid var(--color-border);
-  border-radius: 16px;
-  padding: var(--space-4);
-  display: flex;
-  flex-direction: column;
-}
-.mega-tools {
+/* The free-tools footer zone: a hairline, then the two slim rows. */
+.mega-foot {
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: var(--border-width) solid var(--color-border);
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin-bottom: var(--space-4);
-}
-.nav-mega .mega-band {
-  margin-top: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  padding: 12px 16px;
-  border-radius: 12px;
-  border-bottom: none;
-  white-space: normal;
-  text-decoration: none;
-  background: var(--color-live);
-  color: var(--color-primary-foreground);
-  font-family: var(--font-button);
-  font-size: 1.05rem;
 }
 
-/* Mobile: the panel folds into the menu as grouped sections. */
+/* Mobile: the dropdown folds into the menu as a simple list of the
+   same rows under the item. */
 .nav-mega { display: none; }
 .nav-item-sub.open .nav-mega { display: block; }
 @media (max-width: 1023.98px) {
@@ -3686,38 +3641,32 @@ html[lang="en"] .art-summary li::before {
   }
   .nav-item-sub.open .nav-mega {
     margin-top: var(--space-2);
-    padding: var(--space-3);
-    background: var(--color-primary-soft);
-    border: var(--border-width) solid var(--color-border);
-    border-radius: 16px;
   }
-  .mega-group { margin-bottom: var(--space-4); }
-  .mega-card { margin-top: var(--space-4); background-color: var(--color-surface); }
   .nav-mega .mega-row,
   .nav-mega .mega-tool { padding: 8px; }
-  .mega-tile { width: 38px; height: 38px; border-radius: 10px; }
 }
 
-/* Desktop: the wide floating panel under the header bar. It stays
-   mounted so the open can glide (opacity/transform on the site's own
-   ease); visibility keeps the closed panel out of the tab order and
-   away from the pointer. */
+/* Desktop: the compact panel hangs under the «خدمت ها» item,
+   aligned to its inline start (UFO's proportions: one narrow
+   column). It stays mounted so the open can glide (opacity and
+   transform on the site's own ease); visibility keeps the closed
+   panel out of the tab order and away from the pointer. */
 @media (min-width: 1024px) {
-  .nav-item-sub { position: static; }
   .nav-item-sub .nav-mega,
   .nav-item-sub.open .nav-mega {
     position: absolute;
     top: calc(100% + 10px);
-    inset-inline: 0;
-    width: min(var(--container), calc(100% - 2 * var(--gutter)));
-    margin-inline: auto;
+    inset-inline-start: 0;
+    width: 400px;
+    max-width: calc(100vw - 2 * var(--gutter));
+    max-height: calc(100dvh - var(--nav-height) - 28px);
+    overflow-y: auto;
     z-index: 60;
-    display: flex;
-    gap: var(--space-5);
-    padding: var(--space-5);
+    display: block;
+    padding: var(--space-3);
     background: var(--color-surface);
     border: var(--border-width) solid var(--color-border);
-    border-radius: 20px;
+    border-radius: 18px;
     box-shadow: 0 24px 60px rgba(2, 2, 10, 0.5), var(--shadow-soft);
     opacity: 0;
     visibility: hidden;
@@ -3738,18 +3687,6 @@ html[lang="en"] .art-summary li::before {
       opacity 180ms var(--ease-out),
       transform 180ms var(--ease-out);
   }
-  .mega-groups {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-  }
-  .mega-cols {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-5);
-  }
-  .mega-card { width: 348px; flex: none; }
 }
 
 /* Items 7 + 11 + 6b (mobile first, owner order 2026-12-03): the scroll
@@ -3869,94 +3806,4 @@ html[lang="en"] .art-summary li::before {
 }
 .faq-static-a p:last-child {
   margin-bottom: 0;
-}
-
-/* =====================================================================
-   2026-12-04: site search (owner order: the site had no search at
-   all). The field itself is the Liquid Glass GlassSearch component
-   (components/liquid-glass + components/SiteSearch, a lazy chunk);
-   what lives here is only dadmor's side of it: the header's search
-   button (a bare icon in the same family as the theme toggle), the
-   overlay that summons the field, and the tinted material painted in
-   dadmor's violet. The kit's Tailwind utilities stay in the lazy
-   chunk (styles/glass-tailwind.css) — nothing here depends on them.
-   ===================================================================== */
-.search-toggle {
-  position: relative;
-  width: 44px;
-  min-height: var(--target-min);
-  padding: 0;
-  background: none;
-  border: none;
-  color: var(--color-primary);
-  font: inherit;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-.search-toggle:hover {
-  color: var(--color-primary-bright);
-  text-shadow: 0 0 12px rgba(140, 128, 255, 0.55);
-}
-.search-toggle:hover svg {
-  filter: drop-shadow(0 0 6px rgba(140, 128, 255, 0.8));
-}
-.search-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 500;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 11vh 16px 16px;
-}
-.search-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(6, 5, 16, 0.55);
-  backdrop-filter: blur(7px);
-  -webkit-backdrop-filter: blur(7px);
-}
-[data-theme="light"] .search-backdrop {
-  background: rgba(43, 34, 96, 0.32);
-}
-.search-panel {
-  position: relative;
-  width: min(92vw, 34rem);
-  font-family: var(--font-sans);
-}
-/* The tinted glass reads the host's own background colour: dadmor's
-   violet, with the token that already pairs with it for text. */
-.dadmor-search-field {
-  width: 100%;
-  color: var(--color-primary-foreground);
-  font-family: var(--font-sans);
-}
-.dadmor-search-field [data-glass-host] {
-  background: var(--color-primary);
-}
-/* The site's global :focus-visible outline (v5.css, accessibility)
-   would draw a box around the search INPUT, mid-field: the kit's
-   field shows focus in the glass itself, so the input's own outline
-   is scoped off here — and only here. */
-.dadmor-search-field input:focus-visible {
-  outline: none;
-}
-/* No Tailwind preflight ships with the search chunk (see
-   glass-tailwind.css), so the field's input and buttons would keep
-   their UA borders — a 2px inset box around the text room and outset
-   rims on the droplets. The kit's design has neither; scoped off
-   here, for these two elements inside the field only. */
-.dadmor-search-field input,
-.dadmor-search-field button {
-  border: none;
-}
-/* The kit's ghost completion (the best match silently completing
-   what you type) assumes short, app-name labels. dadmor's labels are
-   full sentences, so the ghost runs the field's whole width and
-   collides with the droplets at its end. It is hidden here; the
-   ranking, chips and results are untouched. */
-.dadmor-search-field span:has(> [class*="bg-current/15"]) {
-  display: none;
 }
