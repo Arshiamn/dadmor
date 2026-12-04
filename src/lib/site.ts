@@ -86,9 +86,16 @@ export function getCachedPageData(path: string): PageData | undefined {
 
 // Admin drafts are intentionally local to this browser; production content
 // continues to come from the checked-in JSON files and the normal build.
+// Drafts apply only in explicit admin mode (?admin in the URL, or the
+// dadmor-admin-enabled flag): without this gate, a leftover local draft
+// silently replaces the published page on every normal visit.
 function applyDraft(data: PageData): void {
   if (typeof window === 'undefined') return
   try {
+    const adminMode =
+      new URLSearchParams(window.location.search).has('admin') ||
+      localStorage.getItem('dadmor-admin-enabled') === '1'
+    if (!adminMode) return
     const drafts = JSON.parse(localStorage.getItem('dadmor-admin-pages-v1') ?? '{}') as Record<string, PageData>
     const draft = drafts[data.path]
     if (draft && draft.lang === data.lang && Array.isArray(draft.blocks)) Object.assign(data, draft)
@@ -165,6 +172,169 @@ export const SERVICES_NAV: Record<Lang, { text: string; href: string }[]> = {
     { text: 'Penetration testing', href: '/en/services/penetration-testing/' },
     { text: 'Marketing and content', href: '/en/services/marketing-content/' },
   ],
+}
+
+/** Services dropdown data (owner order 2026-12-04: UFO Timeline is
+   the base — a compact single-column dropdown: icon, title, one-line
+   gloss; the two free tools sit in a hairline-separated footer zone).
+   Titles are the SERVICES_NAV labels in nav order; descriptions are
+   the services index's own one-liners, verbatim; icons are the
+   homepage's own service marks (the tools carry the home tool cards'
+   icons and lines), rendered bare like the homepage, no tiles. */
+export interface MegaItem {
+  href: string
+  text: string
+  desc: string
+  icon: string
+}
+
+export interface MegaData {
+  items: MegaItem[]
+  tools: MegaItem[]
+}
+
+/* The service marks are the homepage's own SERVICE_ICON_MARKS
+   (Blocks.tsx), copied verbatim: same artwork, same 1.55 stroke,
+   same live-green accent dots, in the homepage's service order.
+   The panel renders them bare inside a .row-icon span, exactly as
+   the homepage services list and tool cards present them (owner
+   verdict 2026-12-04: the panel's coloured tiles were rejected,
+   «ایکون هاش همونایی که داخل سایت داریم رو وردار»). */
+const SVC_ICON = (inner: string) =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`
+
+const ICON_WEBSITE = SVC_ICON(
+  '<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 8.5h16\"/><circle cx=\"7\" cy=\"6.25\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"6.25\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"7\" y=\"11.5\" width=\"4\" height=\"6\" rx=\"0.8\"/><path d=\"M13.8 12.5h3.7M13.8 15h3.7M13.8 17.5h2.2\"/><circle data-mark-accent cx=\"17.2\" cy=\"6.25\" r=\"1\"/>',
+)
+const ICON_UIUX = SVC_ICON(
+  '<path d=\"M3 12c2.6-4 5.7-6 9-6s6.4 2 9 6c-2.6 4-5.7 6-9 6s-6.4-2-9-6z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"0.95\"/>',
+)
+const ICON_BUSINESS = SVC_ICON(
+  '<path d=\"M4.5 19.5h15.5\"/><path d=\"M6.5 15.8l3.8-4 3.3 1.8 4.2-6.4\"/><path d=\"M15 7.2h2.8v2.8\"/><circle cx=\"6.5\" cy=\"15.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10.3\" cy=\"11.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><circle data-mark-accent cx=\"13.6\" cy=\"13.6\" r=\"1.3\"/>',
+)
+const ICON_DOCS = SVC_ICON(
+  '<path d=\"M7.5 3.5h6l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5H7.5A1.5 1.5 0 0 1 6 19V5a1.5 1.5 0 0 1 1.5-1.5z\"/><path d=\"M13.5 3.5v5h5\"/><path d=\"M9 12.2h5.2M9 15.2h4\"/><path d=\"M9 17.6l1.6 1.6 2.8-2.9\"/><circle data-mark-accent cx=\"16.3\" cy=\"12.2\" r=\"0.85\"/>',
+)
+const ICON_PENTEST = SVC_ICON(
+  '<path d=\"M12 3.2l6.8 2.7v5.3c0 4.6-2.8 7.9-6.8 9.6-4-1.7-6.8-5-6.8-9.6V5.9z\"/><path d=\"M9.3 11V9.4a2.7 2.7 0 0 1 5.4 0V11\"/><rect x=\"8\" y=\"11\" width=\"8\" height=\"5.8\" rx=\"1.2\"/><circle data-mark-accent cx=\"12\" cy=\"13.9\" r=\"0.95\"/>',
+)
+const ICON_MARKETING = SVC_ICON(
+  '<path d=\"M5.5 5.5h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-5.6l-3.4 3.4v-3.4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z\"/><path d=\"M9.3 8l4.2 2.5-4.2 2.5z\"/><path d=\"M19.1 7.6l1.7-1.7M19.9 10.5h2.3M19.1 13.4l1.7 1.7\"/><circle data-mark-accent cx=\"6.3\" cy=\"8.1\" r=\"0.75\"/>',
+)
+const ICON_ESTIMATOR =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
+const ICON_SECURITY =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><circle cx="11" cy="10.8" r="3.1"/><path d="m13.2 13 2.4 2.4"/><circle data-mark-accent cx="11" cy="10.8" r=".7"/></svg>'
+
+export const SERVICES_MEGA: Record<Lang, MegaData> = {
+  fa: {
+    items: [
+      {
+        href: '/services/website-building/',
+        text: 'ساخت وب سایت',
+        desc: 'وب سایتی که ساختار دارد: مدل سازی، ساخت و تحویل با مستند، تا بعد از روز لانچ هم کار کند.',
+        icon: ICON_WEBSITE,
+      },
+      {
+        href: '/services/ui-ux-design/',
+        text: 'طراحی رابط و تجربه کاربری',
+        desc: 'رابطی که از روی وظیفه کاربر و شواهد تصمیم گرفته شده، به صورت سیستمی که توسعه دهنده واقعاً بتواند بسازد.',
+        icon: ICON_UIUX,
+      },
+      {
+        href: '/services/business-model/',
+        text: 'طراحی مدل کسب وکار',
+        desc: 'مدلی که می شود آزمایشش کرد: فرضیات، منطق درآمد و معیار ادامه یا توقف، نه فقط یک پیچ دک قانع کننده.',
+        icon: ICON_BUSINESS,
+      },
+      {
+        href: '/services/documentation/',
+        text: 'مستندسازی',
+        desc: 'مستندی که نگهدارنده بعدی بتواند با آن کار کند: مخاطب، قالب و قانون به روزرسانی مشخص.',
+        icon: ICON_DOCS,
+      },
+      {
+        href: '/services/penetration-testing/',
+        text: 'تست نفوذ',
+        desc: 'تست دستی با Scope امضاشده، گزارش امتیازدهی شده با CVSS و بازتست؛ اثبات اینکه چه چیزی تست شد و چه چیزی نشد.',
+        icon: ICON_PENTEST,
+      },
+      {
+        href: '/services/marketing-content/',
+        text: 'بازاریابی و تولید محتوا',
+        desc: 'ویدیو، متن و سئو که از همان ساختار محصول ساخته شده اند، تا کار را توضیح دهند نه اینکه فقط تزئینش کنند.',
+        icon: ICON_MARKETING,
+      },
+    ],
+    tools: [
+      {
+        href: '/tools/estimator/',
+        text: 'برآوردگر پروژه',
+        desc: 'چند سؤال درباره پروژه، و یک Brief Scope قابل چاپ با باند تلاش S، M یا L و دلیلش. قیمت و تاریخ تحویل نمی دهد.',
+        icon: ICON_ESTIMATOR,
+      },
+      {
+        href: '/tools/security-check/',
+        text: 'خودارزیابی امنیت',
+        desc: 'دوازده سؤال ساده درباره عادت های امنیتی، با امتیاز شفاف و کارهای بعدی به ترتیب. سیستم شما را تست نمی کند و جای تست نفوذ را نمی گیرد.',
+        icon: ICON_SECURITY,
+      },
+    ],
+  },
+  en: {
+    items: [
+      {
+        href: '/en/services/website-building/',
+        text: 'Website building',
+        desc: 'A website with structure: modeled, built, and handed over with documentation, so it keeps working after launch day.',
+        icon: ICON_WEBSITE,
+      },
+      {
+        href: '/en/services/ui-ux-design/',
+        text: 'UI/UX design',
+        desc: 'Interfaces decided by user tasks and evidence, delivered as a system developers can actually build from.',
+        icon: ICON_UIUX,
+      },
+      {
+        href: '/en/services/business-model/',
+        text: 'Business model design',
+        desc: 'A model you can test: assumptions, revenue logic, and kill/continue criteria, not just a convincing pitch deck.',
+        icon: ICON_BUSINESS,
+      },
+      {
+        href: '/en/services/documentation/',
+        text: 'Documentation',
+        desc: 'Documents the next maintainer can use, with a named audience, format, and update rule.',
+        icon: ICON_DOCS,
+      },
+      {
+        href: '/en/services/penetration-testing/',
+        text: 'Penetration testing',
+        desc: 'A manual, scoped test with a CVSS-scored report and a retest: proof of what was tested, and what was not.',
+        icon: ICON_PENTEST,
+      },
+      {
+        href: '/en/services/marketing-content/',
+        text: 'Marketing and content',
+        desc: 'Video, text, and SEO built from the same structure as the product, so content explains the work instead of decorating it.',
+        icon: ICON_MARKETING,
+      },
+    ],
+    tools: [
+      {
+        href: '/en/tools/estimator/',
+        text: 'Project estimator',
+        desc: 'A few questions about your project, and a printable scoped brief with an S, M or L effort band and the reason for it. It gives no price and no delivery date.',
+        icon: ICON_ESTIMATOR,
+      },
+      {
+        href: '/en/tools/security-check/',
+        text: 'Security self-check',
+        desc: 'Twelve plain questions about your security habits, with a transparent score and next actions in order. It does not test your system and does not replace a penetration test.',
+        icon: ICON_SECURITY,
+      },
+    ],
+  },
 }
 
 export const CTA_ESTIMATOR: Record<Lang, { text: string; href: string }> = {

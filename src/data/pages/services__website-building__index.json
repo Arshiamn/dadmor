@@ -291,6 +291,75 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "نمونه‌کارهای ساخت وب‌سایت"
+        },
+        {
+          "t": "p",
+          "html": "هر سایتی که طراحی و ساخته‌ایم، این‌جا با شرح دقیق چیزی که ساخته شده منتشر است. روی هر نمونه بزنید تا صفحه‌ی کاملش را ببینید."
+        },
+        {
+          "t": "raw",
+          "html": "<div data-work-samples=\"website\"></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Scope سایت تان را بسنجید"
+        },
+        {
+          "t": "p",
+          "html": "برآوردگر با همین خدمت باز می شود و یک Brief قابل چاپ می دهد."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope برای ساخت وب سایت",
+              "href": "/tools/estimator/?service=website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس برای گفت وگوی Scope",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item\"><span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <p><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a> · کار مشتری · طراحی و ساخت</p> </article>",
+          "class": "work-item",
+          "tag": "article"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "پرسش های این خدمت"
         },
         {
@@ -406,56 +475,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Scope سایت تان را بسنجید"
-        },
-        {
-          "t": "p",
-          "html": "برآوردگر با همین خدمت باز می شود و یک Brief قابل چاپ می دهد."
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope برای ساخت وب سایت",
-              "href": "/tools/estimator/?service=website-building",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "تماس برای گفت وگوی Scope",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار"
-        },
-        {
-          "t": "raw",
-          "html": "<article class=\"work-item\"><span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <p><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a> · کار مشتری · طراحی و ساخت</p> </article>",
-          "class": "work-item",
-          "tag": "article"
         }
       ]
     }

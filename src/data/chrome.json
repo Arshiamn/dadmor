@@ -31,19 +31,6 @@
         ]
       },
       {
-        "heading": "Tools",
-        "links": [
-          {
-            "text": "Project estimator",
-            "href": "/en/tools/estimator/"
-          },
-          {
-            "text": "Security self-check",
-            "href": "/en/tools/security-check/"
-          }
-        ]
-      },
-      {
         "heading": "Studio",
         "links": [
           {
@@ -69,6 +56,19 @@
           {
             "text": "Contact",
             "href": "/en/contact/"
+          }
+        ]
+      },
+      {
+        "heading": "Tools",
+        "links": [
+          {
+            "text": "Project estimator",
+            "href": "/en/tools/estimator/"
+          },
+          {
+            "text": "Security self-check",
+            "href": "/en/tools/security-check/"
           }
         ]
       }
@@ -121,19 +121,6 @@
         ]
       },
       {
-        "heading": "ابزارها",
-        "links": [
-          {
-            "text": "برآوردگر پروژه",
-            "href": "/tools/estimator/"
-          },
-          {
-            "text": "خودارزیابی امنیت",
-            "href": "/tools/security-check/"
-          }
-        ]
-      },
-      {
         "heading": "استودیو",
         "links": [
           {
@@ -159,6 +146,19 @@
           {
             "text": "تماس",
             "href": "/contact/"
+          }
+        ]
+      },
+      {
+        "heading": "ابزارها",
+        "links": [
+          {
+            "text": "برآوردگر پروژه",
+            "href": "/tools/estimator/"
+          },
+          {
+            "text": "خودارزیابی امنیت",
+            "href": "/tools/security-check/"
           }
         ]
       }

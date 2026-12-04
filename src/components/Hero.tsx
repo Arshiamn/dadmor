@@ -166,7 +166,7 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
       ) : null}
       <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
-        <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p>
+        {hero.eyebrow ? <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p> : null}
         {/* The space between words is a direct child text node of the h1
             (between the .w spans), NOT inside a wrapper span: a trailing
             space inside an inline-block wrapper is trimmed by CSS, so the

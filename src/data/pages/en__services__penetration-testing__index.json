@@ -311,7 +311,61 @@
     },
     {
       "t": "group",
-      "class": "service-section container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Scope a penetration test",
+              "href": "/en/tools/estimator/?service=penetration-testing",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Start with the security self-check",
+              "href": "/en/tools/security-check/",
+              "class": "btn btn-ghost"
+            },
+            {
+              "t": "cta",
+              "text": "Contact us for a scoping conversation",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Proof"
+        },
+        {
+          "t": "p",
+          "html": "A penetration test report is confidential and has no public sample. In the scoping conversation you can see the structure of a redacted report, with the owner's permission."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -431,60 +485,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "Scope a penetration test",
-              "href": "/en/tools/estimator/?service=penetration-testing",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "Start with the security self-check",
-              "href": "/en/tools/security-check/",
-              "class": "btn btn-ghost"
-            },
-            {
-              "t": "cta",
-              "text": "Contact us for a scoping conversation",
-              "href": "/en/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Proof"
-        },
-        {
-          "t": "p",
-          "html": "A penetration test report is confidential and has no public sample. In the scoping conversation you can see the structure of a redacted report, with the owner's permission."
         }
       ]
     }

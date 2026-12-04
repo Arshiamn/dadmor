@@ -1,0 +1,71 @@
+{
+  "path": "en/work/tehran-poster-biennale/index.html",
+  "lang": "en",
+  "title": "Tehran Poster Biennale | dadmor",
+  "description": "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day…",
+  "canonical": "https://dadmor.com/en/work/tehran-poster-biennale/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/tehran-poster-biennale/",
+    "en": "https://dadmor.com/en/work/tehran-poster-biennale/",
+    "x-default": "https://dadmor.com/work/tehran-poster-biennale/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Tehran Poster Biennale | dadmor",
+    "description": "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day…",
+    "url": "https://dadmor.com/en/work/tehran-poster-biennale/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tehran Poster Biennale</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"tehran-poster-biennale\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

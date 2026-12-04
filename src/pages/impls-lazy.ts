@@ -41,6 +41,20 @@ function load(kind: PageKind): Promise<AnyComponent> {
       return comp
     })()
     pending.set(kind, p)
+    /* A settled promise must not stay in the pending map (bug fix
+       2026-12-04): a REJECTED import left here poisoned the route for
+       the whole session — one failed Home chunk at logo-click time
+       made every later visit to the homepage render an empty main
+       (navbar + footer only) until a full reload, because callers
+       kept being handed the same cached rejection. */
+    p.then(
+      () => {
+        if (pending.get(kind) === p) pending.delete(kind)
+      },
+      () => {
+        if (pending.get(kind) === p) pending.delete(kind)
+      },
+    )
   }
   return p
 }
@@ -50,10 +64,14 @@ export function getCachedPageComponent(kind: PageKind): AnyComponent | null {
 }
 
 export function loadPageComponent(kind: PageKind): Promise<AnyComponent> {
-  return load(kind).catch(
-    () =>
-      // A failed chunk leaves the shell's placeholder up; a reload can
-      // retry. Resolve to a null-render so callers never hang.
-      (() => null) as AnyComponent,
+  return load(kind).catch(() =>
+    /* One retry: the failed attempt cleared its pending entry above,
+       so this is a genuinely fresh import, not the cached rejection.
+       If the retry also fails, the rejection propagates — the shell
+       (App.tsx) falls back to a full document navigation to the
+       target route, the path that already works. The old behaviour
+       (resolving to a null-render component) mounted an empty body
+       with no error and no way back. */
+    load(kind),
   )
 }

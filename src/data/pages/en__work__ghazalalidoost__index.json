@@ -1,0 +1,71 @@
+{
+  "path": "en/work/ghazalalidoost/index.html",
+  "lang": "en",
+  "title": "Ghazal Alidoust's portfolio website | dadmor",
+  "description": "Ghazal Alidoust's own portfolio website, the one real client site on this page and live right now: bilingual in Persian and English, with dark and light modes and a…",
+  "canonical": "https://dadmor.com/en/work/ghazalalidoost/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/ghazalalidoost/",
+    "en": "https://dadmor.com/en/work/ghazalalidoost/",
+    "x-default": "https://dadmor.com/work/ghazalalidoost/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Ghazal Alidoust's portfolio website | dadmor",
+    "description": "Ghazal Alidoust's own portfolio website, the one real client site on this page and live right now: bilingual in Persian and English, with dark and light modes and a…",
+    "url": "https://dadmor.com/en/work/ghazalalidoost/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ghazal Alidoust's portfolio website</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"ghazalalidoost\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

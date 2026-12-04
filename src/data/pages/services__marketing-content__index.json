@@ -275,7 +275,55 @@
     },
     {
       "t": "group",
-      "class": "service-section container",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": ""
+        },
+        {
+          "t": "p",
+          "html": ""
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope برای محتوا و سئو",
+              "href": "/tools/estimator/?service=marketing-content",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس برای گفت وگوی Scope",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "p",
+          "html": "متن هایی که برای مشتری می نویسیم با نام خودشان منتشر می شود، نه نام ما. نمونه هایش را با اجازه مالک در گفت وگوی Scope می بینید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -368,54 +416,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": ""
-        },
-        {
-          "t": "p",
-          "html": ""
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope برای محتوا و سئو",
-              "href": "/tools/estimator/?service=marketing-content",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "تماس برای گفت وگوی Scope",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار"
-        },
-        {
-          "t": "p",
-          "html": "متن هایی که برای مشتری می نویسیم با نام خودشان منتشر می شود، نه نام ما. نمونه هایش را با اجازه مالک در گفت وگوی Scope می بینید."
         }
       ]
     }

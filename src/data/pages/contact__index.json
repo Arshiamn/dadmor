@@ -32,7 +32,7 @@
     },
     {
       "t": "group",
-      "class": "page-head container",
+      "class": "page-head container contact-head",
       "blocks": [
         {
           "t": "raw",
@@ -43,6 +43,21 @@
         {
           "t": "p",
           "html": "بگویید چه چیزی لازم دارید و تا کی. اگر Brief برآوردگر را دارید، متنش را در پیام بگذارید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "راه های دیگر"
+        },
+        {
+          "t": "p",
+          "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
         }
       ]
     },
@@ -99,17 +114,8 @@
         },
         {
           "t": "group",
-          "class": "contact-side",
+          "class": "contact-steps",
           "blocks": [
-            {
-              "t": "heading",
-              "level": 2,
-              "html": "راه های دیگر"
-            },
-            {
-              "t": "p",
-              "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
-            },
             {
               "t": "heading",
               "level": 2,

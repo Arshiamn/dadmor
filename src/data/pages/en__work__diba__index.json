@@ -1,0 +1,71 @@
+{
+  "path": "en/work/diba/index.html",
+  "lang": "en",
+  "title": "Diba | dadmor",
+  "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+  "canonical": "https://dadmor.com/en/work/diba/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/diba/",
+    "en": "https://dadmor.com/en/work/diba/",
+    "x-default": "https://dadmor.com/work/diba/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Diba | dadmor",
+    "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+    "url": "https://dadmor.com/en/work/diba/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Diba</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"diba\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

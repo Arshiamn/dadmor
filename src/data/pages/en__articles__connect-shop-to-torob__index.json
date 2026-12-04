@@ -419,23 +419,6 @@
     },
     {
       "t": "group",
-      "class": "service-section container art-section art-faq",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Frequently asked questions"
-        },
-        {
-          "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long does it take to register a shop on Torob?</h3><p>Torob's experts review your request within 48 working hours at most, and the result arrives by SMS. After approval, once you charge your account and provide sample product links, Torob's guide says products are displayed within 7 to 10 days.</p></div><div class=\"art-faq-item\"><h3>Can I sell on Torob without a website?</h3><p>Torob has a separate registration route for physical shops, provided customers can visit and buy in person. But the route that turns a price-comparing visitor into an online buyer is an online shop with its own website and independent domain, and that is the route this article covers.</p></div><div class=\"art-faq-item\"><h3>Does Torob take a commission on my sales?</h3><p>No. The purchase and payment happen on your own website and the money goes directly to your account. Torob only deducts the cost of each session, a non-duplicate click that brings a customer to your site, from your account balance.</p></div><div class=\"art-faq-item\"><h3>What happens if my account balance runs out?</h3><p>Your product links stop being shown on Torob until you charge the account again. Your shop and products stay exactly where they are and nothing is deleted; only the traffic from Torob pauses until the next charge.</p></div></div>",
-          "class": "",
-          "tag": "div"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
@@ -453,6 +436,23 @@
               "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long does it take to register a shop on Torob?</h3><p>Torob's experts review your request within 48 working hours at most, and the result arrives by SMS. After approval, once you charge your account and provide sample product links, Torob's guide says products are displayed within 7 to 10 days.</p></div><div class=\"art-faq-item\"><h3>Can I sell on Torob without a website?</h3><p>Torob has a separate registration route for physical shops, provided customers can visit and buy in person. But the route that turns a price-comparing visitor into an online buyer is an online shop with its own website and independent domain, and that is the route this article covers.</p></div><div class=\"art-faq-item\"><h3>Does Torob take a commission on my sales?</h3><p>No. The purchase and payment happen on your own website and the money goes directly to your account. Torob only deducts the cost of each session, a non-duplicate click that brings a customer to your site, from your account balance.</p></div><div class=\"art-faq-item\"><h3>What happens if my account balance runs out?</h3><p>Your product links stop being shown on Torob until you charge the account again. Your shop and products stay exactly where they are and nothing is deleted; only the traffic from Torob pauses until the next charge.</p></div></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     }

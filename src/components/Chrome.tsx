@@ -2,10 +2,31 @@
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
    NOT rendered (v4 bug B8 — the stray L-shaped lines). */
 
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type DetailedHTMLProps, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_NAV, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
+import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
+
+/* The <plucked-underline> custom element (microinteractions.dev
+   plucked underline, ported 2026-12-04): wraps each centre nav link
+   below and wires its string. Registered client-side only, by the
+   dynamic import in Header. */
+declare module 'react' {
+  namespace JSX {
+    interface IntrinsicElements {
+      'plucked-underline': DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>
+    }
+  }
+}
+
+/* Site search (2026-12-04): a lazy chunk — the Liquid Glass engine
+   and its Tailwind utilities load on the first summon, never with
+   the page. Preloaded when the search button is hovered or focused,
+   so the field still arrives instantly on click. */
+const SiteSearch = lazy(() => import('./SiteSearch'))
+const preloadSiteSearch = () => {
+  void import('./SiteSearch')
+}
 
 const ICON_PROPS = {
   viewBox: '0 0 24 24',
@@ -17,7 +38,9 @@ const ICON_PROPS = {
 } as const
 
 /* Small nav icons (same hand-drawn stroke style as the channel icons).
-   Keyed by the page the link points to; the CTA keeps its button look. */
+   Keyed by the page the link points to; the CTA keeps its button look.
+   Restored 2026-12-04 on the owner's order: the vibe bar dropped
+   them, she wants them back next to the centre titles. */
 function NavIcon({ href }: { href: string }) {
   const key = href.includes('/services/')
     ? 'services'
@@ -75,6 +98,23 @@ function NavIcon({ href }: { href: string }) {
     <span className="nav-ico" aria-hidden="true">
       <svg {...ICON_PROPS}>{paths[key]}</svg>
     </span>
+  )
+}
+
+/* The plucked string (microinteractions.dev, ported 2026-12-04): one
+   quadratic path under each centre nav link's TEXT only — it lives
+   inside the .nav-link-text span, so its box is exactly the text's
+   width and it starts where the text starts, after the icon. The
+   path's `d` never changes while it rings — the
+   <plucked-underline> element (plucked-underline-element.ts) bends
+   it once at the pluck point and the CSS in v5.css flattens it with
+   scaleY on a damped-oscillation linear() easing whose duration is
+   measured per link from that text width. */
+function PluckString() {
+  return (
+    <svg className="pluck-string" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 6 Q50 13 100 6" />
+    </svg>
   )
 }
 
@@ -180,6 +220,82 @@ export function ChannelLinks({
   )
 }
 
+/* The contact page's channel index (redesign 2026-12-04, owner order:
+   the page read as AI-generated with the pill row). The three direct
+   channels are presented as an editorial index instead of pills: one
+   large tappable row per channel with a hairline rule, the designed
+   icon bare (no circle, no chip), the channel name set large, its
+   purpose caption from CHANNEL_CAPTIONS, the address/handle in mono,
+   and a forward arrow at the far end. Used ONLY on the contact page
+   (Blocks.tsx, the contact-side group); the footer and the home strip
+   keep ChannelLinks. */
+export function ChannelIndex({
+  captions,
+  lang,
+}: {
+  captions: { email: string; telegram: string; whatsapp: string }
+  lang: Lang
+}) {
+  const names =
+    lang === 'fa'
+      ? { email: 'ایمیل', telegram: 'تلگرام', whatsapp: 'واتس اپ' }
+      : { email: 'Email', telegram: 'Telegram', whatsapp: 'WhatsApp' }
+  const arrow = lang === 'fa' ? '←' : '→'
+  const rows = [
+    {
+      key: 'email',
+      name: names.email,
+      value: CONTACT.email,
+      caption: captions.email,
+      href: `mailto:${CONTACT.email}`,
+      external: false,
+      icon: <EmailIcon />,
+    },
+    {
+      key: 'telegram',
+      name: names.telegram,
+      value: CONTACT.telegramHandle,
+      caption: captions.telegram,
+      href: CONTACT.telegram,
+      external: true,
+      icon: <TelegramIcon />,
+    },
+    {
+      key: 'whatsapp',
+      name: names.whatsapp,
+      value: CONTACT.whatsappLabel,
+      caption: captions.whatsapp,
+      href: CONTACT.whatsapp,
+      external: true,
+      icon: <WhatsAppIcon />,
+    },
+  ]
+  return (
+    <div className="channel-index">
+      {rows.map((r) => (
+        <a
+          key={r.key}
+          className="channel-index-row"
+          href={r.href}
+          {...(r.external ? { target: '_blank', rel: 'noreferrer' } : {})}
+        >
+          <span className="channel-index-icon">{r.icon}</span>
+          <span className="channel-index-main">
+            <span className="channel-index-name">{r.name}</span>
+            <span className="channel-index-caption">{r.caption}</span>
+          </span>
+          <span className="channel-index-value" dir="ltr">
+            {r.value}
+          </span>
+          <span className="channel-index-arrow" aria-hidden="true">
+            {arrow}
+          </span>
+        </a>
+      ))}
+    </div>
+  )
+}
+
 /* Designed channel icons (hand-drawn for dadmor, inline SVG, no emoji,
    no stock-icon-library look). v5 §5.9. */
 export function TelegramIcon() {
@@ -227,6 +343,15 @@ function SunIcon() {
   )
 }
 
+function SearchIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20.5 20.5-4.6-4.6" />
+    </svg>
+  )
+}
+
 function ChevronIcon() {
   return (
     <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -236,24 +361,77 @@ function ChevronIcon() {
 }
 
 export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dark' | 'light'; onToggleTheme: () => void }) {
+  /* Plucked underline (2026-12-04): the <plucked-underline> element
+     exists only in the browser, so it registers after mount; until
+     then its wrapper is display:contents and the links are plain. */
+  useEffect(() => {
+    void import('./plucked-underline-element')
+  }, [])
   const [menuOpen, setMenuOpen] = useState(false)
+  /* Services MEGA panel (owner order 2026-12-04): three open sources —
+     click/keyboard (subOpen), desktop hover (hoverOpen) and the
+     post-Escape suppression of that hover (hoverOff), so Escape can
+     close a hover-opened panel while the pointer is still over the
+     item; the suppression lifts when the pointer leaves the item. */
   const [subOpen, setSubOpen] = useState(false)
+  const [hoverOpen, setHoverOpen] = useState(false)
+  const [hoverOff, setHoverOff] = useState(false)
+  const panelOpen = subOpen || (hoverOpen && !hoverOff)
   const subRef = useRef<HTMLLIElement>(null)
+  const subToggleRef = useRef<HTMLButtonElement>(null)
+  /* Hover close delay (vibe navbar test, 2026-12-04): leaving the
+     services item does not close the panel at once — a 240ms timer
+     does, and re-entering the item (or its panel, a DOM child of the
+     item) cancels it, so crossing the gap between the bar and the
+     wide panel never flickers it shut. */
+  const panelCloseTimer = useRef<number | null>(null)
+  const cancelPanelClose = () => {
+    if (panelCloseTimer.current !== null) {
+      window.clearTimeout(panelCloseTimer.current)
+      panelCloseTimer.current = null
+    }
+  }
+  const schedulePanelClose = () => {
+    cancelPanelClose()
+    panelCloseTimer.current = window.setTimeout(() => {
+      panelCloseTimer.current = null
+      setHoverOpen(false)
+      setHoverOff(false)
+    }, 240)
+  }
   const loc = useLocation()
-  // Route change closes the services submenu (link clicks also close
+  const closePanel = () => {
+    cancelPanelClose()
+    setSubOpen(false)
+    setHoverOpen(false)
+    setHoverOff(false)
+  }
+  // Route change closes the services panel (link clicks also close
   // the mobile menu below).
   useEffect(() => {
+    cancelPanelClose()
     setSubOpen(false)
+    setHoverOpen(false)
+    setHoverOff(false)
   }, [loc.pathname])
-  // Desktop: a click anywhere outside the services item closes the
-  // click-opened submenu (hover/focus-within still open it via CSS).
+  // A click anywhere outside the services item closes the panel, and
+  // Escape closes it from anywhere (returning focus to the toggle
+  // when focus was inside the panel).
   useEffect(() => {
-    if (!subOpen) return
+    if (!panelOpen) return
     const onDown = (e: PointerEvent) => {
-      if (subRef.current && !subRef.current.contains(e.target as Node)) setSubOpen(false)
+      if (subRef.current && !subRef.current.contains(e.target as Node)) {
+        setSubOpen(false)
+        setHoverOff(true)
+      }
     }
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSubOpen(false)
+      if (e.key === 'Escape') {
+        const inside = subRef.current?.contains(document.activeElement)
+        setSubOpen(false)
+        setHoverOff(true)
+        if (inside) subToggleRef.current?.focus()
+      }
     }
     document.addEventListener('pointerdown', onDown)
     document.addEventListener('keydown', onKey)
@@ -261,8 +439,26 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
       document.removeEventListener('pointerdown', onDown)
       document.removeEventListener('keydown', onKey)
     }
-  }, [subOpen])
+  }, [panelOpen])
   const menuBtnRef = useRef<HTMLButtonElement>(null)
+  const [searchOpen, setSearchOpen] = useState(false)
+  const searchBtnRef = useRef<HTMLButtonElement>(null)
+  // Ctrl+K (or Cmd+K) summons the site search from anywhere.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k') {
+        e.preventDefault()
+        setSearchOpen(true)
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [])
+  const closeSearch = () => {
+    setSearchOpen(false)
+    // Focus returns to the button that summoned the search.
+    window.setTimeout(() => searchBtnRef.current?.focus(), 0)
+  }
   // v33: Escape closes the mobile menu and returns focus to the menu
   // button (R-39 — the menu already closed on link click and carried
   // correct aria-expanded/aria-controls, but had no keyboard close).
@@ -283,7 +479,20 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   // estimator) — the v5 QA caught it being dropped.
   const otherHref = otherLangPath(loc.pathname === '' ? '/' : loc.pathname, lang) + loc.search
   const cta = CTA_ESTIMATOR[lang]
+  const mega = SERVICES_MEGA[lang]
+  /* Nav order (owner's written report, 2026-12-04): «تماس» sits IN
+     the centre links row, directly after «پرسش ها» — NAV already
+     orders it last — with its envelope NavIcon like every other
+     centre link. The actions group carries only the estimator CTA,
+     the search button, the FA | EN switch and the theme toggle, in
+     that order from the links toward the edge. */
+  const centreLinks = NAV[lang]
+  const closeAll = () => {
+    setMenuOpen(false)
+    closePanel()
+  }
   return (
+    <>
     <header className="site-header">
       <nav className="nav container" aria-label={lang === 'fa' ? 'منوی اصلی' : 'Main menu'}>
         <Link className="brand" to={homeHref} aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}>
@@ -291,67 +500,109 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           <LionWordmark />
         </Link>
         <ul className={`nav-links${menuOpen ? ' open' : ''}`} id="nav-links">
-          {NAV[lang].map((l) => {
+          {centreLinks.map((l) => {
             const isServices = l.href.endsWith('/services/')
             if (!isServices) {
               return (
                 <li key={l.href}>
-                  <Link to={l.href} onClick={() => setMenuOpen(false)}>
-                    <NavIcon href={l.href} />
-                    {l.text}
-                  </Link>
+                  <plucked-underline>
+                    <Link to={l.href} data-pluck="" onClick={() => setMenuOpen(false)}>
+                      <NavIcon href={l.href} />
+                      <span className="nav-link-text">
+                        {l.text}
+                        <PluckString />
+                      </span>
+                    </Link>
+                  </plucked-underline>
                 </li>
               )
             }
-            /* Services submenu (owner order 2026-12-03): clicking
-               «خدمت ها» opens the six services, each linking straight
-               to its page. Desktop also opens on hover/focus (CSS);
-               the chevron toggles it by click at any size. In the
-               mobile panel there is no hover, so tapping the label
-               itself toggles the list, and «همه خدمت ها» inside it
-               leads to the services index. */
+            /* Services panel (vibe navbar test, 2026-12-04): the
+               wide HORIZONTAL mega panel is back — the six services
+               in columns across a full-width panel under the bar,
+               the two free tools as slim rows along its bottom edge.
+               Desktop opens it on HOVER (mouseover in, mouseleave
+               out, with the 240ms close delay above); click and
+               keyboard focus still toggle it and Escape closes it.
+               In the mobile menu the same rows fold in as a list. */
             return (
-              <li key={l.href} ref={subRef} className={`nav-item-sub${subOpen ? ' open' : ''}`}>
+              <li
+                key={l.href}
+                ref={subRef}
+                className={`nav-item-sub${panelOpen ? ' open' : ''}`}
+                onMouseEnter={() => {
+                  if (window.matchMedia('(min-width: 1024px)').matches) {
+                    cancelPanelClose()
+                    setHoverOpen(true)
+                    setHoverOff(false)
+                  }
+                }}
+                onMouseLeave={schedulePanelClose}
+                onFocus={(e) => {
+                  // Keyboard entry only: a mouse click focuses too,
+                  // and the click handlers below own that toggle.
+                  if ((e.target as HTMLElement).matches(':focus-visible')) setSubOpen(true)
+                }}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget as Node)) setSubOpen(false)
+                }}
+              >
                 <span className="nav-sub-wrap">
-                  <Link
-                    to={l.href}
-                    aria-expanded={subOpen}
-                    onClick={(e) => {
-                      if (window.matchMedia('(max-width: 1023.98px)').matches) {
+                  <plucked-underline>
+                    <Link
+                      to={l.href}
+                      data-pluck=""
+                      onClick={(e) => {
                         e.preventDefault()
                         setSubOpen((v) => !v)
-                      } else {
-                        setMenuOpen(false)
-                      }
-                    }}
-                  >
-                    <NavIcon href={l.href} />
-                    {l.text}
-                  </Link>
+                      }}
+                    >
+                      <NavIcon href={l.href} />
+                      <span className="nav-link-text">
+                        {l.text}
+                        <PluckString />
+                      </span>
+                    </Link>
+                  </plucked-underline>
                   <button
                     type="button"
+                    ref={subToggleRef}
                     className="nav-sub-toggle"
-                    aria-expanded={subOpen}
+                    aria-expanded={panelOpen}
+                    aria-haspopup="true"
+                    aria-controls="services-mega-panel"
                     aria-label={lang === 'fa' ? 'زیرمنوی خدمت ها' : 'Services submenu'}
                     onClick={() => setSubOpen((v) => !v)}
                   >
                     <ChevronIcon />
                   </button>
                 </span>
-                <ul className="nav-submenu">
-                  <li>
-                    <Link className="nav-sub-all" to={l.href} onClick={() => setMenuOpen(false)}>
-                      {lang === 'fa' ? 'همه خدمت ها' : 'All services'}
-                    </Link>
-                  </li>
-                  {SERVICES_NAV[lang].map((s) => (
-                    <li key={s.href}>
-                      <Link to={s.href} onClick={() => setMenuOpen(false)}>
-                        {s.text}
+                <div className="nav-mega" id="services-mega-panel">
+                  <ul className="mega-list">
+                    {mega.items.map((s) => (
+                      <li key={s.href}>
+                        <Link className="mega-row" to={s.href} onClick={closeAll}>
+                          <span className="row-icon" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.icon }} />
+                          <span className="mega-row-main">
+                            <span className="mega-row-title">{s.text}</span>
+                            <span className="mega-row-desc">{s.desc}</span>
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mega-foot">
+                    {mega.tools.map((t) => (
+                      <Link className="mega-tool" key={t.href} to={t.href} onClick={closeAll}>
+                        <span className="row-icon" aria-hidden="true" dangerouslySetInnerHTML={{ __html: t.icon }} />
+                        <span className="mega-row-main">
+                          <span className="mega-row-title">{t.text}</span>
+                          <span className="mega-row-desc">{t.desc}</span>
+                        </span>
                       </Link>
-                    </li>
-                  ))}
-                </ul>
+                    ))}
+                  </div>
+                </div>
               </li>
             )
           })}
@@ -362,6 +613,24 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
           </li>
         </ul>
         <div className="nav-actions">
+          <Link className="btn btn-primary btn-small nav-cta-desktop" to={cta.href}>
+            {cta.text}
+          </Link>
+          <button
+            type="button"
+            className="search-toggle"
+            ref={searchBtnRef}
+            aria-label={lang === 'fa' ? 'جستجو در سایت' : 'Search the site'}
+            onClick={() => setSearchOpen(true)}
+            onPointerEnter={preloadSiteSearch}
+            onFocus={preloadSiteSearch}
+          >
+            <SearchIcon />
+          </button>
+          {/* Language switch (owner order 2026-12-04): the plain
+              FA | EN text switch of the pre-vibe bar, restored in
+              place of the vibe pill + panel. Its styles never left
+              legacy.css (.lang-switch / .lang-sep). */}
           <nav className="lang-switch" aria-label={lang === 'fa' ? 'زبان' : 'Language'}>
             <Link to={lang === 'fa' ? loc.pathname + loc.search : otherHref} hrefLang="fa" lang="fa" aria-current={lang === 'fa' ? 'true' : undefined}>
               FA
@@ -395,6 +664,12 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
         </div>
       </nav>
     </header>
+    {searchOpen && (
+      <Suspense fallback={null}>
+        <SiteSearch lang={lang} onClose={closeSearch} />
+      </Suspense>
+    )}
+    </>
   )
 }
 
@@ -403,13 +678,6 @@ export function Footer({ lang }: { lang: Lang }) {
   return (
     <footer className="site-footer">
       <div className="container">
-        <div className="footer-brand">
-          <span className="footer-lockup">
-            <LionIcon breathing={false} />
-            <LionWordmark />
-          </span>
-          <p className="tagline">{chrome.tagline}</p>
-        </div>
         <div className="footer-cols">
           {chrome.columns.map((col) => (
             <div key={col.heading}>

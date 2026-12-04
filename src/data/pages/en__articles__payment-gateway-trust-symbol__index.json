@@ -407,23 +407,6 @@
     },
     {
       "t": "group",
-      "class": "service-section container art-section art-faq",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Frequently asked questions"
-        },
-        {
-          "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Can I get a payment gateway without a website?</h3><p>A payment gateway is built for a website and connects to your domain. Some facilitators also offer payment links, which help for occasional DM sales, but a payment link is not a website: it has no basket, no order history and no customer list.</p></div><div class=\"art-faq-item\"><h3>How long does getting the trust symbol take?</h3><p>It depends on how complete your documents are. If your business details, address and site are ready and correct, the review usually takes a few working days. What delays it is incomplete documents and a site with no contact details or rules.</p></div><div class=\"art-faq-item\"><h3>Is a payment facilitator safe, or must I take a direct bank gateway?</h3><p>Licensed facilitators operate under Shaparak and the customer’s payment happens on a secure bank page; the money settles into your own account. When choosing, check the facilitator’s license and track record, and avoid unnamed intermediaries.</p></div><div class=\"art-faq-item\"><h3>How much of my sales do gateway fees take?</h3><p>A direct bank gateway has lower, flatter fees and facilitators take a percentage of each transaction. The exact figure depends on the bank and the facilitator and is published in their own tariffs; check there, with your sales volume, which is worth more to you.</p></div></div>",
-          "class": "",
-          "tag": "div"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
@@ -441,6 +424,23 @@
               "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Can I get a payment gateway without a website?</h3><p>A payment gateway is built for a website and connects to your domain. Some facilitators also offer payment links, which help for occasional DM sales, but a payment link is not a website: it has no basket, no order history and no customer list.</p></div><div class=\"art-faq-item\"><h3>How long does getting the trust symbol take?</h3><p>It depends on how complete your documents are. If your business details, address and site are ready and correct, the review usually takes a few working days. What delays it is incomplete documents and a site with no contact details or rules.</p></div><div class=\"art-faq-item\"><h3>Is a payment facilitator safe, or must I take a direct bank gateway?</h3><p>Licensed facilitators operate under Shaparak and the customer’s payment happens on a secure bank page; the money settles into your own account. When choosing, check the facilitator’s license and track record, and avoid unnamed intermediaries.</p></div><div class=\"art-faq-item\"><h3>How much of my sales do gateway fees take?</h3><p>A direct bank gateway has lower, flatter fees and facilitators take a percentage of each transaction. The exact figure depends on the bank and the facilitator and is published in their own tariffs; check there, with your sales volume, which is worth more to you.</p></div></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     }
