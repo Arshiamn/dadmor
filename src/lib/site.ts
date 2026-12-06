@@ -222,9 +222,9 @@ const ICON_MARKETING = SVC_ICON(
   '<path d=\"M5.5 5.5h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-5.6l-3.4 3.4v-3.4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z\"/><path d=\"M9.3 8l4.2 2.5-4.2 2.5z\"/><path d=\"M19.1 7.6l1.7-1.7M19.9 10.5h2.3M19.1 13.4l1.7 1.7\"/><circle data-mark-accent cx=\"6.3\" cy=\"8.1\" r=\"0.75\"/>',
 )
 const ICON_ESTIMATOR =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#8C80FF"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
 const ICON_SECURITY =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><circle cx="11" cy="10.8" r="3.1"/><path d="m13.2 13 2.4 2.4"/><circle data-mark-accent cx="11" cy="10.8" r=".7"/></svg>'
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#FF5252"><path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><circle cx="11" cy="10.8" r="3.1"/><path d="m13.2 13 2.4 2.4"/><circle data-mark-accent cx="11" cy="10.8" r=".7"/></svg>'
 
 export const SERVICES_MEGA: Record<Lang, MegaData> = {
   fa: {
