@@ -221,6 +221,55 @@
     },
     {
       "t": "group",
+      "class": "service-section container service-wordpress-choice",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Custom code or WordPress?"
+        },
+        {
+          "t": "p",
+          "html": "Both routes end at a working website. Their cost, delivery speed and upkeep are not the same. The right choice depends on what your site has to do and who will be updating it. We do not guess it: we walk through it with you during Discover, and the choice and the reason go into the Scope."
+        },
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "Custom code:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Built exactly around what you need, with nothing extra riding along.",
+            "Speed and structure are in our hands, and unusual features and complex integrations have more room.",
+            "It takes more time and money to build, and structural changes go through development.",
+            "Fits sites with specific, unusual features, or sites that will later connect to other systems."
+          ]
+        },
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "WordPress:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Ready themes and plugins get you a working site faster and for less.",
+            "Its admin panel is familiar to many people, and changing text and images in it is simple.",
+            "It depends on themes and plugins; updating them and keeping them compatible is a permanent part of upkeep, and very specific features are harder there, or not possible at all.",
+            "Fits brochure sites, magazines and standard shops where reaching the market sooner matters more."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "During Discover we walk through the same few questions together: what features the site needs, who changes its content and how often, and where your budget and timeline sit. The result and the reason go into the Scope, and each route gets its own price and time. If the WordPress route is chosen, we keep the theme and plugins lean and limited, so the site does not end up heavy and slow."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container",
       "blocks": [
         {

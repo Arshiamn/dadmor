@@ -578,4 +578,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/work/language-institute/" />
     <lastmod>2026-12-04</lastmod>
   </url>
+  <url>
+    <loc>https://dadmor.com/en/services/app-development/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/services/app-development/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/services/app-development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/services/app-development/" />
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/services/app-development/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/services/app-development/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/services/app-development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/services/app-development/" />
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/en/services/ai-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/services/ai-agent/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/services/ai-agent/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/services/ai-agent/" />
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/services/ai-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/services/ai-agent/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/services/ai-agent/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/services/ai-agent/" />
+    <lastmod>2026-12-06</lastmod>
+  </url>
 </urlset>

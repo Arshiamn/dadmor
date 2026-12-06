@@ -64,6 +64,20 @@
       "hero": false
     },
     {
+      "path": "en/services/ai-agent/index.html",
+      "lang": "en",
+      "title": "AI agents and business automation, scoped in writing | dadmor",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "en/services/app-development/index.html",
+      "lang": "en",
+      "title": "App and software development, scoped in writing before we start | dadmor",
+      "blocks": 14,
+      "hero": false
+    },
+    {
       "path": "en/services/business-model/index.html",
       "lang": "en",
       "title": "Business model design you can test | dadmor",
@@ -229,6 +243,20 @@
       "lang": "fa",
       "title": "فرایند کار: پنج مرحله با ورودی و خروجی | dadmor",
       "blocks": 4,
+      "hero": false
+    },
+    {
+      "path": "services/ai-agent/index.html",
+      "lang": "fa",
+      "title": "ایجنت هوشمند و هوشمندسازی کسب‌وکار با Scope کتبی | dadmor",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "services/app-development/index.html",
+      "lang": "fa",
+      "title": "ساخت اپلیکیشن و نرم‌افزار با Scope کتبی و مستند تحویل | dadmor",
+      "blocks": 14,
       "hero": false
     },
     {

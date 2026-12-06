@@ -30,6 +30,14 @@
         [
           "مشتری یا محتوای بیشتر",
           "More customers or content"
+        ],
+        [
+          "ساخت اپلیکیشن و نرم‌افزار",
+          "App and software development"
+        ],
+        [
+          "ایجنت هوشمند و هوشمندسازی کسب‌وکار",
+          "AI agents and business automation"
         ]
       ],
       "multi": false
@@ -178,7 +186,9 @@
     "business-model": "Business model design",
     "documentation": "Documentation",
     "penetration-testing": "Penetration testing",
-    "marketing-content": "Marketing and content"
+    "marketing-content": "Marketing and content",
+    "app-development": "App and software development",
+    "ai-agent": "AI agents and business automation"
   },
   "urls": {
     "website-building": "/en/services/website-building/",
@@ -186,7 +196,9 @@
     "business-model": "/en/services/business-model/",
     "documentation": "/en/services/documentation/",
     "penetration-testing": "/en/services/penetration-testing/",
-    "marketing-content": "/en/services/marketing-content/"
+    "marketing-content": "/en/services/marketing-content/",
+    "app-development": "/en/services/app-development/",
+    "ai-agent": "/en/services/ai-agent/"
   },
   "estimatorUrl": "/en/tools/estimator/",
   "securityUrl": "/en/tools/security-check/",

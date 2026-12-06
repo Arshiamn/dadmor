@@ -33,6 +33,8 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
     if (q0 === 3) add('documentation', 2)
     if (q0 === 4) add('security', 2)
     if (q0 === 5) add('marketing-content', 2)
+    if (q0 === 6) add('app-development', 2)
+    if (q0 === 7) add('ai-agent', 2)
     if (q1 === 0) add('business-model', 1)
     if (q1 === 2) {
       add('ui-ux-design', 1)
@@ -72,6 +74,8 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
       'business-model': 'website-building',
       documentation: 'business-model',
       'marketing-content': 'website-building',
+      'app-development': 'website-building',
+      'ai-agent': 'app-development',
     }
     const secondary = keys[1] || FALLBACK_SECOND[primary] || null
     const tie = keys.length > 1 && weights[keys[0]] === weights[keys[1]]
