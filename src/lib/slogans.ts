@@ -33,9 +33,9 @@ export const SLOGAN_CHANGES: SloganChange[] = [
   {
     where: 'hero primary CTA',
     faBefore: 'برآورد Scope بگیرید',
-    faAfter: 'Scope پروژت رو بساز',
+    faAfter: 'برآورد پروژه را شروع کنید',
     enBefore: 'Scope your project',
-    enAfter: 'Scope your project',
+    enAfter: 'Start project estimate',
   },
   {
     where: 'hero secondary CTA',

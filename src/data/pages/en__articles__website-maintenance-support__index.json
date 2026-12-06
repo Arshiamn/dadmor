@@ -1,0 +1,444 @@
+{
+  "path": "en/articles/website-maintenance-support/index.html",
+  "lang": "en",
+  "title": "What does website support include? And how do you know it got done | dadmor",
+  "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+  "canonical": "https://dadmor.com/en/articles/website-maintenance-support/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/website-maintenance-support/",
+    "en": "https://dadmor.com/en/articles/website-maintenance-support/",
+    "x-default": "https://dadmor.com/articles/website-maintenance-support/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "What does website support include? And how do you know it got done | dadmor",
+    "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+    "url": "https://dadmor.com/en/articles/website-maintenance-support/",
+    "image": "https://dadmor.com/covers/cover-support.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "What does website support include? And how do you know it got done",
+      "image": "https://dadmor.com/covers/cover-support.png",
+      "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-maintenance-support/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is website support monthly or yearly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are common, and it depends on the contract. More important than the payment period is that the list of tasks and the response time are on paper. A contract that only has an amount and a duration, with no list of work, guarantees nothing in practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I change support providers, what happens to my old backups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The backups and all access details are yours and must be handed over when the work together ends. Write that into the contract at the very start, so you do not have to negotiate for your own property when you part ways."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My site is small; do I really need support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small site needs updates and backups too; only the amount of work is smaller. The difference between a small and a large site is the size of the contract, not the need itself. If you can do this work yourself, you can take support on yourself; if not, handing it to one specific person is cheaper than a day of the site being down in the middle of selling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does support mean my site will not be hacked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. No support can promise a site will never be hacked. Support means updates happen on time, suspicious signs are spotted early, and if something happens, a fresh backup is ready to bring the site back and action is fast."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What does website support include? And how do you know it got done",
+          "item": "https://dadmor.com/en/articles/website-maintenance-support/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "class": "breadcrumb container",
+      "tag": "nav",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Website support</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">After your site launches</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>What does website support include? And how do you know it got done</h1>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">You took delivery of your site, you pay for support every month, and one morning the site does not open. You call and hear \"but we updated it last month\". This article is here so you know exactly what you bought, and how to check that it got done.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>4 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-support-card.webp\" alt=\"Article cover: a small shop with a smiling wrench and a checklist clipboard with a green checkmark\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What does website support actually mean?</a></li><li><a href=\"#sec-2\">The fixed monthly support tasks</a></li><li><a href=\"#sec-3\">What is not part of support</a></li><li><a href=\"#sec-4\">How do I know the support really got done?</a></li><li><a href=\"#sec-5\">How to read a support contract</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Support means your site stays up and healthy: updates, regular backups, checking the site is online, and catching errors early.</li><li>Support is different from building again: a new page design, a new feature, and content production are separate jobs and must be written separately in the Scope.</li><li>Good support is visible: a monthly report, your own access to the panel, and a list of the work done. If there is nothing to see, there is nothing to check either.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Most shop owners do not have a clear picture when they hear the word support. Someone is supposed to \"look after the site\". But what does looking after it mean? When a month passes and nothing happens, how do you know what your money went to? And when something does happen, who has to answer for it?"
+        },
+        {
+          "t": "p",
+          "html": "The answers to these questions should not be found after the site breaks, nor taken from the builder's sales talk. They must be clear beforehand, on paper. This article builds that paper for you: the list of support tasks, its boundary with other work, and how to check it."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What does website support actually mean?</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Support means your site, after the day you took delivery of it, stays up and healthy. No more, no less. A website is not a finished, done thing; its software gets updated, its hosting changes, browsers change, and customers arrive on new devices. Support means someone follows these changes regularly, so your site does not fall behind or go down."
+        },
+        {
+          "t": "p",
+          "html": "Three simple signs that you have support, and not just a name on an invoice:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "One specific person is responsible for your site, and you know who to call when a problem comes up.",
+            "Support tasks happen on a fixed schedule, monthly for example, not \"whenever there is time\".",
+            "Something reaches you from the work done: a short report, a message, a list. Invisible support is not trustworthy support."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The fixed monthly support tasks</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Good support has a fixed list. The list may differ slightly from one company to another, but these five tasks are its backbone:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>Updating the site's software.</strong> The content management system, plugins and theme are kept up to date. An old version is an entry point for security problems, and many breakdowns start right there.",
+            "<strong>Regular backups.</strong> A backup of the site's files and database is taken and kept somewhere separate from the site itself. A backup that sits on the same hosting as the site is lost together with it when the hosting has a problem.",
+            "<strong>Checking the site is up.</strong> The site is checked regularly to make sure it opens and the main pages return no errors. Customers often see a breakdown before the site owner does; support means you hear about it first.",
+            "<strong>Basic security checks.</strong> Suspicious logins, changed files and security warnings are reviewed. Nobody can promise a site will never be hacked, but they can promise the signs are spotted early and handled fast.",
+            "<strong>Fixing small errors.</strong> Errors that come up in everyday work, like a form that will not submit or an image that will not load, are fixed within the agreed time limit."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If someone sells you support and does not have this list, ask exactly what work gets done. A vague answer is an answer in itself."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What is not part of support</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "This is the most important section of the article, because most misunderstandings start here. These jobs are not support:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Designing a new page or section.</strong> Adding a landing page, changing the shop's layout, or redesigning part of the site is development work, not maintenance.",
+            "<strong>Adding a new feature.</strong> Connecting a new gateway, adding a booking system, or any other feature that was not in the original delivery is a new project.",
+            "<strong>Producing and uploading content.</strong> Writing product descriptions, photography, and uploading dozens of new products is content work, unless a set amount of it is written into the contract.",
+            "<strong>Marketing and SEO advice.</strong> Which product to advertise or which keyword to target is a separate service."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "These are not bad jobs; they just have to be agreed and priced separately. A clear boundary between maintenance and new work saves you from surprise costs, and saves the builder from endless expectations."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Good support is <span>visible</span>: a monthly report, your access to the panel, and a list of work done. If there is nothing to see, there is nothing to check either.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How do I know the support really got done?</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Support cannot be checked by feel; it is checked with documents. Ask your support provider for these four simple things:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>A short monthly report.</strong> A short message or file at the end of each month: which updates were done, when the last backup was taken, how many times the site was checked, and which errors were fixed. It does not need to be long; a few lines are enough.",
+            "<strong>Access to the site's admin panel.</strong> You should be able to log into your site's panel yourself and see the date of the last plugin updates. Having access is the best basis for trust.",
+            "<strong>A backup report.</strong> Ask support to show the date and storage location of the latest backup. A backup whose date cannot be seen is not a backup.",
+            "<strong>Your own test.</strong> Once a month, open the site on your phone yourself, fill in a form, and take a test purchase up to the payment step. If something was broken and nobody knew, the support is not working in practice."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to read a support contract</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Before you sign, find these five things in the contract. If one is missing, ask for it to be written in:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>The list of tasks.</strong> The same tasks as section 2, with names and a clear rhythm, weekly backups or monthly updates for example.",
+            "<strong>Response time.</strong> When the site goes down or a serious error happens, within how long does support reply, and within how long do they start fixing it. \"Soon\" is not a time; ask for a number.",
+            "<strong>The hours cap.</strong> How many hours of work per month the contract includes, and how extra hours are charged.",
+            "<strong>What is not included.</strong> The same jobs as section 3, so there is no argument later over every small change.",
+            "<strong>Term and exit terms.</strong> How many months the contract runs, and if you want to end it, how the access details and backups are handed over to you."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrapping up</h2>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Support means your site stays up and healthy: updates, regular backups, checking the site is online, basic security checks, and fixing small errors. New design and new features are not part of support and must be agreed separately. And most importantly, measure support with documents: a monthly report, panel access, and the backup date. If you have those three, your money is working."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you do not have a site yet, or you want to know what maintenance your site will need, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your site's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the list of delivery and maintenance work is written into the Scope from the start, so you know what you will receive and what will be supported afterwards."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is website support monthly or yearly?</h3><p>Both are common, and it depends on the contract. More important than the payment period is that the list of tasks and the response time are on paper. A contract that only has an amount and a duration, with no list of work, guarantees nothing in practice.</p></div><div class=\"art-faq-item\"><h3>If I change support providers, what happens to my old backups?</h3><p>The backups and all access details are yours and must be handed over when the work together ends. Write that into the contract at the very start, so you do not have to negotiate for your own property when you part ways.</p></div><div class=\"art-faq-item\"><h3>My site is small; do I really need support?</h3><p>A small site needs updates and backups too; only the amount of work is smaller. The difference between a small and a large site is the size of the contract, not the need itself. If you can do this work yourself, you can take support on yourself; if not, handing it to one specific person is cheaper than a day of the site being down in the middle of selling.</p></div><div class=\"art-faq-item\"><h3>Does support mean my site will not be hacked?</h3><p>No. No support can promise a site will never be hacked. Support means updates happen on time, suspicious signs are spotted early, and if something happens, a fresh backup is ready to bring the site back and action is fast.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

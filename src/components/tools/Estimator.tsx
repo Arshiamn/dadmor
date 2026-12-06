@@ -106,6 +106,12 @@ export default function Estimator({ lang }: { lang: Lang }) {
     )
   }, [svc, st])
 
+  // A fixed timeline is incomplete until its target date is supplied.
+  const inputsComplete = allAnswered && (st.timeline !== 'fixed' || !!st.date)
+  const incompleteExplanation = lang === 'fa'
+    ? 'برآورد و بررسی ریسک کامل نیست؛ برای جمع‌بندی، پاسخ‌های زمان‌بندی و سایر ورودی‌های اصلی را کامل کنید.'
+    : 'Estimate and risk review are incomplete; complete the key inputs, including the target date for a fixed timeline.'
+
   const risks = useMemo(() => {
     const r: string[] = []
     if (st.content === '2') r.push(S.riskContent)
@@ -141,7 +147,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
     lines.push(`${S.scope}: ${briefFeatures.length ? briefFeatures.join(' · ') : S.notAnswered}`)
     if (st.service === 'penetration-testing') {
       lines.push(S.fixedScope)
-    } else if (computed) {
+    } else if (computed && inputsComplete) {
       lines.push(
         `${S.band}: ${computed.band}. ${S.why}: ${S.features} ${featCount} (${computed.featPts}), ` +
           `${S.integrations} ${computed.integCount} (${computed.integPts}), ` +
@@ -149,15 +155,21 @@ export default function Estimator({ lang }: { lang: Lang }) {
           `${S.type} ${st.type === null ? S.notAnswered : E.types[+st.type]} (${computed.typePts}). ` +
           `${S.total}: ${computed.total}.`,
       )
+    } else if (computed) {
+      lines.push(`${S.band}: ${incompleteExplanation}`)
     }
     if (E.bandNote && st.service !== 'penetration-testing') lines.push(E.bandNote)
     ;(E.deliverables[st.service] || []).forEach((d) => lines.push(`- ${d}`))
     if (E.inputs[st.service]) lines.push(`${S.inputs}: ${E.inputs[st.service]}`)
-    lines.push(`${S.risks}: ${risks.length ? risks.join(' ') : S.noRisk}`)
+    if (inputsComplete) {
+      lines.push(`${S.risks}: ${risks.length ? risks.join(' ') : S.noRisk}`)
+    } else {
+      lines.push(`${S.risks}: ${risks.length ? risks.join(' ') + ' ' : ''}${incompleteExplanation}`)
+    }
     lines.push(`${S.next}: ${S.nextText}`)
     lines.push(S.disclaimer)
     return lines.join('\n')
-  }, [st, svc, S, E, computed, featCount, risks, briefFeatures])
+  }, [st, svc, S, E, computed, featCount, risks, briefFeatures, inputsComplete, incompleteExplanation])
 
   const setService = (s: string) => {
     setSt({ ...EMPTY, service: s })
@@ -345,8 +357,8 @@ export default function Estimator({ lang }: { lang: Lang }) {
         {st.service && svc && (
           <>
             <p className="dot-tag">
-              <span className={`dot-ring ${allAnswered ? 'dot-d2' : 'dot-d1'}`} aria-hidden="true" />
-              {allAnswered ? S.d2 : S.d1}
+              <span className={`dot-ring ${inputsComplete ? 'dot-d2' : 'dot-d1'}`} aria-hidden="true" />
+              {inputsComplete ? S.d2 : S.d1}
             </p>
             <div className="brief-output">
               <h3 className="glitchable">{S.title}</h3>
@@ -363,7 +375,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               </p>
               {st.service === 'penetration-testing' ? (
                 <p>{S.fixedScope}</p>
-              ) : computed ? (
+              ) : computed && inputsComplete ? (
                 <>
                   <p>
                     <strong>
@@ -379,7 +391,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                   </p>
                   {E.bandNote && <p className="tool-hint">{E.bandNote}</p>}
                 </>
-              ) : null}
+              ) : computed ? <p className="tool-hint">{incompleteExplanation}</p> : null}
               {(E.deliverables[st.service] || []).length > 0 && (
                 <>
                   <h3 className="glitchable">{S.deliverables}</h3>
@@ -397,7 +409,8 @@ export default function Estimator({ lang }: { lang: Lang }) {
                 </>
               )}
               <h3 className="glitchable">{S.risks}</h3>
-              {risks.length ? risks.map((r) => <p key={r}>{r}</p>) : <p>{S.noRisk}</p>}
+              {risks.map((r) => <p key={r}>{r}</p>)}
+              {!inputsComplete ? <p className="tool-hint">{incompleteExplanation}</p> : !risks.length ? <p>{S.noRisk}</p> : null}
               <h3 className="glitchable">{S.next}</h3>
               <p>{S.nextText}</p>
               <p>{S.disclaimer}</p>

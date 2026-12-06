@@ -89,6 +89,18 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
     return { primary, secondary, tie, reasons }
   }, [q, weights, F, answers, qi])
 
+  const setAnswer = (index: number, value: number | number[]) => {
+    setAnswers((previous) => {
+      const next = { ...previous, [index]: value }
+      // Answers after this question depend on its context; discard them when
+      // revising an earlier response, while preserving this question's edit.
+      Object.keys(next).forEach((key) => {
+        if (Number(key) > index) delete next[Number(key)]
+      })
+      return next
+    })
+  }
+
   const restart = () => {
     setAnswers({})
     setQ(0)
@@ -174,9 +186,9 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
                     const pos = arr.indexOf(oi)
                     if (e.target.checked && pos === -1) arr.push(oi)
                     if (!e.target.checked && pos > -1) arr.splice(pos, 1)
-                    setAnswers({ ...answers, [q]: arr })
+                    setAnswer(q, arr)
                   } else {
-                    setAnswers({ ...answers, [q]: oi })
+                    setAnswer(q, oi)
                   }
                 }}
               />

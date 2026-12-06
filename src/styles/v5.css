@@ -4730,3 +4730,94 @@ html[lang|="en"] .contact-steps ol {
     padding: var(--space-5);
   }
 }
+
+/* Frontend audit: clearer hierarchy without losing the Dadmor lion identity. */
+.hero-backdrop {
+  background: radial-gradient(55% 55% at 40% 40%, color-mix(in srgb, var(--violet) 12%, transparent), transparent 72%);
+  animation: none;
+}
+.hero .hero-canvas { opacity: 0 !important; }
+.hero-boot-sweep { display: none; }
+.hero .foil { opacity: 0.17; }
+.hero .foil::before { display: none; }
+.hero .foil::after { opacity: 0.3; }
+:root[data-theme="light"] .hero .foil { opacity: 0.12; }
+@media (max-width: 767.98px) {
+  .hero { gap: var(--space-5); padding-block: var(--space-6) var(--space-7); }
+  .hero-lion { order: 0; }
+  .hero .lion-stack { width: min(200px, 48vw); }
+  .hero .foil { display: none; }
+}
+
+/* Titles must never be clipped or displaced into the following text. */
+.page-head h1.glitchable.glitching { animation: none; }
+.page-head h1 { overflow-wrap: anywhere; }
+
+/* Keep the navigation destinations and their icons, while giving the
+   content more room and preventing the desktop bar from feeling packed. */
+@media (min-width: 1024px) {
+  .site-header .nav-links { gap: clamp(2px, 0.65vw, 10px); }
+  .site-header .nav-links a { padding-inline: 4px; }
+  .site-header .nav-actions { gap: 4px; }
+}
+@media (max-width: 1023.98px) {
+  .nav-links.open { max-height: calc(100dvh - var(--nav-height)); overflow-y: auto; overscroll-behavior: contain; }
+}
+
+/* Service index: a smaller, anchored introduction and distinct rows. */
+main:not(:has(.hero)):has(> .home-services) > .page-head {
+  padding-block: var(--space-5) var(--space-3);
+}
+main:not(:has(.hero)):has(> .home-services) > .page-head h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+main:not(:has(.hero)):has(> .home-services) > .page-head p { max-width: 72ch; }
+main:not(:has(.hero)) > .home-services { padding-block: var(--space-4) var(--space-7); }
+main:not(:has(.hero)) > .home-services .service-list { gap: var(--space-4); margin-block-start: 0; }
+main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) {
+  padding: var(--space-5);
+  padding-inline-start: calc(var(--space-5) + 56px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon {
+  inset-inline-start: var(--space-5);
+  top: var(--space-5);
+}
+.service-row-main > p.service-notfor, .service-notfor, .pricing-shape, .field-hint, .tool-hint {
+  color: color-mix(in srgb, var(--color-foreground) 82%, var(--color-muted-foreground));
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.service-row-main > p.service-notfor, .service-notfor, .pricing-shape { margin-block-start: var(--space-2); }
+
+/* Contact fields look and behave like fields, not faint ledger rules. */
+.contact-form-col .field label, .contact-form-col .field legend {
+  color: var(--color-foreground);
+  font-size: 1rem;
+}
+.contact-form-col .field :is(input[type="text"], input[type="email"], select, textarea) {
+  background: var(--color-background);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-button);
+  padding: var(--space-2) var(--space-3);
+  min-height: 44px;
+}
+.contact-form-col .field :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.contact-form-col .field[hidden] { display: none; }
+
+/* Narrow phones: the wordmark's later base rule previously overrode its
+   mobile width, pushing the menu button outside the viewport. */
+@media (max-width: 420px) {
+  .site-header .nav { gap: 4px; }
+  .site-header .brand { gap: 4px; }
+  .site-header .brand .lion-word { width: 72px; }
+  .site-header .nav-actions { gap: 0; }
+  .site-header .lang-switch { gap: 0; }
+  .site-header .lang-switch a { padding-inline: 2px; }
+}

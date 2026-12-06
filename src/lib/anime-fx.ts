@@ -51,6 +51,8 @@ export function initAnimeFx(): () => void {
   const h2s = Array.from(document.querySelectorAll('main h1, main h2, main h3')).filter((h) => {
     const el = h as HTMLElement
     if (el.closest('.hero')) return false
+    // Page titles stay complete and in their natural flow from first paint.
+    if (el.matches('h1')) return false
     if (el.querySelector('button, a, input, select, textarea')) return false
     return true
   }) as HTMLElement[]

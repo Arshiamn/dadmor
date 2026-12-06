@@ -48,21 +48,6 @@
     },
     {
       "t": "group",
-      "class": "container contact-side",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Other ways to reach us"
-        },
-        {
-          "t": "p",
-          "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container contact-grid",
       "blocks": [
         {
@@ -135,6 +120,21 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Other ways to reach us"
+        },
+        {
+          "t": "p",
+          "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
         }
       ]
     }

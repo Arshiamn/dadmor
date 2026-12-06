@@ -204,6 +204,12 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       if (cls.includes('form-fallback') || cls.includes('form-success')) {
         return null
       }
+      // The extracted service data includes heading-only deliverables groups;
+      // suppress these until there is actual content rather than showing a
+      // dangling heading and an empty padded section.
+      if (cls.split(' ').includes('service-section') && inner.length === 1 && inner[0].t === 'heading') {
+        return null
+      }
       // Q&A sections run on the Dissolve accordion (owner order
       // 2026-12-04). A faq-list (FAQ page, service pages) becomes one
       // accordion over its faq-item groups; the home FAQ grid becomes
