@@ -116,7 +116,7 @@ for (const p of pages) {
   if (route !== '/404.html' && !data.noindex) {
     const articleSchema = (data.jsonld || []).find((item) => item?.['@type'] === 'Article')
     const lastmod = articleSchema?.dateModified || articleSchema?.datePublished
-    sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod })
+    sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod, hreflang: data.hreflang || {} })
   }
   const head = headFor(data, route)
   let html
@@ -177,6 +177,16 @@ if (!existsSync(join(DIST, 'index.html'))) {
   process.exit(1)
 }
 const xmlEscape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char])
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.map(({ loc, lastmod }) => `  <url><loc>${xmlEscape(loc)}</loc>${lastmod ? `<lastmod>${xmlEscape(lastmod)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${sitemapEntries.map(({ loc, lastmod, hreflang }) => {
+  const alternates = Object.entries(hreflang || {})
+    .map(([lang, href]) => `    <xhtml:link rel="alternate" hreflang="${xmlEscape(lang)}" href="${xmlEscape(href)}" />`)
+    .join('\n')
+  const modified = lastmod ? `\n    <lastmod>${xmlEscape(lastmod)}</lastmod>` : ''
+  return `  <url>\n    <loc>${xmlEscape(loc)}</loc>${modified}${alternates ? `\n${alternates}` : ''}\n  </url>`
+}).join('\n')}
+</urlset>
+`
 writeFileSync(join(DIST, 'sitemap.xml'), sitemap, 'utf-8')
 console.log(`generated sitemap.xml with ${sitemapEntries.length} indexable routes`)

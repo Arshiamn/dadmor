@@ -16,6 +16,8 @@ const DATA_DIR = path.resolve(process.env.DM_DATA_DIR || '/var/lib/dadmor-admin'
 const STORE_DIR = path.resolve(process.env.DM_ARTICLES_DIR || path.join(DATA_DIR, 'articles'))
 const SOURCE_DIR = path.resolve(process.env.DM_SITE_SOURCE_DIR || '/opt/dadmor-src')
 const WEB_ROOT = path.resolve(process.env.DM_WEB_ROOT || '/var/www/dadmor')
+const ASSETS_STASH_DIR = path.resolve(process.env.DM_ASSETS_STASH_DIR || '/var/lib/dadmor/assets-stash')
+const DEPLOY_LOCK_FILE = path.resolve(process.env.DM_DEPLOY_LOCK_FILE || '/var/lock/dadmor-deploy.lock')
 const PORT = Number(process.env.DM_PORT || 8090)
 const AUTH_FILE = path.join(DATA_DIR, 'auth.json')
 const SUBS_FILE = path.join(DATA_DIR, 'submissions.json')
@@ -581,6 +583,11 @@ async function atomicDeploy() {
   const backup = path.join(parent, `.${path.basename(WEB_ROOT)}.old-${suffix}`)
   await fs.rm(stage, { recursive: true, force: true })
   await fs.cp(dist, stage, { recursive: true, force: true })
+  try {
+    await fs.cp(ASSETS_STASH_DIR, stage, { recursive: true, force: true })
+  } catch (error) {
+    if (error?.code !== 'ENOENT') throw error
+  }
   let hadOld = false
   try {
     try { await fs.rename(WEB_ROOT, backup); hadOld = true } catch (error) { if (error?.code !== 'ENOENT') throw error }
@@ -601,11 +608,26 @@ async function atomicDeploy() {
   if (hadOld) await fs.rm(backup, { recursive: true, force: true }).catch((error) => console.warn('Could not remove prior static release:', error.message))
 }
 async function buildAndDeploy() {
-  const env = { ...process.env, DM_SITE_SOURCE_DIR: SOURCE_DIR, DM_ARTICLES_DIR: STORE_DIR }
-  const child = spawn('npm', ['run', 'build:all'], { cwd: SOURCE_DIR, env, stdio: ['ignore', 'pipe', 'pipe'] })
-  const output = await captureChild(child)
-  await atomicDeploy()
-  return output
+  const lock = spawn('flock', ['-x', DEPLOY_LOCK_FILE, 'sh', '-c', 'printf "ready\\n"; cat >/dev/null'], { stdio: ['pipe', 'pipe', 'pipe'] })
+  const exited = new Promise((resolve) => {
+    lock.once('error', (error) => resolve({ error }))
+    lock.once('close', (code) => resolve({ code }))
+  })
+  try {
+    await new Promise((resolve, reject) => {
+      lock.stdout.once('data', resolve)
+      lock.once('error', reject)
+      lock.once('close', (code) => reject(new Error(`Deploy lock exited before acquisition (${code}).`)))
+    })
+    const env = { ...process.env, DM_SITE_SOURCE_DIR: SOURCE_DIR, DM_ARTICLES_DIR: STORE_DIR }
+    const child = spawn('npm', ['run', 'build:all'], { cwd: SOURCE_DIR, env, stdio: ['ignore', 'pipe', 'pipe'] })
+    const output = await captureChild(child)
+    await atomicDeploy()
+    return output
+  } finally {
+    lock.stdin.end()
+    await exited
+  }
 }
 function startBuildJob(recordId, previousStoredRecord, hadStoredRecord) {
   if (buildLocked) throw Object.assign(new Error('انتشار دیگری در حال انجام است؛ چند لحظه دیگر دوباره تلاش کنید.'), { status: 409 })
