@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/website-design-timeline/",
+      cover: "/covers/cover-website-design-timeline-card.webp",
+      alt: "تصویر مقاله درباره مدت زمان طراحی سایت از Brief تا تحویل",
+      category: "قبل از سفارش سایت",
+      title: "طراحی سایت چقدر طول می‌کشد؟ از Brief تا تحویل",
+      excerpt: "طراحی سایت چقدر زمان می برد؟ این مقاله از Brief و Scope تا طراحی، توسعه، محتوا و تحویل را مرحله به مرحله توضیح می دهد و می گوید چطور از تاخیرهای بی دلیل جلوگیری کنید.",
+      date: "۱۵ آذر ۱۴۰۵",
+      read: "۹ دقیقه خواندن",
+    },
+    {
       href: "/articles/ir-or-com-domain/",
       cover: "/covers/cover-ir-or-com-domain-card.webp",
       alt: "تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com",
