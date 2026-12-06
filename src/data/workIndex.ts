@@ -34,8 +34,6 @@ export interface WorkIndexData {
   categories: Record<WorkCategory, string>
   all: string
   view: string
-  verified: string
-  note: string
   liveSite: string
   pdfBtn: string
   back: string
@@ -47,8 +45,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     categories: { website: 'ساخت وب‌سایت', uiux: 'طراحی رابط و تجربه کاربری', documentation: 'مستندسازی' },
     all: 'همه',
     view: 'دیدن نمونه کار',
-    verified: 'بررسی و تحویل شده',
-    note: 'نشانه نقطه‌ای کنار هر مورد یعنی آن کار بررسی و تحویل شده است.',
     liveSite: 'دیدن سایت زنده',
     pdfBtn: 'دانلود PDF بسته تحویل',
     back: 'برگشت به نمونه کارها',
@@ -155,8 +151,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     categories: { website: 'Website building', uiux: 'UI/UX design', documentation: 'Documentation' },
     all: 'All',
     view: 'View the sample',
-    verified: 'Verified and handed over',
-    note: 'The dot marker next to each item means that work was verified and handed over.',
     liveSite: 'Visit the live site',
     pdfBtn: 'Download the handover package (PDF, in Persian)',
     back: 'Back to all work',

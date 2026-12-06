@@ -4730,3 +4730,30 @@ html[lang|="en"] .contact-steps ol {
     padding: var(--space-5);
   }
 }
+
+
+/* Keep the navigation destinations and their icons while tightening desktop spacing. */
+@media (min-width: 1024px) {
+  .site-header .nav-links { gap: clamp(2px, 0.65vw, 10px); }
+  .site-header .nav-links a { padding-inline: 4px; }
+  .site-header .nav-actions { gap: 4px; }
+}
+
+/* Keep the menu control visible on narrow phones by compacting header spacing. */
+@media (max-width: 420px) {
+  .site-header .nav { gap: 4px; }
+  .site-header .brand { gap: 4px; }
+  .site-header .brand .lion-word { width: 72px; }
+  .site-header .nav-actions { gap: 0; }
+  .site-header .lang-switch { gap: 0; }
+  .site-header .lang-switch a { padding-inline: 2px; }
+}
+
+
+/* Match the six service icon colors used in the site's Services section. */
+.nav-mega .mega-list li:nth-child(1) .row-icon { color: #2979FF; }
+.nav-mega .mega-list li:nth-child(2) .row-icon { color: #FF7EB6; }
+.nav-mega .mega-list li:nth-child(3) .row-icon { color: #FFC94D; }
+.nav-mega .mega-list li:nth-child(4) .row-icon { color: #6EC3FF; }
+.nav-mega .mega-list li:nth-child(5) .row-icon { color: #00E676; }
+.nav-mega .mega-list li:nth-child(6) .row-icon { color: #FF8A5C; }
