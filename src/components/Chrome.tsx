@@ -44,6 +44,8 @@ const ICON_PROPS = {
 function NavIcon({ href }: { href: string }) {
   const key = href.includes('/services/')
     ? 'services'
+    : href.includes('/articles/')
+      ? 'articles'
     : href.includes('/process/')
       ? 'process'
       : href.includes('/work/')
@@ -60,6 +62,12 @@ function NavIcon({ href }: { href: string }) {
         <rect x="13" y="4" width="7" height="7" rx="1.5" />
         <rect x="4" y="13" width="7" height="7" rx="1.5" />
         <rect x="13" y="13" width="7" height="7" rx="1.5" />
+      </>
+    ),
+    articles: (
+      <>
+        <path d="M6 3.5h8l4 4v13H6z" />
+        <path d="M14 3.5v4h4M9 12h6M9 15.5h6" />
       </>
     ),
     process: (
