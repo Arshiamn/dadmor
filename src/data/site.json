@@ -484,6 +484,13 @@
       "hero": false
     },
     {
+      "path": "articles/site-not-indexed-google/index.html",
+      "lang": "fa",
+      "title": "چرا سایتم در گوگل دیده نمی‌شود؟ از بررسی تا درخواست ایندکس | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "en/articles/index.html",
       "lang": "en",
       "title": "Articles | dadmor",

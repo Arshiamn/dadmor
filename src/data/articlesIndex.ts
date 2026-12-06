@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/site-not-indexed-google/",
+      cover: "/covers/cover-site-not-indexed-google-card.webp",
+      alt: "کاور مقاله: مغازه کوچک کنار پنجره مرورگر، با رنگ های ملایم پاستلی",
+      category: "سئو و دیده شدن",
+      title: "چرا سایتم در گوگل دیده نمی‌شود؟ از بررسی تا درخواست ایندکس",
+      excerpt: "سایت بالا آمده، اسمش را در گوگل می زنید و هیچ چیز نمی آید. این راهنما کمک می کند با ابزارهای خود گوگل بفهمید صفحه در کدام مرحله گیر کرده و بعد از رفع مشکل چطور درخواست ایندکس بدهید.",
+      date: "۱۵ آذر ۱۴۰۵",
+      read: "۹ دقیقه خواندن",
+    },
+    {
       href: "/articles/start-online-shop/",
       cover: "/covers/cover-start-online-shop-card.webp",
       alt: "کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه",
