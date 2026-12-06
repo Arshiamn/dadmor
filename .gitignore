@@ -10,7 +10,13 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+dist-server
 *.local
+
+# Generated from the private admin article store before each production build.
+src/data/articles-cms/
+src/data/articles-cms-index.json
+public/covers/cms-*.jpg
 
 # Editor directories and files
 .vscode/*

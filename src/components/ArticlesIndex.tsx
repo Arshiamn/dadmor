@@ -7,7 +7,25 @@
    is complete with JS disabled. */
 import { useMemo, useState } from 'react'
 import type { Lang } from '../lib/site'
-import { ARTICLES_INDEX } from '../data/articlesIndex'
+import { ARTICLES_INDEX, type ArticleCard } from '../data/articlesIndex'
+import cmsIndexJson from '../data/articles-cms-index.json'
+
+type CmsArticleIndex = {
+  states: Record<string, string>
+  articles: Record<Lang, ArticleCard[]>
+}
+const CMS_INDEX = cmsIndexJson as CmsArticleIndex
+
+function indexForLanguage(lang: Lang) {
+  const base = ARTICLES_INDEX[lang]
+  const managedSlugs = new Set(Object.keys(CMS_INDEX.states || {}))
+  const existing = base.articles.filter((article) => {
+    const slug = article.href.match(/\/articles\/([^/]+)\/$/)?.[1]
+    return !slug || !managedSlugs.has(slug)
+  })
+  const cms = CMS_INDEX.articles?.[lang] ?? []
+  return { ...base, articles: [...cms, ...existing] }
+}
 
 const UI: Record<
   Lang,
@@ -41,7 +59,7 @@ function norm(s: string): string {
 }
 
 export default function ArticlesIndex({ lang }: { lang: Lang }) {
-  const data = ARTICLES_INDEX[lang]
+  const data = useMemo(() => indexForLanguage(lang), [lang])
   const ui = UI[lang]
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<string | null>(null)

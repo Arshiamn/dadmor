@@ -3084,6 +3084,20 @@ html[lang="en"] .art-cat {
   color: var(--color-muted-foreground);
 }
 
+.art-admin-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+}
+.art-admin-tags span {
+  border: var(--border-width) solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+}
+
 /* ---------------------------------------------------------- cover + contents box */
 .art-cover {
   max-width: 44rem;
@@ -3099,6 +3113,60 @@ html[lang="en"] .art-cat {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.art-admin-content {
+  padding-block: var(--space-4) var(--space-8);
+}
+.art-admin-body {
+  max-width: 44rem;
+  margin-inline: auto;
+  line-height: 1.95;
+}
+.art-admin-body h2 {
+  margin: var(--space-7) 0 var(--space-3);
+  font-size: 1.55rem;
+  line-height: 1.4;
+  scroll-margin-top: var(--scroll-offset);
+}
+.art-admin-body h3 {
+  margin: var(--space-6) 0 var(--space-2);
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.art-admin-body p,
+.art-admin-body li {
+  font-size: 1.075rem;
+  line-height: 1.95;
+}
+.art-admin-body p {
+  margin-block: var(--space-3);
+}
+.art-admin-body ul,
+.art-admin-body ol {
+  padding-inline-start: var(--space-6);
+  margin-block: var(--space-3);
+}
+.art-admin-body blockquote {
+  margin: var(--space-5) 0;
+  padding-inline-start: var(--space-4);
+  border-inline-start: 3px solid var(--color-primary);
+  color: var(--color-muted-foreground);
+}
+.art-admin-body a {
+  color: var(--color-primary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.art-admin-body table {
+  width: 100%;
+  margin-block: var(--space-4);
+  border-collapse: collapse;
+}
+.art-admin-body th,
+.art-admin-body td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--border-width) solid var(--color-border);
+  text-align: start;
 }
 .art-toc {
   max-width: 44rem;

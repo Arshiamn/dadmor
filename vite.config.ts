@@ -1,7 +1,7 @@
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig, type Plugin } from 'vite'
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -14,6 +14,8 @@ import { fileURLToPath } from 'node:url'
    from the JSON files at build/dev start, so it can never drift from
    the data it describes. */
 const PAGES_DIR = fileURLToPath(new URL('./src/data/pages', import.meta.url))
+const CMS_DIR = fileURLToPath(new URL('./src/data/articles-cms', import.meta.url))
+const CMS_INDEX = fileURLToPath(new URL('./src/data/articles-cms-index.json', import.meta.url))
 
 function pagesManifest(): Plugin {
   const VIRTUAL = 'virtual:dadmor-pages-manifest'
@@ -25,13 +27,23 @@ function pagesManifest(): Plugin {
     },
     load(id) {
       if (id !== RESOLVED) return
-      const files = readdirSync(PAGES_DIR).filter((f) => f.endsWith('.json')).sort()
-      const metas = files.map((f) => {
-        const data = JSON.parse(readFileSync(join(PAGES_DIR, f), 'utf-8')) as Record<string, unknown>
+      const states = existsSync(CMS_INDEX)
+        ? (JSON.parse(readFileSync(CMS_INDEX, 'utf-8')) as { states?: Record<string, string> }).states ?? {}
+        : {}
+      const staticFiles = readdirSync(PAGES_DIR).filter((f) => f.endsWith('.json')).sort()
+      const cmsFiles = existsSync(CMS_DIR) ? readdirSync(CMS_DIR).filter((f) => f.endsWith('.json')).sort() : []
+      const entries = [
+        ...staticFiles.map((f) => ({ file: join(PAGES_DIR, f), cms: false })),
+        ...cmsFiles.map((f) => ({ file: join(CMS_DIR, f), cms: true })),
+      ]
+      const metas = entries.flatMap(({ file, cms }) => {
+        const data = JSON.parse(readFileSync(file, 'utf-8')) as Record<string, unknown>
+        const slug = String(data.path ?? '').match(/^(?:en\/)?articles\/([^/]+)\/index\.html$/)?.[1]
+        if (!cms && slug && states[slug]) return []
         /* Only what the client router reads. Title/description/OG/JSON-LD
            for crawlers come from the JSON files themselves at prerender
            time, so carrying them in the bundle would be dead weight. */
-        return { path: data.path, lang: data.lang, title: data.title }
+        return [{ path: data.path, lang: data.lang, title: data.title }]
       })
       return `export default ${JSON.stringify(metas)}`
     },
