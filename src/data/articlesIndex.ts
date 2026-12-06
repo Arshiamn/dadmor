@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/ir-or-com-domain/",
+      cover: "/covers/cover-ir-or-com-domain-card.webp",
+      alt: "تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com",
+      category: "قبل از سفارش سایت",
+      title: "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+      excerpt: "دامنه ir برای فروشگاه ایرانی ارزان تر و آشناتر است؛ com برای مشتری خارجی شناخته شده تر است. این راهنما تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را مقایسه می کند تا پسوند مناسب بازار خودتان را انتخاب کنید.",
+      date: "۱۵ آذر ۱۴۰۵",
+      read: "۱۰ دقیقه خواندن",
+    },
+    {
       href: "/articles/site-not-indexed-google/",
       cover: "/covers/cover-site-not-indexed-google-card.webp",
       alt: "کاور مقاله: مغازه کوچک کنار پنجره مرورگر، با رنگ های ملایم پاستلی",

@@ -30,42 +30,48 @@
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+          "url": "https://dadmor.com/articles/ir-or-com-domain/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "name": "چرا سایتم در گوگل دیده نمی‌شود؟ از بررسی تا درخواست ایندکس",
           "url": "https://dadmor.com/articles/site-not-indexed-google/"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "name": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
           "url": "https://dadmor.com/articles/instagram-vs-website/"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "name": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
           "url": "https://dadmor.com/articles/website-cost/"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "name": "Scope پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
           "url": "https://dadmor.com/articles/project-scope/"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "name": "فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت",
           "url": "https://dadmor.com/articles/shop-builder-vs-own-site/"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "name": "پیج فروشگاهت هک شد؟ اول این کارها را بکن",
           "url": "https://dadmor.com/articles/instagram-hacked/"
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "name": "بازدید داری، فروش نداری؟ این هفت جا را چک کن",
           "url": "https://dadmor.com/articles/traffic-but-no-sales/"
         }
