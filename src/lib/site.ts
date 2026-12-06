@@ -73,7 +73,7 @@ export function metaForRoute(route: string): PageMeta | undefined {
    first render (main.tsx) and fetches the rest on navigation, with an
    idle prefetch behind it. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const pageLoaders = import.meta.glob<any>('../data/pages/*.json')
+const pageLoaders = import.meta.glob<any>(['../data/articles-cms/*.json', '../data/pages/*.json'])
 const pageCache = new Map<string, PageData>()
 
 export function registerPageData(data: PageData): void {
@@ -84,11 +84,8 @@ export function getCachedPageData(path: string): PageData | undefined {
   return pageCache.get(path)
 }
 
-// Admin drafts are intentionally local to this browser; production content
-// continues to come from the checked-in JSON files and the normal build.
-// Drafts apply only in explicit admin mode (?admin in the URL, or the
-// dadmor-admin-enabled flag): without this gate, a leftover local draft
-// silently replaces the published page on every normal visit.
+// Drafts created by the older local-only editor remain gated to explicit
+// admin mode; published CMS pages are ordinary build-time JSON modules.
 function applyDraft(data: PageData): void {
   if (typeof window === 'undefined') return
   try {
@@ -108,7 +105,7 @@ export async function loadPageData(meta: PageMeta): Promise<PageData> {
   const hit = pageCache.get(meta.path)
   if (hit) return hit
   const file = meta.path.replace(/\//g, '__').replace(/\.html$/, '.json')
-  const loader = pageLoaders[`../data/pages/${file}`]
+  const loader = pageLoaders[`../data/articles-cms/${file}`] ?? pageLoaders[`../data/pages/${file}`]
   if (!loader) throw new Error(`No page data module for ${meta.path}`)
   const mod = (await loader()) as { default?: PageData }
   const data = (mod.default ?? (mod as unknown as PageData)) as PageData

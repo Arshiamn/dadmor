@@ -1,19 +1,36 @@
 #!/usr/bin/env node
-/* Prerender the 35 routes to static HTML for Netlify drag-drop deploy.
+/* Prerender site and published CMS routes to static HTML for deployment.
    Run AFTER `npm run build` (client) and `npm run build:ssr` (server bundle).
    Each route gets its own index.html with the right lang/dir, title, meta
    description, canonical, hreflang, OG tags and JSON-LD, so the site works
-   with JS disabled and Netlify Forms detection sees the contact form. */
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+   with JS disabled; published CMS pages receive the same SEO metadata. */
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(__dirname, '..')
 const DIST = join(ROOT, 'dist')
+const PAGES_DIR = join(ROOT, 'src/data/pages')
+const CMS_DIR = join(ROOT, 'src/data/articles-cms')
+const CMS_INDEX = join(ROOT, 'src/data/articles-cms-index.json')
 
 const { render } = await import(join(ROOT, 'dist-server/entry-server.js'))
 const site = JSON.parse(readFileSync(join(ROOT, 'src/data/site.json'), 'utf-8'))
+const articleIndex = existsSync(CMS_INDEX) ? JSON.parse(readFileSync(CMS_INDEX, 'utf-8')) : { states: {} }
+const managedSlugs = articleIndex.states || {}
+
+const staticPages = site.pages.filter((page) => {
+  const slug = String(page.path || '').match(/^(?:en\/)?articles\/([^/]+)\/index\.html$/)?.[1]
+  return !slug || !managedSlugs[slug]
+})
+const cmsPages = existsSync(CMS_DIR)
+  ? readdirSync(CMS_DIR).filter((file) => file.endsWith('.json')).sort().map((file) => {
+      const data = JSON.parse(readFileSync(join(CMS_DIR, file), 'utf-8'))
+      return { path: data.path, lang: data.lang, title: data.title, cms: true }
+    })
+  : []
+const pages = [...staticPages, ...cmsPages]
 
 function pagePath(rel) {
   if (rel === 'index.html') return '/'
@@ -41,14 +58,15 @@ function chunkFiles(key, seen = new Set()) {
   for (const imp of entry.imports ?? []) files.push(...chunkFiles(imp, seen))
   return files
 }
-function preloadsFor(route, jsonFile) {
+function preloadsFor(route, jsonFile, isCms = false) {
   const kindKey =
     route === '/' || route === '/en/'
       ? 'src/pages/Home.tsx'
       : route.endsWith('/tools/estimator/') || route.endsWith('/tools/security-check/') || route === '/services/' || route === '/en/services/'
         ? 'src/pages/ToolPage.tsx'
         : 'src/pages/Page.tsx'
-  const files = new Set([...chunkFiles(kindKey), ...chunkFiles(`src/data/pages/${jsonFile}`)])
+  const dataKey = `${isCms ? 'src/data/articles-cms' : 'src/data/pages'}/${jsonFile}`
+  const files = new Set([...chunkFiles(kindKey), ...chunkFiles(dataKey)])
   return [...files].map((f) => `<link rel="modulepreload" href="/${f}" />`).join('\n    ')
 }
 
@@ -65,7 +83,7 @@ function headFor(page, route) {
   const dir = lang === 'fa' ? 'rtl' : 'ltr'
   const title = esc(page.title)
   const desc = esc(page.description)
-  const canon = esc(page.canonical || `https://dadmor.netlify.app${route}`)
+  const canon = esc(page.canonical || `https://dadmor.com${route}`)
   const hreflang = Object.entries(page.hreflang || {})
     .map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" href="${esc(href)}" />`)
     .join('\n    ')
@@ -82,17 +100,24 @@ function headFor(page, route) {
   }
   const twitter = twitterLines.join('\n    ')
   const jsonld = (page.jsonld || [])
-    .map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`)
+    .map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`)
     .join('\n    ')
   return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld }
 }
 
 let count = 0
 const failures = []
-for (const p of site.pages) {
+const sitemapEntries = []
+for (const p of pages) {
   const route = pagePath(p.path)
   const jsonFile = p.path.replace(/\//g, '__').replace('.html', '.json')
-  const data = JSON.parse(readFileSync(join(ROOT, 'src/data/pages', jsonFile), 'utf-8'))
+  const dataRoot = p.cms ? CMS_DIR : PAGES_DIR
+  const data = JSON.parse(readFileSync(join(dataRoot, jsonFile), 'utf-8'))
+  if (route !== '/404.html' && !data.noindex) {
+    const articleSchema = (data.jsonld || []).find((item) => item?.['@type'] === 'Article')
+    const lastmod = articleSchema?.dateModified || articleSchema?.datePublished
+    sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod })
+  }
   const head = headFor(data, route)
   let html
   try {
@@ -122,7 +147,7 @@ for (const p of site.pages) {
     /<meta name="description" content="[^"]*" \/>/,
     `<meta name="description" content="${head.desc}" />`,
   )
-  const preloads = preloadsFor(route, jsonFile)
+  const preloads = preloadsFor(route, jsonFile, Boolean(p.cms))
   if (route === '/404.html') {
     // The 404 page gets no canonical and no social tags, just noindex.
     out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n    ${preloads}\n  </head>`)
@@ -151,3 +176,7 @@ if (!existsSync(join(DIST, 'index.html'))) {
   console.error('dist/index.html missing after prerender')
   process.exit(1)
 }
+const xmlEscape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char])
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.map(({ loc, lastmod }) => `  <url><loc>${xmlEscape(loc)}</loc>${lastmod ? `<lastmod>${xmlEscape(lastmod)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`
+writeFileSync(join(DIST, 'sitemap.xml'), sitemap, 'utf-8')
+console.log(`generated sitemap.xml with ${sitemapEntries.length} indexable routes`)
