@@ -57,7 +57,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "وب‌سایت پورتفولیوی غزل علی‌دوست.",
       labels: [],
       external: "https://ghazalalidoost.art",
-      featured: true,
       images: [{ src: "/img/ghazal-home-dark-en.jpg", alt: "صفحه اصلی وب سایت غزل علی دوست — حالت شب، زبان انگلیسی", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
     },
     {
@@ -293,7 +292,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Ghazal Alidoust's portfolio website.",
       labels: [],
       external: "https://ghazalalidoost.art",
-      featured: true,
       images: [{ src: "/img/ghazal-home-dark-en.jpg", alt: "Ghazal Alidoust's website home page — dark mode, English", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
     },
     {
