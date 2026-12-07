@@ -1,0 +1,437 @@
+{
+  "path": "en/articles/first-customers/index.html",
+  "lang": "en",
+  "title": "Where do the first customers come from after launch?",
+  "description": "The site is ready; now where do customers come from? Practical channels for the first sales: people you know and old customers, Instagram, local search, a first-order offer and friend referrals.",
+  "canonical": "https://dadmor.com/en/articles/first-customers/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/first-customers/",
+    "en": "https://dadmor.com/en/articles/first-customers/",
+    "x-default": "https://dadmor.com/articles/first-customers/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Where do the first customers come from after launch?",
+    "description": "The site is ready; now where do customers come from? Practical channels for the first sales: people you know and old customers, Instagram, local search, a first-order offer and friend referrals.",
+    "url": "https://dadmor.com/en/articles/first-customers/",
+    "image": "https://dadmor.com/covers/cover-first-customers.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Where do the first customers come from after launch?",
+      "image": "https://dadmor.com/covers/cover-first-customers.jpg",
+      "description": "The site is ready; now where do customers come from? Practical channels for the first sales: people you know and old customers, Instagram, local search, a first-order offer and friend referrals.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/first-customers/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does it take for a new site to show up in search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Showing up in search takes time and depends on how competitive the words are; usually weeks to months. That is why the first week should not be spent waiting for search; start with people you know, Instagram and local search."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need paid ads to start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, you do not. Start the first week with free channels: messages to people you know, Instagram and the map profile. When you learn which channel brings customers, then paid ads can make that same channel stronger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I ask people I know to buy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but ask properly: a real purchase and an honest review. People you know are the first seed; they show the site’s problems and build the first reviews. But next month’s plan should run on real customers, not on acquaintances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I discount the first order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, but carefully. A big discount brings customers who came only for the discount. It is better if the first-order offer connects the customer to your experience, like free delivery or a small gift with the order."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Where do the first customers come from after launch?",
+          "item": "https://dadmor.com/en/articles/first-customers/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">First customers</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Where do the first customers come from after launch?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">The site is ready, the products are listed and the gateway is connected. Now there is silence. Nobody comes, because nobody knows you exist. The first customers cannot be bought; they have to be found, in the places where people already know you.</p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-first-customers-card.webp\" alt=\"Article cover: a small shop with an open door and customers walking toward it\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Start with the people who already know you</a></li><li><a href=\"#sec-2\">Instagram: a shop window that has customers</a></li><li><a href=\"#sec-3\">Local search: the customers near you</a></li><li><a href=\"#sec-4\">A first-order offer</a></li><li><a href=\"#sec-5\">Friends and family: the first seed</a></li><li><a href=\"#sec-6\">In short: a plan for the first week</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The first customers usually come from the circle of people you know: old customers, followers and people who bought from you before.</li><li>Instagram is the best shop window for starting; but always keep the site link within the customer’s reach.</li><li>Local search brings customers who are already looking for you right now; complete the business profile.</li><li>A first-order offer and friend referrals drive the first sales; but give discounts carefully.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "On launch day, many people think the work is done and now it is the customers’ turn to come. The reality is that launch is the start of the work, not the end of it. A new website is like a shop that just opened in a new alley: the window looks lovely, but nobody has walked down that alley yet. The first customers do not come on their own; they have to be told that you exist, where you are, and why they should come."
+        },
+        {
+          "t": "p",
+          "html": "This article is about that telling. No big advertising budget is needed, and no magic; only the channels that are already within your reach, and steps that can be taken in the first week. If your site has just launched, or has been ready for a long time with no customers, start here: with the people who know you."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Start with the people who already know you</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Your first customers are not strangers; they are people who know you. Old customers who bought from you before, Instagram followers who have watched you for a long time, colleagues and acquaintances who know your work. These are your easiest customers, because you already have their trust and do not need to build it from zero. That is why the first week should be spent on them, not on strangers."
+        },
+        {
+          "t": "p",
+          "html": "Start with a simple, personal message: the site is live, here is its address, and here is what it sells. Do not send it as a group, automated message; tell each person something that relates to them. Tell the old customer that their new product has arrived; tell the Instagram follower that the thing they saw in a story can now be bought directly on the site. A personal message gets an answer; a group message gets ignored."
+        },
+        {
+          "t": "p",
+          "html": "If someone does not answer, remind them once, and then let it go. A second message is fine; a third and fourth are a nuisance and damage the relationship. In the second message, instead of repeating the same words, say something new: a new product, an offer of the week, or the answer to a common question. And thank the people who bought, the same day, and ask how their experience was; that simple thanks turns a one-time customer into a returning one."
+        },
+        {
+          "t": "p",
+          "html": "If you have sold before, pull out the list of previous customers: the phone numbers and emails they gave willingly. Tell them you now have a website and buying is easier. You do not need to offer a big discount; the news itself is enough. An old customer who liked you will be happy that they can now buy more easily. And if you have no old customers, that is fine; section five is for you."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Instagram: a shop window that has customers</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "For most small shops, Instagram is where the customer already is. So announce the site launch there first: a few stories in a row, one fixed post and a highlight for the site. In the stories, show what the site looks like, how to buy, and what is on the site that is not on the page. When the customer sees the path, they walk it; when they only see a link, they usually do not."
+        },
+        {
+          "t": "p",
+          "html": "The important point is to connect the page to the site, not the site to the page. Put the site link in your bio, add a link button in stories, and write the site address in captions. The article <a href=\"/en/articles/instagram-vs-website/\">Instagram page or website?</a> explains why a page alone is not a good home for selling; but for bringing customers to your own home, it is the best front door."
+        },
+        {
+          "t": "p",
+          "html": "Keep the first week’s content simple: best selling products, behind the scenes of preparing an order, answers to common questions, and reviews from the first buyers. You do not need ten stories a day; put up one real thing a day that moves the customer one step closer to the site. And in all of it, there should be one clear call: “link in bio” or “buy on the site”. A vague call brings no customers."
+        },
+        {
+          "t": "p",
+          "html": "Also make one short reel for the launch: a few seconds of opening the site on a phone, adding a product to the cart and reaching the payment page. When the customer sees how simple buying is, their fear melts away. Pin this reel so that anyone new to the page sees it first. And answer the comments under all of the first week’s posts; a customer who asked a question and got an answer is one step closer to buying."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Local search: the customers near you</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "One group of customers is already looking for you right now, but cannot find you: people in your city searching for something. “Florist near me”, “tailor in Tehran”, “buy natural honey”; these searches are customers who intend to buy and are only looking for a nearby, trustworthy option. If your site does not show up for these searches, that customer goes to a competitor who did show up."
+        },
+        {
+          "t": "p",
+          "html": "The first step in local search is the business profile on the map: name, address, phone number, working hours and a few real photos. This profile is free, and when it is complete, you show up in search and on the map next to big competitors. The second step is the site’s pages: write on the homepage and the contact page where you are and where you deliver. When a local customer sees their own city on your site, they trust you."
+        },
+        {
+          "t": "p",
+          "html": "Keep the profile information complete and up to date; wrong working hours or an old phone number loses the customer in that very moment. If the hours differ at the weekend, write that, and if you also deliver to other cities, write that too. A local customer usually looks at this information before calling, and if something is missing, they move to the next option; the one whose information is complete."
+        },
+        {
+          "t": "p",
+          "html": "The third step is customer reviews. In local search, ratings and reviews are the first thing a customer sees and chooses by. Ask your first customers to leave a review on the map profile; even a few real reviews put you ahead of a competitor who has none. The article <a href=\"/en/articles/seo-for-small-shops/\">SEO for small shops</a> explains the next steps for being seen in search; but for the first week, these three steps are enough."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">A first-order offer</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A new customer wants one extra reason for the first purchase. A first-order offer is that reason: free delivery on the first order, a small gift with the order, or a first-order discount. The offer should be simple and clear: the customer should understand at first glance what they get and what they have to do to get it. A complicated offer brings no customers; it only creates questions."
+        },
+        {
+          "t": "p",
+          "html": "Give discounts carefully. A big discount on the first order brings customers who came only for the discount, and next time, when there is no discount, they do not come. It is better if your offer connects the customer to your experience, not to your price: free delivery, good packaging, a small sample of another product, or a handwritten thank you card. These bring customers back; a big discount only makes one sale."
+        },
+        {
+          "t": "p",
+          "html": "Limit the offer: for the first week, or for a set number of first orders. A limit does two things: it lets you control the cost, and it tells the customer the time is now. A “forever offer” is not an offer; it is a new price. When the offer ends, measure the result: how many people came, how many bought, and how many came back. If many came back, the offer was right."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Friends and family: the first seed</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If you have no old customers and no followers, start with friends and family; not as permanent customers, but as the first seed. Ask them to open the site, buy, and tell you honestly about their experience. This gives you three things: the first sales, the first reviews, and the first site problems you never saw yourself. A friend whose purchase went wrong and told you is more valuable than a stranger who left in silence."
+        },
+        {
+          "t": "p",
+          "html": "Ask your friends to introduce the site; not with a group message and begging, but with a simple introduction: “my friend opened an online shop, here is the site”. A friendly introduction is the best advertisement, because its trust is ready made. And ask them to write their honest review on the site or the map profile; a real review from a friend is better than a fake one, and customers can tell the difference."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Ask them to buy, not to praise:</strong> a real purchase shows real problems; praise only makes you feel good.",
+            "<strong>Take problems seriously:</strong> if a friend says the checkout is hard or the photos open slowly, fix it the same day.",
+            "<strong>Ask for introductions, not advertising:</strong> one simple introduction to a friend or acquaintance works better in the first week than ten paid ads.",
+            "<strong>Keep the limit:</strong> friends are the first seed, not permanent customers; next month’s plan should run on real customers."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "One important warning: do not post fake reviews. Reviews you wrote yourself, or asked someone to write untruthfully, get found out quickly, and destroy the trust you spent months building, in one night. A few real, modest reviews are better than ten fake ones. Customers recognise real words."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short: a plan for the first week</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Plan the first week like this: on day one, tell old customers and acquaintances, and send them the site link. On day two, announce the launch on Instagram and build the site highlight. On day three, complete the map profile and fix the address and working hours. On day four, activate the first-order offer and show it on the site and the page. On day five, ask friends and family to buy and tell you the problems. And at the end of the week, look at the numbers: how many people came, how many bought, and where they came from. Plan the second week with those numbers, not with guesses. That is how the first customers are found: not with one big move, but with a few small steps, one after another."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">A new website is like a shop that just opened in a new alley: the window looks lovely, <span>but nobody has walked down that alley yet.</span></blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Bring in the first customers"
+        },
+        {
+          "t": "p",
+          "html": "If you do not know where to start in the first week, you are not alone. dadmor’s <a href=\"/en/services/marketing-content/\">marketing and content</a> sets up the very channels your first customers come from."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Marketing and content service",
+              "href": "/en/services/marketing-content/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Article: SEO for small shops",
+              "href": "/en/articles/seo-for-small-shops/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">Send one brief to two studios: one says five million, the other says fifty million. This article opens up what your money buys hour by hour, and why both numbers can be honest.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long does it take for a new site to show up in search?</h3><p>Showing up in search takes time and depends on how competitive the words are; usually weeks to months. That is why the first week should not be spent waiting for search; start with people you know, Instagram and local search.</p></div><div class=\"art-faq-item\"><h3>Do I need paid ads to start?</h3><p>No, you do not. Start the first week with free channels: messages to people you know, Instagram and the map profile. When you learn which channel brings customers, then paid ads can make that same channel stronger.</p></div><div class=\"art-faq-item\"><h3>Should I ask people I know to buy?</h3><p>Yes, but ask properly: a real purchase and an honest review. People you know are the first seed; they show the site’s problems and build the first reviews. But next month’s plan should run on real customers, not on acquaintances.</p></div><div class=\"art-faq-item\"><h3>Should I discount the first order?</h3><p>You can, but carefully. A big discount brings customers who came only for the discount. It is better if the first-order offer connects the customer to your experience, like free delivery or a small gift with the order.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

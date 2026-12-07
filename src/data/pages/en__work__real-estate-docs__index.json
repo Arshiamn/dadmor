@@ -1,0 +1,71 @@
+{
+  "path": "en/work/real-estate-docs/index.html",
+  "lang": "en",
+  "title": "Ashiane Real Estate Agency | dadmor",
+  "description": "Handover package for the Ashiane real estate agency system: the project Scope document and the estate agent user guide, from property listings and search to viewing requests and advisor assignment.",
+  "canonical": "https://dadmor.com/en/work/real-estate-docs/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/real-estate-docs/",
+    "en": "https://dadmor.com/en/work/real-estate-docs/",
+    "x-default": "https://dadmor.com/work/real-estate-docs/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Ashiane Real Estate Agency | dadmor",
+    "description": "Handover package for the Ashiane real estate agency system: the project Scope document and the estate agent user guide, from property listings and search to viewing requests and advisor assignment.",
+    "url": "https://dadmor.com/en/work/real-estate-docs/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ashiane Real Estate Agency</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"real-estate-docs\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

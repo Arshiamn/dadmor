@@ -1,0 +1,480 @@
+{
+  "path": "en/articles/local-seo/index.html",
+  "lang": "en",
+  "title": "Local SEO: how do customers in your own city find you?",
+  "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+  "canonical": "https://dadmor.com/en/articles/local-seo/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/local-seo/",
+    "en": "https://dadmor.com/en/articles/local-seo/",
+    "x-default": "https://dadmor.com/articles/local-seo/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Local SEO: how do customers in your own city find you?",
+    "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+    "url": "https://dadmor.com/en/articles/local-seo/",
+    "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Local SEO: how do customers in your own city find you?",
+      "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+      "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/local-seo/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is local SEO different from regular SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Regular SEO is about being seen across the whole internet; local SEO is about being seen by someone who is looking for something right now, in your city or neighbourhood. In local SEO, your address, phone number, opening hours and customer reviews matter as much as your pages do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I have no physical shop. Is local SEO still useful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you serve customers in a specific city or area. A mobile hairdresser, a repair technician or an online shop that delivers in one city can all be found by customers in that city with a complete profile and local pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do customer reviews really affect my ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Fresh, genuine reviews show a search engine that your business is active and trusted, and they give the next customer a reason to call you. Replying to reviews, even negative ones, matters as much as the reviews themselves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does local SEO take to work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not an overnight job. A complete profile and consistent details can be fixed in a week, but trust and ranking are usually built over weeks to months, with fresh reviews and regular local content. Anyone who promises instant results is selling something they do not have."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local SEO: how do customers in your own city find you?",
+          "item": "https://dadmor.com/en/articles/local-seo/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Local SEO</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Local SEO</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Local SEO: how do customers in your own city find you?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Your customer is already searching on their phone for exactly what you sell. The only question is whether they see <strong>your name</strong> or the name of the competitor across the street.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is local SEO?</a></li><li><a href=\"#sec-2\">Complete your business profile</a></li><li><a href=\"#sec-3\">One name, address and phone, everywhere</a></li><li><a href=\"#sec-4\">Pages for your own city and neighbourhood</a></li><li><a href=\"#sec-5\">Customer reviews, the fuel of local SEO</a></li><li><a href=\"#sec-6\">Wrap-up: start this week</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Local SEO means that when someone in your city looks for your work, they find you — not through ads, but through correct and complete information.</li><li>Three foundations: a complete business profile, the same name, address and phone everywhere, and pages that speak to your city and neighbourhood.</li><li>Customer reviews build trust, and search engines pay attention to them too; ask for reviews, answer every one, and never buy any.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Picture it: eight in the evening, someone in your neighbourhood picks up their phone and types “café near me” or “phone repair in Saadat Abad”. Their money is ready; they only want to know where to go. If your name is not on that list, you did not lose a competition — you never entered it. The customer quietly went to someone who could be found."
+        },
+        {
+          "t": "p",
+          "html": "Local SEO is built for exactly that moment. Instead of lifting you across the whole internet, it puts you in front of people who are near you and ready to buy right now. The good news is that you do not need a big advertising budget or a developer for this. Most of the work is tidying information you already have and stating it clearly and completely to search engines and to customers. In this article we do that work step by step."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is local SEO?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "When someone searches for something like “women's hair salon in Vanak” or “best pizza near me”, a search engine does two things: first it finds pages relevant to the topic, then it pushes forward the ones that are close to that person and carry signs of trust. Local SEO means helping the search engine do both jobs easily: your topic is clear, and your place and reputation are clear too."
+        },
+        {
+          "t": "p",
+          "html": "That “place” is what sets it apart from regular SEO. An online shop that ships nationwide competes for broad phrases. But a shop, a clinic, a restaurant or a service that works in one city has real competitors only among the handful of nearby colleagues — not the whole internet. That smaller field is a big opportunity: a few simple, steady jobs can put you ahead of most local rivals, because most of them have not even done the simple jobs."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Relevance:</strong> your pages and profile must say clearly what you do and for whom. “Shop” is not enough; “baking supplies shop in Isfahan” is clear.",
+            "<strong>Closeness:</strong> the city, neighbourhood and service area you cover must be written somewhere a search engine can read.",
+            "<strong>Trust:</strong> genuine reviews, fresh photos and up-to-date information are signs that both the search engine and the deciding customer can see."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Complete your business profile</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The first place a customer sees you is usually not your website; it is your business profile in search and maps. The card that shows your address, phone number, opening hours, photos and reviews. If that card is empty or out of date, the customer assumes the shop is closed or does not exist at all. Filling this profile in completely is the cheapest and fastest step in local SEO, and most small businesses leave it half done."
+        },
+        {
+          "t": "p",
+          "html": "Start with the name. The profile name should be the same name that is on your sign and your website. Stuffing keywords into the name, like “best” or the city name, may be tempting, but it lowers customer trust, breaks the platform's rules and can get the profile into trouble. Choose your category carefully too: the main category should say what you do, and add a few close secondary categories if you can. The wrong category means being seen by the wrong people."
+        },
+        {
+          "t": "p",
+          "html": "Then move to the details: write your real opening hours, including special holiday hours, and update them the same day they change. Put a phone number you actually answer. Write your main services and products with a few lines of explanation each, and add photos — real photos of the shop, the window, the team and finished work. Customers decide with real photos; stock and repeated images build no trust. If your website has a contact and address page, link it to the profile so everything connects."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Name, category and description:</strong> the real name, an exact category, and a short description of what you do and for whom.",
+            "<strong>Up-to-date hours:</strong> write normal hours and holiday hours separately, and apply changes the same day.",
+            "<strong>Real, fresh photos:</strong> add a new photo of the shop, a product or finished work every so often; a living profile signals a living business.",
+            "<strong>Services and features:</strong> if you deliver, have parking or take bookings, write it down; those small details become reasons to choose you."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If you have no website yet, or your site has no proper contact and about page, fix that first; in <a href=\"/en/articles/instagram-vs-website/\">Instagram page or website?</a> we explain why the website is the real home of your business and the profile and the page are only roads leading to that home."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">One name, address and phone, everywhere</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Imagine your name is “Café Aftab” on your website, “Café-ye Aftab” on the map and “Café Aftab Tehran” on a business directory. To a person, all three are the same; to a search engine, they are three different businesses and it is unclear which one is real. The result of this simple confusion is less trust and a lower ranking. The rule of local SEO is that your name, address and phone number must be identical, letter by letter, everywhere."
+        },
+        {
+          "t": "p",
+          "html": "Write the same information completely on your own website too. The contact page should carry the same address and the same number as the map profile. If you change your address, change it everywhere at once and leave no place behind. Write the address in full: city, neighbourhood, main street and number. Many businesses write only the neighbourhood name and then wonder why customers cannot reach them with a map. A search engine understands exactly where you are from a full address, and which searches you are relevant to."
+        },
+        {
+          "t": "p",
+          "html": "The phone number follows the same rule: pick one main number and put it everywhere. Changing your number without updating it everywhere is like moving your shop door and telling nobody."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Build one reference copy:</strong> write the name, full address and main number in one file, and copy from that same version whenever you register the details anywhere.",
+            "<strong>Match the site to the profile:</strong> the contact page and the footer of the site should show the same information as the map profile.",
+            "<strong>Find the old places:</strong> search for your business name and fix any old information you find; an old address is worse than no address."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">A customer walks into a shop they can find. A search engine trusts a business whose story is the same everywhere.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Pages for your own city and neighbourhood</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The home page of your site tells everyone what you do; local pages tell them where you do it and for whom. If you serve two cities or several neighbourhoods, each area should have its own page. One page for “air conditioner repair in Karaj” and a separate one for “air conditioner repair in Tehran” works far better than one general “air conditioner repair” page, because it is exactly what the searcher typed."
+        },
+        {
+          "t": "p",
+          "html": "But what is a local page? It is a page that does more than repeat the city name a few times. A good local page says things only a business from that place can say: which neighbourhoods you cover, how to reach you, what is special about your service for people in that area, and what work you have done there. If your page could be reused for any other city just by changing the name, it is not a local page; it is a template with a swapped name, and a search engine can tell."
+        },
+        {
+          "t": "p",
+          "html": "Local content is built from these real details. Write about the neighbourhoods and streets around you, mention places your customers know, and if you have a finished job in that area, show it. A hairdresser can write about the styles brides in her neighbourhood usually ask for; a repair technician can say which faults he sees most in the old buildings of a certain area. These words are readable and real for an actual customer, and they tell the search engine you really are where you claim to be."
+        },
+        {
+          "t": "p",
+          "html": "Do not inflate the number of pages without a reason either: three good pages full of real detail beat twenty empty pages with different city names. If you want to plan the structure of these pages properly, <a href=\"/en/articles/website-cost/\">How much does a website cost?</a> helps you see which parts of a site are worth paying for."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>One page per area:</strong> build a separate page with content of its own for your city and main neighbourhoods.",
+            "<strong>Real details, not a repeated city name:</strong> write about neighbourhoods, how to reach you and your real experience in that area.",
+            "<strong>Talk about customers from there:</strong> put the finished work and the reviews of customers from each area on that area's page."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Customer reviews, the fuel of local SEO</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A new customer does not trust your words; they trust the words of the previous customer. Reviews do two jobs at once: they give the deciding person a reason, and they show the search engine that your business is active and alive. A business that gains one fresh review every week looks more alive than one that has had no review for a year, even if its old reviews are more numerous."
+        },
+        {
+          "t": "p",
+          "html": "Asking for a review is not hard; it only has to become a habit. The best moment is when a happy customer is walking out the door or has just sent a thank-you message. One simple sentence is enough: “If you were happy, please write us a short review.” Give them the direct link to the review page so they do not have to hunt for it; every extra step means one fewer review. You can put this request in the message after a purchase, on the invoice or on a small card next to the product. What matters is that asking for a review becomes part of everyday work, not something you do only when you remember."
+        },
+        {
+          "t": "p",
+          "html": "Answer every review — the good ones with a specific thank-you, and the bad ones calmly and with a solution. A reply to a negative review is not for the unhappy customer; it is for the dozens of people who will later read that review and your reply and judge whether this is a business you can talk to. Never delete a negative review, and never buy reviews. Customers can spot fake reviews, and so can search engines; a uniform tone, dates in a row and vague sentences all shout that they are not real, and the trust they build collapses with a single exposure."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Ask at the right moment:</strong> when the customer is happy, give them the review link right then.",
+            "<strong>Answer them all:</strong> thanks for a good review, a calm solution for a bad one; later readers are judging.",
+            "<strong>Keep them fresh:</strong> regular new reviews matter more than a large number of old ones.",
+            "<strong>Never buy reviews:</strong> a fake review builds trust that collapses with one exposure."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: start this week</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Local SEO is not magic; it is order. A complete profile, the same information everywhere, local pages and genuine reviews are four jobs that most of your local rivals have either not done or left half finished. Do these four well and you move ahead of most of them. You do not have to finish everything in one day; the order matters."
+        },
+        {
+          "t": "p",
+          "html": "Do three things this week: complete your business profile, make the name, address and phone identical on your site and your profile, and ask three happy customers for a review. Next week, write the page for your own city, and then keep the cycle going: one fresh photo a week and a short check that your information is still correct."
+        },
+        {
+          "t": "p",
+          "html": "If your website still has no proper contact page, no local pages and no place to show customer reviews, it is time to fix the real home of your business. dadmor builds websites that are made from the start to be found in your own city: a local structure, a complete contact page and a place for your customers' words. See the <a href=\"/en/services/website-building/\">website building service</a> and how your site can become the seller of your neighbourhood, not just an online business card."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Get your site ready for your own city"
+        },
+        {
+          "t": "p",
+          "html": "With the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> you can see which features a site that finds your city's customers needs, and in what range it is built."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a shop counter with products and a notebook being written in\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what should I write so it sells?</h3><span class=\"art-card-excerpt\">A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How is local SEO different from regular SEO?</h3><p>Regular SEO is about being seen across the whole internet; local SEO is about being seen by someone who is looking for something right now, in your city or neighbourhood. In local SEO, your address, phone number, opening hours and customer reviews matter as much as your pages do.</p></div><div class=\"art-faq-item\"><h3>I have no physical shop. Is local SEO still useful?</h3><p>Yes, if you serve customers in a specific city or area. A mobile hairdresser, a repair technician or an online shop that delivers in one city can all be found by customers in that city with a complete profile and local pages.</p></div><div class=\"art-faq-item\"><h3>Do customer reviews really affect my ranking?</h3><p>Yes. Fresh, genuine reviews show a search engine that your business is active and trusted, and they give the next customer a reason to call you. Replying to reviews, even negative ones, matters as much as the reviews themselves.</p></div><div class=\"art-faq-item\"><h3>How long does local SEO take to work?</h3><p>It is not an overnight job. A complete profile and consistent details can be fixed in a week, but trust and ranking are usually built over weeks to months, with fresh reviews and regular local content. Anyone who promises instant results is selling something they do not have.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

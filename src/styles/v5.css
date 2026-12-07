@@ -4805,14 +4805,51 @@ html[lang|="en"] .contact-steps ol {
 }
 
 
-/* Keep the navigation destinations and their icons while tightening desktop spacing. */
+
+/* Titles must never be clipped or displaced into the following text. */
+.page-head h1 { overflow-wrap: anywhere; }
+
+/* Keep the navigation destinations and their icons, while giving the
+   content more room and preventing the desktop bar from feeling packed. */
 @media (min-width: 1024px) {
   .site-header .nav-links { gap: clamp(2px, 0.65vw, 10px); }
   .site-header .nav-links a { padding-inline: 4px; }
   .site-header .nav-actions { gap: 4px; }
 }
+@media (max-width: 1023.98px) {
+  .nav-links.open { max-height: calc(100dvh - var(--nav-height)); overflow-y: auto; overscroll-behavior: contain; }
+}
 
-/* Keep the menu control visible on narrow phones by compacting header spacing. */
+/* Service index: a smaller, anchored introduction and distinct rows. */
+main:not(:has(.hero)):has(> .home-services) > .page-head {
+  padding-block: var(--space-5) var(--space-3);
+}
+main:not(:has(.hero)):has(> .home-services) > .page-head h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+main:not(:has(.hero)):has(> .home-services) > .page-head p { max-width: 72ch; }
+main:not(:has(.hero)) > .home-services { padding-block: var(--space-4) var(--space-7); }
+main:not(:has(.hero)) > .home-services .service-list { gap: var(--space-4); margin-block-start: 0; }
+main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) {
+  padding: var(--space-5);
+  padding-inline-start: calc(var(--space-5) + 56px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon {
+  inset-inline-start: var(--space-5);
+  top: var(--space-5);
+}
+.service-row-main > p.service-notfor, .service-notfor, .pricing-shape, .field-hint, .tool-hint {
+  color: color-mix(in srgb, var(--color-foreground) 82%, var(--color-muted-foreground));
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.service-row-main > p.service-notfor, .service-notfor, .pricing-shape { margin-block-start: var(--space-2); }
+
+/* Narrow phones: the wordmark's later base rule previously overrode its
+   mobile width, pushing the menu button outside the viewport. */
 @media (max-width: 420px) {
   .site-header .nav { gap: 4px; }
   .site-header .brand { gap: 4px; }
@@ -4821,12 +4858,3 @@ html[lang|="en"] .contact-steps ol {
   .site-header .lang-switch { gap: 0; }
   .site-header .lang-switch a { padding-inline: 2px; }
 }
-
-
-/* Match the six service icon colors used in the site's Services section. */
-.nav-mega .mega-list li:nth-child(1) .row-icon { color: #2979FF; }
-.nav-mega .mega-list li:nth-child(2) .row-icon { color: #FF7EB6; }
-.nav-mega .mega-list li:nth-child(3) .row-icon { color: #FFC94D; }
-.nav-mega .mega-list li:nth-child(4) .row-icon { color: #6EC3FF; }
-.nav-mega .mega-list li:nth-child(5) .row-icon { color: #00E676; }
-.nav-mega .mega-list li:nth-child(6) .row-icon { color: #FF8A5C; }

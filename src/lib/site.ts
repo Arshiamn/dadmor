@@ -149,7 +149,7 @@ export const NAV: Record<Lang, { text: string; href: string }[]> = {
   ],
 }
 
-/** The six services, for the header submenu (owner order 2026-12-03:
+/** The eight services, for the header submenu (owner order 2026-12-03:
    clicking «خدمت ها» opens the list, each item goes straight to its
    service page). Labels are the service pages' own h1s. */
 export const SERVICES_NAV: Record<Lang, { text: string; href: string }[]> = {
@@ -160,6 +160,8 @@ export const SERVICES_NAV: Record<Lang, { text: string; href: string }[]> = {
     { text: 'مستندسازی', href: '/services/documentation/' },
     { text: 'تست نفوذ', href: '/services/penetration-testing/' },
     { text: 'بازاریابی و تولید محتوا', href: '/services/marketing-content/' },
+    { text: 'ساخت اپلیکیشن و نرم‌افزار', href: '/services/app-development/' },
+    { text: 'ایجنت هوشمند و هوشمندسازی کسب‌وکار', href: '/services/ai-agent/' },
   ],
   en: [
     { text: 'Website building', href: '/en/services/website-building/' },
@@ -168,6 +170,8 @@ export const SERVICES_NAV: Record<Lang, { text: string; href: string }[]> = {
     { text: 'Documentation', href: '/en/services/documentation/' },
     { text: 'Penetration testing', href: '/en/services/penetration-testing/' },
     { text: 'Marketing and content', href: '/en/services/marketing-content/' },
+    { text: 'App and software development', href: '/en/services/app-development/' },
+    { text: 'AI agents and business automation', href: '/en/services/ai-agent/' },
   ],
 }
 
@@ -218,10 +222,16 @@ const ICON_PENTEST = SVC_ICON(
 const ICON_MARKETING = SVC_ICON(
   '<path d=\"M5.5 5.5h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-5.6l-3.4 3.4v-3.4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z\"/><path d=\"M9.3 8l4.2 2.5-4.2 2.5z\"/><path d=\"M19.1 7.6l1.7-1.7M19.9 10.5h2.3M19.1 13.4l1.7 1.7\"/><circle data-mark-accent cx=\"6.3\" cy=\"8.1\" r=\"0.75\"/>',
 )
+const ICON_APP = SVC_ICON(
+  '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/><circle data-mark-accent cx="12" cy="12" r="1"/>',
+)
+const ICON_AGENT = SVC_ICON(
+  '<circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2.1 2.1m9.8 9.8L19 19m0-14-2.1 2.1M7.1 16.9 5 19"/><circle data-mark-accent cx="12" cy="12" r="1"/>',
+)
 const ICON_ESTIMATOR =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#8C80FF"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 17.2a7.6 7.6 0 1 1 14.8 0"/><path d="M3.6 17.2h16.8"/><path d="M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2"/><path d="m12 17.2 4-4.6"/><circle cx="12" cy="17.2" r="1.2"/><circle data-mark-accent cx="16" cy="12.6" r=".95"/></svg>'
 const ICON_SECURITY =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:#FF5252"><path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><circle cx="11" cy="10.8" r="3.1"/><path d="m13.2 13 2.4 2.4"/><circle data-mark-accent cx="11" cy="10.8" r=".7"/></svg>'
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z"/><circle cx="11" cy="10.8" r="3.1"/><path d="m13.2 13 2.4 2.4"/><circle data-mark-accent cx="11" cy="10.8" r=".7"/></svg>'
 
 export const SERVICES_MEGA: Record<Lang, MegaData> = {
   fa: {
@@ -262,6 +272,8 @@ export const SERVICES_MEGA: Record<Lang, MegaData> = {
         desc: 'ویدیو، متن و سئو که از همان ساختار محصول ساخته شده اند، تا کار را توضیح دهند نه اینکه فقط تزئینش کنند.',
         icon: ICON_MARKETING,
       },
+      { href: '/services/app-development/', text: 'ساخت اپلیکیشن و نرم‌افزار', desc: 'سفارش در پیام‌رسان، موجودی در اکسل و نوبت روی کاغذ؛ همین پراکندگی است که خطا می‌سازد. ما وب‌اپ و نرم‌افزاری می‌سازیم که روی گوشی مثل اپلیکیشن کار می‌کند و قیمت و خروجی‌اش پیش از شروع در Scope کتبی معلوم است.', icon: ICON_APP },
+      { href: '/services/ai-agent/', text: 'ایجنت هوشمند و هوشمندسازی کسب‌وکار', desc: '«قیمت چنده؟» روزی چند بار در دایرکت پرسیده می‌شود و هر جوابش وقت شما را می‌گیرد. ایجنت هوشمند همان سؤال‌های تکراری را روی کانال‌های خودتان جواب می‌دهد، سفارش را پیگیری می‌کند و رزرو را جلو می‌برد؛ و در Scope کتبی معلوم است چه کار می‌کند و چه کار نمی‌کند.', icon: ICON_AGENT },
     ],
     tools: [
       {
@@ -316,6 +328,8 @@ export const SERVICES_MEGA: Record<Lang, MegaData> = {
         desc: 'Video, text, and SEO built from the same structure as the product, so content explains the work instead of decorating it.',
         icon: ICON_MARKETING,
       },
+      { href: '/en/services/app-development/', text: 'App and software development', desc: 'Orders in a chat app, stock in a spreadsheet, bookings in a notebook. That scatter is where mistakes come from. We build web apps and software that run on the phone like an app, with price and deliverables settled in a written Scope before work starts.', icon: ICON_APP },
+      { href: '/en/services/ai-agent/', text: 'AI agents and business automation', desc: '"How much is it?" lands in your DMs several times a day, and every answer costs you time. An AI agent answers those repetitive questions on your own channels, tracks orders and moves bookings forward, with a written Scope that says what it does and what it does not do.', icon: ICON_AGENT },
     ],
     tools: [
       {
@@ -369,5 +383,7 @@ export const CONTACT = {
   email: 'roar@dadmor.com',
   telegram: 'https://t.me/dadmor_ai',
   telegramHandle: '@dadmor_ai',
+  instagram: 'https://www.instagram.com/dadmor.co/',
+  instagramHandle: '@dadmor.co',
   siteUrl: 'https://dadmor.com',
 }

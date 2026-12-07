@@ -1,0 +1,476 @@
+{
+  "path": "en/articles/web-design-contract/index.html",
+  "lang": "en",
+  "title": "How do I read a web design contract before signing?",
+  "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+  "canonical": "https://dadmor.com/en/articles/web-design-contract/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/web-design-contract/",
+    "en": "https://dadmor.com/en/articles/web-design-contract/",
+    "x-default": "https://dadmor.com/articles/web-design-contract/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How do I read a web design contract before signing?",
+    "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+    "url": "https://dadmor.com/en/articles/web-design-contract/",
+    "image": "https://dadmor.com/covers/cover-contract.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How do I read a web design contract before signing?",
+      "image": "https://dadmor.com/covers/cover-contract.jpg",
+      "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/web-design-contract/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What if we had no contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A spoken promise is a contract too, but proving it is hard. If the work has started, write the promises down today and get written confirmation from both sides. For the next job, write the contract before the work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a deposit usually?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no fixed number, and it differs in every project. What matters is that the deposit is tied to starting the work, and the rest of the money is tied to stages you have seen, not to calendar dates. Read the amount of each instalment and its condition in the contract."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I change my mind in the middle of the work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Changing your mind is your right, but it has a price. A good contract says what a small change and a big change are, and how each one is priced. Ask for the change in writing and get the answer in writing, so there is no argument later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the builder does not deliver the work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The contract must say what the stages, the dates and the delivery conditions are, and what happens if delivery does not happen. If the dispute is serious, talk to a lawyer; this article is not legal advice."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How do I read a web design contract before signing?",
+          "item": "https://dadmor.com/en/articles/web-design-contract/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Web design contract</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Contracts and working together</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How do I read a web design contract before signing?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Contracts get read when the work has already gone wrong, when reading them no longer helps. This article is for the moment before anything is signed.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-contract-card.webp\" alt=\"Article cover: a contract and pen with a magnifying glass\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is a contract for: the good days, or the day things go wrong?</a></li><li><a href=\"#sec-2\">Scope: read the list of work line by line</a></li><li><a href=\"#sec-3\">Timeline and stages</a></li><li><a href=\"#sec-4\">Staged payment</a></li><li><a href=\"#sec-5\">Ownership and handover: whose site is it?</a></li><li><a href=\"#sec-6\">Checklist before you sign</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A contract turns promises into paper; until something is written down, each side can remember it differently.</li><li>The most important clause is the list of work: what gets built, and what is explicitly not included.</li><li>Tie money to stages you have seen, and settle ownership of the domain, hosting and files before you sign.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Most people read a web design contract when the work has already gone wrong, when reading it no longer helps. A good contract is not written for the good days; it is written for the day one side says, I never said that. If the contract is right, that sentence already has its answer: you did say it, it is written here."
+        },
+        {
+          "t": "p",
+          "html": "This article is a general guide, not legal advice. For large contracts or a serious dispute, talk to a lawyer. But for reading a contract and understanding its clauses, this guide is enough: six sections, six questions, and a checklist you can fill in with the contract in front of you."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is a contract for: the good days, or the day things go wrong?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Imagine you never read the contract and the work is done. The site is delivered late, one feature is missing, and the builder says that feature was never included. You say it was. Who is right now? Without paper, nobody knows, and the argument runs on guesses. The contract is the paper that ends this argument before the work starts."
+        },
+        {
+          "t": "p",
+          "html": "A web design contract is a translation of promises into paper. \"A complete website\" is a promise, and \"a complete website means these pages, these features, this number of review rounds and this delivery date\" is a contract. Until the promise is on paper, both sides can remember it differently. The paper is the shared memory."
+        },
+        {
+          "t": "p",
+          "html": "Do not be afraid if the contract runs to several pages. A long contract is not a sign of something bad; it is a sign that someone thought about the details. A short, vague contract is more dangerous, because its empty spaces get filled later by argument. Read this article with the contract in front of you, and measure each clause against its questions."
+        },
+        {
+          "t": "p",
+          "html": "Do not read the contract alone; read it with the builder. In the meeting, go clause by clause, and ask wherever something is vague. A builder who welcomes questions is a builder who trusts their own contract. If someone says these clauses are only a form and do not matter, stop right there. Clauses that are only a form stop being a form when the argument starts."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Scope: read the list of work line by line</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The most important part of the contract is the scope: the list of work. The scope says what gets built and what does not get built. Pages by name, features in detail, and the number of review rounds must be written line by line. If the scope is a single general sentence, like \"design of a shop website\", you do not have a contract; you have a wish."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>List of pages:</strong> the name of each page, and whether it needs its own design or copies another page.",
+            "<strong>List of features:</strong> the payment gateway, text messages, forms, admin panel, multiple languages — each one written separately.",
+            "<strong>Number of review rounds:</strong> how many times you can give feedback, and how extra revisions are priced.",
+            "<strong>What is not included:</strong> write plainly what is not in this price.",
+            "<strong>Content:</strong> who supplies the text and photos, and what happens to the timeline if they are not ready."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Pay the most attention to the clause about what is not included. That clause shows the most expensive part of the project. If the contract does not say that content production is not included, on delivery day you learn that the texts were never written and nobody was supposed to write them. Our <a href=\"/en/articles/project-scope/\">project scope article</a> has the full template for this list."
+        },
+        {
+          "t": "p",
+          "html": "Keep the scope in a separate document that both sides sign, and attach it to the contract. If the scope is lost inside the contract, finding it in the middle of an argument is hard. A separate document has a known page, and every change is added to it with a fresh version and a fresh date. When you want a change, write a fresh version of the scope and have both sides sign it. That job takes five minutes and saves months of argument. Contracts with a separate scope reach disputes less often."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Timeline and stages</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A contract without dates is like a map without a scale. The start date, the delivery date of each stage, and the final delivery date must be known. But dates are not only for the builder; they are for you too. If you deliver the content late, delivery will be late, and the contract must say how that delay is counted."
+        },
+        {
+          "t": "p",
+          "html": "Look closely at the stages: staged delivery means you see the site in the middle of the work and give feedback, instead of waiting months and facing something at the end that you never wanted. Each stage must have a known output: the structure, the design, a test version, the final delivery. If a stage has no output, it is only a date on paper."
+        },
+        {
+          "t": "p",
+          "html": "And define delays from the start. What happens if the builder is late, and what happens if you are late? A good contract has one answer for both sides, and writes it before the work starts, not in the middle of an argument."
+        },
+        {
+          "t": "p",
+          "html": "Ask for a realistic delivery date, not an optimistic one. A site meant to be ready in two weeks, with content that is not ready, will not be ready in two weeks. Write in the contract what you must deliver by which date, and what the builder must deliver by which date. A date for both sides makes both sides serious."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">A good contract is not written for the good days; it is written for the day someone says, I never said that.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Staged payment</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Staged payment is safe for you and for the builder. Tie the money to stages, not to dates. For example, one part before the start, one part after the design is approved, and one part after the final delivery. That way every payment is tied to work you have seen, and neither side walks forward in the dark."
+        },
+        {
+          "t": "p",
+          "html": "Read three things in the payment clause: the amount of each instalment, the condition for paying each instalment, and the method of payment. The condition must be a known piece of work, not a calendar date. \"After the design is approved\" is a condition, and \"two weeks later\" is a date; if the design is not approved yet, paying by date means paying for work you have not seen."
+        },
+        {
+          "t": "p",
+          "html": "If you ask for a change in the middle of the work, the contract must say how the change is priced. A change without a rule either becomes free and leaves the builder unhappy, or becomes expensive and leaves you unhappy. Write the rule for changes at the start: what a small change is, what a big change is, and how each one is priced."
+        },
+        {
+          "t": "p",
+          "html": "Take an invoice and a receipt for every instalment. A payment without a receipt cannot be proven later, and if a dispute comes up, you have no evidence. Take the receipt on the day of payment and keep it in the project folder. This small job becomes a big one on the day of a dispute."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Ownership and handover: whose site is it?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "An important question few people ask before signing is: whose site is it? In whose name is the domain registered, in whose name is the hosting, who holds full access, and who owns the files and the design? If this clause is not in the contract, on delivery day you face a site that is yours but whose keys belong to someone else."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "The domain and hosting should be registered in your name, with full access given to you.",
+            "The files, the design and the content should be yours after delivery, with a full copy handed over.",
+            "Passwords and access should be written in the handover document, not scattered across messages.",
+            "If a ready template or tool was used, its licence should be in your name."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "What does handover mean? Write in the contract what handover includes: the site on your domain, the access details, the maintenance documents, and training in managing the site. Without documents and training, you stay dependent on the builder for every small change, and that dependence is the hidden instalment of the contract. Our <a href=\"/en/articles/website-cost/\">website cost article</a> explains why that incomplete handover ends up expensive."
+        },
+        {
+          "t": "p",
+          "html": "The contract must say what happens if one side walks away from the work. If the builder leaves in the middle, what happens to the files and the access, and what happens to the money already paid? If you stop, what do you pay for? This clause is bitter, and nobody likes talking about it, but it is the clause that saves the project on the day of parting."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Checklist before you sign</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before signing, answer these questions from the contract itself. If you cannot find the answer to one of them, the contract is incomplete and must be completed:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Where in the contract is the list of pages and features written, line by line?",
+            "What is explicitly NOT included in this price?",
+            "What is the delivery date of each stage, and how is a delay by either side counted?",
+            "What work is each instalment tied to, and what is the condition for paying it?",
+            "In whose name are the domain and hosting, and who holds full access?",
+            "What training and what documents does the handover include?",
+            "After delivery, for how long and by what method is support given?",
+            "How is a change in the middle of the work priced?"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If the builder answers these questions on paper, your contract is good, even if its price is higher than the rest. A contract that hides nothing ends up cheaper in practice. And remember: this article is a general guide, not legal advice; for large contracts or a dispute, talk to a lawyer."
+        },
+        {
+          "t": "p",
+          "html": "Read the contract once completely before signing, from start to finish, without rushing. Mark the clauses you did not understand and ask the builder about them. If the answer is not convincing, change the clause or remove it. Signing something you have not read is like buying something you have not seen. And keep a copy of the signed contract for yourself; a copy that only the builder holds will not help you on the day of a dispute."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "A clear contract, from day one"
+        },
+        {
+          "t": "p",
+          "html": "Before any number, dadmor writes a scope in writing: the list of pages, the features, the timeline and the handover, on paper and signed. See the same method in <a href=\"/en/services/website-building/\">website building</a>, and use the <a href=\"/en/tools/estimator/\">project estimator</a> to size up your own project."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest — from scope to testing and handover.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What if we had no contract?</h3><p>A spoken promise is a contract too, but proving it is hard. If the work has started, write the promises down today and get written confirmation from both sides. For the next job, write the contract before the work starts.</p></div><div class=\"art-faq-item\"><h3>How much is a deposit usually?</h3><p>There is no fixed number, and it differs in every project. What matters is that the deposit is tied to starting the work, and the rest of the money is tied to stages you have seen, not to calendar dates. Read the amount of each instalment and its condition in the contract.</p></div><div class=\"art-faq-item\"><h3>What if I change my mind in the middle of the work?</h3><p>Changing your mind is your right, but it has a price. A good contract says what a small change and a big change are, and how each one is priced. Ask for the change in writing and get the answer in writing, so there is no argument later.</p></div><div class=\"art-faq-item\"><h3>What if the builder does not deliver the work?</h3><p>The contract must say what the stages, the dates and the delivery conditions are, and what happens if delivery does not happen. If the dispute is serious, talk to a lawyer; this article is not legal advice.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

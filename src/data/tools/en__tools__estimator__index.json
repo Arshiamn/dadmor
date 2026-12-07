@@ -152,6 +152,46 @@
         3,
         5
       ]
+    },
+    "app-development": {
+      "name": "App and software development",
+      "features": [
+        "how many jobs and roles (customer, manager, stock keeper and the rest)",
+        "how many screens and forms",
+        "which integrations (payment, SMS, calendar and other systems)",
+        "which reports you need"
+      ],
+      "integrations": true,
+      "content": true,
+      "security": false,
+      "band": [
+        2,
+        5
+      ],
+      "feat_pts": [
+        3,
+        7
+      ]
+    },
+    "ai-agent": {
+      "name": "AI agents and business automation",
+      "features": [
+        "how many channels",
+        "how many questions and jobs the agent handles (answers only, or order tracking and booking too)",
+        "how deeply it connects into your systems, such as your shop, booking panel and stock",
+        "Whether your basic information, prices, stock and rules, is written down and current"
+      ],
+      "integrations": true,
+      "content": true,
+      "security": false,
+      "band": [
+        2,
+        5
+      ],
+      "feat_pts": [
+        2,
+        5
+      ]
     }
   },
   "integrations": [
@@ -181,7 +221,21 @@
     "business-model": [],
     "documentation": [],
     "penetration-testing": [],
-    "marketing-content": []
+    "marketing-content": [],
+    "app-development": [
+      "A web app or web software ready to use, on mobile and desktop.",
+      "An admin panel with separate access levels for your team's roles, as set out in the Scope.",
+      "The source code and every account, server, domain and services, in your name.",
+      "The handover document: how to do each daily job in the system, and where each part lives.",
+      "Three months of free support after handover, for faults and questions about using the system."
+    ],
+    "ai-agent": [
+      "The agent live on the channels named in the Scope.",
+      "The written list of jobs and questions the agent covers, and its handover points to a human.",
+      "The handover document: how to update the basic information, prices and rules, and where to watch the agent's performance.",
+      "Accounts and connections stay in your name, and conversation data stays on your own accounts.",
+      "Our working model is setup, then monthly care: setup happens once; after that, monitoring answers, updating information and adjustments continue month to month. The first three months of care are free."
+    ]
   },
   "inputs": {
     "website-building": "text and image content, logo and brand identity, domain and hosting access, and one named decision-maker for approvals.",
@@ -189,7 +243,9 @@
     "business-model": "access to sales and cost data (whatever exists), founders' time for conversations, and running the tests.",
     "documentation": "system and code access, key people's time, and one technical reviewer.",
     "penetration-testing": "a test environment or permission to test production, test accounts for each role, one technical contact, and the three signed documents.",
-    "marketing-content": "access to the product and the people who know it, quick approval of drafts, and analytics access if you have it."
+    "marketing-content": "access to the product and the people who know it, quick approval of drafts, and analytics access if you have it.",
+    "app-development": "From you we need: a clear account of how the work runs today, the starting data, server and account access, and one named person who can approve things.",
+    "ai-agent": "From you we need: current basic information, access to channels and systems, real samples of customer messages, and one named person who can approve things."
   },
   "strings": {
     "empty": "You have not selected anything yet. Choose a service to build the brief.",

@@ -1,0 +1,71 @@
+{
+  "path": "en/work/online-shop-docs/index.html",
+  "lang": "en",
+  "title": "Ava Online Shop | dadmor",
+  "description": "Handover package for the Ava online shop: the project Scope document and the shop manager user guide, from order placement and payment to preparation and courier handoff.",
+  "canonical": "https://dadmor.com/en/work/online-shop-docs/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/online-shop-docs/",
+    "en": "https://dadmor.com/en/work/online-shop-docs/",
+    "x-default": "https://dadmor.com/work/online-shop-docs/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Ava Online Shop | dadmor",
+    "description": "Handover package for the Ava online shop: the project Scope document and the shop manager user guide, from order placement and payment to preparation and courier handoff.",
+    "url": "https://dadmor.com/en/work/online-shop-docs/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ava Online Shop</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"online-shop-docs\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

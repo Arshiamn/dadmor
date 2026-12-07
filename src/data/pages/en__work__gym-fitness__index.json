@@ -1,0 +1,71 @@
+{
+  "path": "en/work/gym-fitness/index.html",
+  "lang": "en",
+  "title": "Tavan | dadmor",
+  "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
+  "canonical": "https://dadmor.com/en/work/gym-fitness/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/gym-fitness/",
+    "en": "https://dadmor.com/en/work/gym-fitness/",
+    "x-default": "https://dadmor.com/work/gym-fitness/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Tavan | dadmor",
+    "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
+    "url": "https://dadmor.com/en/work/gym-fitness/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tavan</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"gym-fitness\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

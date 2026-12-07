@@ -1,0 +1,459 @@
+{
+  "path": "en/articles/instagram-to-website/index.html",
+  "lang": "en",
+  "title": "How do I move from an Instagram shop to my own website?",
+  "description": "Keep the page as the shop window and move the selling to your own home. The migration, step by step: the catalogue, the payment, the customers and the page's new role — without losing anyone.",
+  "canonical": "https://dadmor.com/en/articles/instagram-to-website/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/instagram-to-website/",
+    "en": "https://dadmor.com/en/articles/instagram-to-website/",
+    "x-default": "https://dadmor.com/articles/instagram-to-website/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How do I move from an Instagram shop to my own website?",
+    "description": "Keep the page as the shop window and move the selling to your own home. The migration, step by step: the catalogue, the payment, the customers and the page's new role — without losing anyone.",
+    "url": "https://dadmor.com/en/articles/instagram-to-website/",
+    "image": "https://dadmor.com/covers/cover-migration.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How do I move from an Instagram shop to my own website?",
+      "image": "https://dadmor.com/covers/cover-migration.jpg",
+      "description": "Keep the page as the shop window and move the selling to your own home. The migration, step by step: the catalogue, the payment, the customers and the page's new role — without losing anyone.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-to-website/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I close my Instagram page after building the site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The page is your best shop window, and it is where customers meet you. What changes is its role: instead of being the place of sale, it becomes the place of seeing and reaching the shop. The sale happens on the site, and the page brings customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the migration take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on the size of your catalogue, from a few weeks to a month or two. Most of the time goes into moving the products, photos and descriptions properly, not into the site itself. Rushing this step means products with bad photos and wrong prices that drive customers away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if customers still order in DMs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not force them to stop. Keep both ways open for a while, and every time someone orders in a DM, kindly send the link to the same product on the site and say that paying on the site is faster and safer. After one easy purchase from the site, most customers do not go back on their own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I show prices on the site, or write “DM” like on the page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show the price on the site. A customer who cannot see the price usually does not ask; they leave. Clear pricing is one of the biggest advantages of a site over a page, and a customer who sees the price and buys is a more serious customer."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How do I move from an Instagram shop to my own website?",
+          "item": "https://dadmor.com/en/articles/instagram-to-website/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Selling online</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How do I move from an Instagram shop to my own website?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Your page is a good shop window, but it is <strong>not your home</strong>. Migration means moving the selling to your own home and keeping the page as that window — only with a clearer role.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own with boxes on the path\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The page is a window, not a home</a></li><li><a href=\"#sec-2\">First, move the catalogue</a></li><li><a href=\"#sec-3\">Move payment and ordering to the site</a></li><li><a href=\"#sec-4\">Bring the customers with you</a></li><li><a href=\"#sec-5\">Keep the page, change its role</a></li><li><a href=\"#sec-6\">Wrap-up: a four-week plan</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Do not close the page; change its role. The page stays the place of being seen, and the site becomes the place of buying.</li><li>The order of migration: first the catalogue and photos, then payment and ordering, then guiding the customers, and finally the new habit of buying from the site.</li><li>Show prices clearly on the site and do not close the DM route all at once; after a good purchase from the site, the customer stays on their own.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Your Instagram shop has worked well so far: you posted photos, found customers and took orders in DMs. But you have surely felt that everything you have is built on someone else's land. One day access to the page is limited, one day messages do not arrive, one day a customer says they could not find the price and leaves. A page is a good place to be seen, but a bad place to lean on — because its rules, its access and even which of your posts get shown are not in your hands."
+        },
+        {
+          "t": "p",
+          "html": "Moving to your own website does not mean closing the page or throwing away the audience you built over years. It means moving the selling to a place that is yours, and keeping the page in the role it is best at: the shop window. In this article we walk that path step by step: from tidying the catalogue to payment, from bringing the customers to the page's new role. If you first want to understand why a site is needed at all, <a href=\"/en/articles/instagram-vs-website/\">Instagram page or website?</a> answers that very question from the start."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The page is a window, not a home</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The difference between a page and a site is the difference between renting and owning. On a page, you are a tenant in a big mall: plenty of customers come, but the mall decides who sees what, which rule changes, and what happens to your customers if it closes the door one day. On your own site, fewer customers arrive by themselves, but everyone who arrives is your customer, and the relationship with them is in your hands. Migration means moving that reliance from renting to owning — not leaving the mall."
+        },
+        {
+          "t": "p",
+          "html": "The signs that it is time to migrate are usually familiar: the DM is full of the same repeated questions about price and stock, and you spend your time answering the same questions. Orders get lost in the messages, and sometimes you do not know which customer has paid and which has not. A new customer arrives, cannot see the price, and leaves without a goodbye. Or you want to run a discount or a festival, but the page has no tool for it. Each of these alone is bearable; together they mean it is time for the selling to have a home of its own."
+        },
+        {
+          "t": "p",
+          "html": "There is also a common mistake to avoid: building the site and closing the DM overnight. Customers have bought by habit, and a habit does not change overnight. A good migration is gradual: the site gets ready, both ways stay open for a few weeks, the customer slowly learns the new way, and when most orders come from the site, the DM stays only for questions and support. Someone who closes the door overnight keeps the customer outside; they do not guide them to the site."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>A page means renting:</strong> lots of being seen, but the rules and the access are not yours.",
+            "<strong>A site means owning:</strong> the customer, the relationship and the sale are your own.",
+            "<strong>Migration means moving the reliance:</strong> not closing the page; the selling goes home and the page stays the window."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">First, move the catalogue</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The first step of migration is moving the catalogue: every product with its photo, description, price and stock, tidily, onto the site. Do not rush this work, because a site catalogue is different from page posts. On a page, the customer sees the photo and then asks in a DM; on a site, the customer must reach the answer to all their questions on that very product page and press the buy button. So every product should have its own page, and everything should be clear on that page."
+        },
+        {
+          "t": "p",
+          "html": "Start with the photos. A product photo on the site must be real and clear: the product from several angles, at the right scale, and in use if needed. The photos taken on the page with filters and a special mood are not enough for selling on the site; the customer wants to know exactly what they are buying. If your photos are old or dark, take fresh photos of the best-selling products before migrating. You do not have to prepare every product in one day; start with the best sellers and add the rest in the following weeks."
+        },
+        {
+          "t": "p",
+          "html": "Write the product description from scratch too. A good description answers the customer's real questions: what is it made of, how do the sizes run, who is it for, how is it kept, and what comes with it. Write the price clearly as well; writing “DM” on a site drives customers away. Keep the stock up to date, and if something runs out, instead of deleting the page write that it is out of stock and when it returns; a deleted page takes its customer and its ranking with it. For writing a good description, read <a href=\"/en/articles/shop-content-that-sells/\">Content for a small shop</a>; that is where we explain what to write so it sells."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>One page per product:</strong> photo, description, price and stock, all on the same page.",
+            "<strong>Real, clear photos:</strong> several angles and the right scale; a filtered page photo is not enough for selling.",
+            "<strong>Start with the best sellers:</strong> you do not have to move everything in one day; move the products that sell most first.",
+            "<strong>Clear prices:</strong> write the price; a customer who cannot see it usually does not ask."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Move payment and ordering to the site</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Once the catalogue is tidy on the site, it is time for the heart of the selling: payment and ordering. On a page, payment means sending a card number and a message saying “I transferred it” — a method that takes your time and builds no trust for the customer. On a site, the customer picks the product, the payment gateway opens, they pay and get a confirmation text; everything is recorded and trackable. That easy experience is the main reason for buying from the site again."
+        },
+        {
+          "t": "p",
+          "html": "Get the payment gateway from a place your customers trust, and before launch, test one real purchase completely: add the product to the basket, pay, see the text message and find the order in the admin panel. Test a failed payment and a return from the bank page too; a real customer sees these events, and a site that is not ready for them loses the order right there. Write the delivery cost clearly as well: free above what amount, delivery to which cities, and how long it takes. Uncertainty about delivery cost is one of the most common reasons for abandoning a basket."
+        },
+        {
+          "t": "p",
+          "html": "Keep the order form short. Every extra field means a few fewer customers. A name, a phone number, an address and a delivery method are usually enough; the rest can be asked after the purchase. If a customer must create an account to buy, offer a guest checkout too; many people are not willing to register for one purchase. And when an order arrives, tell the customer: an order confirmation text, a dispatch notice and a tracking code. These small notices are what separate a serious shop from a page whose DM reply nobody knows when it will come."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Test a real purchase:</strong> payment, the text message, the return from the bank and the order record, completely, before launch.",
+            "<strong>Write the delivery cost clearly:</strong> say the amount, the cities and the delivery time up front.",
+            "<strong>Keep the form short:</strong> only ask for what is needed, and offer a guest checkout too."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Bring the customers with you</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The site is ready; now the customers must be brought. The biggest mistake at this stage is assuming the customer will find the site on their own. They will not. You must show the way, and repeat it patiently for a few weeks. Start with the simplest place: put the site link in the page bio, and in stories and posts, instead of “DM me”, give the link to the same product on the site. The customer taps the link, sees the product with its price, and buys right there; that one step brings more customers than any advertisement."
+        },
+        {
+          "t": "p",
+          "html": "For the first weeks, give a good reason to buy from the site. For example, the first purchase from the site could have free delivery or a small gift with it. The reason should be clear and limited; a permanent discount ruins the price, but a starting offer encourages the customer to try the new way. In posts and stories, talk about the site too: show how easy buying from the site is, how an order is tracked, and what previous customers have said. A customer walks a path they have seen someone walk."
+        },
+        {
+          "t": "p",
+          "html": "Do not forget the old customers either. Send a message to those who have bought from you before and tell them your online shop has opened — not in an advertising tone, but in the tone of someone sharing good news. If you have the phone numbers or emails of previous customers, that one message builds the site's first orders. And anyone who orders in a DM, kindly send them the link to the same product on the site and say that paying on the site is faster and safer. Do not close the DM route all at once; let the customer choose the new way themselves after one good experience."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Give a link, not just an address:</strong> in the bio and stories, put the direct link to the same product on the site.",
+            "<strong>Give a reason to start:</strong> a limited offer for the first purchase from the site encourages customers to try it.",
+            "<strong>Tell the old customers:</strong> one simple message to previous buyers builds the site's first orders."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Keep the page, change its role</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Now that the selling has moved to the site, what is the page for? The best thing it knows: being seen. From now on the page is your shop window — the place where people meet you, see your new work and reach the site. Page posts should no longer be a dry catalogue; they should show what the site cannot: the behind the scenes of your work, a new product, what customers say, and the mood of your brand. The customer first falls in love with your work on the page, and then buys on the site."
+        },
+        {
+          "t": "p",
+          "html": "Make a simple plan for the page: show a new product on the page first and put its purchase link on the site; story the behind the scenes of preparing orders; publish customer words with their permission, and save the answers to common questions in story highlights. Leave the selling to the site and use the page for building trust. If someone asks a question in a DM, answer it and give the product link; from now on the DM is support and conversation, not an order box."
+        },
+        {
+          "t": "p",
+          "html": "One more important point: the page and the site must be connected, not two separate shops. The name, logo and tone of both should be the same, the site link in the bio should always be up to date, and the products you show on the page should be found on the site with the same name and the same price. A customer who saw one thing on the page and finds another on the site feels tricked. Two channels, one shop; only their roles are different."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The page is for being seen:</strong> new products, behind the scenes and customer words; the selling happens on the site.",
+            "<strong>The DM is for conversation:</strong> questions and support in the DM, orders on the site.",
+            "<strong>One shop, two roles:</strong> the name, the price and the tone are the same on the page and the site."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: a four-week plan</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Split the migration into four weeks so it is both doable and does not surprise the customer. Week one: the catalogue; put the best-selling products on the site with fresh photos and complete descriptions. Week two: the payment; connect the gateway, test one real purchase completely, and write the delivery cost clearly. Week three: telling people; put the site link in the bio, tell the old customers, and pair the first purchase from the site with a limited offer. Week four: the new habit; kindly guide DM orders to the site and turn the page into the shop window."
+        },
+        {
+          "t": "p",
+          "html": "If you have no site that does this job properly, or your current site is only an introduction page, it is time to build a real shop. dadmor builds shops that are made from the start for exactly this path: a tidy catalogue, a safe payment, a trackable order and a proper connection to the page. See the <a href=\"/en/services/website-building/\">website building service</a> and how your shop can step out of the DM and have a home of its own."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Build your own shop"
+        },
+        {
+          "t": "p",
+          "html": "With the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> you can see which features a shop that migrates from a page to a site needs, and in what range it is built."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, and what a website owns.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Should I close my Instagram page after building the site?</h3><p>No. The page is your best shop window, and it is where customers meet you. What changes is its role: instead of being the place of sale, it becomes the place of seeing and reaching the shop. The sale happens on the site, and the page brings customers.</p></div><div class=\"art-faq-item\"><h3>How long does the migration take?</h3><p>Depending on the size of your catalogue, from a few weeks to a month or two. Most of the time goes into moving the products, photos and descriptions properly, not into the site itself. Rushing this step means products with bad photos and wrong prices that drive customers away.</p></div><div class=\"art-faq-item\"><h3>What if customers still order in DMs?</h3><p>Do not force them to stop. Keep both ways open for a while, and every time someone orders in a DM, kindly send the link to the same product on the site and say that paying on the site is faster and safer. After one easy purchase from the site, most customers do not go back on their own.</p></div><div class=\"art-faq-item\"><h3>Should I show prices on the site, or write “DM” like on the page?</h3><p>Show the price on the site. A customer who cannot see the price usually does not ask; they leave. Clear pricing is one of the biggest advantages of a site over a page, and a customer who sees the price and buys is a more serious customer.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}
