@@ -629,6 +629,27 @@
       "title": "Why website speed matters for sales, and what makes your site slow | dadmor",
       "blocks": 16,
       "hero": false
+    },
+    {
+      "path": "en/articles/site-not-indexed-google/index.html",
+      "lang": "en",
+      "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/ir-or-com-domain/index.html",
+      "lang": "en",
+      "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/website-design-timeline/index.html",
+      "lang": "en",
+      "title": "How long does a website take? From Brief to handover | dadmor",
+      "blocks": 16,
+      "hero": false
     }
   ],
   "chrome": {
