@@ -1,0 +1,459 @@
+{
+  "path": "en/articles/shop-content-that-sells/index.html",
+  "lang": "en",
+  "title": "Content for a small shop: what should I write so it sells?",
+  "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+  "canonical": "https://dadmor.com/en/articles/shop-content-that-sells/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/shop-content-that-sells/",
+    "en": "https://dadmor.com/en/articles/shop-content-that-sells/",
+    "x-default": "https://dadmor.com/articles/shop-content-that-sells/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Content for a small shop: what should I write so it sells?",
+    "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+    "url": "https://dadmor.com/en/articles/shop-content-that-sells/",
+    "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Content for a small shop: what should I write so it sells?",
+      "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+      "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/shop-content-that-sells/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long should a product description be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As long as it takes to answer the customer's questions, no longer. A simple product needs a few lines, and a product that is hard to choose, like clothing or furniture, needs a longer description and a guide. The measure is not length; it is whether the answers are complete."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I take a product description from another site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Copied text feels lifeless to the customer, and a search engine recognises it as duplicate and pushes your page back. Write the description in your own language and from your own experience with the product; that difference is the reason to buy from you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my product has nothing special to say?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every product has something to say; it may just not be visible from the angle you are looking at it from. Start with the material, the size, the use and the questions customers really ask. Those repeated DM questions are a ready-made list of topics for your description."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which matters more, the photo or the text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both work together, and neither replaces the other. The photo catches the attention and the text builds the decision. The customer stays because of the photo and buys because of the text that answered their questions."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Content for a small shop: what should I write so it sells?",
+          "item": "https://dadmor.com/en/articles/shop-content-that-sells/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Content and sales</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Content and sales</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Content for a small shop: what should I write so it sells?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">On your site, the customer has no salesperson to ask. <strong>Your text is the salesperson.</strong> The question is whether your salesperson talks, or only smiles.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a shop counter with products and a notebook being written in\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Customers buy with text, not adjectives</a></li><li><a href=\"#sec-2\">What a good product description looks like</a></li><li><a href=\"#sec-3\">The buying guide, your silent salesperson</a></li><li><a href=\"#sec-4\">The right photo, half the text</a></li><li><a href=\"#sec-5\">What not to write</a></li><li><a href=\"#sec-6\">Wrap-up: fix one product today</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good product description answers the customer's real question — material, size, use and care — not empty adjectives.</li><li>An honest buying guide leads the customer to the right choice, and even recommending the cheaper product builds trust.</li><li>Real photos and unique text are half the sale; copied text, a hidden price and fake urgency break trust.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "In a real shop, when a customer hesitates, the salesperson talks: they tell them the material, show the size and say who this model suits. In an online shop, that salesperson is not you; it is your text. The customer opens the product page, looks for a few seconds, and if they do not find the answers to their questions, they leave — without asking anything and without you knowing why they left. Most small shops lose customers right here: not because of the price and not because of the product, but because of text that says nothing."
+        },
+        {
+          "t": "p",
+          "html": "The good news is that writing for selling does not need literary talent; it needs listening. You know your customers' questions, because every day you ask them in DMs and answer them. It is enough to write those same answers down in order and put them on the product page. In this article you will learn exactly that: what a good product description looks like, how a buying guide is written, what role the photo plays, and what you should not write."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Customers buy with text, not adjectives</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Look at the product descriptions of small shops: “high quality”, “stylish”, “special”, “amazing”. These words are everywhere and say nothing. A customer looking for a leather bag does not learn from “high quality” whether the leather is natural or synthetic, whether the strap is adjustable, or whether their laptop fits in it. An adjective does not replace information; it only fills the empty space so the page does not look empty. And a customer closes a page that says nothing, fast."
+        },
+        {
+          "t": "p",
+          "html": "Customers buy with questions, not with praise. Their questions are usually specific: what is this, what is it made of, what size is it, does it suit me, how do I care for it, and what comes with it. A good description answers exactly these questions, in the order the customer cares about them. That is why the best way to write a description is to listen to the customer: write down the questions they ask in DMs, on the phone and in person, and answer those same questions on the product page. If ten people asked “does this have a size?”, your description should start with the size."
+        },
+        {
+          "t": "p",
+          "html": "The tone of the description matters too, but not in the way you think. The text does not need to be literary or funny; it needs to be clear and honest. Write short sentences, avoid technical words the customer does not understand, and whenever you make a claim, give the reason for it. Instead of “the best quality”, write “natural cow leather, hand stitched, cotton lining inside”. The first is a claim and the second is information; the customer trusts information, not claims. If your product has a limitation, write that too; a customer who knows the limitation and still buys will not come back to complain."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Answer the customer's question:</strong> material, size, use and care, before any adjective.",
+            "<strong>Write from the DM:</strong> the customers' repeated questions are a ready-made list of topics for your description.",
+            "<strong>Information, not claims:</strong> instead of “the best quality”, write the real material and details."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What a good product description looks like</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A good description has a clear structure that does not tire the customer and leaves nothing out. First, one clear line saying what this product is and who it is for. Then the main details: material, size, colour and what comes with it. Then the use: where and how this product is used and who it suits. And finally, care and the notes the customer needs after the purchase. These four parts are enough for most products, and they save the customer from messaging you for every question."
+        },
+        {
+          "t": "p",
+          "html": "Write sizes and specifications exactly, not approximately. For clothing, add a size table with real body measurements; for a container, write the volume and dimensions; for home goods, say the weight and the base material. A customer who knows the size exactly buys with confidence and returns less. If your product comes in several colours or models, show each one separately and do not let the customer guess which photo is which colour. Uncertainty in the specifications means a question in the DM, which means a delay, which means a customer who may not come back."
+        },
+        {
+          "t": "p",
+          "html": "Set the length of the description to the product too. A simple product needs a short description; a few lines are enough. A product that is hard to choose, like furniture or evening wear, needs a longer description and even a guide. The measure is not length; it is whether the answers are complete. One simple test: give the description to someone who has not seen the product and see if they can say what it is, who it is for, and why they should buy it or not. If they cannot, the description is incomplete."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>A four-part structure:</strong> what it is and for whom, the details, the use, the care.",
+            "<strong>Exact specifications:</strong> a real size table and dimensions; uncertainty means questions, delay and a leaving customer.",
+            "<strong>Length to fit the product:</strong> simple is short, hard is long; the measure is whether the answers are complete."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The buying guide, your silent salesperson</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Some customers do not know what they want; they know what problem they have. Someone looking for a “reading lamp” may really be looking for the right light for their eyes, not for a specific model. A buying guide is written for that customer: a short article or page that says how to choose, what to pay attention to, and which model suits which need. A guide is a silent salesperson that leads the customer to the right choice — without pushing anything on them."
+        },
+        {
+          "t": "p",
+          "html": "A good guide is honest, even when it is not in favour of the sale. If the cheaper model is enough for the customer's need, say so. A customer who feels the guide is helping them, not selling to them, trusts you and comes back. A guide that finds every model “great” and recommends all of them has no credibility. Comparing the models, a table of differences, and saying who each model is not for are among the best parts of a guide; they show that you know your product."
+        },
+        {
+          "t": "p",
+          "html": "Build the guide from real questions. Every question customers have asked again and again is a section of the guide: “Which size suits me?”, “Is this material good for summer?”, “What is the difference between these two models?”. Collect these questions and write a clear answer for each one. Connect the guide to the product page too: put a link to the “size choosing guide” on the product page, and links to the products in the guide. The customer moves between the guide and the product, and every move brings them closer to buying."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Solve the customer's problem:</strong> a guide says how to choose, not what to buy.",
+            "<strong>Be honest, even against the sale:</strong> recommend the right model; trust builds the next sale.",
+            "<strong>Build it from real questions:</strong> the customers' repeated questions are the ready-made sections of your guide."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The right photo, half the text</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The photo is the first thing the customer sees and the last thing they remember. The customer stays because of the photo and decides because of the text; if the photo is bad, the text never gets read, and if the text is bad, the photo never leads to a purchase. A good product photo is real and clear: the product from several angles, at the right scale, and in use if needed. The customer must be able to tell how big the thing they are buying is in their hand and what it looks like."
+        },
+        {
+          "t": "p",
+          "html": "For scale, put a familiar reference next to the product: a hand, a coin, a book, or something whose size the customer knows. A bag next to nothing can be small or large; next to a book, its size is clear. Light matters too: natural daylight shows the real colour of the product, and yellow, dim light lies about the colour. A customer who receives the wrong colour comes back and trusts you no more. If your product has different colours, put a separate photo for each colour and do not let the customer guess another colour from one photo."
+        },
+        {
+          "t": "p",
+          "html": "Keep the photos consistent. The background, angle and light of one shop's photos should look alike, so the shop looks tidy and professional. Photos in different styles gathered from different places give the feeling of a second-hand shop. You do not need a studio; a bright wall, daylight and a few minutes for each product are enough. And do not take a photo from somewhere else; a photo of someone else's product breaks the customer's trust and makes trouble for your site too."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Several angles and the right scale:</strong> the product in use and next to a familiar reference.",
+            "<strong>The real colour:</strong> natural daylight; a wrong colour means a return and lost trust.",
+            "<strong>Consistent and your own:</strong> one style across the photos, and never take a photo from elsewhere."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What not to write</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Some sentences in small shops have been repeated so much that the customer no longer reads them; they just scroll past. “Guaranteed quality”, “the best on the market”, “only today” and “limited stock” are among these sentences. When the same words are written everywhere, the customer assumes none of them are real. If you have quality, show it with details; if you have a discount, write its date and condition clearly; if the stock is limited, say the real number. Fake urgency does not lead the customer to buy; it only lowers trust."
+        },
+        {
+          "t": "p",
+          "html": "Copied text is in the same group. A description taken from another site feels lifeless to the customer, and a search engine recognises it as duplicate and pushes your page back. Write the description in your own language and from your own experience with the product; that difference is the reason to buy from you. If you make the product yourself or chose it yourself, say so, and say why you chose this model; the short story of your choice is stronger than any adjective."
+        },
+        {
+          "t": "p",
+          "html": "And finally, do not hide the price. A customer who cannot see the price usually does not ask; they leave. Writing “DM” instead of a price means nothing on a site, and only shows that the price has something to hide. If your price is higher than others, write the reason in the description: better material, handmade work, faster delivery. The customer pays for a reason; not for uncertainty."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>No empty adjectives:</strong> replace “the best” and “guaranteed” with real details.",
+            "<strong>No fake urgency:</strong> write discounts and limits with a real date and a real number.",
+            "<strong>No copied text:</strong> write in your own language; duplicate text pushes the page back in search.",
+            "<strong>No hidden price:</strong> write the price, and if it is higher, say why."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: fix one product today</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "You do not have to fix every product in one day; start with one product — the best-selling one. Refresh its photos, write its description in four parts, make the price and stock clear, and add a link to the choosing guide on its page. Then repeat the same work for the next product. In a few weeks, your shop turns from a set of empty pages into a set of small salespeople, each answering the customer's question."
+        },
+        {
+          "t": "p",
+          "html": "If your site has no place for these texts, or its product page is only a photo and a button, it is time to build the shop properly. dadmor builds shops whose product pages are designed for selling: a place for the right photo, a specifications table, a guide and customer reviews. See the <a href=\"/en/services/website-building/\">website building service</a> and how your shop can sell with text."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Build a shop that sells with text"
+        },
+        {
+          "t": "p",
+          "html": "With the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> you can see which features a shop with proper product pages, buying guides and professional photos needs, and in what range it is built."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long should a product description be?</h3><p>As long as it takes to answer the customer's questions, no longer. A simple product needs a few lines, and a product that is hard to choose, like clothing or furniture, needs a longer description and a guide. The measure is not length; it is whether the answers are complete.</p></div><div class=\"art-faq-item\"><h3>Can I take a product description from another site?</h3><p>No. Copied text feels lifeless to the customer, and a search engine recognises it as duplicate and pushes your page back. Write the description in your own language and from your own experience with the product; that difference is the reason to buy from you.</p></div><div class=\"art-faq-item\"><h3>What if my product has nothing special to say?</h3><p>Every product has something to say; it may just not be visible from the angle you are looking at it from. Start with the material, the size, the use and the questions customers really ask. Those repeated DM questions are a ready-made list of topics for your description.</p></div><div class=\"art-faq-item\"><h3>Which matters more, the photo or the text?</h3><p>Both work together, and neither replaces the other. The photo catches the attention and the text builds the decision. The customer stays because of the photo and buys because of the text that answered their questions.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}
