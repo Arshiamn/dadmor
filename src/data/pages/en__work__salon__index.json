@@ -2,7 +2,7 @@
   "path": "en/work/salon/index.html",
   "lang": "en",
   "title": "Morvarid Beauty Salon | dadmor",
-  "description": "Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave…",
+  "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/salon/",
   "hreflang": {
     "fa": "https://dadmor.com/work/salon/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Morvarid Beauty Salon | dadmor",
-    "description": "Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave…",
+    "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/salon/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Morvarid Beauty Salon",
-      "description": "Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave…",
+      "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       "url": "https://dadmor.com/en/work/salon/",
       "inLanguage": "en-US",
       "author": {

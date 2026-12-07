@@ -2,7 +2,7 @@
   "path": "en/work/clinic/index.html",
   "lang": "en",
   "title": "Labkhand Dental Clinic | dadmor",
-  "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+  "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
   "canonical": "https://dadmor.com/en/work/clinic/",
   "hreflang": {
     "fa": "https://dadmor.com/work/clinic/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Labkhand Dental Clinic | dadmor",
-    "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+    "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
     "url": "https://dadmor.com/en/work/clinic/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Labkhand Dental Clinic",
-      "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+      "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       "url": "https://dadmor.com/en/work/clinic/",
       "inLanguage": "en-US",
       "author": {
