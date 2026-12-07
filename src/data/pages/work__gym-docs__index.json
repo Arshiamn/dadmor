@@ -1,8 +1,8 @@
 {
   "path": "work/gym-docs/index.html",
   "lang": "fa",
-  "title": "باشگاه توان | dadmor",
-  "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
+  "title": "مستندسازی قالب توان | dadmor",
+  "description": "بسته مستندسازی قالب توان، باشگاه و فیتنس دادمور: سند Scope پروژه و راهنمای کاربر تحویل قالب، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
   "canonical": "https://dadmor.com/work/gym-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/gym-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "باشگاه توان | dadmor",
-    "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
+    "title": "مستندسازی قالب توان | dadmor",
+    "description": "بسته مستندسازی قالب توان، باشگاه و فیتنس دادمور: سند Scope پروژه و راهنمای کاربر تحویل قالب، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
     "url": "https://dadmor.com/work/gym-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,51 +21,12 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [
-    {
-      "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "باشگاه توان",
-      "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
-      "url": "https://dadmor.com/work/gym-docs/",
-      "inLanguage": "fa-IR",
-      "author": {
-        "@type": "Organization",
-        "name": "dadmor",
-        "url": "https://dadmor.com/"
-      },
-      "mainEntityOfPage": "https://dadmor.com/work/gym-docs/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "خانه",
-          "item": "https://dadmor.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "نمونه کار",
-          "item": "https://dadmor.com/work/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "باشگاه توان",
-          "item": "https://dadmor.com/work/gym-docs/"
-        }
-      ]
-    }
-  ],
+  "jsonld": [],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">باشگاه توان</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">مستندسازی قالب توان</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

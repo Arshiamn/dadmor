@@ -1,8 +1,8 @@
 {
   "path": "en/work/real-estate-docs/index.html",
   "lang": "en",
-  "title": "Ashiane Real Estate Agency | dadmor",
-  "description": "Handover package for the Ashiane real estate agency system: the project Scope document and the estate agent user guide, from property listings and search to viewing requests and advisor assignment.",
+  "title": "Ashiane template documentation | dadmor",
+  "description": "Documentation handover package for the Ashiane template, Dadmor's real estate platform template: the project Scope document and the handover user guide, from property listings and search to viewing requests and advisor assignment.",
   "canonical": "https://dadmor.com/en/work/real-estate-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/real-estate-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Ashiane Real Estate Agency | dadmor",
-    "description": "Handover package for the Ashiane real estate agency system: the project Scope document and the estate agent user guide, from property listings and search to viewing requests and advisor assignment.",
+    "title": "Ashiane template documentation | dadmor",
+    "description": "Documentation handover package for the Ashiane template, Dadmor's real estate platform template: the project Scope document and the handover user guide, from property listings and search to viewing requests and advisor assignment.",
     "url": "https://dadmor.com/en/work/real-estate-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,51 +21,12 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [
-    {
-      "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "Ashiane Real Estate Agency",
-      "description": "Handover package for the Ashiane real estate agency system: the project Scope document and the estate agent user guide, from property listings and search to viewing requests and advisor assignment.",
-      "url": "https://dadmor.com/en/work/real-estate-docs/",
-      "inLanguage": "en-US",
-      "author": {
-        "@type": "Organization",
-        "name": "dadmor",
-        "url": "https://dadmor.com/"
-      },
-      "mainEntityOfPage": "https://dadmor.com/en/work/real-estate-docs/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://dadmor.com/en/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Work",
-          "item": "https://dadmor.com/en/work/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Ashiane Real Estate Agency",
-          "item": "https://dadmor.com/en/work/real-estate-docs/"
-        }
-      ]
-    }
-  ],
+  "jsonld": [],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ashiane Real Estate Agency</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ashiane template documentation</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

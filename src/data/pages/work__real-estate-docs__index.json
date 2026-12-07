@@ -1,8 +1,8 @@
 {
   "path": "work/real-estate-docs/index.html",
   "lang": "fa",
-  "title": "آژانس املاک آشیانه | dadmor",
-  "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
+  "title": "مستندسازی قالب آشیانه | dadmor",
+  "description": "بسته مستندسازی قالب آشیانه، سامانه املاک دادمور: سند Scope پروژه و راهنمای کاربر تحویل قالب، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
   "canonical": "https://dadmor.com/work/real-estate-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/real-estate-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "آژانس املاک آشیانه | dadmor",
-    "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
+    "title": "مستندسازی قالب آشیانه | dadmor",
+    "description": "بسته مستندسازی قالب آشیانه، سامانه املاک دادمور: سند Scope پروژه و راهنمای کاربر تحویل قالب، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
     "url": "https://dadmor.com/work/real-estate-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,51 +21,12 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [
-    {
-      "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "آژانس املاک آشیانه",
-      "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
-      "url": "https://dadmor.com/work/real-estate-docs/",
-      "inLanguage": "fa-IR",
-      "author": {
-        "@type": "Organization",
-        "name": "dadmor",
-        "url": "https://dadmor.com/"
-      },
-      "mainEntityOfPage": "https://dadmor.com/work/real-estate-docs/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "خانه",
-          "item": "https://dadmor.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "نمونه کار",
-          "item": "https://dadmor.com/work/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "آژانس املاک آشیانه",
-          "item": "https://dadmor.com/work/real-estate-docs/"
-        }
-      ]
-    }
-  ],
+  "jsonld": [],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">آژانس املاک آشیانه</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">مستندسازی قالب آشیانه</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

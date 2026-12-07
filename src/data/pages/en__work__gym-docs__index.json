@@ -1,8 +1,8 @@
 {
   "path": "en/work/gym-docs/index.html",
   "lang": "en",
-  "title": "Tavan Gym | dadmor",
-  "description": "Handover package for the Tavan gym system: the project Scope document and the gym reception user guide, from memberships and class bookings to trainers and payments.",
+  "title": "Tavan template documentation | dadmor",
+  "description": "Documentation handover package for the Tavan template, Dadmor's gym and fitness template: the project Scope document and the handover user guide, from memberships and class bookings to trainers and payments.",
   "canonical": "https://dadmor.com/en/work/gym-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/gym-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Tavan Gym | dadmor",
-    "description": "Handover package for the Tavan gym system: the project Scope document and the gym reception user guide, from memberships and class bookings to trainers and payments.",
+    "title": "Tavan template documentation | dadmor",
+    "description": "Documentation handover package for the Tavan template, Dadmor's gym and fitness template: the project Scope document and the handover user guide, from memberships and class bookings to trainers and payments.",
     "url": "https://dadmor.com/en/work/gym-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,51 +21,12 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [
-    {
-      "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "Tavan Gym",
-      "description": "Handover package for the Tavan gym system: the project Scope document and the gym reception user guide, from memberships and class bookings to trainers and payments.",
-      "url": "https://dadmor.com/en/work/gym-docs/",
-      "inLanguage": "en-US",
-      "author": {
-        "@type": "Organization",
-        "name": "dadmor",
-        "url": "https://dadmor.com/"
-      },
-      "mainEntityOfPage": "https://dadmor.com/en/work/gym-docs/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://dadmor.com/en/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Work",
-          "item": "https://dadmor.com/en/work/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Tavan Gym",
-          "item": "https://dadmor.com/en/work/gym-docs/"
-        }
-      ]
-    }
-  ],
+  "jsonld": [],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tavan Gym</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tavan template documentation</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },
