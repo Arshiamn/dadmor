@@ -1,0 +1,469 @@
+{
+  "path": "en/articles/customer-reviews/index.html",
+  "lang": "en",
+  "title": "Where and how should I show customer reviews on my site?",
+  "description": "Where and how should I show customer reviews on my site? Where reviews belong on the page, which ones to show, how to answer a bad review, and why fake reviews break trust.",
+  "canonical": "https://dadmor.com/en/articles/customer-reviews/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/customer-reviews/",
+    "en": "https://dadmor.com/en/articles/customer-reviews/",
+    "x-default": "https://dadmor.com/articles/customer-reviews/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Where and how should I show customer reviews on my site?",
+    "description": "Where and how should I show customer reviews on my site? Where reviews belong on the page, which ones to show, how to answer a bad review, and why fake reviews break trust.",
+    "url": "https://dadmor.com/en/articles/customer-reviews/",
+    "image": "https://dadmor.com/covers/cover-reviews.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Where and how should I show customer reviews on my site?",
+      "image": "https://dadmor.com/covers/cover-reviews.jpg",
+      "description": "Where and how should I show customer reviews on my site? Where reviews belong on the page, which ones to show, how to answer a bad review, and why fake reviews break trust.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/customer-reviews/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I buy fake reviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A fake review usually gives itself away in its tone, real customers recognise it, and platforms remove it. Worse, if it is exposed, trust in all your real reviews falls with it. Only take reviews from real customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I show only five-star reviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A page with only five stars is less believable than a page that keeps an ordinary four-star review beside the good ones. Customers are not looking for perfection; they are looking for what is real."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I answer a bad review?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, always, and soon. Thank them, make a short apology, say what you will do, and give a private way to reach you. A good answer turns a bad review into proof that you take care of problems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I collect reviews from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From real customers, right after the service or the delivery. One short message on the same day, with a direct link and one specific question. Put the link in a text message, in WhatsApp, or on a thank-you card beside the package."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Where and how should I show customer reviews on my site?",
+          "item": "https://dadmor.com/en/articles/customer-reviews/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Customer reviews</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Trust and sales</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Where and how should I show customer reviews on my site?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Before calling you, a customer listens to your previous customers. Wherever you put the reviews, that is where the decision gets made.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-reviews-card.webp\" alt=\"Article cover: stars and customer review cards\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Where reviews sit in the decision</a></li><li><a href=\"#sec-2\">Where to put reviews on your site</a></li><li><a href=\"#sec-3\">Which reviews to show</a></li><li><a href=\"#sec-4\">What to do with a bad review</a></li><li><a href=\"#sec-5\">How to get real reviews</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A review is the closest neighbour of the decision; put it beside the same service and the same button.</li><li>Show specific and recent reviews; a mix of very good reviews with an ordinary one is more believable.</li><li>Answer bad reviews and never delete them; never buy fake reviews at all.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Today's customer, before calling you, goes looking for what your previous customers said. Not because they do not trust you, but because they want to know what the real experience with you looks like. Your own photos and words about yourself are advertising. The words of a real customer are evidence. The difference between the two is the difference between a claim and proof."
+        },
+        {
+          "t": "p",
+          "html": "Customer reviews work at three moments of the decision: when the customer compares you with a competitor, when they weigh your price, and when they are about to press the buy or book button. At all three moments, reviews stand beside the customer like someone they know, saying this place is safe, or saying wait. If the reviews are missing, the customer stays uncertain, and uncertainty rarely ends in a purchase."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Where reviews sit in the decision</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Advertising says we are the best, and the customer hears that sentence from everyone. A review says something else: I went there, I paid this much, I got this, and this is how it felt. Advertising speaks for the seller, and a review speaks for someone who already paid. That is why the customer's mind trusts the review more; the seller gains from praise, and the previous customer gains nothing."
+        },
+        {
+          "t": "p",
+          "html": "Customer reviews work at three moments of the decision: when the customer compares you with a competitor, when they weigh your price, and when they are about to press the buy or book button. At all three moments, reviews stand beside the customer like someone they know, saying this place is safe, or saying wait. If the reviews are missing, the customer stays uncertain, and uncertainty rarely ends in a purchase."
+        },
+        {
+          "t": "p",
+          "html": "That is why customer reviews should not be hidden on a separate page nobody visits. A review belongs where the decision is made: beside the service, beside the price and beside the button. Below we look at where each review sits, and which reviews are not worth showing at all."
+        },
+        {
+          "t": "p",
+          "html": "Reviews are not only for the customer; they help you be found too. When someone in your city looks for a salon or a shop, platforms pay attention to fresh, real reviews. A business owner with fresh reviews is seen more. That is why asking for reviews is not only advertising work; it is being-found work."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Where to put reviews on your site</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Arrange reviews by one rule: a review is the closest neighbour of the decision. On a service page, the customer looks for proof about that very service, not general proof about you. A review about hair colour belongs beside the hair colour page, and a review about fast delivery belongs beside the shop page."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Home page:</strong> a few short, real reviews from different services, so trust starts building from the first screen.",
+            "<strong>Each service or product page:</strong> reviews of that same service, with the service named in the review text.",
+            "<strong>A dedicated reviews page:</strong> for the person who wants to read more, grouped by service.",
+            "<strong>Beside the buy or book button:</strong> one or two short sentences, like the last word before the decision.",
+            "<strong>On the payment or confirmation page:</strong> to calm the customer at the last moment, not to sell more."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If you have only one place for reviews, choose the service page. That is where the customer is deciding, and a review has its strongest effect there. The home page is good for general trust, but the decision is made on the service page."
+        },
+        {
+          "t": "p",
+          "html": "Do not hide reviews on crowded pages. If the service page is full of banners and offers, the review will not be seen. Give reviews a fixed place: under the service description and before the button. The customer reads the description, sees the proof, and then decides. Do not move the place of reviews; a customer who saw a review somewhere once will look for it in the same place next time."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Which reviews to show</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Not every review is worth showing. A good review has three signs: it is specific, it is recent, and it sounds real. \"It was great\" is not a review; it is a smile. \"The hair colour took three hours, and after three weeks the colour still looks like day one\" is a review, because it has detail and it can be believed."
+        },
+        {
+          "t": "p",
+          "html": "Put recent reviews first. A review from two years ago about a price that is no longer the same will mislead the customer. If you have no recent reviews, get reviews first and build the reviews page afterwards; a page of old reviews is worse than no page at all. And do not edit reviews: do not fix the customer's spelling, do not shorten their sentences, and do not raise their stars. A real customer is real even with an unfinished sentence."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Show specific reviews with detail, not general praise.",
+            "Put recent reviews first, and do not hide their dates.",
+            "Beside very good reviews, keep one or two ordinary ones; the mix is believable.",
+            "Do not show reviews with no name or a made-up name; trust starts with a real name."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Reviews get stronger when they come with proof. A before-and-after photo at the salon, a photo of the delivered package from the shop, or a screenshot of a satisfied customer's message turns a review from words into evidence. But show a photo only with the customer's permission, and never publish a private photo. Take the permission in writing: one short message in which the customer says the photo may be shown is enough. And do not edit the photo; heavy retouching on a before-and-after photo damages trust more than having no photo at all. A real customer wants a real photo."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Five stars from everyone is less believable than four stars with an ordinary review beside them.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to do with a bad review</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A bad review is not the worst thing that can happen to your site; leaving it unanswered is. When a customer sees a bad review, they look at two things: the review itself, and your answer to it. A good answer turns the bad review into proof that you take care of problems. No answer means the review was right and you agree with it."
+        },
+        {
+          "t": "p",
+          "html": "Answer a bad review like this: thank them first, then make a short apology, then say what you will do, and finally give a private way to reach you. Do not argue, do not blame the customer, and do not delete the review. Deleting a bad review makes later customers distrust you, because everyone knows bad reviews happen to every business, and their absence means something is hidden."
+        },
+        {
+          "t": "p",
+          "html": "There is one exception: an insulting review, an obvious lie, or a competitor's advert can be reported or hidden, but with a clear reason and through the platform's own method. If you show reviews on your own site, write your policy from the start: which reviews get shown and which do not. A clear policy is better than deleting by taste."
+        },
+        {
+          "t": "p",
+          "html": "Do not only answer a bad review; learn from it. If three customers complained about one thing, the problem is that one thing, not the three customers. Collect the complaints and look at them every month: which service, which hour, which behaviour draws the most complaints? Fix that place, and write in your answer what has changed. The next customer who reads that answer sees that you do more than talk."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to get real reviews</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A good review cannot be bought and cannot be made; it can only be asked for. The best moment to ask is when the satisfied customer walks out the door, or has just received the package. Message them the same day, not a week later. Keep the message short: one sentence of thanks, one link, and one specific question. The fewer the steps, the more the reviews."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Message right after the service or the delivery, on the same day.",
+            "Give a direct link to the review; do not send the customer to the home page to search for where reviews go.",
+            "Ask one specific question: \"How did the hair colour turn out?\" is better than \"What do you think?\"",
+            "Do not pay or offer gifts for reviews; a bought review gives itself away in its tone and breaks trust.",
+            "Ask in a private message too, and show the review on the site only with the customer's permission."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "And do not ask only satisfied customers. Ask everyone. If you only collect good reviews, your page becomes a shop window, not evidence. Later customers can tell the difference. Our <a href=\"/en/articles/local-seo/\">local SEO article</a> also explains how fresh, real reviews help customers in your own city find you."
+        },
+        {
+          "t": "p",
+          "html": "Do not pressure the customer to leave a review, and do not message them several times. One message is enough. If the customer did not review, it means they either had no time or were not satisfied, and a second message makes them more dissatisfied. Asking for a review is like an invitation: say it once and let them decide. A customer who reviews with satisfaction writes a better text too."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Arrange customer reviews like a shop window, not like a warehouse. A few specific and recent reviews, close to the decision, with a real name and a clear date, do more than a hundred general and old ones. Answer bad reviews and do not delete them. And always ask for reviews, right after the best moment of the customer's experience."
+        },
+        {
+          "t": "p",
+          "html": "If reviews are few, be patient and do not rush. A page with six real, recent reviews is better than a page with sixty old, general ones. Get two or three fresh reviews every week and move the old ones lower. After a few months, your page fills itself, without buying reviews or begging for them. Trust is like a plant: it grows with daily watering, not by pulling at its leaves."
+        },
+        {
+          "t": "p",
+          "html": "If you have no reviews yet, start this week: message your last ten customers, ask one specific question, and with their permission put the reviews beside the same service on the site. After a month, your page carries the voice of real customers, and that voice is louder than any advert. To build these sections into your site, see <a href=\"/en/services/website-building/\">website building</a>, or first read our <a href=\"/en/articles/shop-content-that-sells/\">content for a small shop</a> article."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Turn customer reviews into sales"
+        },
+        {
+          "t": "p",
+          "html": "If you have a site and your customer reviews still sit in the wrong place, dadmor's <a href=\"/en/services/website-building/\">website building</a> puts the reviews section where the decision is made, and our <a href=\"/en/services/marketing-content/\">marketing and content</a> service writes the message that asks for reviews too."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Marketing and content",
+              "href": "/en/services/marketing-content/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a shop counter with products and a notebook being written in\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what should I write so it sells?</h3><span class=\"art-card-excerpt\">A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Should I buy fake reviews?</h3><p>No. A fake review usually gives itself away in its tone, real customers recognise it, and platforms remove it. Worse, if it is exposed, trust in all your real reviews falls with it. Only take reviews from real customers.</p></div><div class=\"art-faq-item\"><h3>Should I show only five-star reviews?</h3><p>No. A page with only five stars is less believable than a page that keeps an ordinary four-star review beside the good ones. Customers are not looking for perfection; they are looking for what is real.</p></div><div class=\"art-faq-item\"><h3>Should I answer a bad review?</h3><p>Yes, always, and soon. Thank them, make a short apology, say what you will do, and give a private way to reach you. A good answer turns a bad review into proof that you take care of problems.</p></div><div class=\"art-faq-item\"><h3>Where do I collect reviews from?</h3><p>From real customers, right after the service or the delivery. One short message on the same day, with a direct link and one specific question. Put the link in a text message, in WhatsApp, or on a thank-you card beside the package.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

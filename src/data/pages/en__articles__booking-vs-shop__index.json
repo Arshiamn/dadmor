@@ -1,0 +1,481 @@
+{
+  "path": "en/articles/booking-vs-shop/index.html",
+  "lang": "en",
+  "title": "How is a booking site for a salon or clinic different from a shop?",
+  "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+  "canonical": "https://dadmor.com/en/articles/booking-vs-shop/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/booking-vs-shop/",
+    "en": "https://dadmor.com/en/articles/booking-vs-shop/",
+    "x-default": "https://dadmor.com/articles/booking-vs-shop/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How is a booking site for a salon or clinic different from a shop?",
+    "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+    "url": "https://dadmor.com/en/articles/booking-vs-shop/",
+    "image": "https://dadmor.com/covers/cover-booking.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How is a booking site for a salon or clinic different from a shop?",
+      "image": "https://dadmor.com/covers/cover-booking.jpg",
+      "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/booking-vs-shop/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my salon need a shop too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when you have products to sell. If you sell shampoo, serums or tools, a small shop beside booking makes sense. But if you only offer services, a shop only clutters the site. Fix booking first and add the shop later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a customer book without registering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and that is better. Booking with a mobile number and a confirmation text is enough for most customers. Forced registration is an extra step, and many people drop out right there. Keep user accounts optional, for regular customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a customer cancels a booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the policy you showed before the booking was made. A timely cancellation frees the hour and notifies the waiting list. A late cancellation or a no-show is handled under that same policy, through the deposit or a limit on the next booking. What matters is that the policy is clear from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is online booking for a clinic different from a salon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In its skeleton, no; in its details, yes. A clinic usually needs an intake form, a history and a consent form, and customer information is more sensitive. A salon turns more on choosing a specialist and sample work. The calendar and reminders are the same in both, but the forms and the wording must be written separately for each."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How is a booking site for a salon or clinic different from a shop?",
+          "item": "https://dadmor.com/en/articles/booking-vs-shop/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Booking or shop</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Booking and appointments</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How is a booking site for a salon or clinic different from a shop?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">A shop sells products. A booking site sells hours. That one difference changes everything: the pages, the forms, the reminders, and the cancellation rules.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-booking-card.webp\" alt=\"Article cover: an appointment book and a clock beside a shopping bag\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The real difference: you sell time, not products</a></li><li><a href=\"#sec-2\">Cart versus calendar</a></li><li><a href=\"#sec-3\">Reminders, cancellations and empty slots: where a shop has no answer</a></li><li><a href=\"#sec-4\">Payment: deposit, paying on the day, and cancellation</a></li><li><a href=\"#sec-5\">What a good booking page needs</a></li><li><a href=\"#sec-6\">In short: where to start</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>In booking, the product is one hour of one person's day; leave it empty and it never comes back.</li><li>A cart cannot replace a calendar; booking needs a cancellation policy, reminders and a waiting list.</li><li>Fix booking first; add a shop only when you genuinely sell products.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "You run a beauty salon or a clinic, and a customer calls or messages to book a time. You answer, check the calendar, suggest an hour, and the customer says they will let you know later. Later usually never comes. This scene repeats every day, and the fix is not to build an online shop. The fix is a site built for time, not for products."
+        },
+        {
+          "t": "p",
+          "html": "A shop and a booking site look alike from the outside: both have pages, both have buttons, and both take money. But their logic is different from the ground up. A shop sells stock, and a booking site sells hours. That one difference changes everything, from the pages and the forms to the text messages and the support. This article opens up those differences, so you know which one you need and what to ask for when you order a site."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The real difference: you sell time, not products</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "In a shop, the product sits on the shelf and the customer can buy it whenever they want. Stock runs out, sales stop, stock comes back, sales start again. In a salon or a clinic, the product is one hour of one person's day. Your stylist's ten o'clock in the morning sells exactly once, and if it stays empty, it never comes back. You cannot sell yesterday's empty hour tomorrow."
+        },
+        {
+          "t": "p",
+          "html": "That is why the main question of a booking site is not what you have for sale. The main question is who, what, when, and how long. The customer first picks the service, then the person who performs it, then the day and the hour, and finally confirms the booking. If any of those steps is missing from the site, the customer goes back to the phone, and you are back in the same loop of messages and answers."
+        },
+        {
+          "t": "p",
+          "html": "The difference shapes the structure of the site as well. A shop needs product pages, categories and a cart. A booking site needs a list of services with duration and price, a page for each specialist with their skills and sample work, and a calendar that shows the free hours correctly. If those three things do not work properly, even the most beautiful design will not turn a visitor into a booking."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Cart versus calendar</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A cart is built so a customer can collect several products and pay once. A calendar is built so one specific hour is held for one specific person. The two tools cannot replace each other. A shop customer may buy three things and return one. A salon customer cannot book three appointments and return two, because every appointment is one hour of a human being's time."
+        },
+        {
+          "t": "table",
+          "headers": [
+            "",
+            "Shop",
+            "Booking site"
+          ],
+          "rows": [
+            [
+              "What is sold",
+              "A product with a set stock",
+              "One hour of one person's time"
+            ],
+            [
+              "Running out",
+              "Stock reaches zero",
+              "The hour becomes full"
+            ],
+            [
+              "Returns",
+              "Product return under the shop's rules",
+              "Cancellation under a set policy"
+            ],
+            [
+              "The basket",
+              "Several products in one purchase",
+              "Usually one booking at a time"
+            ],
+            [
+              "Payment",
+              "Usually full, before shipping",
+              "Deposit, or payment on the day"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Once you see this table, it becomes clear why adding a buy button to a salon site does not create booking. The buy button sells a product. Booking needs a calendar, a cancellation policy and reminders, and none of those live inside a shopping cart."
+        },
+        {
+          "t": "p",
+          "html": "Some businesses want both: a salon that also sells products, or a clinic that sells a home care kit. In that case, put the two systems side by side, not mixed together. The customer first picks the service and confirms the booking, and then, on the confirmation page, sees the related product. A cart makes sense on the confirmation page, not on the booking page. If you put product selling in the middle of booking, you pull the customer away from the main step and lose the booking. Take the booking first, then offer the product."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Reminders, cancellations and empty slots: where a shop has no answer</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The biggest hidden cost of a salon or a clinic is the appointment the customer never comes to. The chair stays empty, the specialist stays idle, and that hour is never sold again. A shop does not have this problem: if a customer abandons a cart, the product stays where it is and the next customer can buy the very same product. That is why a booking site needs a plan for the customer who does not show up."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Automatic reminders:</strong> a text message or a message one day before and a few hours before the appointment, with a one-tap confirm or cancel.",
+            "<strong>A clear cancellation policy:</strong> the customer knows from the start until when they can cancel, and what happens after that.",
+            "<strong>A waiting list:</strong> when an hour is full, the next customer can join the list and be told if a slot opens.",
+            "<strong>A record of why:</strong> if cancellations grow, the reason should be visible — the wrong hour, the price, or simple forgetfulness."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Do not underestimate reminders. Most no-shows are not rudeness; they are forgetfulness. The customer booked three days ago and life got in the way. One short, polite message saves that appointment, with no phone call and no manual chasing. The site should send these messages by itself, not you from your personal phone."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">When a customer does not show up, a shop loses nothing; the product is still on the shelf. When a customer does not show up, a salon loses an hour that never comes back.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Payment: deposit, paying on the day, and cancellation</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "In a shop, payment is usually full and before shipping, and the customer receives the product after paying. In booking, money has three shapes, and all three are valid: full payment before the appointment, a deposit to confirm the booking with the rest paid on the day, or full payment on the day with no advance at all. Which one fits depends on the nature of your work and on your customers."
+        },
+        {
+          "t": "p",
+          "html": "A deposit suits services where a cancellation costs you a lot: hair colour, bridal styling, or a treatment session that needs preparation. A small deposit makes the customer take the booking seriously, and if they do not come, at least part of the loss is covered. But a deposit is not right for every service. For a simple haircut or a short visit, asking for a deposit may scare the customer away and make booking harder."
+        },
+        {
+          "t": "p",
+          "html": "Whichever shape you choose, make three things clear from the start: the exact amount, the time of payment, and the refund policy if the booking is cancelled. Write these three on the booking page, not in a private message. When the customer sees the rules before paying, there is no argument afterwards. Our <a href=\"/en/articles/website-cost/\">website cost article</a> explains why the same clarity matters in a quote."
+        },
+        {
+          "t": "p",
+          "html": "How should you take a deposit? Take it through the site's own payment gateway, not by a manual bank transfer. A manual transfer has no receipt, and chasing it happens by message. When the deposit goes through the gateway, a receipt goes out automatically, the amount and the hour are recorded in the system, and a cancellation is refunded under the same rule. If a customer does transfer the deposit manually, record the receipt in the system at once so the booking becomes confirmed. A booking whose money is not recorded is not a confirmed booking; it is a promise."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What a good booking page needs</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A good booking page answers three questions from the customer's point of view, without delay: which service, with whom, and when. If the customer has to search three pages to find the price of hair colour, or has to register to see the free hours, they will not book. Simplicity here is not a luxury; it is the work itself."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "A list of services with a clear duration and price, and no hidden prices.",
+            "Choosing a specialist by photo, skill and sample work, with a \"no preference\" option for customers who do not mind who it is.",
+            "A real calendar with free hours, not a form that only sends a message and answers hours later.",
+            "Booking without forced registration, by mobile number and a confirmation text.",
+            "A clear confirmation page after booking, with a way to add it to the phone calendar and to cancel easily."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "See two examples in dadmor's work: the <a href=\"/en/work/clinic/\">clinic site documentation</a> and the <a href=\"/en/work/salon/\">salon site documentation</a>. In both, the path from arrival to a confirmed booking is kept short, and medical or specialist information sits exactly where the customer needs it, not on a separate page nobody reads."
+        },
+        {
+          "t": "p",
+          "html": "Judge booking on a mobile phone first, because most customers book from a phone. The calendar must work with a finger, the buttons must be big, and the form must fit on one screen. If the customer has to pinch and zoom to see the free hours, or scroll three times, they will not book. Try the site with your own phone: how many steps are there from arrival to a confirmed booking, and how long does each step take? If it takes more than a minute, cut the steps."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short: where to start</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If today you only take bookings by phone and message, you do not have to change everything at once. Start with one step: put the list of services with price and duration on the site, and add a simple booking form with a calendar. When customers get used to it, add automatic reminders and deposits. A site that grows step by step is better than a site designed to be complete that nobody uses."
+        },
+        {
+          "t": "p",
+          "html": "And if you also sell products, do not mix the two systems. Leave selling products to the shop and booking to the calendar. A product customer buys a product, and a booking customer buys an hour, and each one needs its own tool. Before ordering a site, write the list of services, the specialists and the cancellation policy on paper; that paper becomes your project scope, and our <a href=\"/en/articles/project-scope/\">project scope article</a> has a ready template for it."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Let us build your booking site"
+        },
+        {
+          "t": "p",
+          "html": "If you run a salon or a clinic and bookings still run on phone calls and messages, dadmor's <a href=\"/en/services/website-building/\">website building</a> makes the path to a booking short, clear and automatic. See the work too: <a href=\"/en/work/salon/\">salon</a> and <a href=\"/en/work/clinic/\">clinic</a>."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Salon case",
+              "href": "/en/work/salon/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does my salon need a shop too?</h3><p>Only when you have products to sell. If you sell shampoo, serums or tools, a small shop beside booking makes sense. But if you only offer services, a shop only clutters the site. Fix booking first and add the shop later.</p></div><div class=\"art-faq-item\"><h3>Can a customer book without registering?</h3><p>Yes, and that is better. Booking with a mobile number and a confirmation text is enough for most customers. Forced registration is an extra step, and many people drop out right there. Keep user accounts optional, for regular customers.</p></div><div class=\"art-faq-item\"><h3>What happens if a customer cancels a booking?</h3><p>It depends on the policy you showed before the booking was made. A timely cancellation frees the hour and notifies the waiting list. A late cancellation or a no-show is handled under that same policy, through the deposit or a limit on the next booking. What matters is that the policy is clear from the start.</p></div><div class=\"art-faq-item\"><h3>Is online booking for a clinic different from a salon?</h3><p>In its skeleton, no; in its details, yes. A clinic usually needs an intake form, a history and a consent form, and customer information is more sensitive. A salon turns more on choosing a specialist and sample work. The calendar and reminders are the same in both, but the forms and the wording must be written separately for each.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

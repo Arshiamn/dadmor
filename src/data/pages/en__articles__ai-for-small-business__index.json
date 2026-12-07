@@ -1,0 +1,471 @@
+{
+  "path": "en/articles/ai-for-small-business/index.html",
+  "lang": "en",
+  "title": "AI on a small business website",
+  "description": "What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations — and what is hype.",
+  "canonical": "https://dadmor.com/en/articles/ai-for-small-business/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/ai-for-small-business/",
+    "en": "https://dadmor.com/en/articles/ai-for-small-business/",
+    "x-default": "https://dadmor.com/articles/ai-for-small-business/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "AI on a small business website",
+    "description": "What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations — and what is hype.",
+    "url": "https://dadmor.com/en/articles/ai-for-small-business/",
+    "image": "https://dadmor.com/covers/cover-ai.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "AI on a small business website",
+      "image": "https://dadmor.com/covers/cover-ai.jpg",
+      "description": "What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations — and what is hype.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/ai-for-small-business/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does AI replace human support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It answers repeated questions and cuts routine work, but an unhappy customer, a money problem and important decisions still need a human. A good bot brings the customer to the right human faster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a small site need AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when you have a real repeated job. If you answer the same question ten times a day, or have ten products with no text, AI helps. If you have no such job, fix the site first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about wrong answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bot sometimes gives a wrong answer with full confidence. The fix is that answers come only from your information, the bot has a source, and a human reviews the answers. Never leave a bot unsupervised."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to customer data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Customer information is a trust. Before connecting any tool, read where the data goes, who keeps it, and how it can be deleted. Do not give sensitive information to a tool."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI on a small business website",
+          "item": "https://dadmor.com/en/articles/ai-for-small-business/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">AI for small business</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Artificial intelligence</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>AI on a small business website</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">AI on a small website is neither magic nor a lie; it is a tool. Like any tool, it works well somewhere and not somewhere else.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-card.webp\" alt=\"Article cover: a robot assistant beside a laptop and a small shop\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What AI means on a small site</a></li><li><a href=\"#sec-2\">Answering repeated questions, even at midnight</a></li><li><a href=\"#sec-3\">Helping with content and search on the site</a></li><li><a href=\"#sec-4\">Recommending things to the customer</a></li><li><a href=\"#sec-5\">What is hype and what is real</a></li><li><a href=\"#sec-6\">Where to start</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>AI is an assistant, not the shop owner; give it the repeated work and keep the important decisions for yourself.</li><li>A bot with correct information is useful, and with old information it is dangerous; always leave a way to reach a human.</li><li>Start with one job: ten repeated questions, one month of testing, then the second step.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "AI on a small site is not a talking robot that sits in your place; it is a tool that takes repeated work off your shoulders. Questions that repeat ten times a day, text that must be written for ten products, a search the customer cannot do properly. These are jobs AI does well, because they have a pattern."
+        },
+        {
+          "t": "p",
+          "html": "But AI has no judgement. It does not know whether the customer is upset or in a hurry, which promise it should not make, or that your price is written wrong. That is why, on a small site, AI is an assistant, not the shop owner. Give it the repeated work and keep the decisions and the important words for yourself."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What AI means on a small site</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before reaching for the tool, look at what AI actually does. It learns a pattern and repeats it: ten familiar questions, ten similar texts, ten similar searches. Where the work has a pattern, the bot is good, and where the work needs judgement, the bot only guesses."
+        },
+        {
+          "t": "p",
+          "html": "But AI has no judgement. It does not know whether the customer is upset or in a hurry, which promise it should not make, or that your price is written wrong. That is why, on a small site, AI is an assistant, not the shop owner. Give it the repeated work and keep the decisions and the important words for yourself."
+        },
+        {
+          "t": "p",
+          "html": "In this article we skip the adverts and go to the real work: four jobs AI does today on a small business website, three places where it should not yet be trusted, and one small way to start that does not need much money or time."
+        },
+        {
+          "t": "p",
+          "html": "Compare AI to a new employee: it learns fast, never gets tired, and works at night too, but it has no experience and states its mistakes with confidence. You give a new employee the simple jobs first and do the important jobs yourself. Treat the bot the same way: the simple questions first, then the harder jobs."
+        },
+        {
+          "t": "p",
+          "html": "The pattern rule also tells you where not to use AI. A complaint, a refund, a price argument and a medical question have no fixed pattern; each one is different, and a wrong answer there costs more than a slow answer. Keep those jobs with humans, and let the bot take the jobs where the answer is the same every time."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Answering repeated questions, even at midnight</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Most customer messages are not new questions; they are the same old ones: what are the working hours, how much is hair colour, how long does delivery take, do you have a free slot? AI can answer these questions, even at midnight, even while you sleep. The customer gets an answer, and you wake up to a ready list."
+        },
+        {
+          "t": "p",
+          "html": "But the condition is that the answers come from your information, not from the bot's guesses. The bot must say only what is written on your site or in your list. If the price changed and the list is not updated, the bot will give the wrong price with full confidence. AI with correct information is useful, and with old information it is dangerous."
+        },
+        {
+          "t": "p",
+          "html": "And always leave a way to reach a human. An angry customer, a customer whose money was not refunded, or a customer whose question is not on the list must not face a wall of bot. Put a \"talk to support\" button beside the bot, and make sure someone reads those messages. A bot with no way out drives customers away."
+        },
+        {
+          "t": "p",
+          "html": "Look every week at the questions the bot answered. Which questions repeated? Which answers were wrong? That weekly look keeps your information fresh and makes the bot better. A bot nobody looks at slowly drifts away from reality."
+        },
+        {
+          "t": "p",
+          "html": "Teach the bot the customers' language, not the language of books. A customer writes \"how much is hair colour?\" and the bot must understand that very question. If the bot only understands formal language, it will not answer half the questions. Collect the customers' real questions and give those to the bot. Real language comes from real messages, not from a list you guessed."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Helping with content and search on the site</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Writing product text is the hardest job of a small shop owner. You have ten products, and each one needs a few lines that are both correct and lead the customer to buy. AI can give you a draft: from the product features you give it, it builds an orderly text. But do not publish the draft as it is; read it, fix it, and give it your own tone."
+        },
+        {
+          "t": "p",
+          "html": "Search is another good place for AI. The customer writes \"comfortable shoes for work\", and the site's simple search finds nothing, because the word \"comfortable\" is in no product name. Smart search understands the meaning and shows the closest products. This is where AI lifts sales, without the customer ever knowing AI is at work."
+        },
+        {
+          "t": "p",
+          "html": "Set one rule for content: AI gives the draft and a human approves it. Nothing gets published without you reading it. The reason is simple: the bot may write a feature your product does not have, or give a wrong price. One wrong line in a product text damages both the sale and the trust. Our <a href=\"/en/articles/shop-content-that-sells/\">content for a small shop</a> article explains where good text starts."
+        },
+        {
+          "t": "p",
+          "html": "Make the bot's tone your tone. The customer must feel they are talking with your business, not with a generic robot. If your tone is warm, write warm answers, and if it is formal, write formal answers. A bot with a foreign tone pushes the customer away, even when its answer is right."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">The miracle is not in the tool; it is in putting the tool in the right place.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Recommending things to the customer</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "\"Customers who bought this also bought this\" is a familiar sentence. Recommending is one of the oldest jobs in selling, and AI does it on the site: related products, add-ons, and things customers usually buy together. A good recommendation guides the customer and makes the basket bigger."
+        },
+        {
+          "t": "p",
+          "html": "But recommendations have rules too: they must be relevant, few, and not in the way. Five crowded suggestions under every product tire the customer, and two right ones help. And build recommendations on real purchases, not on guesses. If you have little data, a manual recommendation with a few simple rules is better than a wrong smart one."
+        },
+        {
+          "t": "p",
+          "html": "For a service business, a recommendation means something else: the add-on service. A customer who had hair colour, offer the next hair care appointment. A customer who had a visit, remind them of the follow-up session. AI can time these offers, but their text and tone must be yours."
+        },
+        {
+          "t": "p",
+          "html": "Do not mix recommendations with discounts. A good recommendation brings the customer to something they need, and a discount brings them to something that got cheaper. If every recommendation comes with a discount, the customer learns not to buy without one, and your price slowly loses its value. Build recommendations on need and keep discounts separate, for the moments when you genuinely want to move sales."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What is hype and what is real</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "AI adverts usually make three promises: double sales, no human staff, and in one week. Read all three with doubt. AI does not double sales; it answers repeated questions and brings the customer to a decision faster. That is good, but it is not a miracle."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>\"No human staff\":</strong> the bot answers repeated questions, but an unhappy customer, a customer in a hurry, and important decisions still need a human.",
+            "<strong>\"In one week\":</strong> starting a bot is fast, but fixing the information, testing the answers and training the team takes time.",
+            "<strong>\"It understands everything\":</strong> a bot sometimes gives a wrong answer with full confidence. The fix is a clear source and human review.",
+            "<strong>\"It is cheap\":</strong> the tool costs little, but count the cost of keeping information updated, watching the answers, and fixing them too."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "And one note about data: do not hand customer information to any tool without thinking. A customer's name, number and purchase history are a trust. Before connecting any AI tool, read where the data goes and who keeps it. If the answer is not clear, do not connect that tool."
+        },
+        {
+          "t": "p",
+          "html": "When you weigh the price of an AI tool, count the whole cost: the tool subscription, the time to update information, the time to review answers, and the time to train the team. A cheap tool with old information ends up expensive. An expensive tool with correct information ends up cheap. Do not judge the price by the monthly subscription alone."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Where to start</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If you want to start, start with one job, not five. The best start for most small businesses is answering repeated questions: write down the ten questions customers always ask, write the correct answer to each one, and start the bot with only those ten answers. Wait a month and see which questions it answered and where it went wrong."
+        },
+        {
+          "t": "p",
+          "html": "Then take the second step: either make search smarter, or give content drafts to the bot. Judge each step separately: did it cut your work? Did it make customers happier? If the answer is no, fix that step instead of adding a new one. AI on a small site works when it starts small and thinks big. For that small start, see dadmor's <a href=\"/en/services/ai-agent/\">AI agent</a> service."
+        },
+        {
+          "t": "p",
+          "html": "Starting small means failing small. If the bot answers ten questions wrong, ten customers are unhappy, not a hundred. If the bot starts five jobs at once and does all of them wrong, the whole site is questioned. That is why the first step should be small, and the bot should be trusted with more work little by little, like a new employee. Every step that works earns the next step."
+        },
+        {
+          "t": "p",
+          "html": "And do not judge the result only by feeling; judge it by your own work. Are the repeated messages fewer? Does the customer get an answer faster? If the answer is yes, the bot is working. If the answer is no, the problem is either the information or the bot's place. Fix that one place."
+        },
+        {
+          "t": "p",
+          "html": "One more rule for the start: keep the bot's job written down. Write what it answers, what it never answers, and where it hands the customer to a human. That one page is the bot's job description, and when the bot grows, the page grows with it. A bot without a written job slowly takes jobs it was never given."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "AI, sized to your business"
+        },
+        {
+          "t": "p",
+          "html": "If one repeated job on your site takes your time every day, dadmor's <a href=\"/en/services/ai-agent/\">AI agent</a> automates that one job, with your information and a way to reach a human. We start small, then grow."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "AI agent service",
+              "href": "/en/services/ai-agent/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a shop counter with products and a notebook being written in\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what should I write so it sells?</h3><span class=\"art-card-excerpt\">A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does AI replace human support?</h3><p>No. It answers repeated questions and cuts routine work, but an unhappy customer, a money problem and important decisions still need a human. A good bot brings the customer to the right human faster.</p></div><div class=\"art-faq-item\"><h3>Does a small site need AI?</h3><p>Only when you have a real repeated job. If you answer the same question ten times a day, or have ten products with no text, AI helps. If you have no such job, fix the site first.</p></div><div class=\"art-faq-item\"><h3>What about wrong answers?</h3><p>A bot sometimes gives a wrong answer with full confidence. The fix is that answers come only from your information, the bot has a source, and a human reviews the answers. Never leave a bot unsupervised.</p></div><div class=\"art-faq-item\"><h3>What happens to customer data?</h3><p>Customer information is a trust. Before connecting any tool, read where the data goes, who keeps it, and how it can be deleted. Do not give sensitive information to a tool.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}
