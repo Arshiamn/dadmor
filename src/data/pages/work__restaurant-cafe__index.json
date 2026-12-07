@@ -1,0 +1,71 @@
+{
+  "path": "work/restaurant-cafe/index.html",
+  "lang": "fa",
+  "title": "سفره | dadmor",
+  "description": "سفره یک رستوران کافه کامل است: منوی دیجیتال با عکس و قیمت هر غذا، رزرو میز با انتخاب روز و ساعت، و سفارش آنلاین با پیگیری سفارش، همه در یک دنیای گرم و اشتها آور.",
+  "canonical": "https://dadmor.com/work/restaurant-cafe/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/restaurant-cafe/",
+    "en": "https://dadmor.com/en/work/restaurant-cafe/",
+    "x-default": "https://dadmor.com/work/restaurant-cafe/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "سفره | dadmor",
+    "description": "سفره یک رستوران کافه کامل است: منوی دیجیتال با عکس و قیمت هر غذا، رزرو میز با انتخاب روز و ساعت، و سفارش آنلاین با پیگیری سفارش، همه در یک دنیای گرم و اشتها آور.",
+    "url": "https://dadmor.com/work/restaurant-cafe/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">سفره</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"restaurant-cafe\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "کار شما می تواند مورد بعدی باشد"
+        },
+        {
+          "t": "p",
+          "html": "اول Scope را روشن کنیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآوردگر پروژه",
+              "href": "/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
