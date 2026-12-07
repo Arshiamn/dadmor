@@ -96,6 +96,15 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       images: [{ src: "/img/diba-home.jpg", alt: "صفحه اصلی دیبا، ورودی تمام صفحه با فیلم عروس", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.jpg", alt: "واژه عروس با حروف بسیار بزرگ در صفحه اصلی دیبا", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.jpg", alt: "لوک بوک مزون دیبا، لاین یاس با تور دانتل در قاب طلایی", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.jpg", alt: "رزرو جلسه در دیبا، شمارش معکوس تا روز عروسی", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
     },
     {
+      slug: 'coffee-shop',
+      category: 'website',
+      title: "ناکافی",
+      kind: "قالب دادمور · فروشگاه قهوه",
+      desc: "ناکافی فروشگاه قهوه واقعی است که روی ووکامرس بالا بود؛ دادمور آن را به یک قالب فروشگاهی کامل تبدیل کرد: پنج ترکیب قهوه با پروفایل رست و درصد عربیکا و روبوستا، انتخاب وزن ۲۵۰ گرم و یک کیلوگرم، سبد و تسویه با کد پیگیری، و وبلاگ قهوه با مقاله های واقعی همان فروشگاه.",
+      labels: ["فروشگاه پنج ترکیب قهوه با پروفایل طعمی هر ترکیب: درصد عربیکا و روبوستا، کافئین، اسیدیته و بادی، با انتخاب وزن ۲۵۰ گرم یا یک کیلوگرم و قیمت هر وزن", "سبد خرید و تسویه کامل با کد پیگیری برای هر سفارش، و صفحه پیگیری سفارش با شماره موبایل و کد پیگیری", "وبلاگ قهوه با ۱۶ مقاله واقعی فروشگاه، مشاوره انتخاب قهوه، صفحه درباره ما با داستان برند و پرسش های پرتکرار"],
+      images: [{ src: "/img/coffee-shop-home.jpg", alt: "صفحه اصلی ناکافی، فروشگاه قهوه با بنر آسمان شب", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "فروشگاه ناکافی، ترکیب های قهوه با فیلتر هدف و کافئین", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "صفحه ترکیب مطالعه در ناکافی، پروفایل طعمی و انتخاب وزن", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
+    },
+    {
       slug: 'tehran-poster-biennale',
       category: 'uiux',
       title: "دوسالانه‌ی پوستر تهران",
@@ -329,6 +338,15 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to the wedding day.",
       labels: ["A full-screen film entry with the bride’s film, and an interactive lookbook of the three maison lines Yas, Parnian and Shida, with dress rental, sizes and the rental price of each line", "A real weddings portfolio with a before and after colour grading slider on a single frame, a wedding day timeline and letters from brides", "Photo and film packages, booking a fitting and consultation session with a countdown to the wedding day and a tracking code, and a booking tracking page"],
       images: [{ src: "/img/diba-home.jpg", alt: "Diba home page, a full-screen film entry with the bride’s film", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.jpg", alt: "The word Aroos, meaning bride, set at a giant scale on the Diba home page", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.jpg", alt: "The Diba maison lookbook, the Yas line with a lace veil in a gold arch frame", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.jpg", alt: "Booking a session in Diba, the countdown to the wedding day", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
+    },
+    {
+      slug: 'coffee-shop',
+      category: 'website',
+      title: "Nakafi",
+      kind: "Dadmor template · Coffee shop",
+      desc: "Nakafi is a real coffee shop that ran on WooCommerce; Dadmor rebuilt it as a complete store template: five coffee blends with roast profiles and arabica and robusta percentages, 250 gram and 1 kilogram packs, cart and checkout with a tracking code, and a coffee blog with the shop's real articles.",
+      labels: ["A shop of five coffee blends with each blend's taste profile: arabica and robusta percentages, caffeine, acidity and body, with a choice of 250 gram or 1 kilogram packs and the price of each pack", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number and tracking code", "A coffee blog with 16 real articles from the shop, a coffee choosing consultation, an about page with the brand story, and frequently asked questions"],
+      images: [{ src: "/img/coffee-shop-home.jpg", alt: "Nakafi home page, a coffee shop under a night sky banner", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "The Nakafi shop, coffee blends with purpose and caffeine filters", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "The Study blend page in Nakafi, taste profile and pack selection", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'tehran-poster-biennale',
