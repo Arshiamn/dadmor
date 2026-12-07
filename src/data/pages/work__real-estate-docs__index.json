@@ -1,7 +1,7 @@
 {
   "path": "work/real-estate-docs/index.html",
   "lang": "fa",
-  "title": "مستندسازی قالب آشیانه | dadmor",
+  "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
   "description": "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/real-estate-docs/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "مستندسازی قالب آشیانه | dadmor",
+    "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
     "description": "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/real-estate-docs/",
     "image": "https://dadmor.com/og.png",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">مستندسازی قالب آشیانه</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری مشاور املاک آشیانه</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

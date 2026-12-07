@@ -1,7 +1,7 @@
 {
   "path": "en/work/language-institute/index.html",
   "lang": "en",
-  "title": "Goyesh Language Institute | dadmor",
+  "title": "Goyesh language institute business plan | dadmor",
   "description": "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/language-institute/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Goyesh Language Institute | dadmor",
+    "title": "Goyesh language institute business plan | dadmor",
     "description": "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/language-institute/",
     "image": "https://dadmor.com/og.png",
@@ -25,7 +25,7 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "Goyesh Language Institute",
+      "name": "Goyesh language institute business plan",
       "description": "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       "url": "https://dadmor.com/en/work/language-institute/",
       "inLanguage": "en-US",
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Goyesh Language Institute",
+          "name": "Goyesh language institute business plan",
           "item": "https://dadmor.com/en/work/language-institute/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Goyesh Language Institute</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Goyesh language institute business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

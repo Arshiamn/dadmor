@@ -125,7 +125,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'clinic',
       category: 'documentation',
-      title: "کلینیک دندان‌پزشکی لبخند",
+      title: "برنامه تجاری کلینیک دندانپزشکی لبخند",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار کلینیک دندانپزشکی لبخند: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
       labels: ["کسب و کار مستندشده: لبخند — کلینیک دندانپزشکی در جردن تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -135,7 +135,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'honey-shop',
       category: 'documentation',
-      title: "فروشگاه عسل و خشکبار کندو",
+      title: "برنامه تجاری فروشگاه عسل و خشکبار کندو",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: کندو — فروشگاه عسل و خشکبار در تجریش تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -145,7 +145,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'salon',
       category: 'documentation',
-      title: "سالن زیبایی مروارید",
+      title: "برنامه تجاری سالن زیبایی مروارید",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: مروارید — سالن زیبایی در الهیه تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -155,7 +155,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'language-institute',
       category: 'documentation',
-      title: "آموزشگاه زبان گویش",
+      title: "برنامه تجاری آموزشگاه زبان گویش",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: گویش — آموزشگاه زبان در میرداماد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -246,7 +246,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'restaurant-docs',
       category: 'documentation',
-      title: "مستندسازی قالب سفره",
+      title: "برنامه تجاری رستوران سفره",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار رستوران سفره: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
       labels: ["کسب و کار مستندشده: سفره — رستوران و کافه در سعادت آباد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -256,7 +256,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'real-estate-docs',
       category: 'documentation',
-      title: "مستندسازی قالب آشیانه",
+      title: "برنامه تجاری مشاور املاک آشیانه",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: آشیانه — آژانس املاک در ونک تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -266,7 +266,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'gym-docs',
       category: 'documentation',
-      title: "مستندسازی قالب توان",
+      title: "برنامه تجاری باشگاه توان",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: توان — باشگاه و فیتنس در شهرک غرب تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -276,7 +276,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'online-shop-docs',
       category: 'documentation',
-      title: "مستندسازی قالب لیانا",
+      title: "برنامه تجاری فروشگاه اینترنتی لیانا",
       kind: "مستندسازی کسب و کار",
       desc: "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: لیانا — فروشگاه اینترنتی آرایشی و زیبایی", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
@@ -369,7 +369,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'clinic',
       category: 'documentation',
-      title: "Labkhand Dental Clinic",
+      title: "Labkhand dental clinic business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       labels: ["Business documented: Labkhand — a dental clinic in Jordan, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -379,7 +379,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'honey-shop',
       category: 'documentation',
-      title: "Kandoo Honey and Dry Fruits Shop",
+      title: "Kandoo honey and dry fruits shop business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Kandoo — a honey and dry fruits shop in Tajrish, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -389,7 +389,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'salon',
       category: 'documentation',
-      title: "Morvarid Beauty Salon",
+      title: "Morvarid beauty salon business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Morvarid — a beauty salon in Elahiyeh, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -399,7 +399,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'language-institute',
       category: 'documentation',
-      title: "Goyesh Language Institute",
+      title: "Goyesh language institute business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Goyesh — a language institute in Mirdamad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -490,7 +490,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'restaurant-docs',
       category: 'documentation',
-      title: "Sofreh template documentation",
+      title: "Sofreh restaurant business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       labels: ["Business documented: Sofreh — a restaurant and café in Saadat Abad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -500,7 +500,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'real-estate-docs',
       category: 'documentation',
-      title: "Ashiane template documentation",
+      title: "Ashiane real-estate agency business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Ashiane — a real-estate agency in Vanak, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -510,7 +510,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'gym-docs',
       category: 'documentation',
-      title: "Tavan template documentation",
+      title: "Tavan gym business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Tavan — a gym and fitness club in Shahrak-e Gharb, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
@@ -520,7 +520,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'online-shop-docs',
       category: 'documentation',
-      title: "Liana template documentation",
+      title: "Liana online shop business plan",
       kind: "Business documentation",
       desc: "Business documentation for the Liana online cosmetics shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Liana — an online cosmetics and beauty store", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],

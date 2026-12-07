@@ -1,7 +1,7 @@
 {
   "path": "work/salon/index.html",
   "lang": "fa",
-  "title": "سالن زیبایی مروارید | dadmor",
+  "title": "برنامه تجاری سالن زیبایی مروارید | dadmor",
   "description": "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/salon/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "سالن زیبایی مروارید | dadmor",
+    "title": "برنامه تجاری سالن زیبایی مروارید | dadmor",
     "description": "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/salon/",
     "image": "https://dadmor.com/og.png",
@@ -25,7 +25,7 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "سالن زیبایی مروارید",
+      "name": "برنامه تجاری سالن زیبایی مروارید",
       "description": "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       "url": "https://dadmor.com/work/salon/",
       "inLanguage": "fa-IR",
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "سالن زیبایی مروارید",
+          "name": "برنامه تجاری سالن زیبایی مروارید",
           "item": "https://dadmor.com/work/salon/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">سالن زیبایی مروارید</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری سالن زیبایی مروارید</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

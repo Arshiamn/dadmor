@@ -1,7 +1,7 @@
 {
   "path": "en/work/online-shop-docs/index.html",
   "lang": "en",
-  "title": "Liana template documentation | dadmor",
+  "title": "Liana online shop business plan | dadmor",
   "description": "Business documentation for the Liana online cosmetics shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/online-shop-docs/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Liana template documentation | dadmor",
+    "title": "Liana online shop business plan | dadmor",
     "description": "Business documentation for the Liana online cosmetics shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/online-shop-docs/",
     "image": "https://dadmor.com/og.png",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Liana template documentation</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Liana online shop business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

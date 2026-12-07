@@ -1,7 +1,7 @@
 {
   "path": "work/gym-docs/index.html",
   "lang": "fa",
-  "title": "مستندسازی قالب توان | dadmor",
+  "title": "برنامه تجاری باشگاه توان | dadmor",
   "description": "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/gym-docs/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "مستندسازی قالب توان | dadmor",
+    "title": "برنامه تجاری باشگاه توان | dadmor",
     "description": "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/gym-docs/",
     "image": "https://dadmor.com/og.png",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">مستندسازی قالب توان</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری باشگاه توان</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

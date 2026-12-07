@@ -1,7 +1,7 @@
 {
   "path": "en/work/clinic/index.html",
   "lang": "en",
-  "title": "Labkhand Dental Clinic | dadmor",
+  "title": "Labkhand dental clinic business plan | dadmor",
   "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
   "canonical": "https://dadmor.com/en/work/clinic/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Labkhand Dental Clinic | dadmor",
+    "title": "Labkhand dental clinic business plan | dadmor",
     "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
     "url": "https://dadmor.com/en/work/clinic/",
     "image": "https://dadmor.com/og.png",
@@ -25,7 +25,7 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "Labkhand Dental Clinic",
+      "name": "Labkhand dental clinic business plan",
       "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       "url": "https://dadmor.com/en/work/clinic/",
       "inLanguage": "en-US",
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Labkhand Dental Clinic",
+          "name": "Labkhand dental clinic business plan",
           "item": "https://dadmor.com/en/work/clinic/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Labkhand Dental Clinic</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Labkhand dental clinic business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

@@ -1,7 +1,7 @@
 {
   "path": "en/work/real-estate-docs/index.html",
   "lang": "en",
-  "title": "Ashiane template documentation | dadmor",
+  "title": "Ashiane real-estate agency business plan | dadmor",
   "description": "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/real-estate-docs/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Ashiane template documentation | dadmor",
+    "title": "Ashiane real-estate agency business plan | dadmor",
     "description": "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/real-estate-docs/",
     "image": "https://dadmor.com/og.png",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ashiane template documentation</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Ashiane real-estate agency business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

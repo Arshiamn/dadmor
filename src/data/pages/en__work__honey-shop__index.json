@@ -1,7 +1,7 @@
 {
   "path": "en/work/honey-shop/index.html",
   "lang": "en",
-  "title": "Kandoo Honey and Dry Fruits Shop | dadmor",
+  "title": "Kandoo honey and dry fruits shop business plan | dadmor",
   "description": "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/honey-shop/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Kandoo Honey and Dry Fruits Shop | dadmor",
+    "title": "Kandoo honey and dry fruits shop business plan | dadmor",
     "description": "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/honey-shop/",
     "image": "https://dadmor.com/og.png",
@@ -25,7 +25,7 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "Kandoo Honey and Dry Fruits Shop",
+      "name": "Kandoo honey and dry fruits shop business plan",
       "description": "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       "url": "https://dadmor.com/en/work/honey-shop/",
       "inLanguage": "en-US",
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Kandoo Honey and Dry Fruits Shop",
+          "name": "Kandoo honey and dry fruits shop business plan",
           "item": "https://dadmor.com/en/work/honey-shop/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Kandoo Honey and Dry Fruits Shop</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Kandoo honey and dry fruits shop business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

@@ -1,7 +1,7 @@
 {
   "path": "work/online-shop-docs/index.html",
   "lang": "fa",
-  "title": "مستندسازی قالب لیانا | dadmor",
+  "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
   "description": "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/online-shop-docs/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "مستندسازی قالب لیانا | dadmor",
+    "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
     "description": "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/online-shop-docs/",
     "image": "https://dadmor.com/og.png",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">مستندسازی قالب لیانا</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری فروشگاه اینترنتی لیانا</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },
