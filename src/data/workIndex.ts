@@ -110,6 +110,15 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه‌ی اصلی وب‌سایت دوسالانه‌ی پوستر تهران", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه‌ی روز اول دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه‌ی هنرمندان دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }],
     },
     {
+      slug: 'obscura',
+      category: 'uiux',
+      title: "ابسکورا",
+      kind: "نمونه طراحی رابط و تجربه کاربری · فروشگاه اینترنتی لباس",
+      desc: "ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده‌گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام‌صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.",
+      labels: ["صفحه اصلی با تیتر بسیار بزرگ، تصویر قهرمان تمام‌صفحه و نوار متحرک در دنیای تیره و آینده‌گرا", "بخش دراپ با کارت محصول، انتخاب سایز، تعداد و افزودن به سبد خرید", "نسخه موبایل با همان زبان بصری، تیتر بزرگ و ناوبری پایین صفحه"],
+      images: [{ src: "/img/obscura-home-fa.jpg", alt: "صفحه اصلی ابسکورا، فروشگاه اینترنتی لباس در دنیای تیره و آینده‌گرا", webp: "/img/obscura-home-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop-fa.jpg", alt: "صفحه دراپ ابسکورا، دراپ ۰۰۸ با انتخاب سایز و افزودن به سبد خرید", webp: "/img/obscura-drop-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile-fa.jpg", alt: "نسخه موبایل صفحه اصلی ابسکورا", webp: "/img/obscura-home-mobile-fa.webp", w: 390, h: 600 }],
+    },
+    {
       slug: 'clinic',
       category: 'documentation',
       title: "کلینیک دندان‌پزشکی لبخند",
@@ -216,6 +225,15 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403.",
       labels: ["Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance", "The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms"],
       images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", w: 3712, h: 2320 }],
+    },
+    {
+      slug: 'obscura',
+      category: 'uiux',
+      title: "OBSCURA",
+      kind: "UI/UX design sample · Fashion e-commerce",
+      desc: "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
+      labels: ["Homepage with oversized type, a full-screen hero and a moving marquee in a dark, futuristic world", "Drop section with a product card, size selection, quantity and add to cart", "Mobile version in the same visual language, with oversized type and bottom navigation"],
+      images: [{ src: "/img/obscura-home.jpg", alt: "OBSCURA home page, a fashion e-commerce store in a dark, futuristic world", webp: "/img/obscura-home.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop.jpg", alt: "OBSCURA drop page, drop 008 with size selection and add to cart", webp: "/img/obscura-drop.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile.jpg", alt: "OBSCURA home page on mobile", webp: "/img/obscura-home-mobile.webp", w: 390, h: 600 }],
     },
     {
       slug: 'clinic',
