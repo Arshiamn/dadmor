@@ -1,0 +1,453 @@
+{
+  "path": "en/articles/site-not-indexed-google/index.html",
+  "lang": "en",
+  "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
+  "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing; fix the cause and request indexing the right way.",
+  "canonical": "https://dadmor.com/en/articles/site-not-indexed-google/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/site-not-indexed-google/",
+    "en": "https://dadmor.com/en/articles/site-not-indexed-google/",
+    "x-default": "https://dadmor.com/articles/site-not-indexed-google/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
+    "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing; fix the cause and request indexing the right way.",
+    "url": "https://dadmor.com/en/articles/site-not-indexed-google/",
+    "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+    "image:width": "1200",
+    "image:height": "600",
+    "locale": "en_US"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Why is my site not showing on Google? From checking to requesting indexing",
+      "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+      "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing; fix the cause and request indexing the right way.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/site-not-indexed-google/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "My site is new; how long should I wait?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says it takes a few weeks for it to find a new site. If nothing comes up after a few days with a site: search, that is normal; first make sure the page gives no error and you have not blocked crawling, then wait."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nothing comes up with site:; does that mean the page is definitely not indexed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Google itself says a site: search does not show every indexed address. The exact verdict comes from the URL inspection tool in Search Console."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I requested indexing but the page still has not come up; what do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A request does not guarantee indexing, and there is a daily limit too. First look in Search Console to see why the page was left out, and fix that; repeating the request without fixing the cause changes nothing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My page is indexed but I do not see it in the results; what is the problem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is no longer an indexing problem; it is a showing problem. The page is in the index, but Google does not show it for that search. The work here is content and SEO, not a fresh indexing request."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why is my site not showing on Google? From checking to requesting indexing",
+          "item": "https://dadmor.com/en/articles/site-not-indexed-google/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Why is my site not showing on Google?</li></ol></nav>",
+      "class": "",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">SEO and visibility</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Why is my site not showing on Google? From checking to requesting indexing</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">The site is up, you type its name into Google, and nothing comes up. There is no error, no broken page; it is as if Google does not know your site. Many owners of new sites have felt this, and most of the time the cause is one small thing that can be fixed.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>6 December 2026</span><span aria-hidden=\"true\">·</span><span>9 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">First make sure you really are not showing</a></li><li><a href=\"#sec-2\">Google works in three stages: crawling, indexing, showing</a></li><li><a href=\"#sec-3\">Six common causes that keep a page out of Google</a></li><li><a href=\"#sec-4\">Find the exact cause with Search Console</a></li><li><a href=\"#sec-5\">Fix the problem and request indexing</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Not showing has three stages: crawling, indexing and showing; first work out which stage your page is stuck at.</li><li>The most common causes are these: the site is new, Google has not found it yet, robots.txt or noindex is blocking it, or the page has been judged a duplicate.</li><li>With Search Console and the URL inspection tool you can see the exact cause, and request indexing after fixing the problem; but Google guarantees the indexing of no page.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "When a site has just gone up, the first thing its owner does is type its name into Google. When nothing comes up, the fear starts: what if the site is broken, what if the money was wasted. Most of the time it is neither; Google has not seen the site yet, or something is blocking it somewhere."
+        },
+        {
+          "t": "p",
+          "html": "This article does not guess; it walks step by step with Google's own tools: first it finds out whether your page is really lost, then it shows which stage it is stuck at, and in the end it says what to do after fixing the problem."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">First make sure you really are not showing</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before anything else, do two simple searches:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>A site: search:</strong> type site: into Google, then your site address. If your pages come up, Google has them and the problem is somewhere else.",
+            "Search the page's full address: search the exact address of the page. If it comes up, the page is in Google's index.",
+            "The URL inspection tool in Search Console: type the address into the bar at the top of Search Console; Google says plainly whether the page is indexed or not."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Get two things clear right here. First, a site: search does not show every indexed page, so its coming up empty is not a final verdict. Second, a page that is not indexed and a page that is indexed but not high in the results are two different problems; this article solves the first, and the second is the work of SEO and content and is not fixed by one technical change."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Google works in three stages: crawling, indexing, showing</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Google itself explains that search works in three stages, and not every page passes all three:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Crawling:</strong> Google has to be able to reach the page and read its content. If the way is closed, the page is not seen at all.",
+            "<strong>Indexing:</strong> Google decides whether to keep the page in its index or not. Being crawled does not mean being indexed.",
+            "<strong>Showing:</strong> an indexed page only comes up in the results when it matches the user's search and has the quality it needs."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Fixing the problem depends on which stage the page is stuck at. A page that has not been crawled needs a way to reach it; a page that has been crawled but not indexed needs its reason read in Search Console; a page that is indexed but not shown has a showing problem, not an indexing one."
+        },
+        {
+          "t": "p",
+          "html": "Google says plainly that it guarantees no page that it will crawl, index or show it, and money cannot buy crawling or ranking either. So the goal is not to force Google; the goal is to leave the way open and ask Google itself the reason it is stuck."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Six common causes that keep a page out of Google</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Most of the time the cause is one of these six:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The site is new.</strong> Google itself says the most common cause of a site not showing is that it is still very new and Google has not had the chance to find it; for a new site, waiting a few weeks is normal.",
+            "<strong>Google has not found the page.</strong> If no site links to you and the page is not in the sitemap, the crawler has no way to it.",
+            "<strong>robots.txt is blocking the crawler.</strong> One wrong line in this file can take the whole site, or one part of it, out of Google's reach.",
+            "<strong>A noindex tag is on the page.</strong> Sometimes a theme or a plugin puts this tag there and the site owner does not know.",
+            "<strong>A server error or a login page.</strong> If the site gives an error when crawled, or the page sits behind a login, Google cannot read it. Open the site in an incognito window; if you cannot see it without logging in either, neither can Google.",
+            "<strong>The page has been judged a duplicate.</strong> When several addresses have the same content, Google picks one and does not bring the rest into the index. Sometimes the page has been crawled but Google has decided not to index it for now."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "One rule for guessing where the problem is: if one page is lost, the cause usually belongs to that same page; if all the pages are lost, the cause usually belongs to the whole site, such as robots.txt or a server error."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Google guarantees the indexing of no page; what you can do is leave the crawler's way open and ask Google itself the reason it is stuck.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Find the exact cause with Search Console</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Do not guess; ask Google's own tool. Search Console is free, and for a site with under 500 pages the URL inspection tool is usually enough on its own."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>URL inspection:</strong> type the page address into the bar at the top of Search Console and read the result; Google says whether the page is indexed or not, and if not, what the reason is.",
+            "<strong>The page indexing report:</strong> in the Indexing section and then Pages, see for what reason each address was left out: blocked by robots.txt, a noindex tag, a server error, a redirect, a duplicate, or crawled but not indexed.",
+            "<strong>Test the live URL:</strong> see how Google sees the page right now; if the page sits behind a login or gives an error, it shows up right here."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The inspection result is not the final verdict: Google says this test does not check duplication or the canonical address, and no test guarantees that the page will be indexed. But for finding the cause, it is the best place to start."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Fix the problem and request indexing</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Once the cause is known, the order of work is this:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Fix the cause:</strong> open the way in robots.txt, remove the wrong noindex, fix the server error, or connect the duplicate page to one canonical address.",
+            "<strong>Confirm the fix:</strong> record the fix in Search Console and ask for validation so Google looks at the page again.",
+            "<strong>Have the sitemap registered:</strong> register the sitemap in Search Console and introduce the important addresses to Google right there.",
+            "<strong>Request indexing for the important pages:</strong> Google says a request is usually reviewed in about a day, but it does not guarantee indexing, and there is a daily limit on requests too."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "After the request, wait. Repeating the request over and over does not make anything faster; if the page still has not come up, read the cause again in Search Console instead of repeating the same request."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A site that does not show on Google usually has one of three states: Google has not found it yet, something is blocking crawling or indexing, or the page has been judged a duplicate. First use a site: search and the URL inspection tool to find out which state it is, then fix the cause and request indexing. This very week dadmor walked this same path with Bing: it registered the site, sent the sitemap and submitted the pages for indexing. Google works the same way; leave the way open, ask for the reason, and wait."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If your site was just built and is not on Google, first use the dadmor project estimator to pin down what your site needs so your Brief and rough range become clear. In our website building service, the sitemap and the technical settings are done right from the start, and the written Scope sets its final list."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>My site is new; how long should I wait?</h3><p>Google says it takes a few weeks for it to find a new site. If nothing comes up after a few days with a site: search, that is normal; first make sure the page gives no error and you have not blocked crawling, then wait.</p></div><div class=\"art-faq-item\"><h3>Nothing comes up with site:; does that mean the page is definitely not indexed?</h3><p>Not necessarily. Google itself says a site: search does not show every indexed address. The exact verdict comes from the URL inspection tool in Search Console.</p></div><div class=\"art-faq-item\"><h3>I requested indexing but the page still has not come up; what do I do?</h3><p>A request does not guarantee indexing, and there is a daily limit too. First look in Search Console to see why the page was left out, and fix that; repeating the request without fixing the cause changes nothing.</p></div><div class=\"art-faq-item\"><h3>My page is indexed but I do not see it in the results; what is the problem?</h3><p>That is no longer an indexing problem; it is a showing problem. The page is in the index, but Google does not show it for that search. The work here is content and SEO, not a fresh indexing request.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}
