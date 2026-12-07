@@ -27,6 +27,14 @@
           {
             "text": "Marketing and content",
             "href": "/en/services/marketing-content/"
+          },
+          {
+            "text": "App and software development",
+            "href": "/en/services/app-development/"
+          },
+          {
+            "text": "AI agents and business automation",
+            "href": "/en/services/ai-agent/"
           }
         ]
       },
@@ -117,6 +125,14 @@
           {
             "text": "بازاریابی و تولید محتوا",
             "href": "/services/marketing-content/"
+          },
+          {
+            "text": "ساخت اپلیکیشن و نرم‌افزار",
+            "href": "/services/app-development/"
+          },
+          {
+            "text": "ایجنت هوشمند و هوشمندسازی کسب‌وکار",
+            "href": "/services/ai-agent/"
           }
         ]
       },

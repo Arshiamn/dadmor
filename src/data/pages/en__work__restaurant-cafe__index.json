@@ -1,0 +1,71 @@
+{
+  "path": "en/work/restaurant-cafe/index.html",
+  "lang": "en",
+  "title": "Sofreh | dadmor",
+  "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
+  "canonical": "https://dadmor.com/en/work/restaurant-cafe/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/restaurant-cafe/",
+    "en": "https://dadmor.com/en/work/restaurant-cafe/",
+    "x-default": "https://dadmor.com/work/restaurant-cafe/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Sofreh | dadmor",
+    "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
+    "url": "https://dadmor.com/en/work/restaurant-cafe/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Sofreh</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"restaurant-cafe\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "path": "en/services/app-development/index.html",
+  "lang": "en",
+  "title": "App and software development, scoped in writing before we start | dadmor",
+  "description": "Orders in a chat app, stock in a spreadsheet, bookings in a notebook. That scatter is where mistakes come from. We build web apps and software that run on the phone like an app, with price and deliverables settled in a written Scope before work starts.",
+  "canonical": "https://dadmor.com/en/services/app-development/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/app-development/",
+    "en": "https://dadmor.com/en/services/app-development/",
+    "x-default": "https://dadmor.com/services/app-development/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "App and software development, scoped in writing before we start | dadmor",
+    "description": "Orders in a chat app, stock in a spreadsheet, bookings in a notebook. That scatter is where mistakes come from. We build web apps and software that run on the phone like an app, with price and deliverables settled in a written Scope before work starts.",
+    "url": "https://dadmor.com/en/services/app-development/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "App and software development",
+        "description": "Orders in a chat app, stock in a spreadsheet, bookings in a notebook. That scatter is where mistakes come from. We build web apps and software that run on the phone like an app, with price and deliverables settled in a written Scope before work starts.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/en/services/app-development/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a web app, a PWA, and how is it different from a normal app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It opens in the phone's browser and can be installed on the home screen like an app, with no download from the App Store or Google Play. For booking, ordering and work panels the experience matches a normal app, and it is simpler and cheaper to build and maintain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Our data is in spreadsheets. Does it go into the system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If the Scope says so, yes. We take your files, check their structure, and import them before launch. Incomplete or inconsistent data has to be cleaned first, and that work is scoped separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "After handover, what if we want a new feature?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new feature means a new Scope: written down and priced first, then built. The three months of free support cover faults and questions about using the system, not building new features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who keeps our code and data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do. Source code, data and every account are handed over in your name, and your customers' data stays on your own accounts."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://dadmor.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://dadmor.com/en/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "App and software development",
+            "item": "https://dadmor.com/en/services/app-development/"
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/services/\">Services</a></li><li aria-current=\"page\">App and software development</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>App and software development</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "A customer calls to book. You write the name in a notebook, check stock in a spreadsheet, and send the confirmation in a chat app. One small slip between those three places means a lost booking or a wrong order. The right software puts that work in one place: price and deliverables settled in a written Scope before work starts, and the system stays in your hands after handover, not its builder's."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Work scattered across paper, spreadsheets and chat"
+        },
+        {
+          "t": "p",
+          "html": "Most people who come to us run their work across several tools: orders in a messaging app, accounts and stock in a spreadsheet, the day's plan on paper or in one person's head. It holds while the work is small. As orders and customers grow, the scatter becomes the source of error: information recorded twice, or nowhere, and nobody sees the whole picture."
+        },
+        {
+          "t": "p",
+          "html": "It plays out the same way. A simple report means lining up three files. One person being away stalls the work, because the method lives only with them. And every change in the process means explaining it to everyone again, from the top."
+        },
+        {
+          "t": "p",
+          "html": "We're Roxana Negaresh and Arshia Amani, and we've watched that film too many times. So we don't start any software without a written Scope: what's being built, what it costs, when it lands, all on paper first. For most businesses our route is a web app, a PWA: it installs and runs on the phone like an app, without your customers hunting for you in an app store. The code and accounts are yours, and the handover document comes with it, so the system stays in your hands after launch."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "This is for you if"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Your bookings, orders or appointments still run on calls, notebooks and chat, and mistakes and missed entries cost you money.",
+            "Your team has one clear, repeated job, such as taking orders, tracking stock or a daily report, and you want that job in one panel.",
+            "You want customers to book or order on their phone themselves, without an app store download."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Honestly, skip us if"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "A spreadsheet and a ready-made form already do the job at your current size. Custom software would be cost without benefit.",
+            "You need a native app on the App Store and Google Play from day one. Our route is web app and PWA; a native app, if it is truly needed, is a separate project with its own Scope and price.",
+            "Your process is not settled yet and changes every week. Settle the process first. Software does not organise an undefined process."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "How a build runs"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "Discover. Input: talking with you, and watching how the work actually runs today. Output: a brief and a draft scope. Owner: dadmor, with your answers.",
+            "Model. Input: the brief. Output: the map of jobs and data, meaning who records and tracks what, and where. Owner: dadmor; approval: you.",
+            "Design. Input: the approved map. Output: the panel's look and the key screens, on mobile and desktop. Owner: dadmor; feedback: you.",
+            "Build. Input: the approved design and real sample data. Output: a working system on staging, and a draft handover document. Owner: dadmor.",
+            "Launch and handover. Input: the system you approved. Output: the live system, a walkthrough, and the final handover document. Owner: dadmor; server and account access: you."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Deliverables"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "A web app or web software ready to use, on mobile and desktop.",
+            "An admin panel with separate access levels for your team's roles, as set out in the Scope.",
+            "The source code and every account, server, domain and services, in your name.",
+            "The handover document: how to do each daily job in the system, and where each part lives.",
+            "Three months of free support after handover, for faults and questions about using the system."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "What makes it bigger or smaller"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "What pushes the work from S to M to L: how many jobs and roles (customer, manager, stock keeper and the rest), how many screens and forms, which integrations (payment, SMS, calendar and other systems), and which reports you need.",
+            "Your existing data, spreadsheets and lists of customers and past orders, if it is going into the system: having it ready and tidy affects time and price directly.",
+            "From you we need: a clear account of how the work runs today, the starting data, server and account access, and one named person who can approve things.",
+            "What usually slows a build down: a process that changes mid-build, data that is incomplete or inconsistent, and feedback that arrives late."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "What the effort band means"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Band S, M or L, worked out with the estimator's rule table. The fixed price comes after we talk, in a written proposal."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A settled process and ready data move this band more than anything technical. And a band is not a price or a deadline. Both of those come after the scoping conversation, in writing."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "The fine print"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Our main route is web app and PWA, not a native app store app. If a native app is truly needed, it is a separate project, scoped and priced separately.",
+            "Software organises a process and puts it in one place; it does not fix a broken process. If your current method has a flaw, we fix that together during Discover, or we tell you building it is not worth it.",
+            "Importing large volumes of past data, such as years of orders and customers, is not part of this service unless the Scope says so.",
+            "Server and third-party service costs are yours, and every account stays in your name.",
+            "Free support runs for three months. After that, continued support and new features need their own written agreement.",
+            "We take on a limited number of projects at a time, so your start date depends on the room we have when you come to us."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Find out what yours would take"
+        },
+        {
+          "t": "p",
+          "html": "The estimator starts with this service already selected and gives you a brief you can print."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Start scoping your app",
+              "href": "/en/tools/estimator/?service=app-development",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Talk to us about the scope",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Proof"
+        },
+        {
+          "t": "p",
+          "html": "[Live sample to be added later]"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "FAQs"
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"app-development-faq-1-en\" data-faq-btn=\"None\">What is a web app, a PWA, and how is it different from a normal app?</button>"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "class": "",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "It opens in the phone's browser and can be installed on the home screen like an app, with no download from the App Store or Google Play. For booking, ordering and work panels the experience matches a normal app, and it is simpler and cheaper to build and maintain."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"app-development-faq-2-en\" data-faq-btn=\"None\">Our data is in spreadsheets. Does it go into the system?</button>"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "class": "",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "If the Scope says so, yes. We take your files, check their structure, and import them before launch. Incomplete or inconsistent data has to be cleaned first, and that work is scoped separately."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"app-development-faq-3-en\" data-faq-btn=\"None\">After handover, what if we want a new feature?</button>"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "class": "",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "A new feature means a new Scope: written down and priced first, then built. The three months of free support cover faults and questions about using the system, not building new features."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"app-development-faq-4-en\" data-faq-btn=\"None\">Who keeps our code and data?</button>"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "class": "",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "You do. Source code, data and every account are handed over in your name, and your customers' data stays on your own accounts."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

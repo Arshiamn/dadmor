@@ -1,0 +1,434 @@
+{
+  "path": "en/articles/abandoned-cart/index.html",
+  "lang": "en",
+  "title": "How do I win back abandoned carts?",
+  "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+  "canonical": "https://dadmor.com/en/articles/abandoned-cart/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/abandoned-cart/",
+    "en": "https://dadmor.com/en/articles/abandoned-cart/",
+    "x-default": "https://dadmor.com/articles/abandoned-cart/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How do I win back abandoned carts?",
+    "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+    "url": "https://dadmor.com/en/articles/abandoned-cart/",
+    "image": "https://dadmor.com/covers/cover-cart.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How do I win back abandoned carts?",
+      "image": "https://dadmor.com/covers/cover-cart.jpg",
+      "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/abandoned-cart/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do customers abandon their carts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mostly because of a late delivery cost, a long checkout, forced account creation, and doubt about whether the product is genuine and how returns work. Some people are only looking and never intended to buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a text reminder better than an email?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SMS is usually seen more but costs money; email is cheap but may never be opened. Choose the channel your customers are comfortable with, and do not send more than two reminders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is offering a discount to win a cart back a good idea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes, but not in the first message. If you offer a discount right away, the customer learns that abandoning the cart gets them a discount. Help first and answer questions; save the discount for the last step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is guest checkout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the customer buys without creating an account: they only give an address and a phone number, and that is it. It is the simplest change with the biggest effect, because forced account creation is one of the most common reasons for abandoning a cart."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How do I win back abandoned carts?",
+          "item": "https://dadmor.com/en/articles/abandoned-cart/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Abandoned cart</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How do I win back abandoned carts?</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">The customer looked at the product, added it to the cart, and left. They did not buy, and they said nothing. This customer is not unhappy; something simply stopped them at the last moment. An abandoned cart is good news: it means the customer came within one step of buying, and now only that one step is left.</p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-cart-card.webp\" alt=\"Article cover: a shopping cart with a parcel and a path leading back to the shop\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why do customers abandon the cart?</a></li><li><a href=\"#sec-2\">Make the cart comfortable first: a simple checkout</a></li><li><a href=\"#sec-3\">A reminder that is right and on time</a></li><li><a href=\"#sec-4\">Trust: what holds the customer at the last moment</a></li><li><a href=\"#sec-5\">Guest checkout and payment options</a></li><li><a href=\"#sec-6\">In short: where to start</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An abandoned cart means the customer came within one step of buying; the problem is usually the checkout, the delivery cost or a lack of trust, not the product itself.</li><li>The simplest win is simplifying the checkout: a short form, guest checkout, and a delivery cost that is clear from the start.</li><li>A good reminder is timely and respectful; neither pressure nor careless discounting.</li><li>Trust can be built at the last moment: a trust symbol, familiar payment methods and a clear returns policy.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Every shop knows this scene: a visitor arrives, looks at the product, adds it to the cart, and then disappears. The cart stays full and no purchase happens. The usual first reaction is that “customers are not serious” or “they are only checking prices”. Some of them really are like that; but many of them were serious and gave up at one small obstacle. The difference between a shop that wins abandoned carts back and one that does not is exactly this: the second one calls everyone “not serious”, and the first one goes looking for the obstacle."
+        },
+        {
+          "t": "p",
+          "html": "This article is about those obstacles, and about how to bring the customer back. We have no magic trick and no false promise; only steps that have worked in real shops: a simpler checkout, a proper reminder, more trust and more choices at payment. If your shop has many abandoned carts, the good news is that you have customers; you only need to make the way back easy for them."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why do customers abandon the cart?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before you fix anything, you need to know what is broken. Customers usually abandon carts for a few specific reasons, and most of these reasons have nothing to do with the product. The first reason is a delivery cost that appears too late. The customer saw the product price and accepted it, but on the last page they see delivery and tax added, and the final total differs from what they had in mind. That small surprise is enough for many people to close the page."
+        },
+        {
+          "t": "p",
+          "html": "The second reason is being forced to create an account. The customer wants to buy once, and you ask them to create an account, choose a password, verify their email, and only then buy. For a purchase that was supposed to take one minute, that is paperwork. The third reason is doubt: the customer is still not sure the product is genuine, what happens if it arrives broken, and how they get their money back. Doubt at the last moment is the strongest barrier to buying."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Late costs:</strong> delivery and extra charges appear on the last page and surprise the customer.",
+            "<strong>A long checkout:</strong> a long form, extra fields and forced account creation make buying tiring.",
+            "<strong>Doubt and distrust:</strong> the customer does not know whether the product is genuine, or who answers if something goes wrong.",
+            "<strong>Only looking:</strong> some people use the cart instead of a wish list; they cannot be won back, and they should not be chased.",
+            "<strong>A technical problem:</strong> the payment gateway errors, the page does not open properly on mobile, or the buy button does not work."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "One simple way to find out your own reason: buy from your own shop with your own phone. Not with a computer and not with the admin account; with a mobile, like a brand new customer. Wherever you get tired, the customer gets tired too. The article <a href=\"/en/articles/traffic-but-no-sales/\">Traffic but no sales?</a> walks this same path step by step and shows seven places to check."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Make the cart comfortable first: a simple checkout</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The best place to start is the checkout itself, because every abandoned cart left from here. The first rule is to show the final cost early. Show the delivery cost right away, on the cart page or even on the product page, so the customer decides with the final number, not with a surprise. If delivery is free above a certain order amount, write that there; sometimes a customer adds one more item to reach free delivery."
+        },
+        {
+          "t": "p",
+          "html": "The second rule is a short form. Ask the customer only for what is genuinely needed to send the order: name, phone number, address and payment method. Do not ask for date of birth, gender and “how did you hear about us” at checkout; those can be asked later, once they are a customer. Every extra field is an extra chance to give up."
+        },
+        {
+          "t": "p",
+          "html": "The fourth rule is saving the cart. Save the customer’s cart so that when they come back, the same cart is waiting where they left it. A customer who has to fill the cart again from scratch usually does not bother; but a customer whose cart is waiting for them continues with one tap. This saving works for guests as well as for account holders; the cart only needs to be tied to their browser or phone number. A cart that stays is a sale that happens later, not a sale that is lost."
+        },
+        {
+          "t": "p",
+          "html": "The third rule is mobile. Most of your customers buy on a phone, so test the checkout on a phone first: buttons should be big, fields should be easy to fill, and the payment page should not fall apart on a small screen. If the checkout is good on a computer and hard on a phone, you are losing most of your customers. One more simple test: try the checkout on a weak connection; if the page opens slowly or the gateway errors, the customer will not wait."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">A reminder that is right and on time</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A reminder is the art of bringing a customer back; but like any art, too much of it ruins it. A customer who abandoned a cart usually still remembers the product a few hours later, and one short reminder that same day has the best chance. A reminder should be a help, not pressure: “your cart is waiting for you”, with a button to return to the cart, works better than five messages with discounts and threats."
+        },
+        {
+          "t": "p",
+          "html": "The timing of the reminder matters more than how many you send. One reminder a few hours later, one the next day, and that is it. A third and fourth message usually stop helping; they only annoy, and the customer either turns notifications off or forgets the shop. The channel matters too: SMS is usually seen but costs money; email is cheap but may never be opened; browser notifications and WhatsApp sit between the two. Choose the channel your customers are genuinely comfortable with."
+        },
+        {
+          "t": "p",
+          "html": "In the reminder text, instead of offering a discount, first help the customer. Sometimes the customer abandoned the cart because they had a question and never got an answer: size, colour, delivery time, warranty. If the reminder answers the common question or shows a way to contact you, some of them come back on their own. Save the discount for last; if you offer a discount in the very first message, the customer learns that abandoning the cart is enough to get a discount."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Trust: what holds the customer at the last moment</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "At the moment of payment, the customer asks themselves one question: “If something goes wrong, what happens?” If they do not see the answer on that same page, they hesitate, and hesitation means abandoning the cart. Trust cannot be built with one sentence; it is built with small signs that together calm the customer down."
+        },
+        {
+          "t": "p",
+          "html": "The first sign is a <a href=\"/en/articles/payment-gateway-trust-symbol/\">trust symbol</a> and familiar payment methods. When a customer recognises the gateway and sees the trust symbol, they feel that if something goes wrong, there is somewhere to complain. The second sign is a clear returns policy: how many days you have to return, who pays for the return, and when the money comes back. Write these in short, clear sentences, not in a long legal text nobody reads."
+        },
+        {
+          "t": "p",
+          "html": "The third sign is the voice of previous customers. Real reviews and ratings, a customer’s photo of the product and the buying experience matter more at the last moment than any advertisement. If you have no reviews yet, ask your first customers to leave one; even a few real reviews are better than none. And the last sign is human contact: a phone number or chat that genuinely answers. When the customer sees a real person behind the site, they pay more easily."
+        },
+        {
+          "t": "p",
+          "html": "Another sign of trust is honesty about stock and delivery time. When the customer sees the item is in stock and exactly when it will arrive, their doubt shrinks. But when they find out after paying that the item was not in stock, or that delivery takes weeks, you lose not only that purchase but that customer for good. So show stock honestly and write the delivery time right there; the promise you make is the promise the customer trusts."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Guest checkout and payment options</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Guest checkout means the customer buys without creating an account: they only give an address and a phone number, and that is it. It is the simplest change with the biggest effect. Many shops fear that a guest customer will not come back, but the reality is that a guest customer today, if they are happy with the purchase, will create an account themselves next time. Forcing account creation loses today’s customer in order to maybe gain tomorrow’s; a bad deal."
+        },
+        {
+          "t": "p",
+          "html": "Payment options work the same way: the more choices there are, the fewer excuses remain. Bank cards, different gateways and cash on delivery each have their own customer. If you have only one method and it fails for the customer, the purchase ends right there. You do not need every method from day one; but have at least two reliable ones, so that if one errors, the other saves the sale."
+        },
+        {
+          "t": "p",
+          "html": "One important note about payment: take gateway errors seriously. If a customer says their payment failed, check the gateway first, not the customer. A gateway that errors sometimes steals sales in silence, because the customer usually does not try again; they just leave. Look at the failed payment report once a week; if there are many, contact the gateway support or change the gateway."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short: where to start</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Start winning abandoned carts back with three steps. Step one: buy from your own shop on a mobile and find the obstacles; fix the late delivery cost, the long form and the forced account creation. Step two: send one respectful reminder a few hours after the cart is abandoned, with a button back to the cart and answers to common questions. Step three: show trust on the payment page: a trust symbol, a clear returns policy and reviews from previous customers. These three steps bring back most of the abandoned carts that can be brought back. The rest are customers who were only looking; let them go and focus on the real customers."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">An abandoned cart is good news: the customer came within one step of buying. <span>Only that one step is left.</span></blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Win the abandoned carts back"
+        },
+        {
+          "t": "p",
+          "html": "If your shop’s checkout has obstacles, fix that first. In dadmor’s <a href=\"/en/services/website-building/\">website building</a> for shops, we make the checkout short, clear and mobile friendly; the very thing that reduces abandoned carts."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Article: a product page that sells",
+              "href": "/en/articles/product-page-that-sells/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Why do customers abandon their carts?</h3><p>Mostly because of a late delivery cost, a long checkout, forced account creation, and doubt about whether the product is genuine and how returns work. Some people are only looking and never intended to buy.</p></div><div class=\"art-faq-item\"><h3>Is a text reminder better than an email?</h3><p>SMS is usually seen more but costs money; email is cheap but may never be opened. Choose the channel your customers are comfortable with, and do not send more than two reminders.</p></div><div class=\"art-faq-item\"><h3>Is offering a discount to win a cart back a good idea?</h3><p>Sometimes, but not in the first message. If you offer a discount right away, the customer learns that abandoning the cart gets them a discount. Help first and answer questions; save the discount for the last step.</p></div><div class=\"art-faq-item\"><h3>What is guest checkout?</h3><p>It means the customer buys without creating an account: they only give an address and a phone number, and that is it. It is the simplest change with the biggest effect, because forced account creation is one of the most common reasons for abandoning a cart.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

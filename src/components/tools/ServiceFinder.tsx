@@ -33,6 +33,8 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
     if (q0 === 3) add('documentation', 2)
     if (q0 === 4) add('security', 2)
     if (q0 === 5) add('marketing-content', 2)
+    if (q0 === 6) add('app-development', 2)
+    if (q0 === 7) add('ai-agent', 2)
     if (q1 === 0) add('business-model', 1)
     if (q1 === 2) {
       add('ui-ux-design', 1)
@@ -72,6 +74,8 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
       'business-model': 'website-building',
       documentation: 'business-model',
       'marketing-content': 'website-building',
+      'app-development': 'website-building',
+      'ai-agent': 'app-development',
     }
     const secondary = keys[1] || FALLBACK_SECOND[primary] || null
     const tie = keys.length > 1 && weights[keys[0]] === weights[keys[1]]
@@ -88,6 +92,18 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
     if (answers[5] === 1) reasons.push(F.reasons.fixedDate)
     return { primary, secondary, tie, reasons }
   }, [q, weights, F, answers, qi])
+
+  const setAnswer = (index: number, value: number | number[]) => {
+    setAnswers((previous) => {
+      const next = { ...previous, [index]: value }
+      // Answers after this question depend on its context; discard them when
+      // revising an earlier response, while preserving this question's edit.
+      Object.keys(next).forEach((key) => {
+        if (Number(key) > index) delete next[Number(key)]
+      })
+      return next
+    })
+  }
 
   const restart = () => {
     setAnswers({})
@@ -174,9 +190,9 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
                     const pos = arr.indexOf(oi)
                     if (e.target.checked && pos === -1) arr.push(oi)
                     if (!e.target.checked && pos > -1) arr.splice(pos, 1)
-                    setAnswers({ ...answers, [q]: arr })
+                    setAnswer(q, arr)
                   } else {
-                    setAnswers({ ...answers, [q]: oi })
+                    setAnswer(q, oi)
                   }
                 }}
               />
