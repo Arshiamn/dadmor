@@ -27,6 +27,7 @@ export interface WorkSample {
   images: WorkImage[]
   external?: string
   pdf?: string
+  pdfLabel?: string
   featured?: boolean
 }
 
@@ -99,9 +100,12 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       slug: 'coffee-shop',
       category: 'website',
       title: "ناکافی",
-      kind: "قالب دادمور · فروشگاه قهوه",
-      desc: "ناکافی فروشگاه قهوه واقعی است که روی ووکامرس بالا بود؛ دادمور آن را به یک قالب فروشگاهی کامل تبدیل کرد: پنج ترکیب قهوه با پروفایل رست و درصد عربیکا و روبوستا، انتخاب وزن ۲۵۰ گرم و یک کیلوگرم، سبد و تسویه با کد پیگیری، و وبلاگ قهوه با مقاله های واقعی همان فروشگاه.",
-      labels: ["فروشگاه پنج ترکیب قهوه با پروفایل طعمی هر ترکیب: درصد عربیکا و روبوستا، کافئین، اسیدیته و بادی، با انتخاب وزن ۲۵۰ گرم یا یک کیلوگرم و قیمت هر وزن", "سبد خرید و تسویه کامل با کد پیگیری برای هر سفارش، و صفحه پیگیری سفارش با شماره موبایل و کد پیگیری", "وبلاگ قهوه با ۱۶ مقاله واقعی فروشگاه، مشاوره انتخاب قهوه، صفحه درباره ما با داستان برند و پرسش های پرتکرار"],
+      kind: "پروژه مشتری · فروشگاه آنلاین قهوه",
+      desc: "ناکافی فروشگاه واقعی قهوه در nacoffee.com است؛ دادمور فروشگاه ووکامرس آن را به فروشگاهی کامل با طراحی آنلاین قهوه تبدیل کرد: انتخاب دانه سبز از هفت منشا، طراحی بلند با نسبت دلخواه عربیکا و روبوستا، پروفایل رست و پروفایل طعمی زنده، پنج ترکیب آماده با قیمت مشخص، سبد و تسویه با کد پیگیری، و برنامه تامین سالانه برای کافه و رستوران و هتل و دفتر. کاتالوگ چاپی ناکافی هم از همین صفحه قابل دانلود است.",
+      labels: ["فروشگاه پنج ترکیب قهوه با پروفایل طعمی هر ترکیب: درصد عربیکا و روبوستا، کافئین، اسیدیته و بادی، با انتخاب وزن ۲۵۰ گرم یا یک کیلوگرم و قیمت هر وزن", "سبد خرید و تسویه کامل با کد پیگیری برای هر سفارش، و صفحه پیگیری سفارش با شماره موبایل و کد پیگیری", "وبلاگ قهوه با ۱۶ مقاله واقعی فروشگاه، مشاوره انتخاب قهوه، صفحه درباره ما با داستان برند و پرسش های پرتکرار", "کاتالوگ ناکافی: هفت منشا دانه سبز از اتیوپی تا هند، پنج سطح رست از لایت تا دارک، بسته یک و پنج کیلوگرمی، ارسال هفتگی تا ماهانه، و قیمت ترکیب ها برای بسته یک کیلوگرمی از ۳٬۵۰۰٬۰۰۰ تا ۵٬۰۰۰٬۰۰۰ تومان (شهریور ۱۴۰۵)"],
+      external: "https://nacoffee.com",
+      pdf: "/samples/nacoffee-catalog.pdf",
+      pdfLabel: "دانلود کاتالوگ ناکافی",
       images: [{ src: "/img/coffee-shop-home.jpg", alt: "صفحه اصلی ناکافی، فروشگاه قهوه با بنر آسمان شب", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "فروشگاه ناکافی، ترکیب های قهوه با فیلتر هدف و کافئین", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "صفحه ترکیب مطالعه در ناکافی، پروفایل طعمی و انتخاب وزن", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
@@ -343,9 +347,12 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       slug: 'coffee-shop',
       category: 'website',
       title: "Nakafi",
-      kind: "Dadmor template · Coffee shop",
-      desc: "Nakafi is a real coffee shop that ran on WooCommerce; Dadmor rebuilt it as a complete store template: five coffee blends with roast profiles and arabica and robusta percentages, 250 gram and 1 kilogram packs, cart and checkout with a tracking code, and a coffee blog with the shop's real articles.",
-      labels: ["A shop of five coffee blends with each blend's taste profile: arabica and robusta percentages, caffeine, acidity and body, with a choice of 250 gram or 1 kilogram packs and the price of each pack", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number and tracking code", "A coffee blog with 16 real articles from the shop, a coffee choosing consultation, an about page with the brand story, and frequently asked questions"],
+      kind: "Client project · Online coffee shop",
+      desc: "Nakafi is a real coffee shop at nacoffee.com; Dadmor rebuilt its WooCommerce store as a complete shop with an online coffee designer: pick green beans from seven origins, design a blend with any arabica and robusta ratio, choose a roast profile and see the flavour profile live, buy five ready blends at set prices, check out with a tracking code, and set up an annual supply plan for cafes, restaurants, hotels and offices. The printed Nakafi catalog is available to download on this page.",
+      labels: ["A shop of five coffee blends with each blend's taste profile: arabica and robusta percentages, caffeine, acidity and body, with a choice of 250 gram or 1 kilogram packs and the price of each pack", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number and tracking code", "A coffee blog with 16 real articles from the shop, a coffee choosing consultation, an about page with the brand story, and frequently asked questions", "The Nakafi catalog: seven green bean origins from Ethiopia to India, five roast levels from light to dark, 1 and 5 kilogram packs, weekly to monthly delivery, and blend prices for a 1 kilogram pack from 3,500,000 to 5,000,000 tomans (Shahrivar 1405)"],
+      external: "https://nacoffee.com",
+      pdf: "/samples/nacoffee-catalog.pdf",
+      pdfLabel: "Download the Nakafi catalog",
       images: [{ src: "/img/coffee-shop-home.jpg", alt: "Nakafi home page, a coffee shop under a night sky banner", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "The Nakafi shop, coffee blends with purpose and caffeine filters", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "The Study blend page in Nakafi, taste profile and pack selection", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {

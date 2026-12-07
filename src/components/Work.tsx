@@ -129,7 +129,7 @@ export function WorkDetail({ lang, slug }: { lang: Lang; slug: string }) {
             )}
             {s.pdf && (
               <a className="btn btn-primary" href={s.pdf} download>
-                {data.pdfBtn}
+                {s.pdfLabel ?? data.pdfBtn}
               </a>
             )}
           </div>
