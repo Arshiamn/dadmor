@@ -1,1 +1,110 @@
-{"blocks":[{"class":"breadcrumb container","html":"<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">گوهر</li></ol></nav>","t":"raw","tag":"nav"},{"html":"<div data-work-detail=\"boutique-jewelry\"></div>","t":"raw"},{"blocks":[{"html":"کار شما می تواند مورد بعدی باشد","level":2,"t":"heading"},{"html":"اول Scope را روشن کنیم.","t":"p"},{"blocks":[{"class":"btn btn-primary","href":"/tools/estimator/","t":"cta","text":"برآوردگر پروژه"},{"class":"btn btn-ghost","href":"/contact/","t":"cta","text":"تماس"}],"class":"btn-row","t":"group"}],"class":"service-cta container","t":"group"}],"canonical":"https://dadmor.com/work/boutique-jewelry/","description":"گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.","hero":null,"hreflang":{"en":"https://dadmor.com/en/work/boutique-jewelry/","fa":"https://dadmor.com/work/boutique-jewelry/","x-default":"https://dadmor.com/work/boutique-jewelry/"},"jsonld":[],"lang":"fa","og":{"description":"گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.","image":"https://dadmor.com/og.png","image:height":"630","image:width":"1200","locale":"fa_IR","locale:alternate":"en_US","site_name":"dadmor","title":"گوهر | dadmor","type":"website","url":"https://dadmor.com/work/boutique-jewelry/"},"path":"work/boutique-jewelry/index.html","title":"گوهر | dadmor"}
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">گوهر</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "html": "<div data-work-detail=\"boutique-jewelry\"></div>",
+      "t": "raw"
+    },
+    {
+      "blocks": [
+        {
+          "html": "کار شما می تواند مورد بعدی باشد",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "اول Scope را روشن کنیم.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/tools/estimator/",
+              "t": "cta",
+              "text": "برآوردگر پروژه"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/contact/",
+              "t": "cta",
+              "text": "تماس"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/work/boutique-jewelry/",
+  "description": "گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/work/boutique-jewelry/",
+    "fa": "https://dadmor.com/work/boutique-jewelry/",
+    "x-default": "https://dadmor.com/work/boutique-jewelry/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "گوهر",
+      "description": "گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.",
+      "url": "https://dadmor.com/work/boutique-jewelry/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/boutique-jewelry/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "گوهر",
+          "item": "https://dadmor.com/work/boutique-jewelry/"
+        }
+      ]
+    }
+  ],
+  "lang": "fa",
+  "og": {
+    "description": "گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.",
+    "image": "https://dadmor.com/og.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US",
+    "site_name": "dadmor",
+    "title": "گوهر | dadmor",
+    "type": "website",
+    "url": "https://dadmor.com/work/boutique-jewelry/"
+  },
+  "path": "work/boutique-jewelry/index.html",
+  "title": "گوهر | dadmor"
+}

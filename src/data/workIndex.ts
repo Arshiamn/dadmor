@@ -54,7 +54,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       category: 'website',
       title: "وب‌سایت پورتفولیوی غزل علی‌دوست",
       kind: "وب‌سایت پورتفولیو",
-      desc: "وب‌سایت پورتفولیوی غزل علی‌دوست.",
+      desc: "وب‌سایت پورتفولیوی سه‌زبانه‌ی غزل علی‌دوست در نشانی ghazalalidoost.art منتشر شده است. این یک نمونه‌کار واقعی دادمور است، نه یک قالب آماده: پورتفولیویی که آثار غزل علی‌دوست را معرفی می‌کند و نسخه‌ی زنده‌ی آن از همین صفحه در دسترس است.",
       labels: [],
       external: "https://ghazalalidoost.art",
       featured: true,
@@ -103,7 +103,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "هویت بصری و تجربه‌ی دیجیتال جشنواره",
       desc: "هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و نمایه‌ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳.",
       labels: ["صفحه‌ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته‌های جشنواره و تاریخ دوره در همان نگاه اول", "برنامه‌ی روزها و نمایه‌ی هنرمندان با همان زبان گرافیکی طراحی شده‌اند؛ جدول‌ها خوانا می‌مانند و به فرم‌های اداری تبدیل نمی‌شوند"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه‌ی اصلی وب‌سایت دوسالانه‌ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه‌ی روز اول دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه‌ی هنرمندان دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه‌ی اصلی وب‌سایت دوسالانه‌ی پوستر تهران", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه‌ی روز اول دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه‌ی هنرمندان دوسالانه‌ی پوستر تهران", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -122,7 +122,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "بسته تحویل سامانه نوبت‌دهی کلینیک لبخند: سند Scope پروژه و راهنمای کاربر پذیرش، از ثبت نوبت و انتخاب پزشک تا لیست انتظار و پیامک تایید.",
       labels: [],
       pdf: "/samples/documentation/clinic-package.pdf",
-      images: [{ src: "/samples/documentation/clinic.png", alt: "برش از بسته تحویل سامانه نوبت‌دهی کلینیک لبخند: سند Scope پروژه و راهنمای کاربر پذیرش", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/clinic.png", alt: "برش از بسته تحویل سامانه نوبت‌دهی کلینیک لبخند: سند Scope پروژه و راهنمای کاربر پذیرش", w: 1560, h: 1233 }],
     },
     {
       slug: 'honey-shop',
@@ -290,7 +290,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       category: 'website',
       title: "Ghazal Alidoust's portfolio website",
       kind: "Portfolio website",
-      desc: "Ghazal Alidoust's portfolio website.",
+      desc: "Ghazal Alidoust's trilingual portfolio website, live at ghazalalidoost.art. It is a real dadmor project, not a ready-made template: a portfolio presenting her work, with the live site linked from this page.",
       labels: [],
       external: "https://ghazalalidoost.art",
       featured: true,
@@ -339,7 +339,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Festival visual identity and digital experience",
       desc: "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403.",
       labels: ["Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance", "The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -358,7 +358,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list and confirmation texts.",
       labels: [],
       pdf: "/samples/documentation/clinic-package.pdf",
-      images: [{ src: "/samples/documentation/clinic.png", alt: "Pages from the Labkhand clinic appointment system handover package: the Scope document and the reception user guide", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/clinic.png", alt: "Pages from the Labkhand clinic appointment system handover package: the Scope document and the reception user guide", w: 1560, h: 1233 }],
     },
     {
       slug: 'honey-shop',

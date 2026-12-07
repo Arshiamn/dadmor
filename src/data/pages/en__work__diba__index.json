@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Diba",
+      "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+      "url": "https://dadmor.com/en/work/diba/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/diba/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Diba",
+          "item": "https://dadmor.com/en/work/diba/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

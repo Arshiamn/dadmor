@@ -2,7 +2,7 @@
   "path": "work/ghazalalidoost/index.html",
   "lang": "fa",
   "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
-  "description": "وب‌سایت پورتفولیوی غزل علی‌دوست.",
+  "description": "وب‌سایت پورتفولیوی سه‌زبانه‌ی غزل علی‌دوست در نشانی ghazalalidoost.art منتشر شده است. این یک نمونه‌کار واقعی دادمور است، نه یک قالب آماده: پورتفولیویی که آثار غزل علی‌دوست را معرفی می‌کند و نسخه‌ی زنده‌ی آن از همین صفحه در دسترس است.",
   "canonical": "https://dadmor.com/work/ghazalalidoost/",
   "hreflang": {
     "fa": "https://dadmor.com/work/ghazalalidoost/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
-    "description": "وب‌سایت پورتفولیوی غزل علی‌دوست.",
+    "description": "وب‌سایت پورتفولیوی سه‌زبانه‌ی غزل علی‌دوست در نشانی ghazalalidoost.art منتشر شده است. این یک نمونه‌کار واقعی دادمور است، نه یک قالب آماده: پورتفولیویی که آثار غزل علی‌دوست را معرفی می‌کند و نسخه‌ی زنده‌ی آن از همین صفحه در دسترس است.",
     "url": "https://dadmor.com/work/ghazalalidoost/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "وب‌سایت پورتفولیوی غزل علی‌دوست",
+      "description": "وب‌سایت پورتفولیوی سه‌زبانه‌ی غزل علی‌دوست در نشانی ghazalalidoost.art منتشر شده است. این یک نمونه‌کار واقعی دادمور است، نه یک قالب آماده: پورتفولیویی که آثار غزل علی‌دوست را معرفی می‌کند و نسخه‌ی زنده‌ی آن از همین صفحه در دسترس است.",
+      "url": "https://dadmor.com/work/ghazalalidoost/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/ghazalalidoost/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "وب‌سایت پورتفولیوی غزل علی‌دوست",
+          "item": "https://dadmor.com/work/ghazalalidoost/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Aftab Cafe Restaurant",
+      "description": "Handover package for the Aftab cafe restaurant system: the project Scope document and the reception and waiter user guide, from the digital menu and table reservations to online orders and kitchen tickets.",
+      "url": "https://dadmor.com/en/work/restaurant-docs/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/restaurant-docs/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aftab Cafe Restaurant",
+          "item": "https://dadmor.com/en/work/restaurant-docs/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

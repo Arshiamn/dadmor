@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Goyesh Language Institute",
+      "description": "Handover package for the Goyesh institute enrolment system: the project Scope document and the admissions user guide, from placement tests and class setup to…",
+      "url": "https://dadmor.com/en/work/language-institute/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/language-institute/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Goyesh Language Institute",
+          "item": "https://dadmor.com/en/work/language-institute/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

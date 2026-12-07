@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "آموزشگاه زبان گویش",
+      "description": "بسته تحویل سامانه ثبت‌نام آموزشگاه گویش: سند Scope پروژه و راهنمای کاربر کارشناس ثبت‌نام، از تعیین سطح و تشکیل کلاس تا ثبت‌نام و پرداخت شهریه.",
+      "url": "https://dadmor.com/work/language-institute/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/language-institute/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "آموزشگاه زبان گویش",
+          "item": "https://dadmor.com/work/language-institute/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Checkout redesign",
+      "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart, a simple three-step checkout and an order confirmation page that makes completing a purchase easier. This is a design sample, not a client project.",
+      "url": "https://dadmor.com/en/work/checkout-redesign/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/checkout-redesign/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Checkout redesign",
+          "item": "https://dadmor.com/en/work/checkout-redesign/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

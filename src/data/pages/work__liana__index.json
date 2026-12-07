@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "لیانا",
+      "description": "لیانا فروشگاه آرایشی کاملی است که از روز اول برای فروش ساخته شده: کاتالوگ واقعی، سبد و تسویه کامل و پیگیری سفارش، در دنیای گلام رزگلد و آلویی که کارت هر محصولش تناژ،…",
+      "url": "https://dadmor.com/work/liana/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/liana/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "لیانا",
+          "item": "https://dadmor.com/work/liana/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

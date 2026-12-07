@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Food delivery app",
+      "description": "Food delivery app is a UI/UX design sample for a food delivery app: from onboarding to restaurant search, dish selection, cart and payment, with a mobile version for checking out on the phone. This is a design sample, not a client project.",
+      "url": "https://dadmor.com/en/work/food-delivery-app/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/food-delivery-app/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Food delivery app",
+          "item": "https://dadmor.com/en/work/food-delivery-app/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

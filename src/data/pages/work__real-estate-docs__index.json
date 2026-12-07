@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "آژانس املاک آشیانه",
+      "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
+      "url": "https://dadmor.com/work/real-estate-docs/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/real-estate-docs/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "آژانس املاک آشیانه",
+          "item": "https://dadmor.com/work/real-estate-docs/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

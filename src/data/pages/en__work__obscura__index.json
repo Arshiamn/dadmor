@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "OBSCURA",
+      "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
+      "url": "https://dadmor.com/en/work/obscura/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/obscura/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OBSCURA",
+          "item": "https://dadmor.com/en/work/obscura/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

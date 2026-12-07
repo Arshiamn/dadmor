@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "باشگاه توان",
+      "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
+      "url": "https://dadmor.com/work/gym-docs/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/gym-docs/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "باشگاه توان",
+          "item": "https://dadmor.com/work/gym-docs/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

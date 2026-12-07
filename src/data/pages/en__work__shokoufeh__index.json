@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Shokoufeh",
+      "description": "Shokoufeh is a French style flower boutique: build a bouquet stem by stem, filter by occasion, or take a weekly flower subscription that arrives on your chosen day…",
+      "url": "https://dadmor.com/en/work/shokoufeh/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/shokoufeh/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Shokoufeh",
+          "item": "https://dadmor.com/en/work/shokoufeh/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

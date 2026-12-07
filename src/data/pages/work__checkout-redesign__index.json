@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "بازطراحی تسویه",
+      "description": "بازطراحی تسویه یک نمونه طراحی رابط و تجربه کاربری برای بازطراحی فلو تسویه یک فروشگاه اینترنتی است: سبد خرید شفاف، تسویه سه مرحله ای ساده و صفحه تایید سفارش که تکمیل خرید را راحت تر می کند. این یک نمونه طراحی است، نه کار مشتری.",
+      "url": "https://dadmor.com/work/checkout-redesign/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/checkout-redesign/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "بازطراحی تسویه",
+          "item": "https://dadmor.com/work/checkout-redesign/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

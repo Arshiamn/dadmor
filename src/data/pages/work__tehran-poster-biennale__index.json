@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "دوسالانه‌ی پوستر تهران",
+      "description": "هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و…",
+      "url": "https://dadmor.com/work/tehran-poster-biennale/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/tehran-poster-biennale/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "دوسالانه‌ی پوستر تهران",
+          "item": "https://dadmor.com/work/tehran-poster-biennale/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

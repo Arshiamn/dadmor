@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "توان",
+      "description": "توان یک باشگاه و فیتنس کامل است: برنامه کلاس ها با رزرو آنلاین، معرفی مربی ها با تخصص هر مربی، و عضویت با پلن ها و قیمت شفاف.",
+      "url": "https://dadmor.com/work/gym-fitness/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/gym-fitness/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "توان",
+          "item": "https://dadmor.com/work/gym-fitness/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

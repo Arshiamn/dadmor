@@ -21,7 +21,46 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "SaaS dashboard",
+      "description": "SaaS dashboard is a UI/UX design sample for a software admin panel: key metric cards, a revenue chart, user analytics and a team table in one consistent visual language. This is a design sample, not a client project.",
+      "url": "https://dadmor.com/en/work/saas-dashboard/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/saas-dashboard/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SaaS dashboard",
+          "item": "https://dadmor.com/en/work/saas-dashboard/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

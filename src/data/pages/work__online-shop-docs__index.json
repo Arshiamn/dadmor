@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "فروشگاه اینترنتی آوا",
+      "description": "بسته تحویل فروشگاه اینترنتی آوا: سند Scope پروژه و راهنمای کاربر مدیر فروشگاه، از ثبت سفارش و پرداخت تا آماده سازی و تحویل به پیک.",
+      "url": "https://dadmor.com/work/online-shop-docs/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/online-shop-docs/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "فروشگاه اینترنتی آوا",
+          "item": "https://dadmor.com/work/online-shop-docs/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

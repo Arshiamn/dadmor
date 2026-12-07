@@ -1,1 +1,110 @@
-{"blocks":[{"class":"breadcrumb container","html":"<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">یدک</li></ol></nav>","t":"raw","tag":"nav"},{"html":"<div data-work-detail=\"auto-parts\"></div>","t":"raw"},{"blocks":[{"html":"کار شما می تواند مورد بعدی باشد","level":2,"t":"heading"},{"html":"اول Scope را روشن کنیم.","t":"p"},{"blocks":[{"class":"btn btn-primary","href":"/tools/estimator/","t":"cta","text":"برآوردگر پروژه"},{"class":"btn btn-ghost","href":"/contact/","t":"cta","text":"تماس"}],"class":"btn-row","t":"group"}],"class":"service-cta container","t":"group"}],"canonical":"https://dadmor.com/work/auto-parts/","description":"یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.","hero":null,"hreflang":{"en":"https://dadmor.com/en/work/auto-parts/","fa":"https://dadmor.com/work/auto-parts/","x-default":"https://dadmor.com/work/auto-parts/"},"jsonld":[],"lang":"fa","og":{"description":"یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.","image":"https://dadmor.com/og.png","image:height":"630","image:width":"1200","locale":"fa_IR","locale:alternate":"en_US","site_name":"dadmor","title":"یدک | dadmor","type":"website","url":"https://dadmor.com/work/auto-parts/"},"path":"work/auto-parts/index.html","title":"یدک | dadmor"}
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">یدک</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "html": "<div data-work-detail=\"auto-parts\"></div>",
+      "t": "raw"
+    },
+    {
+      "blocks": [
+        {
+          "html": "کار شما می تواند مورد بعدی باشد",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "اول Scope را روشن کنیم.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/tools/estimator/",
+              "t": "cta",
+              "text": "برآوردگر پروژه"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/contact/",
+              "t": "cta",
+              "text": "تماس"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/work/auto-parts/",
+  "description": "یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/work/auto-parts/",
+    "fa": "https://dadmor.com/work/auto-parts/",
+    "x-default": "https://dadmor.com/work/auto-parts/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "یدک",
+      "description": "یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.",
+      "url": "https://dadmor.com/work/auto-parts/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/auto-parts/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "یدک",
+          "item": "https://dadmor.com/work/auto-parts/"
+        }
+      ]
+    }
+  ],
+  "lang": "fa",
+  "og": {
+    "description": "یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.",
+    "image": "https://dadmor.com/og.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US",
+    "site_name": "dadmor",
+    "title": "یدک | dadmor",
+    "type": "website",
+    "url": "https://dadmor.com/work/auto-parts/"
+  },
+  "path": "work/auto-parts/index.html",
+  "title": "یدک | dadmor"
+}

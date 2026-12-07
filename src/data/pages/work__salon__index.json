@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "سالن زیبایی مروارید",
+      "description": "بسته تحویل سامانه رزرو سالن مروارید: سند Scope پروژه و راهنمای کاربر پذیرش سالن، از رزرو نوبت و تقویم متخصص‌ها تا مرخصی و جابه‌جایی نوبت.",
+      "url": "https://dadmor.com/work/salon/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/salon/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "سالن زیبایی مروارید",
+          "item": "https://dadmor.com/work/salon/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "رستوران کافه آفتاب",
+      "description": "بسته تحویل سامانه رستوران کافه آفتاب: سند Scope پروژه و راهنمای کاربر پذیرش و گارسون، از منوی دیجیتال و رزرو میز تا سفارش آنلاین و بلیت آشپزخانه.",
+      "url": "https://dadmor.com/work/restaurant-docs/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/restaurant-docs/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "رستوران کافه آفتاب",
+          "item": "https://dadmor.com/work/restaurant-docs/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

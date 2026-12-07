@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "فروشگاه عسل و خشکبار کندو",
+      "description": "بسته تحویل فروشگاه کندو: سند Scope پروژه و راهنمای کاربر مدیریت سفارش‌ها، از ثبت سفارش و پرداخت تا آماده‌سازی و تحویل به پیک.",
+      "url": "https://dadmor.com/work/honey-shop/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/honey-shop/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "فروشگاه عسل و خشکبار کندو",
+          "item": "https://dadmor.com/work/honey-shop/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {
