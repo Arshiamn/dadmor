@@ -1,0 +1,71 @@
+{
+  "path": "en/work/restaurant-docs/index.html",
+  "lang": "en",
+  "title": "Aftab Cafe Restaurant | dadmor",
+  "description": "Handover package for the Aftab cafe restaurant system: the project Scope document and the reception and waiter user guide, from the digital menu and table reservations to online orders and kitchen tickets.",
+  "canonical": "https://dadmor.com/en/work/restaurant-docs/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/restaurant-docs/",
+    "en": "https://dadmor.com/en/work/restaurant-docs/",
+    "x-default": "https://dadmor.com/work/restaurant-docs/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Aftab Cafe Restaurant | dadmor",
+    "description": "Handover package for the Aftab cafe restaurant system: the project Scope document and the reception and waiter user guide, from the digital menu and table reservations to online orders and kitchen tickets.",
+    "url": "https://dadmor.com/en/work/restaurant-docs/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Aftab Cafe Restaurant</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"restaurant-docs\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Your project could be the next one here"
+        },
+        {
+          "t": "p",
+          "html": "Let us make the scope clear first."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
