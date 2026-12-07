@@ -176,6 +176,13 @@
       "hero": false
     },
     {
+      "path": "en/work/obscura/index.html",
+      "lang": "en",
+      "title": "OBSCURA | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
       "path": "en/work/clinic/index.html",
       "lang": "en",
       "title": "Labkhand Dental Clinic | dadmor",
@@ -340,6 +347,13 @@
       "path": "work/tehran-poster-biennale/index.html",
       "lang": "fa",
       "title": "دوسالانه‌ی پوستر تهران | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/obscura/index.html",
+      "lang": "fa",
+      "title": "ابسکورا | dadmor",
       "blocks": 3,
       "hero": false
     },

@@ -393,6 +393,13 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://dadmor.com/en/work/obscura/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/work/obscura/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/work/obscura/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/work/obscura/" />
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://dadmor.com/en/work/clinic/</loc>
     <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/work/clinic/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/work/clinic/" />
@@ -549,6 +556,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/work/tehran-poster-biennale/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/work/tehran-poster-biennale/" />
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/work/obscura/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/work/obscura/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/work/obscura/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/work/obscura/" />
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://dadmor.com/work/clinic/</loc>
