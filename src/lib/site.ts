@@ -383,5 +383,7 @@ export const CONTACT = {
   email: 'roar@dadmor.com',
   telegram: 'https://t.me/dadmor_ai',
   telegramHandle: '@dadmor_ai',
+  instagram: 'https://www.instagram.com/dadmor.co/',
+  instagramHandle: '@dadmor.co',
   siteUrl: 'https://dadmor.com',
 }

@@ -146,16 +146,18 @@ function MenuIcon({ open }: { open: boolean }) {
    per button, WITHOUT the channel name — the pill already names it.
    Shared by the home strip (Home.tsx) and the contact page (Blocks.tsx,
    vertical layout), so the wording stays identical in both places. */
-export const CHANNEL_CAPTIONS: Record<Lang, { email: string; telegram: string; whatsapp: string }> = {
+export const CHANNEL_CAPTIONS: Record<Lang, { email: string; telegram: string; whatsapp: string; instagram: string }> = {
   fa: {
     email: 'برای Brief، فایل و هر چیزی که باید مکتوب بماند.',
     telegram: 'برای پرسش کوتاه.',
     whatsapp: 'برای پرسش کوتاه و هماهنگی زمان گفت وگو.',
+    instagram: 'برای دیدن نمونه کارها و محتوای تازه.',
   },
   en: {
     email: 'For briefs, files and anything that should stay in writing.',
     telegram: 'For short questions.',
     whatsapp: 'For short questions and scheduling a conversation.',
+    instagram: 'To see our work and fresh content.',
   },
 }
 
@@ -174,7 +176,7 @@ export function ChannelLinks({
   layout = 'horizontal',
   iconOnly = false,
 }: {
-  captions?: { email: string; telegram: string; whatsapp: string }
+  captions?: { email: string; telegram: string; whatsapp: string; instagram: string }
   layout?: 'horizontal' | 'vertical'
   iconOnly?: boolean
 }) {
@@ -200,6 +202,12 @@ export function ChannelLinks({
       {!iconOnly && <span dir="ltr">WhatsApp {CONTACT.whatsappLabel}</span>}
     </a>
   )
+  const instagram = (
+    <a className="channel-pill" href={CONTACT.instagram} target="_blank" rel="noreferrer noopener" aria-label={iconOnly ? CONTACT.instagramHandle : 'Instagram'}>
+      <InstagramIcon />
+      {!iconOnly && <span dir="ltr">Instagram {CONTACT.instagramHandle}</span>}
+    </a>
+  )
   const rowClass = layout === 'vertical' ? 'channel-row channel-column' : 'channel-row'
   if (!captions) {
     return (
@@ -207,6 +215,7 @@ export function ChannelLinks({
         {email}
         {telegram}
         {whatsapp}
+        {instagram}
       </div>
     )
   }
@@ -223,6 +232,10 @@ export function ChannelLinks({
       <div className="channel-item">
         {whatsapp}
         <span className="channel-caption">{captions.whatsapp}</span>
+      </div>
+      <div className="channel-item">
+        {instagram}
+        <span className="channel-caption">{captions.instagram}</span>
       </div>
     </div>
   )
@@ -241,13 +254,13 @@ export function ChannelIndex({
   captions,
   lang,
 }: {
-  captions: { email: string; telegram: string; whatsapp: string }
+  captions: { email: string; telegram: string; whatsapp: string; instagram: string }
   lang: Lang
 }) {
   const names =
     lang === 'fa'
-      ? { email: 'ایمیل', telegram: 'تلگرام', whatsapp: 'واتس اپ' }
-      : { email: 'Email', telegram: 'Telegram', whatsapp: 'WhatsApp' }
+      ? { email: 'ایمیل', telegram: 'تلگرام', whatsapp: 'واتس اپ', instagram: 'اینستاگرام' }
+      : { email: 'Email', telegram: 'Telegram', whatsapp: 'WhatsApp', instagram: 'Instagram' }
   const arrow = lang === 'fa' ? '←' : '→'
   const rows = [
     {
@@ -277,6 +290,15 @@ export function ChannelIndex({
       external: true,
       icon: <WhatsAppIcon />,
     },
+    {
+      key: 'instagram',
+      name: names.instagram,
+      value: CONTACT.instagramHandle,
+      caption: captions.instagram,
+      href: CONTACT.instagram,
+      external: true,
+      icon: <InstagramIcon />,
+    },
   ]
   return (
     <div className="channel-index">
@@ -285,7 +307,7 @@ export function ChannelIndex({
           key={r.key}
           className="channel-index-row"
           href={r.href}
-          {...(r.external ? { target: '_blank', rel: 'noreferrer' } : {})}
+          {...(r.external ? { target: '_blank', rel: 'noreferrer noopener' } : {})}
         >
           <span className="channel-index-icon">{r.icon}</span>
           <span className="channel-index-main">
@@ -321,6 +343,16 @@ export function WhatsAppIcon() {
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z" />
       <path d="M9 9.2c.5 2.4 2.4 4.3 4.8 4.8l.9-1.2 1.8.9c-.3 1.1-1.4 1.6-2.5 1.2-2.9-.9-5.2-3.2-6.1-6.1-.4-1.1.1-2.2 1.2-2.5l.9 1.8-1 1.1z" />
+    </svg>
+  )
+}
+
+export function InstagramIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.2 6.8h.01" />
     </svg>
   )
 }
