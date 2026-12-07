@@ -24,7 +24,7 @@ dadmor is a small technical studio for websites, products and security, co-owned
 
 - Email: roar@dadmor.com
 - Instagram: [@dadmor.studio](https://www.instagram.com/dadmor.studio)
-- Telegram: [@dadmor_ai](https://t.me/dadmor_ai)
+- Telegram: [@dadmorco](https://t.me/dadmorco)
 
 ## This repository
 

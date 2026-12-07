@@ -378,11 +378,11 @@ export function otherLangPath(path: string, lang: Lang): string {
 
 /** Contact values (owner-confirmed). */
 export const CONTACT = {
-  whatsapp: 'https://wa.me/989391400826',
-  whatsappLabel: '+98 939 140 0826',
+  whatsapp: 'https://wa.me/989101865200?s=p',
+  whatsappLabel: '+989101865200',
   email: 'roar@dadmor.com',
-  telegram: 'https://t.me/dadmor_ai',
-  telegramHandle: '@dadmor_ai',
+  telegram: 'https://t.me/dadmorco',
+  telegramHandle: '@dadmorco',
   instagram: 'https://www.instagram.com/dadmor.co/',
   instagramHandle: '@dadmor.co',
   siteUrl: 'https://dadmor.com',
