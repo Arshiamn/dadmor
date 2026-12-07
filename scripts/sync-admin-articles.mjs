@@ -209,6 +209,7 @@ async function main() {
       try {
         await fs.access(source)
         await fs.copyFile(source, path.join(PUBLIC_COVERS, coverFile))
+        await fs.chmod(path.join(PUBLIC_COVERS, coverFile), 0o644)
         usedCovers.add(coverFile)
       } catch (error) {
         if (error?.code === 'ENOENT') throw new Error(`Published article ${slug} references a missing cover file.`)

@@ -82,18 +82,6 @@
         {
           "t": "p",
           "html": "طراحی و ساخت (وب سایت، رابط کاربری، مستند) · استراتژی و امنیت (مدل کسب وکار، تست نفوذ) · محتوا (بازاریابی، متن، سئو)"
-        },
-        {
-          "t": "group",
-          "class": "team-visual",
-          "blocks": [
-            {
-              "t": "raw",
-              "html": "<span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span>",
-              "class": "dot-tag",
-              "tag": "span"
-            }
-          ]
         }
       ]
     },

@@ -36,12 +36,6 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
         <TitleTag className="wk-card-title glitchable">{s.title}</TitleTag>
         <span className="wk-card-kind">{s.kind}</span>
         <span className="wk-card-desc">{s.desc}</span>
-        {s.category === 'website' && (
-          <span className="dot-tag">
-            <span className="dot-ring dot-d3" aria-hidden="true"></span>
-            {data.verified}
-          </span>
-        )}
       </span>
     </a>
   )
@@ -83,7 +77,6 @@ export function WorkIndex({ lang }: { lang: Lang }) {
           </button>
         ))}
       </div>
-      <p className="wk-note">{data.note}</p>
       <div className="wk-grid">
         {visible.map((s) => (
           <WorkCard key={s.slug} s={s} lang={lang} headingLevel={2} />
@@ -119,14 +112,6 @@ export function WorkDetail({ lang, slug }: { lang: Lang; slug: string }) {
         <p className="wk-head-chip">{data.categories[s.category]}</p>
         <h1 className="glitchable">{s.title}</h1>
         <p className="wk-kind">{s.kind}</p>
-        {s.category === 'website' && (
-          <p>
-            <span className="dot-tag">
-              <span className="dot-ring dot-d3" aria-hidden="true"></span>
-              {data.verified}
-            </span>
-          </p>
-        )}
         <p>{s.desc}</p>
         {s.labels.length > 0 && (
           <ul className="wk-labels">

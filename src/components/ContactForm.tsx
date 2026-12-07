@@ -18,14 +18,12 @@ const COPY = {
     service: 'خدمت (الزامی)',
     servicePlaceholder: 'انتخاب کنید',
     message: 'پیام (الزامی)',
-    emailHint: 'در صورت انتخاب ایمیل، پاسخ را به همین نشانی می فرستیم.',
+    emailHint: 'پاسخ را به همین نشانی می فرستیم.',
     messageHint: 'چه چیزی لازم دارید، برای چه کسی، و تا کی. رمز عبور یا اطلاعات ورود ننویسید.',
     privacy: 'فقط همین چند فیلد را می فرستیم و برای پاسخ به شما استفاده می کنیم. جزئیات در صفحه حریم خصوصی.',
     privacyHref: '/privacy/',
     channelLegend: 'راه ترجیحی برای پاسخ (اختیاری)',
     channels: ['ایمیل', 'واتس اپ', 'تلگرام'],
-    channelDestination: 'شماره واتس اپ یا شناسه تلگرام (الزامی)',
-    channelDestinationHint: 'شماره را با کد کشور یا شناسهٔ تلگرام را با @ وارد کنید.',
     services: [
       'ساخت وب سایت',
       'طراحی رابط و تجربه کاربری',
@@ -42,7 +40,6 @@ const COPY = {
     errEmail: 'ایمیل معتبر وارد کنید، مثل name@example.com',
     errService: 'یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».',
     errMessage: 'لطفاً پیام تان را بنویسید.',
-    errChannelDestination: 'شماره واتس اپ یا شناسه تلگرام را وارد کنید.',
     successH: 'درخواست تان رسید.',
     successP: 'در یک روز کاری پاسخ می دهیم.',
     failH: 'فرم اینجا وصل نیست؛ متن شما هنوز در فرم است. از ایمیل یا واتس اپ استفاده کنید یا متن را کپی کنید.',
@@ -54,14 +51,12 @@ const COPY = {
     service: 'Service (required)',
     servicePlaceholder: 'Choose a service',
     message: 'Message (required)',
-    emailHint: 'If you choose email, we reply to this address.',
+    emailHint: 'We reply to this address.',
     messageHint: 'What you need, for whom, and by when. Do not include passwords or login details.',
     privacy: 'We send only these fields and use them only to reply to you. Details on the privacy page.',
     privacyHref: '/en/privacy/',
     channelLegend: 'Preferred way to reply (optional)',
     channels: ['Email', 'WhatsApp', 'Telegram'],
-    channelDestination: 'WhatsApp number or Telegram handle (required)',
-    channelDestinationHint: 'Include the country code for a number, or use your Telegram @handle.',
     services: [
       'Website building',
       'UI/UX design',
@@ -78,7 +73,6 @@ const COPY = {
     errEmail: 'Enter a valid email address, like name@example.com',
     errService: 'Choose a service, or "Not sure yet".',
     errMessage: 'Please write your message.',
-    errChannelDestination: 'Enter your WhatsApp number or Telegram handle.',
     successH: 'Your request has arrived.',
     successP: 'We reply within one working day.',
     failH: 'The form is not connected here; your text is still in the form. Use email or WhatsApp, or copy your message.',
@@ -93,7 +87,6 @@ export default function ContactForm({ lang }: { lang: Lang }) {
   const [service, setService] = useState('')
   const [message, setMessage] = useState('')
   const [channel, setChannel] = useState('')
-  const [channelDestination, setChannelDestination] = useState('')
   const [errors, setErrors] = useState<string[]>([])
   const [sending, setSending] = useState(false)
   const [done, setDone] = useState(false)
@@ -107,8 +100,6 @@ export default function ContactForm({ lang }: { lang: Lang }) {
   const badEmail = errors.includes(T.errEmail)
   const badService = errors.includes(T.errService)
   const badMessage = errors.includes(T.errMessage)
-  const needsChannelDestination = channel === T.channels[1] || channel === T.channels[2]
-  const badChannelDestination = errors.includes(T.errChannelDestination)
   useEffect(() => {
     if (errors.length > 0) summaryRef.current?.focus()
   }, [errors])
@@ -120,7 +111,6 @@ export default function ContactForm({ lang }: { lang: Lang }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) errs.push(T.errEmail)
     if (!service) errs.push(T.errService)
     if (!message.trim()) errs.push(T.errMessage)
-    if (needsChannelDestination && !channelDestination.trim()) errs.push(T.errChannelDestination)
     setErrors(errs)
     if (errs.length > 0) return
     setSending(true)
@@ -131,14 +121,8 @@ export default function ContactForm({ lang }: { lang: Lang }) {
       body.set('name', name.trim())
       body.set('email', email.trim())
       body.set('service', service)
-      // The VPS API is maintained outside this repository and may ignore
-      // new keys. Preserve the destination in the existing message field too.
-      const destinationLine = needsChannelDestination
-        ? `\n\n${lang === 'fa' ? 'راه پاسخ' : 'Reply via'}: ${channel} — ${channelDestination.trim()}`
-        : ''
-      body.set('message', message.trim() + destinationLine)
+      body.set('message', message.trim())
       if (channel) body.set('channel', channel)
-      if (needsChannelDestination) body.set('channel-destination', channelDestination.trim())
       const fd = new FormData(e.currentTarget as HTMLFormElement)
       body.set('bot-field', String(fd.get('bot-field') || ''))
       const payload = {
@@ -174,7 +158,6 @@ export default function ContactForm({ lang }: { lang: Lang }) {
             setService('')
             setMessage('')
             setChannel('')
-            setChannelDestination('')
             setErrors([])
           }}
         >
@@ -260,16 +243,11 @@ export default function ContactForm({ lang }: { lang: Lang }) {
         <legend>{T.channelLegend}</legend>
         {T.channels.map((c) => (
           <label key={c} className="radio">
-            <input type="radio" name="channel" value={c} checked={channel === c} onChange={() => { setChannel(c); setChannelDestination(''); setErrors((current) => current.filter((error) => error !== T.errChannelDestination)) }} />
+            <input type="radio" name="channel" value={c} checked={channel === c} onChange={() => setChannel(c)} />
             <span>{c}</span>
           </label>
         ))}
       </fieldset>
-      <div className="field" hidden={!needsChannelDestination}>
-        <label htmlFor="cf-channel-destination">{T.channelDestination}</label>
-        <input id="cf-channel-destination" name="channel-destination" type="text" autoComplete="off" required={needsChannelDestination} aria-invalid={badChannelDestination || undefined} aria-describedby={badChannelDestination ? 'cf-errors' : 'cf-channel-destination-hint'} value={channelDestination} onChange={(e) => setChannelDestination(e.target.value)} />
-        <p className="field-hint" id="cf-channel-destination-hint">{T.channelDestinationHint}</p>
-      </div>
       <button className="btn btn-primary" type="submit" disabled={sending}>
         {sending ? T.sending : T.submit}
       </button>

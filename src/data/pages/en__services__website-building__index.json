@@ -396,7 +396,7 @@
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item\"><span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>Verified and handed over</span> <p><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a> · Client work · Design and build</p> </article>",
+          "html": "<article class=\"work-item\"><p><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a> · Client work · Design and build</p> </article>",
           "class": "work-item",
           "tag": "article"
         }

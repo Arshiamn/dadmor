@@ -1,0 +1,487 @@
+{
+  "path": "en/articles/ir-or-com-domain/index.html",
+  "lang": "en",
+  "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
+  "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+  "canonical": "https://dadmor.com/en/articles/ir-or-com-domain/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/ir-or-com-domain/",
+    "en": "https://dadmor.com/en/articles/ir-or-com-domain/",
+    "x-default": "https://dadmor.com/articles/ir-or-com-domain/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
+    "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+    "url": "https://dadmor.com/en/articles/ir-or-com-domain/",
+    "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+    "image:width": "1200",
+    "image:height": "600",
+    "locale": "en_US"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
+      "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+      "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/ir-or-com-domain/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I change the domain extension later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but the address you have shared so far changes: the business card, the Instagram bio, the links customers have saved, and everywhere you put the old address. That is why it is better to choose the extension right from the start, so you are not forced to change it later. If you do change it, redirect the old address to the new one so old customers do not get lost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is getting both extensions necessary, or a waste of money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your brand name matters to you, getting both extensions is not a waste of money; it is insurance for the name. Its cost is small next to the cost a competitor with the same name can create for you. But if your budget is tight, first get the extension your customer sees, and add the second one later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an ir domain cause problems for customers outside Iran?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no technical problem; a site with ir opens just the same. But a foreign customer does not know ir, and may not trust it or may mistype the address. If customers outside Iran matter to you, com is the better main address."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do if my shop name is already taken with ir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First check com; very often the same name is free with the other extension. If both are taken, add one word to the name, for example the city or the type of product, or look at another extension such as shop or store. Choose a name the customer can write and remember easily."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
+          "item": "https://dadmor.com/en/articles/ir-or-com-domain/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">An ir or a com domain?</li></ol></nav>",
+      "class": "",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Before you order a website</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>Should I buy an ir or a com domain? How to choose so you do not regret it later</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">You have chosen the shop name; now it is the extension's turn: ir or com? This small question is a big choice, because the address you take today becomes the address on the business card, in the Instagram bio and in your customers' minds. Changing it later is possible, but it does not come cheap.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>6 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a domain extension is and why it matters</a></li><li><a href=\"#sec-2\">What does an ir domain mean? Benefits and limits</a></li><li><a href=\"#sec-3\">What does a com domain mean? Benefits and limits</a></li><li><a href=\"#sec-4\">Which one fits your shop better?</a></li><li><a href=\"#sec-5\">Why many shops get both</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The domain extension is part of your site's address, and the customer finds you through it. ir is Iran's national domain, and com is the most international extension in the world.</li><li>If your customers are inside Iran, ir is usually cheaper, it is registered with your own documents, and it is familiar and trustworthy to an Iranian customer. If you want customers outside Iran too, com is closer to hand.</li><li>Whichever you take, the main point is the same: the domain must be registered in your own name and account, and its expiry date goes in the calendar the same day.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Almost every shop owner reaches this fork when ordering a website: they have chosen the name, but they do not know whether to put ir or com at the end. One person says ir is cheaper, another says com looks more professional, a third says get both. All three are partly right, but none of them alone answers your question. The answer depends on your customer, not on other people's taste."
+        },
+        {
+          "t": "p",
+          "html": "Before we compare, let us make one thing clear: your customer chooses the domain extension, not you. Where is your customer, what do they trust, and where do they see your address? Once you know the answers, the choice of extension becomes clear on its own."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a domain extension is and why it matters</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A domain has two parts: the name and the extension. In dadmor.com, the name is dadmor and the extension is com. The extension shows which family the domain belongs to. ir is Iran's national extension, and com is the oldest and most used public extension in the world."
+        },
+        {
+          "t": "p",
+          "html": "Three things to know before any comparison:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The extension has no effect on the quality of your site.</strong> A site with ir can be just as fast and secure as a site with com. The difference is in registration, cost and what the customer thinks, not in the site itself.",
+            "<strong>You do not buy a domain to own it forever; you rent it, usually year by year.</strong> As long as you renew it, it is yours, and when you do not renew it, it becomes free and someone else may take it.",
+            "<strong>For each name there is only one domain per extension.</strong> If your shop name is taken with ir, the same name with com may be free, and the other way round."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Now let us look at the two extensions themselves."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What does an ir domain mean? Benefits and limits</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The ir domain is the national domain of the country, and it is registered through the national domain registry, IRNIC. To get one you need an IRNIC handle, which means registering your identity documents so the domain sits under your own handle."
+        },
+        {
+          "t": "raw",
+          "html": "<h3>Benefits of ir for an Iranian shop:</h3>",
+          "class": "",
+          "tag": "h3"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Registration and renewal usually cost less than com, and you pay in rials, so currency swings do not touch your yearly renewal.</strong>",
+            "<strong>It is familiar to customers inside Iran.</strong> When an Iranian customer sees ir, they understand this is an Iranian business and its documents are here.",
+            "<strong>It is registered with your own documents and the ownership is clear; the domain is registered under your IRNIC handle.</strong>"
+          ]
+        },
+        {
+          "t": "raw",
+          "html": "<h3>Limits to know about:</h3>",
+          "class": "",
+          "tag": "h3"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Registering ir involves identity checks and a few administrative steps.</strong> Its registration is not instant like com; it usually takes some time for the handle and the domain to be approved.",
+            "<strong>If one day you want customers outside Iran, ir is unfamiliar to a foreign customer and catches their eye less.</strong>",
+            "<strong>Transferring an ir domain between owners has its own rules and must go through the same IRNIC route.</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What does a com domain mean? Benefits and limits</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The com domain is the most international extension in the world, and it is registered through international registrars or their local representatives. Getting one usually needs no identity documents, and registration is fast."
+        },
+        {
+          "t": "raw",
+          "html": "<h3>Benefits of com for a shop:</h3>",
+          "class": "",
+          "tag": "h3"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>It is known everywhere in the world, and a foreign customer knows it too.</strong> If one day you want to sell outside Iran, your address is ready from now.",
+            "<strong>Registration and transfer are fast and simple, and usually done the same day.</strong>",
+            "<strong>If you see your brand growing bigger in the future, com is the extension most of the world's big brands have.</strong>"
+          ]
+        },
+        {
+          "t": "raw",
+          "html": "<h3>Limits to know about:</h3>",
+          "class": "",
+          "tag": "h3"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Its cost is charged in foreign currency, so the yearly renewal goes up and down with the exchange rate.</strong> Keep this in mind when you plan the yearly budget.",
+            "<strong>Because registration needs no documents, if someone else has taken your brand name with com first, there is no way to take it back; you have to choose another name or extension.</strong>",
+            "<strong>Renewal payment usually goes through an intermediary, so make sure the renewal is registered in your own name and account, not the intermediary's account.</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Which one fits your shop better?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "This question has no single answer for everyone. Answer these four questions:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>Where is your customer?</strong> If all your customers are inside Iran and that will stay true in the near future, ir is enough and costs less. If you already have customers outside Iran or want to have them, take com seriously.",
+            "<strong>What is your yearly budget?</strong> Renewing a domain is a cost every year. If you want a fixed cost in rials, ir is more predictable. If currency swings do not matter to you, com is no problem.",
+            "<strong>Is your brand name free?</strong> Check both extensions. Sometimes the name is taken with ir and free with com, or the other way round. Whichever is free makes the choice simple.",
+            "<strong>How much does customer trust matter to you?</strong> An Iranian customer trusts ir, because they know its owner registered their documents. A foreign customer trusts com, because they know it."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A simple rule: if your customer is inside Iran today, ir is a good starting point. If you also look outside Iran, get com from the start so you are not forced to change address later."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Why many shops get both</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Many shops get both extensions, and there is a good reason for it: so your brand name does not fall into someone else's hands. One of them becomes the site's main address, and the other redirects to that same main address. For example, the main site is on com, and anyone who types ir reaches the same site."
+        },
+        {
+          "t": "p",
+          "html": "This has two benefits:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Your shop name is yours on both extensions, and a competitor cannot build a site with the same name and the other extension and take your customer.</strong>",
+            "<strong>If one day you decide to change the main address, you already have the other domain, and your work is easier.</strong>"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "But there is a common mistake too: do not make two separate sites from the two domains. The site must be one, and the second domain only reaches that same site. Two separate sites with the same content confuse the customer and double your work."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">Your customer chooses the domain extension, not your taste; where the customer is, the domain has to be there too.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "ir is cheaper and more Iranian, and it is registered with your own documents. com is more international and more familiar to customers outside Iran. If your customer is inside Iran, ir is a good starting point; if you also look outward, get com from the start. Many shops get both so their name does not fall into someone else's hands. And whichever you take, run this checklist before you buy: create the account yourself, the owner email must be your own work email, the domain must be registered in your own name, and put the expiry date in the calendar the same day."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you are still deciding, first use the dadmor project estimator to pin down your site's features so your Brief and rough range become clear. In our website building service, the domain is registered in your own name and account from day one, and at handover you receive all the accesses and the maintenance document in full. The number and the final list, as always, are set by the written Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"Article cover: a small shop with a striped awning and a large golden key\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">What are a domain and hosting? And why both must be in your name</h3><span class=\"art-card-excerpt\">Your builder stops answering the phone, and the domain turns out to be in their name. Learn domain and hosting through the shop analogy, why ownership of both must be in your name from day one, and which access to collect in full at handover.</span><span class=\"art-card-meta\"><span>3 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Can I change the domain extension later?</h3><p>Yes, but the address you have shared so far changes: the business card, the Instagram bio, the links customers have saved, and everywhere you put the old address. That is why it is better to choose the extension right from the start, so you are not forced to change it later. If you do change it, redirect the old address to the new one so old customers do not get lost.</p></div><div class=\"art-faq-item\"><h3>Is getting both extensions necessary, or a waste of money?</h3><p>If your brand name matters to you, getting both extensions is not a waste of money; it is insurance for the name. Its cost is small next to the cost a competitor with the same name can create for you. But if your budget is tight, first get the extension your customer sees, and add the second one later.</p></div><div class=\"art-faq-item\"><h3>Does an ir domain cause problems for customers outside Iran?</h3><p>There is no technical problem; a site with ir opens just the same. But a foreign customer does not know ir, and may not trust it or may mistype the address. If customers outside Iran matter to you, com is the better main address.</p></div><div class=\"art-faq-item\"><h3>What do I do if my shop name is already taken with ir?</h3><p>First check com; very often the same name is free with the other extension. If both are taken, add one word to the name, for example the city or the type of product, or look at another extension such as shop or store. Choose a name the customer can write and remember easily.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

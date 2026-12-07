@@ -48,6 +48,21 @@
     },
     {
       "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "راه های دیگر"
+        },
+        {
+          "t": "p",
+          "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container contact-grid",
       "blocks": [
         {
@@ -120,21 +135,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "container contact-side",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "راه های دیگر"
-        },
-        {
-          "t": "p",
-          "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
         }
       ]
     }

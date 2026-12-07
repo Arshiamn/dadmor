@@ -1,0 +1,442 @@
+{
+  "path": "en/articles/website-design-timeline/index.html",
+  "lang": "en",
+  "title": "How long does a website take? From Brief to handover | dadmor",
+  "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+  "canonical": "https://dadmor.com/en/articles/website-design-timeline/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/website-design-timeline/",
+    "en": "https://dadmor.com/en/articles/website-design-timeline/",
+    "x-default": "https://dadmor.com/articles/website-design-timeline/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "How long does a website take? From Brief to handover | dadmor",
+    "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+    "url": "https://dadmor.com/en/articles/website-design-timeline/",
+    "image": "https://dadmor.com/covers/cover-website-design-timeline.jpg",
+    "image:width": "1200",
+    "image:height": "600",
+    "locale": "en_US"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How long does a website take? From Brief to handover",
+      "image": "https://dadmor.com/covers/cover-website-design-timeline.jpg",
+      "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-design-timeline/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a small shop usually take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the content and the number of products, but with a clear Scope and content ready, the design and development stages of a small shop usually take a few weeks. If the content is not ready, the same project can take several times longer. An exact number is only possible after the Scope is written."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get the site sooner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, but usually at the cost of something: fewer features, less testing, or less content in the first delivery. The right way is to define the first version smaller and add the rest after launch, not to squeeze everything into the same short time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do if the builder is late?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First read the contract: the date of each stage and the deadline for your feedback are written there. If the delay is on the builder's side and a stage has passed without a reason, follow up in writing and get the new date in writing too. If the delay comes from content or feedback not arriving from you, see that honestly too; half of all delays come from this side."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some builders quote such a short time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because a small number is easier to sell. Compare the small number with the Scope: if the Scope is not written precisely, the small number is only an optimistic guess. Ask the builder to write down the stages and the date of each stage; then the number means something."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How long does a website take? From Brief to handover",
+          "item": "https://dadmor.com/en/articles/website-design-timeline/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How long does a website take?</li></ol></nav>",
+      "class": "",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Before you order a website</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>How long does a website take? From Brief to handover</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">\"Ready in two weeks.\" Three months have passed and the site still is not up. Neither you nor the builder is necessarily to blame. Nobody said at the start what stages the work has and how long each stage takes. This article gives you that timeline.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>6 December 2026</span><span aria-hidden=\"true\">·</span><span>9 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-website-design-timeline.jpg\" alt=\"Article cover about how long a website takes, from Brief to handover\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The short answer: what it depends on</a></li><li><a href=\"#sec-2\">The stages of the work and the rough time for each</a></li><li><a href=\"#sec-3\">What takes the most time: content and decisions</a></li><li><a href=\"#sec-4\">Why some projects drag on</a></li><li><a href=\"#sec-5\">How to pin the handover date down in the contract</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The time a website takes is set by the size of the site and how ready your content is, not only by the builder's speed; a small shop and a shop with hundreds of products are two different projects.</li><li>The work has five stages: Brief and Scope, design, development, content, and testing and handover. Most delays happen at the content and decision stage, not in coding.</li><li>Write the handover date in the contract with its stage, and say what each stage delivers and by when your feedback must arrive.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "The first question everyone asks when ordering a website is this: how long will it take? And the first answer they get is usually a number: two weeks, a month, three months. The problem with these numbers is that none of them is right on its own. A shop with ten products and a shop with five hundred products are both an 'online shop', but their timelines are worlds apart."
+        },
+        {
+          "t": "p",
+          "html": "Instead of one number, this article gives you a roadmap: what stages the work has, how long each stage usually takes, where the work gets stuck, and how to lock the timeline down from the start so you are not still waiting three months later."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The short answer: what it depends on</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The time a website takes depends on three things:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Size and complexity.</strong> The number of pages, the number of products, and whether you need a special feature such as booking, multiple languages, or a connection to Torob and a payment gateway. Every extra feature brings an extra testing stage too.",
+            "<strong>How ready your content is.</strong> Whether the texts, product photos, prices and logo are ready or have to be prepared in the middle of the work. We explain this fully in section 3, because it is the most important factor.",
+            "<strong>How fast decisions are made.</strong> Every stage needs your feedback. If your feedback arrives in a day, the project moves forward; if it takes two weeks, the project stands still for those two weeks."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A simple rule: the more precisely the Scope is written, the more realistic the timeline. If it is not yet clear what pages and features the site has, any number you hear is a guess, not a plan."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The stages of the work and the rough time for each</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "A website project usually has these five stages. The times are rough and given for a small to medium shop; for a bigger project, each stage gets longer:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Brief and Scope (a few days to a week).</strong> You say what you want and the builder writes down exactly what will be built. The output of this stage is a written document listing the pages, the features and the handover date. Rushing this stage is the most expensive rush in the project, because anything missed here comes back in the middle of the work.",
+            "<strong>Design (one to three weeks).</strong> The look of the pages is designed: the homepage, the product page, the cart and the other pages. You see the design and give feedback. The number of revision rounds must be set from the start so this stage does not stretch forever.",
+            "<strong>Development (two to four weeks).</strong> The designs become a real website: coding, connecting the payment gateway, connecting to Torob and the trust symbol, and the forms. This stage has the least work for you and most of it happens behind the scenes.",
+            "<strong>Content (one to three weeks, alongside development).</strong> The texts, photos and product prices go into the site. This stage can run alongside development, but only when the content is ready.",
+            "<strong>Testing and handover (a few days to a week).</strong> The site is tested on phone and computer, a test purchase is made, errors are fixed and the accesses are handed over. A site handed over without testing is the site that breaks on its first day of sales."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What takes the most time: content and decisions</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "If you ask builders where projects usually get stuck, their answer is not coding. It is content and decisions:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Product photos and descriptions.</strong> A hundred products without photos and descriptions means a hundred small decisions to make. Taking product photos and writing a description for each is work only you can do, and its timing is in your hands.",
+            "<strong>Page texts.</strong> The 'About us' text, the service descriptions and the homepage messages have to be written. If the text is not ready, the builder cannot finish the page.",
+            "<strong>Feedback on the design.</strong> A design that sits on your desk for two weeks takes two weeks off the project without anyone doing anything. Set a clear deadline for each review, for example three working days."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The simple fix: before the project starts, prepare a content folder: logo, product photos, prices and page texts. Anything ready from the start takes a week off the project time."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">The time a website takes is set by the size of the site and how ready your content is, not only by the builder's speed. Anything ready from the start takes a week off the project time.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Why some projects drag on</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Four recurring reasons projects drag on:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Change in the middle of the work.</strong> When no Scope is written, every new idea in the middle of the work means going back. Changing your mind mid-project is your right, but know that it changes the time and cost of the project and must be agreed in writing.",
+            "<strong>Content that never arrives.</strong> Stage 4 cannot move forward without content, and the project stops.",
+            "<strong>Late feedback.</strong> A design review with no deadline means the design stage takes forever.",
+            "<strong>Hidden features.</strong> A feature not mentioned at first that turns out to be needed in the middle of the work, such as a connection to accounting software or multiple languages. These belong in the first Scope."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "None of this means the builder or the client is bad; it means something was never put on paper from the start."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to pin the handover date down in the contract</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before you sign, find these five things in the contract:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>The handover date of each stage.</strong> Not only the final date: the end of design, the end of development and the handover should be written down too.",
+            "<strong>The output of each stage.</strong> For example, the end of design means seeing the homepage and product page designs and your approval, not just a general sentence.",
+            "<strong>The deadline for your feedback.</strong> For each review, how many days you have to give feedback. What happens if the feedback does not arrive should be written down too.",
+            "<strong>What a Scope change means.</strong> If something is added in the middle of the work, how the time and cost are agreed again.",
+            "<strong>What handover means.</strong> The site is up, tested, the accesses are given and a backup is taken. A handover without these is not a handover."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Designing a website has five stages: Brief and Scope, design, development, content, and testing and handover. Most delays come from content and decisions, not from coding. Before you start, prepare your content, set a deadline for each review, and write the date of each stage with its clear output in the contract. A number the builder gives only means something when you know what stages sit behind that number."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Where do you start?"
+        },
+        {
+          "t": "p",
+          "html": "If you want to know what features your site needs and how long your work will take, first use the dadmor project estimator to pin down your site's features so your Brief and rough range become clear. In our website building service, the stages and the handover date of each stage are written in the Scope from the start."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How long does a small shop usually take?</h3><p>It depends on the content and the number of products, but with a clear Scope and content ready, the design and development stages of a small shop usually take a few weeks. If the content is not ready, the same project can take several times longer. An exact number is only possible after the Scope is written.</p></div><div class=\"art-faq-item\"><h3>Can I get the site sooner?</h3><p>You can, but usually at the cost of something: fewer features, less testing, or less content in the first delivery. The right way is to define the first version smaller and add the rest after launch, not to squeeze everything into the same short time.</p></div><div class=\"art-faq-item\"><h3>What do I do if the builder is late?</h3><p>First read the contract: the date of each stage and the deadline for your feedback are written there. If the delay is on the builder's side and a stage has passed without a reason, follow up in writing and get the new date in writing too. If the delay comes from content or feedback not arriving from you, see that honestly too; half of all delays come from this side.</p></div><div class=\"art-faq-item\"><h3>Why do some builders quote such a short time?</h3><p>Because a small number is easier to sell. Compare the small number with the Scope: if the Scope is not written precisely, the small number is only an optimistic guess. Ask the builder to write down the stages and the date of each stage; then the number means something.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

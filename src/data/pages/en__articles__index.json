@@ -30,36 +30,54 @@
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "How long does a website take? From Brief to handover",
+          "url": "https://dadmor.com/en/articles/website-design-timeline/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
+          "url": "https://dadmor.com/en/articles/ir-or-com-domain/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why is my site not showing on Google? From checking to requesting indexing",
+          "url": "https://dadmor.com/en/articles/site-not-indexed-google/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Instagram page or website? Why your Instagram shop needs a website of its own",
           "url": "https://dadmor.com/en/articles/instagram-vs-website/"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 5,
           "name": "How much does a website cost? An honest anatomy of the price",
           "url": "https://dadmor.com/en/articles/website-cost/"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 6,
           "name": "What is a project scope? Take dadmor’s real template, free",
           "url": "https://dadmor.com/en/articles/project-scope/"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 7,
           "name": "Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop",
           "url": "https://dadmor.com/en/articles/shop-builder-vs-own-site/"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 8,
           "name": "Your shop page got hacked? Do these things first",
           "url": "https://dadmor.com/en/articles/instagram-hacked/"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 9,
           "name": "Traffic but no sales? Check these seven places",
           "url": "https://dadmor.com/en/articles/traffic-but-no-sales/"
         }

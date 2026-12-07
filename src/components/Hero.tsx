@@ -1,14 +1,39 @@
-/* Hero — word-level typing tagline, breathing lion and a restrained backdrop.
+/* Hero — word-level typing tagline, breathing lion, living 3D canvas.
    Typing is WORD-level for Persian (never split a Persian word into
    characters — joining breaks). The h1 words reveal one by one with a
    caret; the glitch scheduler (lib/glitch) takes over after. */
-import { Fragment, useEffect } from 'react'
+import { Fragment, Suspense, lazy, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
 
-export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark: boolean }) {
+/* The 3D canvas is lazy-loaded: three.js splits out of the main bundle
+   into its own chunk. Since the 2026-12-03 performance order it also
+   MOUNTS conditionally (see the effect below): the hero text is the
+   LCP element and must paint from the prerendered HTML + CSS alone,
+   so the canvas starts the moment that paint has happened (LCP
+   trigger), over the instant CSS backdrop, and weak devices never
+   fetch it at all — they keep the static lion + CSS aurora hero. On
+   a capable device the canvas, once mounted, is the same scene as
+   always. */
+const HeroCanvas = lazy(() => import('./HeroCanvas'))
+
+/* Cheap WebGL probe, mirroring the one inside HeroCanvas: if no WebGL
+   context can be created, the canvas chunk (the heaviest file on the
+   site) is not even fetched. */
+function probeWebGL(): boolean {
+  try {
+    const c = document.createElement('canvas')
+    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
+    if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext()
+    return !!gl
+  } catch {
+    return false
+  }
+}
+
+export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
   const words = hero.h1_text.split(/\s+/).filter(Boolean)
   // The accent phrase is the verb: FA «می ماند» is TWO space-separated
@@ -29,6 +54,65 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // 2026-11-28) so the full headline reads complete within ~0.8s.
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
+  const [canvasReady, setCanvasReady] = useState(false)
+
+  // Canvas mount (performance order 2026-12-03, trigger revised the
+  // same night on owner report): the site must come up at full speed
+  // on the weakest phones first, so the canvas stays gated — but the
+  // first version's trigger (window load + idle callback) landed the
+  // dot field many seconds after the text on a real connection,
+  // which read as broken ("the animations behind the hero load
+  // late"). The trigger is now the hero text's own paint: a buffered
+  // Largest-Contentful-Paint observer fires the moment the subtitle
+  // has painted (for a prerendered page that entry already exists
+  // when this effect runs, so the chunk starts downloading at once —
+  // but never BEFORE the text is on screen, so the three.js download
+  // and parse still never compete with the LCP paint). A 1500ms
+  // backstop covers browsers without the LCP API. The canvas then
+  // fades in over the static lion + CSS backdrop on its first
+  // rendered frame (.is-ready in HeroCanvas), so there is no pop.
+  // Gates — the canvas never starts when: reduced motion is on, the
+  // connection is data-saver, the device reports <= 2 CPU cores or
+  // <= 2 GB of memory, or WebGL is unavailable. Those visitors keep
+  // the static hero (lion + CSS backdrop), which is the designed
+  // no-WebGL fallback.
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const nav = navigator as Navigator & {
+      deviceMemory?: number
+      connection?: { saveData?: boolean }
+    }
+    if (nav.connection?.saveData) return
+    if (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2) return
+    if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
+    if (!probeWebGL()) return
+    let on = true
+    let started = false
+    let timer: number | undefined
+    let po: PerformanceObserver | null = null
+    const start = () => {
+      if (!on || started) return
+      started = true
+      if (timer !== undefined) window.clearTimeout(timer)
+      if (po) po.disconnect()
+      setCanvasReady(true)
+    }
+    try {
+      po = new PerformanceObserver((list) => {
+        if (list.getEntries().length > 0) start()
+      })
+      po.observe({ type: 'largest-contentful-paint', buffered: true })
+    } catch {
+      po = null
+    }
+    timer = window.setTimeout(start, 1500)
+    return () => {
+      on = false
+      if (timer !== undefined) window.clearTimeout(timer)
+      if (po) po.disconnect()
+    }
+  }, [])
+
   // Holographic foil + 3D tilt on the lion (owner order 2026-11-06): the
   // lion turns with the pointer, and the foil gradient (--fx/--fy)
   // travels with the turn, so the material reads as holographic foil.
@@ -71,8 +155,15 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
 
   return (
     <section className="hero container">
-      {/* A static backdrop keeps the visual focus on the message and lion. */}
+      {/* Instant CSS backdrop: the animated canvas is lazy-loaded, so
+          this violet glow + dot field is what the hero shows on the very
+          first paint — the background never appears late or empty. */}
       <div className="hero-backdrop" aria-hidden="true" />
+      {canvasReady ? (
+        <Suspense fallback={null}>
+          <HeroCanvas dark={dark} />
+        </Suspense>
+      ) : null}
       <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
         {hero.eyebrow ? <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p> : null}

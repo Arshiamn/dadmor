@@ -34,8 +34,6 @@ export interface WorkIndexData {
   categories: Record<WorkCategory, string>
   all: string
   view: string
-  verified: string
-  note: string
   liveSite: string
   pdfBtn: string
   back: string
@@ -47,8 +45,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     categories: { website: 'ساخت وب‌سایت', uiux: 'طراحی رابط و تجربه کاربری', documentation: 'مستندسازی' },
     all: 'همه',
     view: 'دیدن نمونه کار',
-    verified: 'بررسی و تحویل شده',
-    note: 'نشانه نقطه‌ای کنار هر مورد یعنی آن کار بررسی و تحویل شده است.',
     liveSite: 'دیدن سایت زنده',
     pdfBtn: 'دانلود PDF بسته تحویل',
     back: 'برگشت به نمونه کارها',
@@ -57,8 +53,8 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       slug: 'ghazalalidoost',
       category: 'website',
       title: "وب‌سایت پورتفولیوی غزل علی‌دوست",
-      kind: "کار مشتری · وب‌سایت پورتفولیو",
-      desc: "سایت شخصی غزل علی دوست، تنها سایت مشتری واقعی در این صفحه و همین حالا آنلاین: دو زبانه به فارسی و انگلیسی، با حالت شب و روز و گالری عکس کارها، تا هر کار تازه ای که می کند همان جا دیده شود.",
+      kind: "وب‌سایت پورتفولیو",
+      desc: "وب‌سایت پورتفولیوی غزل علی‌دوست.",
       labels: [],
       external: "https://ghazalalidoost.art",
       featured: true,
@@ -164,8 +160,6 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     categories: { website: 'Website building', uiux: 'UI/UX design', documentation: 'Documentation' },
     all: 'All',
     view: 'View the sample',
-    verified: 'Verified and handed over',
-    note: 'The dot marker next to each item means that work was verified and handed over.',
     liveSite: 'Visit the live site',
     pdfBtn: 'Download the handover package (PDF, in Persian)',
     back: 'Back to all work',
@@ -174,8 +168,8 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       slug: 'ghazalalidoost',
       category: 'website',
       title: "Ghazal Alidoust's portfolio website",
-      kind: "Client work · Portfolio website",
-      desc: "Ghazal Alidoust's own portfolio website, the one real client site on this page and live right now: bilingual in Persian and English, with dark and light modes and a photo gallery of her work, so every new project she does shows up in the same place.",
+      kind: "Portfolio website",
+      desc: "Ghazal Alidoust's portfolio website.",
       labels: [],
       external: "https://ghazalalidoost.art",
       featured: true,
