@@ -15,7 +15,7 @@
     "title": "چرا سایتم در گوگل دیده نمی‌شود؟ از بررسی تا درخواست ایندکس | dadmor",
     "description": "سایت در گوگل دیده نمی شود؟ با ابزارهای خود گوگل مشخص کنید صفحه در خزش، ایندکس یا نمایش کجا گیر کرده؛ علت را رفع کنید و درست درخواست ایندکس بدهید.",
     "url": "https://dadmor.com/articles/site-not-indexed-google/",
-    "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+    "image": "https://dadmor.com/covers/cover-site-not-indexed-google.webp",
     "image:width": "1200",
     "image:height": "600",
     "locale": "fa_IR"
@@ -25,7 +25,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "چرا سایتم در گوگل دیده نمی‌شود؟ از بررسی تا درخواست ایندکس",
-      "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+      "image": "https://dadmor.com/covers/cover-site-not-indexed-google.webp",
       "description": "سایت در گوگل دیده نمی شود؟ با ابزارهای خود گوگل مشخص کنید صفحه در خزش، ایندکس یا نمایش کجا گیر کرده؛ علت را رفع کنید و درست درخواست ایندکس بدهید.",
       "author": {
         "@type": "Organization",
