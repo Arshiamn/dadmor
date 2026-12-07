@@ -1,0 +1,71 @@
+{
+  "path": "work/checkout-redesign/index.html",
+  "lang": "fa",
+  "title": "بازطراحی تسویه | dadmor",
+  "description": "بازطراحی تسویه یک نمونه طراحی رابط و تجربه کاربری برای بازطراحی فلو تسویه یک فروشگاه اینترنتی است: سبد خرید شفاف، تسویه سه مرحله ای ساده و صفحه تایید سفارش که تکمیل خرید را راحت تر می کند. این یک نمونه طراحی است، نه کار مشتری.",
+  "canonical": "https://dadmor.com/work/checkout-redesign/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/checkout-redesign/",
+    "en": "https://dadmor.com/en/work/checkout-redesign/",
+    "x-default": "https://dadmor.com/work/checkout-redesign/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "بازطراحی تسویه | dadmor",
+    "description": "بازطراحی تسویه یک نمونه طراحی رابط و تجربه کاربری برای بازطراحی فلو تسویه یک فروشگاه اینترنتی است: سبد خرید شفاف، تسویه سه مرحله ای ساده و صفحه تایید سفارش که تکمیل خرید را راحت تر می کند. این یک نمونه طراحی است، نه کار مشتری.",
+    "url": "https://dadmor.com/work/checkout-redesign/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">بازطراحی تسویه</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"checkout-redesign\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "کار شما می تواند مورد بعدی باشد"
+        },
+        {
+          "t": "p",
+          "html": "اول Scope را روشن کنیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآوردگر پروژه",
+              "href": "/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

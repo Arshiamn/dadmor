@@ -1,0 +1,71 @@
+{
+  "path": "work/food-delivery-app/index.html",
+  "lang": "fa",
+  "title": "اپ سفارش غذا | dadmor",
+  "description": "اپ سفارش غذا یک نمونه طراحی رابط و تجربه کاربری برای یک اپلیکیشن سفارش غذا است: از ورود و ثبت نام تا جستجوی رستوران، انتخاب غذا، سبد خرید و پرداخت، با نسخه موبایل برای تسویه در گوشی. این یک نمونه طراحی است، نه کار مشتری.",
+  "canonical": "https://dadmor.com/work/food-delivery-app/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/food-delivery-app/",
+    "en": "https://dadmor.com/en/work/food-delivery-app/",
+    "x-default": "https://dadmor.com/work/food-delivery-app/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "اپ سفارش غذا | dadmor",
+    "description": "اپ سفارش غذا یک نمونه طراحی رابط و تجربه کاربری برای یک اپلیکیشن سفارش غذا است: از ورود و ثبت نام تا جستجوی رستوران، انتخاب غذا، سبد خرید و پرداخت، با نسخه موبایل برای تسویه در گوشی. این یک نمونه طراحی است، نه کار مشتری.",
+    "url": "https://dadmor.com/work/food-delivery-app/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">اپ سفارش غذا</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"food-delivery-app\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "کار شما می تواند مورد بعدی باشد"
+        },
+        {
+          "t": "p",
+          "html": "اول Scope را روشن کنیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآوردگر پروژه",
+              "href": "/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
