@@ -155,9 +155,16 @@ for (const p of pages) {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
     const robots = data.noindex ? '    <meta name="robots" content="noindex" />\n' : ''
+    // Redirect pages (data.redirect): a repo-level redirect, not a 301 —
+    // the prerenderer emits a meta refresh to the target, with the
+    // canonical already pointing at it (see headFor). A server-level 301
+    // in nginx is the proper fix when server access is available.
+    const refresh = data.redirect
+      ? `    <meta http-equiv="refresh" content="0; url=${esc(data.redirect)}" />\n`
+      : ''
     out = out.replace(
       '</head>',
-      `${robots}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
+      `${robots}${refresh}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
     )
   }
   out = out.replace('<div id="root"></div>', `<div id="root">${html}</div>`)

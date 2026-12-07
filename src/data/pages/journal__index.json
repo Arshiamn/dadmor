@@ -1,0 +1,52 @@
+{
+  "path": "journal/index.html",
+  "lang": "fa",
+  "title": "مجله دادمور به مقالات منتقل شد | dadmor",
+  "description": "مجله دادمور به بخش مقالات منتقل شده است؛ شما به صفحه مقالات هدایت می شوید.",
+  "canonical": "https://dadmor.com/articles/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/",
+    "en": "https://dadmor.com/en/articles/",
+    "x-default": "https://dadmor.com/articles/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "مجله دادمور به مقالات منتقل شد | dadmor",
+    "description": "مجله دادمور به بخش مقالات منتقل شده است؛ شما به صفحه مقالات هدایت می شوید.",
+    "url": "https://dadmor.com/articles/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "redirect": "https://dadmor.com/articles/",
+  "noindex": true,
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li aria-current=\"page\">مجله</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>مجله به مقالات منتقل شد</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "اگر به صورت خودکار هدایت نشدید، <a href=\"/articles/\">به صفحه مقالات بروید</a>."
+        }
+      ]
+    }
+  ]
+}

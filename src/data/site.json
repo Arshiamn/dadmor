@@ -50,6 +50,13 @@
       "hero": true
     },
     {
+      "path": "en/journal/index.html",
+      "lang": "en",
+      "title": "dadmor journal moved to articles | dadmor",
+      "blocks": 2,
+      "hero": false
+    },
+    {
       "path": "en/privacy/index.html",
       "lang": "en",
       "title": "Privacy: what is collected and what is not | dadmor",
@@ -237,6 +244,13 @@
       "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
       "blocks": 12,
       "hero": true
+    },
+    {
+      "path": "journal/index.html",
+      "lang": "fa",
+      "title": "مجله دادمور به مقالات منتقل شد | dadmor",
+      "blocks": 2,
+      "hero": false
     },
     {
       "path": "privacy/index.html",
