@@ -1,0 +1,71 @@
+{
+  "path": "work/obscura/index.html",
+  "lang": "fa",
+  "title": "ابسکورا | dadmor",
+  "description": "ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده‌گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام‌صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.",
+  "canonical": "https://dadmor.com/work/obscura/",
+  "hreflang": {
+    "fa": "https://dadmor.com/work/obscura/",
+    "en": "https://dadmor.com/en/work/obscura/",
+    "x-default": "https://dadmor.com/work/obscura/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "ابسکورا | dadmor",
+    "description": "ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده‌گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام‌صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.",
+    "url": "https://dadmor.com/work/obscura/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">ابسکورا</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "raw",
+      "html": "<div data-work-detail=\"obscura\"></div>"
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "کار شما می تواند مورد بعدی باشد"
+        },
+        {
+          "t": "p",
+          "html": "اول Scope را روشن کنیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآوردگر پروژه",
+              "href": "/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
