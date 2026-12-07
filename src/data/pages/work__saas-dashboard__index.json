@@ -2,7 +2,7 @@
   "path": "work/saas-dashboard/index.html",
   "lang": "fa",
   "title": "داشبورد ساس | dadmor",
-  "description": "داشبورد ساس یک نمونه طراحی رابط و تجربه کاربری برای پنل مدیریت یک نرم افزار است: کارت های شاخص کلیدی، نمودار درآمد، تحلیل کاربران و جدول اعضای تیم در یک زبان بصری یکدست. این یک نمونه طراحی است، نه کار مشتری.",
+  "description": "نمونه طراحی داشبورد مدیریتی یک نرم افزار: مدیر محصول در یک نگاه کارت های شاخص و نمودار درآمد را می بیند، در صفحه تحلیل کاربران فعال، منابع ترافیک و نرخ تبدیل را بررسی می کند، و اعضای تیم را با نقش و وضعیت در یک جدول مدیریت می کند. این یک نمونه طراحی است، نه کار مشتری.",
   "canonical": "https://dadmor.com/work/saas-dashboard/",
   "hreflang": {
     "fa": "https://dadmor.com/work/saas-dashboard/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "داشبورد ساس | dadmor",
-    "description": "داشبورد ساس یک نمونه طراحی رابط و تجربه کاربری برای پنل مدیریت یک نرم افزار است: کارت های شاخص کلیدی، نمودار درآمد، تحلیل کاربران و جدول اعضای تیم در یک زبان بصری یکدست. این یک نمونه طراحی است، نه کار مشتری.",
+    "description": "نمونه طراحی داشبورد مدیریتی یک نرم افزار: مدیر محصول در یک نگاه کارت های شاخص و نمودار درآمد را می بیند، در صفحه تحلیل کاربران فعال، منابع ترافیک و نرخ تبدیل را بررسی می کند، و اعضای تیم را با نقش و وضعیت در یک جدول مدیریت می کند. این یک نمونه طراحی است، نه کار مشتری.",
     "url": "https://dadmor.com/work/saas-dashboard/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,46 +21,7 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [
-    {
-      "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "داشبورد ساس",
-      "description": "داشبورد ساس یک نمونه طراحی رابط و تجربه کاربری برای پنل مدیریت یک نرم افزار است: کارت های شاخص کلیدی، نمودار درآمد، تحلیل کاربران و جدول اعضای تیم در یک زبان بصری یکدست. این یک نمونه طراحی است، نه کار مشتری.",
-      "url": "https://dadmor.com/work/saas-dashboard/",
-      "inLanguage": "fa-IR",
-      "author": {
-        "@type": "Organization",
-        "name": "dadmor",
-        "url": "https://dadmor.com/"
-      },
-      "mainEntityOfPage": "https://dadmor.com/work/saas-dashboard/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "خانه",
-          "item": "https://dadmor.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "نمونه کار",
-          "item": "https://dadmor.com/work/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "داشبورد ساس",
-          "item": "https://dadmor.com/work/saas-dashboard/"
-        }
-      ]
-    }
-  ],
+  "jsonld": [],
   "hero": null,
   "blocks": [
     {
