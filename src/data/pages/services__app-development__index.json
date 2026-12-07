@@ -109,7 +109,7 @@
     },
     {
       "t": "group",
-      "class": "page-head container service-head service-head--app-development",
+      "class": "page-head container",
       "blocks": [
         {
           "t": "raw",
@@ -124,14 +124,8 @@
       ]
     },
     {
-      "t": "raw",
-      "html": "<div class=\"service-art service-art--app\" aria-hidden=\"true\"><svg viewBox=\"0 0 1000 260\" role=\"presentation\" focusable=\"false\">\n          <path class=\"service-art__line\" d=\"M64 130h155c64 0 70-66 134-66h84m-218 66c64 0 70 66 134 66h84m0-132h78m-78 132h78m0-132c73 0 71 66 142 66h80m-222 66c73 0 71-66 142-66\"/>\n          <path class=\"service-art__soft\" d=\"M64 130h155c64 0 70-66 134-66h84m-218 132c64 0 70-66 134-66h84m78-66c73 0 71 66 142 66h80m-222 132c73 0 71-66 142-66h80\"/>\n          <g class=\"service-art__source\"><path d=\"M74 98h28v34H74zM80 106h16M80 113h16M80 120h11\"/><path d=\"M74 143h28v27H74zM83 143v27M93 143v27M74 152h28M74 161h28\"/><path d=\"M70 185h35v23H70zM70 185l17 12 18-12M87 197v11\"/></g>\n          <g class=\"service-art__core\"><path d=\"M445 78h108v104H445zM445 94h108M460 86h2m7 0h2m7 0h2\"/><path d=\"m475 122-12 12 12 12m44-24 12 12-12 12m-10-29-13 34\"/><path class=\"service-art__accent\" d=\"M486 166h28\"/></g>\n          <g class=\"service-art__output\"><path d=\"M799 99h27v26h-27zM812 125v26m-13 0h27M799 158h27v26h-27z\"/><path d=\"M806 107h13m-13 7h9M806 166h13m-13 7h9\"/></g>\n          <circle class=\"service-art__node\" cx=\"219\" cy=\"130\" r=\"4\"/><circle class=\"service-art__node\" cx=\"437\" cy=\"64\" r=\"4\"/><circle class=\"service-art__node\" cx=\"437\" cy=\"196\" r=\"4\"/><circle class=\"service-art__accent\" cx=\"804\" cy=\"130\" r=\"5\"/>\n        </svg></div>",
-      "class": "service-art-wrap service-art-wrap--app-development",
-      "tag": "div"
-    },
-    {
       "t": "group",
-      "class": "service-section container service-section--app-development-problem",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -154,7 +148,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-audience",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -174,7 +168,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-notfor",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -194,7 +188,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-process",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -216,7 +210,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-deliverables",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -238,7 +232,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-scope",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -259,7 +253,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-band",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -281,7 +275,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-limits",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -304,7 +298,55 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--app-development-faqs faq-section",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "اول Scope نرم‌افزارتان را بسنجید"
+        },
+        {
+          "t": "p",
+          "html": "برآوردگر با همین خدمت باز می‌شود و یک Brief قابل چاپ تحویلتان می‌دهد."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope ساخت اپلیکیشن و نرم‌افزار",
+              "href": "/tools/estimator/?service=app-development",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "گفت‌وگوی Scope را شروع کنیم",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار زنده"
+        },
+        {
+          "t": "p",
+          "html": "[نمونه زنده بعداً اضافه شود]"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -424,54 +466,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container service-cta--app-development",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "اول Scope نرم‌افزارتان را بسنجید"
-        },
-        {
-          "t": "p",
-          "html": "برآوردگر با همین خدمت باز می‌شود و یک Brief قابل چاپ تحویلتان می‌دهد."
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope ساخت اپلیکیشن و نرم‌افزار",
-              "href": "/tools/estimator/?service=app-development",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "گفت‌وگوی Scope را شروع کنیم",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container service-proof--app-development",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار زنده"
-        },
-        {
-          "t": "p",
-          "html": "[نمونه زنده بعداً اضافه شود]"
         }
       ]
     }

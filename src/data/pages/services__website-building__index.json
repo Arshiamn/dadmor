@@ -221,7 +221,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-wordpress-choice",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",

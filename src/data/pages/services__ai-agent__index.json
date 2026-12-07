@@ -109,7 +109,7 @@
     },
     {
       "t": "group",
-      "class": "page-head container service-head service-head--ai-agent",
+      "class": "page-head container",
       "blocks": [
         {
           "t": "raw",
@@ -124,14 +124,8 @@
       ]
     },
     {
-      "t": "raw",
-      "html": "<div class=\"service-art service-art--agent\" aria-hidden=\"true\"><svg viewBox=\"0 0 1000 260\" role=\"presentation\" focusable=\"false\">\n          <path class=\"service-art__line\" d=\"M70 74h140c48 0 62 56 113 56m-253 56h140c48 0 62-56 113-56m0 0h90m0 0c72 0 72-68 145-68h76m-221 68c72 0 72 68 145 68h76m0-136h120m-120 136h120\"/>\n          <path class=\"service-art__soft\" d=\"M70 74h140c48 0 62 56 113 56m-253 56h140c48 0 62-56 113-56m311-68c72 0 72 68 145 68m-145 68c72 0 72-68 145-68\"/>\n          <g class=\"service-art__source\"><path d=\"M75 58h38c9 0 14 5 14 13v17H93l-10 9v-9h-8z\"/><path d=\"M83 73h21m-21 7h15\"/><path d=\"M75 169h38c9 0 14 5 14 13v17H93l-10 9v-9h-8z\"/><path d=\"M83 184h21m-21 7h15\"/></g>\n          <g class=\"service-art__core\"><circle cx=\"454\" cy=\"130\" r=\"45\"/><circle class=\"service-art__accent\" cx=\"454\" cy=\"130\" r=\"12\"/><path d=\"M454 76v-17m0 142v-17m54-54h17m-142 0h17m92-38 12-12m-100 100 12-12m76 0 12 12m-100-100 12 12\"/><circle cx=\"454\" cy=\"59\" r=\"4\"/><circle cx=\"525\" cy=\"130\" r=\"4\"/><circle cx=\"383\" cy=\"130\" r=\"4\"/></g>\n          <g class=\"service-art__output\"><path d=\"M796 66h48m-48 0v27m0-27 18 18m-18 82h48m-48 0v27m0-27 18-18\"/><circle cx=\"855\" cy=\"66\" r=\"9\"/><circle cx=\"855\" cy=\"178\" r=\"9\"/><path d=\"M850 66h10m-5-5v10m-5 107h10\"/></g>\n          <circle class=\"service-art__node\" cx=\"210\" cy=\"74\" r=\"4\"/><circle class=\"service-art__node\" cx=\"210\" cy=\"186\" r=\"4\"/><circle class=\"service-art__accent\" cx=\"796\" cy=\"130\" r=\"5\"/>\n        </svg></div>",
-      "class": "service-art-wrap service-art-wrap--ai-agent",
-      "tag": "div"
-    },
-    {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-problem",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -154,7 +148,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--agent-boundary",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -194,7 +188,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-audience",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -214,7 +208,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-notfor",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -234,7 +228,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-process",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -256,7 +250,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-deliverables",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -278,7 +272,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-scope",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -299,7 +293,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-band",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -321,7 +315,7 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-limits",
+      "class": "service-section container",
       "blocks": [
         {
           "t": "heading",
@@ -343,7 +337,55 @@
     },
     {
       "t": "group",
-      "class": "service-section container service-section--ai-agent-faqs faq-section",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "اول Scope ایجنتتان را بسنجید"
+        },
+        {
+          "t": "p",
+          "html": "برآوردگر با همین خدمت باز می‌شود و یک Brief قابل چاپ تحویلتان می‌دهد."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد Scope ایجنت هوشمند",
+              "href": "/tools/estimator/?service=ai-agent",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "گفت‌وگوی Scope را شروع کنیم",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-proof container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار زنده"
+        },
+        {
+          "t": "p",
+          "html": "[نمونه زنده بعداً اضافه شود]"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
@@ -463,54 +505,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-cta container service-cta--ai-agent",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "اول Scope ایجنتتان را بسنجید"
-        },
-        {
-          "t": "p",
-          "html": "برآوردگر با همین خدمت باز می‌شود و یک Brief قابل چاپ تحویلتان می‌دهد."
-        },
-        {
-          "t": "group",
-          "class": "btn-row",
-          "blocks": [
-            {
-              "t": "cta",
-              "text": "برآورد Scope ایجنت هوشمند",
-              "href": "/tools/estimator/?service=ai-agent",
-              "class": "btn btn-primary"
-            },
-            {
-              "t": "cta",
-              "text": "گفت‌وگوی Scope را شروع کنیم",
-              "href": "/contact/",
-              "class": "btn btn-ghost"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-proof container service-proof--ai-agent",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "نمونه کار زنده"
-        },
-        {
-          "t": "p",
-          "html": "[نمونه زنده بعداً اضافه شود]"
         }
       ]
     }
