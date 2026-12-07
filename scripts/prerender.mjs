@@ -4,7 +4,7 @@
    Each route gets its own index.html with the right lang/dir, title, meta
    description, canonical, hreflang, OG tags and JSON-LD, so the site works
    with JS disabled; published CMS pages receive the same SEO metadata. */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -112,10 +112,18 @@ for (const p of pages) {
   const route = pagePath(p.path)
   const jsonFile = p.path.replace(/\//g, '__').replace('.html', '.json')
   const dataRoot = p.cms ? CMS_DIR : PAGES_DIR
-  const data = JSON.parse(readFileSync(join(dataRoot, jsonFile), 'utf-8'))
+  const jsonPath = join(dataRoot, jsonFile)
+  const data = JSON.parse(readFileSync(jsonPath, 'utf-8'))
   if (route !== '/404.html' && !data.noindex) {
     const articleSchema = (data.jsonld || []).find((item) => item?.['@type'] === 'Article')
-    const lastmod = articleSchema?.dateModified || articleSchema?.datePublished
+    // Articles keep their JSON-LD dates; every other sitemap entry falls
+    // back to the page JSON file's modification time, YYYY-MM-DD like the
+    // articles. Caveat: mtime resets on a fresh checkout, so lastmod reads
+    // as the checkout date until the file is next edited.
+    const lastmod =
+      articleSchema?.dateModified ||
+      articleSchema?.datePublished ||
+      statSync(jsonPath).mtime.toISOString().slice(0, 10)
     sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod, hreflang: data.hreflang || {} })
   }
   const head = headFor(data, route)
