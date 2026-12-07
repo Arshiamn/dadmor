@@ -72,12 +72,18 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // fades in over the static lion + CSS backdrop on its first
   // rendered frame (.is-ready in HeroCanvas), so there is no pop.
   // Gates — the canvas never starts when: reduced motion is on, the
-  // connection is data-saver, the device reports <= 2 CPU cores or
-  // <= 2 GB of memory, or WebGL is unavailable. Those visitors keep
-  // the static hero (lion + CSS backdrop), which is the designed
+  // viewport is narrower than 768px (the site's mobile breakpoint in
+  // v5.css, `@media (max-width: 767.98px)` — small screens keep the
+  // static lion + CSS backdrop and never fetch the three.js chunk),
+  // the connection is data-saver, the device reports <= 2 CPU cores
+  // or <= 2 GB of memory, or WebGL is unavailable. Those visitors
+  // keep the static hero (lion + CSS backdrop), which is the designed
   // no-WebGL fallback.
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    // Viewport gate (speed item 5): below 768px the canvas never
+    // starts — the static hero is the designed small-screen fallback.
+    if (!window.matchMedia('(min-width: 768px)').matches) return
     const nav = navigator as Navigator & {
       deviceMemory?: number
       connection?: { saveData?: boolean }
