@@ -21,6 +21,11 @@
  *    on mount and on every `data-theme` change on <html> (MutationObserver).
  *    Dark defaults are NEON FIELD (#8C80FF / #00FF41 on #0B0A14); light
  *    defaults are Pale Indigo (#4A3FD1 / #006B43 on #E9EBF7), softer.
+ *  - Mobile lion clearing: on mobile viewports (max-width 767.98px, the
+ *    site's own breakpoint) the ribbons are dimmed in a smooth radial
+ *    falloff around the lion (measured live from `.lion-stack`), so the
+ *    halftone dots read against the aurora; desktop is untouched. No box,
+ *    no panel, no new colour, only quieter ribbons behind the lion.
  *  - Pointer parallax: bands and streaks shift at different depths against
  *    the pointer. Source priority: `pointerRef` prop > `--px`/`--py` CSS vars
  *    on the nearest `[data-hero]` ancestor (the site hero already sets these)
@@ -86,6 +91,9 @@ uniform vec3  uBg;
 uniform float uIntensity;
 uniform float uStreaks;
 uniform float uLight;     // 0 = dark (additive), 1 = light (tint wash)
+uniform vec2  uLionUv;    // lion centre in UV space (u = x, v = 1 - cssY)
+uniform float uLionR;     // falloff radius, canvas-height units
+uniform float uDim;       // 1 = dim the aurora behind the lion (mobile), 0 = off (desktop)
 
 float hash21(vec2 p) {
   p = fract(p * vec2(123.34, 456.21));
@@ -156,6 +164,16 @@ void main() {
   vec2 p = vec2(uv.x * aspect, uv.y);
   float t = uTime;
 
+  // --- mobile lion clearing: dim the ribbons behind the lion so the
+  // halftone dots read. uDim is 1 on mobile, 0 on desktop (desktop is
+  // pixel-identical to before). A smooth Gaussian falloff around the lion
+  // centre, measured in canvas-height units so it tracks any phone size.
+  // No box, no panel, no new colour: only the existing ribbons get
+  // quieter behind the lion, and the aurora still flows around it. ---
+  vec2 dp = vec2((uv.x - uLionUv.x) * aspect, uv.y - uLionUv.y);
+  float fall = exp(-dot(dp, dp) / (2.0 * uLionR * uLionR));
+  float dimF = 1.0 - uDim * 0.78 * fall;
+
   vec3 glow = vec3(0.0);
 
   // --- 7 ribbon bands, alternating violet / lavender / green --------------
@@ -168,6 +186,10 @@ void main() {
   vec3 c4 = ribbon(p, 0.63, 0.080, 2.5, 3.9, 0.052, 7.0, uGreen,    0.85, 0.005, 0.070, 0.55);
   vec3 c5 = ribbon(p, 0.74, 0.105, 2.2, 4.4, 0.048, 4.0, uViolet,   0.7, 0.008, 0.105, 0.90);
   vec3 c6 = ribbon(p, 0.89, 0.075, 2.9, 5.6, 0.058, 5.0, uLavender, 0.4, 0.006, 0.080, 0.70);
+  // The lion clearing dims every band: the additive glow below, and the
+  // light-mode tint wash that is derived from these same band colours,
+  // so the field behind the lion calms down in both themes.
+  c0 *= dimF; c1 *= dimF; c2 *= dimF; c3 *= dimF; c4 *= dimF; c5 *= dimF; c6 *= dimF;
   glow += c0 + c1 + c2 + c3 + c4 + c5 + c6;
   // Light-mode tint wash: blend the field toward each band colour by its
   // strength instead of adding light onto a pale background.
@@ -187,7 +209,7 @@ void main() {
                    mix(vec3(1.0), uGreen, 0.30), 0.90);
   vec3 s2 = streak(p, -0.55, 1.18, 0.010, 3.6, 4.0, 0.12, 1.6,
                    mix(vec3(1.0), uLavender, 0.30), 0.70);
-  vec3 streaks = (s0 + s1 + s2) * uStreaks;
+  vec3 streaks = (s0 + s1 + s2) * uStreaks * dimF;
 
   // --- soft bokeh dots -----------------------------------------------------
   vec2 g = p * vec2(6.0, 3.5);
@@ -209,6 +231,7 @@ void main() {
   float bd2 = length(f2 - centre2);
   float bokeh2 = smoothstep(0.22, 0.05, bd2) * 0.045 * (0.5 + 0.5 * sin(t * 0.07 + h2 * 20.0));
   bokehCol += mix(uLavender, uViolet, step(0.5, h2)) * bokeh2;
+  bokehCol *= dimF;
 
   // --- compose --------------------------------------------------------------
   vec3 darkCol = uBg + glow * uIntensity + streaks * uIntensity + bokehCol;
@@ -385,6 +408,9 @@ export default function HeroAurora({
       intensity: gl.getUniformLocation(prog, 'uIntensity'),
       streaks: gl.getUniformLocation(prog, 'uStreaks'),
       light: gl.getUniformLocation(prog, 'uLight'),
+      lionUv: gl.getUniformLocation(prog, 'uLionUv'),
+      lionR: gl.getUniformLocation(prog, 'uLionR'),
+      dim: gl.getUniformLocation(prog, 'uDim'),
     };
 
     // --- theme ---------------------------------------------------------------
@@ -409,6 +435,43 @@ export default function HeroAurora({
       }
     });
     themeObs.observe(document.documentElement, { attributes: true });
+
+    // --- mobile lion clearing ------------------------------------------------
+    // On mobile the foil is hidden, so the halftone-dot lion sits directly
+    // on the flowing aurora and is hard to read. The shader dims the
+    // ribbons in a smooth radial falloff around the lion (uDim = 1 on
+    // mobile, 0 on desktop). The lion centre is measured live from the
+    // `.lion-stack` element relative to this canvas, so it tracks any
+    // phone size, orientation, or layout shift; the radius is 1.5x the
+    // lion half-width in canvas-height units, so the fade extends just
+    // past the lion's edge. Desktop is untouched (uDim = 0).
+    const MOBILE_Q = '(max-width: 767.98px)';
+    const mobileMq = window.matchMedia(MOBILE_Q);
+    const updateLion = () => {
+      if (disposed) return;
+      const lion = document.querySelector('.lion-stack') as HTMLElement | null;
+      const cr = canvas.getBoundingClientRect();
+      if (!lion || cr.width === 0 || cr.height === 0) {
+        gl.uniform1f(U.dim, 0);
+        return;
+      }
+      const lr = lion.getBoundingClientRect();
+      const cx = (lr.left + lr.width / 2 - cr.left) / cr.width;
+      const cy = (lr.top + lr.height / 2 - cr.top) / cr.height;
+      gl.uniform2f(U.lionUv, cx, 1 - cy);
+      gl.uniform1f(U.lionR, Math.max(0.05, (lr.width / 2 / cr.height) * 1.5));
+      gl.uniform1f(U.dim, mobileMq.matches ? 1 : 0);
+    };
+    const onBreakpoint = () => {
+      updateLion();
+      render(timeNow());
+    };
+    mobileMq.addEventListener('change', onBreakpoint);
+    window.addEventListener('resize', onBreakpoint);
+    if (document.fonts) document.fonts.ready.then(updateLion).catch(() => {});
+    // No immediate call here: updateLion reads `disposed` / `timeNow`,
+    // declared below; it is called at mount after resize() in the sizing
+    // section, and on every canvas resize via the ResizeObserver.
 
     // --- pointer ---------------------------------------------------------------
     const pointer: HeroPointer = { x: 0, y: 0 };
@@ -461,8 +524,10 @@ export default function HeroAurora({
       gl.uniform2f(U.res, cw, ch);
     };
     resize();
+    updateLion(); // lion clearing uniforms (mobile) + desktop uDim = 0
     const ro = new ResizeObserver(() => {
       resize();
+      updateLion();
       render(timeNow());
     });
     ro.observe(canvas);
@@ -530,6 +595,8 @@ export default function HeroAurora({
       io.disconnect();
       ro.disconnect();
       themeObs.disconnect();
+      mobileMq.removeEventListener('change', onBreakpoint);
+      window.removeEventListener('resize', onBreakpoint);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('pointermove', onPointerMove);
       canvas.removeEventListener('webglcontextlost', onContextLost);
