@@ -106,7 +106,6 @@ export class InkTransition {
   private capturing = false;
   private captureQueued = false;
   private scheduleTimer = 0;
-  private assembleWaits = 0;
 
   constructor(canvas: HTMLCanvasElement, toggleButton: HTMLButtonElement | null, opts: { webgl?: boolean } = {}) {
     this.toggleButton = toggleButton;
@@ -420,24 +419,6 @@ export class InkTransition {
       this.captureQueued = true;
       return;
     }
-
-    // Hero 07's lion assembles over ~2.6 s on mount and re-scatters on
-    // re-entry after scrolling away; the lens wrap carries .is-armed only
-    // once the lion is complete (disarmed during a re-scatter, re-armed
-    // 2600 ms later). Never bake a half-formed lion into a snapshot:
-    // defer while the wrap exists but is not armed yet. Bounded (5 × 1 s)
-    // so a hero bug can never starve captures entirely — after that the
-    // capture proceeds and the morph falls back to CSS if it was stale.
-    // Pages without a hero have no wrap, so the gate is open at once.
-    if (document.querySelector('.hero-lens-wrap:not(.is-armed)')) {
-      if (this.assembleWaits < 5) {
-        this.assembleWaits += 1;
-        this.captureQueued = true;
-        this.scheduleCapture(1000);
-        return;
-      }
-    }
-    this.assembleWaits = 0;
 
     const scale = renderScale();
     const key = layoutKey(scale);

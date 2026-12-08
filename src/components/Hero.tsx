@@ -1,109 +1,55 @@
-/* Hero — word-level typing tagline, breathing lion, living dot field.
+/* Hero — word-level typing tagline, breathing lion, aurora.
    Typing is WORD-level for Persian (never split a Persian word into
    characters — joining breaks). The h1 words reveal one by one with a
    caret; the glitch scheduler (lib/glitch) takes over after.
 
-   Hero 01 + 03 + 07 (2026-12-08, owner choice — the 01+03+06 build
-   was REJECTED the same day: assemble invisible, aurora garbage, no
-   parallax; and the owner corrected 06 out, 07 in):
-     01 dot-field — the lion assembles from a drifting dot cloud,
-        SLOW and VISIBLE (~2.6s: per-circle stagger to 1800ms, eyes
-        ignite last at ~2.2s) over a 2D-canvas ambient dot field
-        (HeroDotField, ~2 KB, every device including phones);
-     03 aurora — violet/green aurora ribbons + light streaks flowing
+   Hero 03 only (2026-12-08, owner order - after viewing the preview
+   on his iPhone he removed 01 and 07):
+     03 aurora - violet/green aurora ribbons + light streaks flowing
         BEHIND the logo as a real WebGL2 GLSL shader (HeroAurora,
         shader-lab proven: 7 fBm ribbon bands with bright cores,
-        3 razor streaks, 2 bokeh layers, pointer parallax by depth);
-     07 liquid glass — a WebGL2 shader lens floating over the
-        lion's face (HeroLens, shader-lab proven: real refraction
-        of the lion artwork, violet/cyan/magenta fringes, wavy
-        liquid bottom edge, bright rim, pointer-driven drift).
-   Cyberpunk HUD: typographic/data overlays ONLY — a status line, a
+        3 razor streaks, 2 bokeh layers, pointer parallax by depth).
+   Removed the same day:
+     01 dot-field - the lion's assemble entrance (per-circle scatter,
+        eyes igniting last at ~2.2s) and the ambient 2D dot-field
+        canvas (HeroDotField). The lion is now the static halftone-dot
+        logo, all dots at full opacity - no entrance, no scatter.
+     07 liquid glass - the WebGL2 shader lens over the lion's face
+        (HeroLens) and the hidden still image that fed it.
+   Why the eyes are fixed by this removal (owner bug report: the
+   logo's eyes rendered too small on his phone): the assemble owned
+   the eyes' transform - `lion-eyes-in` scaled them from 0.3, with a
+   2200ms delay and `both` fill, so they sat at 30% size for the
+   first 2.2s of every hero mount AND shrank back to 30% for another
+   2.2s on every theme flip (the animation list changes with the
+   theme, restarting the one-shot); and the lens refracted the eyes
+   ~17% smaller than the SVG on mobile (measured). With both gone
+   nothing scales the eyes any more: they render at their natural
+   SVG size (28.5 x 19.8 user units each) with the breathing glow
+   only - exactly as in the v27 hero the owner was happy with.
+   Cyberpunk HUD: typographic/data overlays ONLY - a status line, a
    live pointer-coordinate readout, a hex stream and a scanline.
    NO boxes, NO borders, NO panels around text or the lion (the
    owner explicitly hates framing/boxing in the hero, especially on
-   mobile). The lens is over the LION, never behind text.
+   mobile).
    The lion and its breathing are EXACTLY as before (HeroLion.tsx,
-   v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms —
+   v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms -
    do NOT touch). The holographic foil stays. No element in the hero
-   carries a `view-transition-name`, and the aurora + dot-field
-   canvases re-read their theme colours on every data-theme change,
-   so the hero survives the ink-bleed theme transition (View
-   Transition, 1400ms) intact.
-
-   Lens integration notes (shader-lab INTEGRATION.md §3–§4, adapted
-   to the real hero):
-   - The lens refracts the lion artwork ONLY, as a still — it cannot
-     sample the live animated lion. The still is a hidden <img> of
-     the lion SVG with its theme colours resolved (the live SVG uses
-     var(--lion-ink) / var(--lion-eyes), which are undefined in an
-     isolated image context and would render black) and the eye glow
-     baked in as an SVG filter (the live glow is a CSS drop-shadow
-     and would not appear inside the glass otherwise). The still is
-     rebuilt whenever the theme flips, and the lens is keyed by its
-     URL so it remounts and re-captures the new still.
-   - The lens does NOT show the aurora inside the glass (it captures
-     the lion + solid hero background only) — that matches the 07
-     sample, where the glass holds the lion on a dark field.
-   - The lens stays hidden until the assemble finishes (2.6s): a
-     still of the complete lion must never be visible while the real
-     lion is still forming from dots. Same on re-entry scatter.
-   - The lens breathes with the lion: its root carries the same
-     lion-breathe 3s opacity pulse in dark mode (v5.css), so the
-     glass dims and brightens in sync instead of glowing flat
-     through the breathing trough. Light mode: the lion does not
-     breathe, neither does the lens.
-   - Pointer: one shared pointerRef (normalised -1..1, hero-relative)
-     feeds both shaders; the lens element itself rides the lion
-     tilt, so the glass and the artwork never drift apart and the
-     refraction mapping stays exact. */
-import { Fragment, useEffect, useRef, useState } from 'react'
+   carries a `view-transition-name`, and the aurora canvas re-reads
+   its theme colours on every data-theme change, so the hero survives
+   the ink-bleed theme transition intact. */
+import { Fragment, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
-import HeroDotField from './HeroDotField'
 import HeroAurora from './HeroAurora'
-import HeroLens from './HeroLens'
-import heroD3Raw from '/img/hero-lion-d3.svg?raw'
 
-/* Deterministic PRNG (mulberry32) so the assemble scatter is stable
-   across re-mounts instead of reshuffling on every render. */
-function mulberry32(seed: number): () => number {
-  let a = seed >>> 0
-  return () => {
-    a |= 0
-    a = (a + 0x6d2b79f5) | 0
-    let t = Math.imul(a ^ (a >>> 15), 1 | a)
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-
-/* Build the lion still the glass lens refracts: the live lion SVG
-   with its theme colours resolved to literals (var(--lion-ink) /
-   var(--lion-eyes) are undefined in an isolated image context) and
-   the eye glow baked in as an SVG filter (the live glow is a CSS
-   drop-shadow on .hero-lion-svg, which the capture cannot see).
-   Client-only: reads getComputedStyle, so it runs in an effect,
-   never during SSR/prerender. Returns a blob URL (never revoked
-   during the session — at most two exist, one per theme, ~48 KB
-   each — so a theme flip mid-capture can never 404 the load). */
-function buildLionStill(dark: boolean): string {
-  const cs = getComputedStyle(document.documentElement)
-  const ink = cs.getPropertyValue('--lion-ink').trim() || (dark ? '#8c80ff' : '#5f54e6')
-  const eyes = cs.getPropertyValue('--lion-eyes').trim() || (dark ? '#00ff41' : '#008f4c')
-  let svg = heroD3Raw.replaceAll('var(--lion-ink)', ink).replaceAll('var(--lion-eyes)', eyes)
-  svg = svg.replace('class="lion-eyes"', 'class="lion-eyes" filter="url(#eyeGlow)"')
-  svg = svg.replace(
-    /(<svg[^>]*>)/,
-    '$1<defs><filter id="eyeGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
-  )
-  svg = svg.replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
-  return URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml;charset=utf-8' }))
-}
-
-export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang; dark: boolean }) {
+/* `dark` is passed by the parent (Home) but not read here any more:
+   the aurora shader reads the theme from CSS variables, so the hero
+   no longer needs the prop - it stays in the type so the call site
+   (`<Hero … dark={dark} />`) keeps compiling. */
+export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
   const words = hero.h1_text.split(/\s+/).filter(Boolean)
   // The accent phrase is the verb: FA «می ماند» is TWO space-separated
@@ -125,35 +71,20 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
   const sectionRef = useRef<HTMLElement | null>(null)
-  /* Assemble re-entry state: effect callbacks mutate the ref's
-     properties (the sanctioned shape — never a reassigned `let`). */
-  const assembleStateRef = useRef({ wasOut: false, outSince: 0 })
   /* Live pointer-coordinate readout for the HUD (written straight
      into the span's textContent, never React state). */
   const coordsRef = useRef<HTMLSpanElement | null>(null)
-  /* Shared pointer for both shaders (HeroAurora + HeroLens): one
-     normalised -1..1 ref, hero-relative (x: left -1 → right +1;
-     y: bottom -1 → top +1, the lab components' convention). The
-     shaders lerp it internally, so raw writes are fine. */
+  /* Shared pointer for the aurora shader: one normalised -1..1 ref,
+     hero-relative (x: left -1 → right +1; y: bottom -1 → top +1, the
+     lab component's convention). The shader lerps it internally, so
+     raw writes are fine. */
   const pointerRef = useRef<{ x: number; y: number } | null>({ x: 0, y: 0 })
-  /* Lens arming (show the glass only once the lion has formed):
-     shared between the arming effect and the assemble effect. */
-  const lensArmRef = useRef<{ arm: () => void; disarm: () => void } | null>(null)
-  /* The lion still the lens refracts (client-only, rebuilt per theme). */
-  const [lionStill, setLionStill] = useState<string | undefined>(undefined)
-  /* The hidden <img> carrying the still — the lens captures this
-     element (artworkRef). Its box is the lion stack's box. */
-  const stillImgRef = useRef<HTMLImageElement | null>(null)
-
-  useEffect(() => {
-    setLionStill(buildLionStill(dark))
-  }, [dark])
 
   // Shared pointer writer: one hero-relative pointermove feeds the
-  // aurora parallax, the lens refraction/wave drift, the tilt and
-  // the HUD readout (each through its own effect below). Any pointer
-  // type: the lab shaders fall back to their own window listener
-  // only when no pointerRef is passed, and here one always is.
+  // aurora parallax, the tilt and the HUD readout (each through its
+  // own effect below). Any pointer type: the lab shader falls back
+  // to its own window listener only when no pointerRef is passed,
+  // and here one always is.
   useEffect(() => {
     const heroEl = sectionRef.current
     if (!heroEl) return
@@ -178,84 +109,6 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
     }
   }, [])
 
-  // Lens arming: the glass stays hidden (opacity 0 on the wrap)
-  // until the assemble finishes — a still of the complete lion must
-  // never show while the real lion is still forming from dots.
-  // Reduced-motion has no assemble, so the lens arms at once.
-  useEffect(() => {
-    const heroEl = sectionRef.current
-    if (!heroEl) return
-    const arm = () => {
-      heroEl.querySelector('.hero-lens-wrap')?.classList.add('is-armed')
-    }
-    const disarm = () => {
-      heroEl.querySelector('.hero-lens-wrap')?.classList.remove('is-armed')
-    }
-    lensArmRef.current = { arm, disarm }
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      arm()
-      return
-    }
-    const t = window.setTimeout(arm, 2600)
-    return () => window.clearTimeout(t)
-  }, [])
-
-  // Concept 01 — the lion assembles from a drifting dot cloud,
-  // SLOW and VISIBLE (owner rejection 2026-12-08: the old 700ms
-  // assemble "basically did not exist"). Each of the lion's 194
-  // halftone circles gets a wide scatter offset (--dx/--dy) and a
-  // stagger (--dd) up to 1800ms; with an 800ms flight the last dots
-  // land at ~2.6s. The face slides in at ~500ms and the eyes ignite
-  // LAST at ~2.2s (lion-eyes-in, v5.css). The class is NEVER
-  // removed: the face/eyes assemble animations share the `animation`
-  // property with the breathing pulse, so removing it would restart
-  // breathing from its 0.35 trough (a visible dim). The dots
-  // re-scatter on re-entry after scrolling away, through a separate
-  // .hero-scatter class with its own keyframes (lion-dot-scatter) —
-  // toggling it restarts only the circles, never the breathing.
-  // The lens hides again on re-entry (the still must not show a
-  // formed lion while the real one re-scatters) and re-arms after
-  // the assemble. Reduced-motion: no assemble at all, the lion
-  // simply renders at home.
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const heroEl = sectionRef.current
-    if (!heroEl) return
-    const svg = heroEl.querySelector('.hero-lion-svg') as HTMLElement | null
-    if (!svg) return
-    const circles = Array.from(
-      svg.querySelectorAll('.lion-dots circle'),
-    ) as SVGCircleElement[]
-    if (circles.length === 0) return
-    const rand = mulberry32(20261208)
-    const scatter = () => {
-      for (const c of circles) {
-        c.style.setProperty('--dx', `${((rand() - 0.5) * 520).toFixed(1)}px`)
-        c.style.setProperty('--dy', `${((rand() - 0.5) * 400).toFixed(1)}px`)
-        c.style.setProperty('--dd', `${(rand() * 1800).toFixed(0)}ms`)
-      }
-    }
-    scatter()
-    svg.classList.add('hero-assemble')
-    const st = assembleStateRef.current
-    const io = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) {
-        st.wasOut = true
-        st.outSince = Date.now()
-      } else if (st.wasOut && Date.now() - st.outSince > 1000) {
-        st.wasOut = false
-        scatter()
-        lensArmRef.current?.disarm()
-        window.setTimeout(() => lensArmRef.current?.arm(), 2600)
-        svg.classList.remove('hero-scatter')
-        void svg.getBoundingClientRect() // reflow: restart the animation
-        svg.classList.add('hero-scatter')
-      }
-    })
-    io.observe(heroEl)
-    return () => io.disconnect()
-  }, [])
-
   // Holographic foil + 3D tilt on the lion (owner order 2026-11-06): the
   // lion turns with the pointer, and the foil gradient (--fx/--fy)
   // travels with the turn, so the material reads as holographic foil.
@@ -266,9 +119,7 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // (v12 QA). Now hovering the lion spans the full ±10deg. Fine pointer
   // only; the tilt is on .lion-stack so it never fights the GSAP scale
   // on .hero-lion. No CSS transition on the transform — the tilt follows
-  // the pointer immediately. The liquid-glass lens rides inside
-  // .lion-stack, so it tilts along with the lion (and the refraction
-  // mapping stays exact because glass and artwork move together).
+  // the pointer immediately.
   useEffect(() => {
     if (window.matchMedia('(pointer: fine)').matches === false) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -335,9 +186,6 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
         <span className="aurora-glow" />
         <HeroAurora className="hero-aurora" pointerRef={pointerRef} />
       </div>
-      {/* 01 dot field (mid layer): the drifting cloud the lion
-          assembles out of. 2D canvas, theme-aware, every device. */}
-      <HeroDotField dark={dark} />
       {/* Cyberpunk HUD — typographic/data overlays ONLY. No boxes,
           no borders, no panels around text or the lion. */}
       <div className="hero-hud" aria-hidden="true">
@@ -392,37 +240,6 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
               follows the lion's tilt (--fx/--fy), so the dots read as foil
               when the lion turns. */}
           <span className="foil" aria-hidden="true" />
-          {/* The lion still the glass refracts: a hidden <img> of the
-              resolved-colour SVG (see buildLionStill). visibility:hidden
-              keeps its box and keeps it loading — the lens draws from it.
-              Never display:none (that would collapse its box to 0). */}
-          {lionStill ? (
-            <img
-              ref={stillImgRef}
-              src={lionStill}
-              className="hero-lens-still"
-              alt=""
-              aria-hidden="true"
-            />
-          ) : null}
-          {/* 07 liquid glass: the lens floating over the lion's face.
-              The wrap positions it and owns the arming fade (hidden
-              until the assemble finishes); the lab lens inside owns
-              the glass. Keyed by the still URL so a theme flip
-              remounts it onto the new still. */}
-          <div className="hero-lens-wrap" aria-hidden="true">
-            {lionStill ? (
-              <HeroLens
-                key={lionStill}
-                artworkRef={stillImgRef}
-                pointerRef={pointerRef}
-                className="hero-lens"
-              />
-            ) : null}
-            {/* Plain-text tag riding the lens — typographic HUD only,
-                no box, no border. */}
-            <span className="hero-lens-tag">LENS://LIQUID-GLASS_07</span>
-          </div>
         </div>
       </div>
     </section>

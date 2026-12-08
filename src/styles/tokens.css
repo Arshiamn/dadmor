@@ -67,7 +67,7 @@
   /* Semantic — DARK is the default face now */
   color-scheme: dark;
   --color-background: var(--night);
-  --hero-bg: var(--night); /* hero shader field (HeroAurora / HeroLens) */
+  --hero-bg: var(--night); /* hero shader field (HeroAurora) */
   --color-surface: var(--panel);
   --color-foreground: #f0eff7;
   --color-muted-foreground: #b0aec6;
@@ -216,7 +216,7 @@
 :root[data-theme="light"] {
   color-scheme: light;
   --color-background: #e9ebf7;
-  --hero-bg: #e9ebf7; /* hero shader field (HeroAurora / HeroLens) */
+  --hero-bg: #e9ebf7; /* hero shader field (HeroAurora) */
   --color-surface: #f7f8fd;
   --color-foreground: #1f2447;
   --color-muted-foreground: #4f5578;

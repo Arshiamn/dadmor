@@ -26,13 +26,13 @@
  *    stroke / opacity / colour of every SVG element (the repo's own
  *    liquid-glass/dom-snapshot.ts#drawSvg pattern).
  * 3. Animations would bake the wrong phase. The clone's animations restart
- *    from 0 (assemble scattered, breathing at its 0.35 trough, aurora
- *    un-drifted, glitch mid-slice). Fix: onclone injects a style killing
- *    every transition and animation in the clone, so everything renders at
- *    its base (final) state — the lion at full opacity (its breathing peak),
- *    assemble complete, aurora at rest. The eyes' peak glow filter is set
- *    inline (it survives SVG serialization — the browser renders the
- *    serialized SVG as an image, filter included).
+ *    from 0 (breathing at its 0.35 trough, aurora un-drifted, glitch
+ *    mid-slice). Fix: onclone injects a style killing every transition
+ *    and animation in the clone, so everything renders at its base
+ *    (final) state - the lion at full opacity (its breathing peak),
+ *    aurora at rest. The eyes' peak glow filter is set inline (it
+ *    survives SVG serialization - the browser renders the serialized
+ *    SVG as an image, filter included).
  *
  * What html2canvas still cannot paint (accepted, documented):
  * - `filter: blur(28px)` on the aurora ribbons is ignored, so the ribbons
@@ -46,16 +46,13 @@
  * - `backdrop-filter` is ignored: the sticky header glass renders as its
  *   flat translucent tint over the page background in the snapshots.
  * - WebGL2 canvases cannot be painted (preserveDrawingBuffer:false, so
- *   html2canvas reads an empty buffer): hero 07's shader aurora
- *   (.hero-aurora) paints as an opaque black slab over the backdrop and
- *   the liquid-glass lens (.hero-lens-wrap) as a grey slab with a black
- *   box over the lion's face. Both are hidden in the clone: the aurora
- *   falls back to the static .aurora-glow underneath (inlined by step 4 —
- *   that span exists precisely as the no-WebGL2 aurora), and the lion
- *   shows un-lensed. The 2D dot-field canvas paints fine and is kept.
- *   The hidden .hero-lens-still <img> is hidden too (it feeds the lens
- *   only; visibility:hidden in the live DOM, but it must not leak into
- *   a snapshot).
+ *   html2canvas reads an empty buffer): hero 03's shader aurora
+ *   (.hero-aurora) paints as an opaque black slab over the backdrop.
+ *   It is hidden in the clone: the aurora falls back to the static
+ *   .aurora-glow underneath (inlined by step 4 - that span exists
+ *   precisely as the no-WebGL2 aurora), and the lion shows as-is.
+ *   The 2D dot-field canvas painted fine and was kept; it was removed
+ *   with hero 01 (2026-12-08), so there is no hero canvas left to keep.
  */
 
 export type Theme = 'light' | 'dark';
@@ -174,15 +171,14 @@ function cloneSurgery(doc: Document, theme: Theme): void {
   //    not shift); the foil would paint as an opaque slab (mix-blend-mode
   //    is ignored); the custom cursor would be burned into the texture
   //    wherever the pointer is; the scroll rail and the overlay itself
-  //    must never be snapshotted. Hero 07's WebGL2 canvases cannot be
-  //    painted either (see header note): the shader aurora and the
-  //    liquid-glass lens + the still image that feeds it are hidden; the
-  //    static .aurora-glow fallback and the un-lensed lion remain.
+  //    must never be snapshotted. Hero 03's WebGL2 aurora canvas cannot
+  //    be painted either (see header note): the shader aurora is hidden;
+  //    the static .aurora-glow fallback and the lion remain.
   doc.querySelectorAll<HTMLElement>('[data-ink-live]').forEach((el) => {
     el.style.visibility = 'hidden';
   });
   doc
-    .querySelectorAll('.foil, .cursor-dot, .cursor-ring, .scroll-progress, .ink-canvas, .ink-toggle-ghost, .hero-aurora, .hero-lens-wrap, .hero-lens-still')
+    .querySelectorAll('.foil, .cursor-dot, .cursor-ring, .scroll-progress, .ink-canvas, .ink-toggle-ghost, .hero-aurora')
     .forEach((el) => {
       (el as HTMLElement).style.display = 'none';
     });
@@ -234,16 +230,6 @@ function cloneSurgery(doc: Document, theme: Theme): void {
   }
   doc.querySelectorAll<HTMLElement>('.lion-breathing .lion-dots, .lion-breathing .lion-face').forEach((el) => {
     el.style.opacity = '1';
-  });
-  // 6b. Lion dots: each circle's opacity/transform comes from the
-  //     `lion-dot-in` / `lion-dot-scatter` animation (fill both). The
-  //     clone kills animations, and html2canvas serializes the SVG from
-  //     the clone — a circle caught mid-assemble (or mid-scatter) would
-  //     serialize at opacity 0 / scattered. Force every circle to its
-  //     final state inline so the snapshot always shows the complete lion.
-  doc.querySelectorAll<SVGCircleElement>('.lion-dots circle').forEach((c) => {
-    c.style.opacity = '1';
-    c.style.transform = 'none';
   });
 }
 

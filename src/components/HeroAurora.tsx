@@ -38,7 +38,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-/** Normalised pointer, -1..1 on both axes. Shared with HeroLens. */
+/** Normalised pointer, -1..1 on both axes. */
 export interface HeroPointer {
   x: number;
   y: number;
@@ -285,7 +285,7 @@ function readTheme(): ThemeColors {
 }
 
 // ---------------------------------------------------------------------------
-// Pointer resolution — shared pattern with HeroLens.
+// Pointer resolution.
 // ---------------------------------------------------------------------------
 
 function findHeroEl(el: HTMLElement | null): HTMLElement | null {
