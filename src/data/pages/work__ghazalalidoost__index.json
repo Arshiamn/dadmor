@@ -1,7 +1,7 @@
 {
   "path": "work/ghazalalidoost/index.html",
   "lang": "fa",
-  "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
+  "title": "وبسایت پورتفولیوی غزل علیدوست | dadmor",
   "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
   "canonical": "https://dadmor.com/work/ghazalalidoost/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
+    "title": "وبسایت پورتفولیوی غزل علیدوست | dadmor",
     "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
     "url": "https://dadmor.com/work/ghazalalidoost/",
     "image": "https://dadmor.com/og.png",
@@ -25,7 +25,7 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "وب‌سایت پورتفولیوی غزل علی‌دوست",
+      "name": "وبسایت پورتفولیوی غزل علیدوست",
       "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
       "url": "https://dadmor.com/work/ghazalalidoost/",
       "inLanguage": "fa-IR",
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "وب‌سایت پورتفولیوی غزل علی‌دوست",
+          "name": "وبسایت پورتفولیوی غزل علیدوست",
           "item": "https://dadmor.com/work/ghazalalidoost/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">وب‌سایت پورتفولیوی غزل علی‌دوست</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">وبسایت پورتفولیوی غزل علیدوست</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },
