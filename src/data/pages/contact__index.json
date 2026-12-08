@@ -36,30 +36,24 @@
       "blocks": [
         {
           "t": "raw",
+          "html": "<p class=\"dot-tag\"><span class=\"dot-ring\"></span>پاسخ در یک روز کاری</p>",
+          "class": "",
+          "tag": "p"
+        },
+        {
+          "t": "raw",
           "html": "<h1>تماس</h1>",
           "class": "",
           "tag": "h1"
         },
         {
           "t": "p",
-          "html": "بگویید چه چیزی لازم دارید و تا کی. اگر Brief برآوردگر را دارید، متنش را در پیام بگذارید."
+          "html": "بگویید چه چیزی لازم دارید و تا کی. اگر <strong>Brief</strong> برآوردگر را دارید، متنش را در پیام بگذارید. پیش از هر پیشنهاد قیمت، یک گفت‌وگوی <strong>Scope</strong> داریم."
         }
       ]
     },
     {
-      "t": "group",
-      "class": "container contact-side",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "راه های دیگر"
-        },
-        {
-          "t": "p",
-          "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
-        }
-      ]
+      "t": "divider"
     },
     {
       "t": "group",
@@ -69,6 +63,11 @@
           "t": "group",
           "class": "contact-form-col",
           "blocks": [
+            {
+              "t": "heading",
+              "level": 2,
+              "html": "پیام شما"
+            },
             {
               "t": "group",
               "class": "notice-box form-fallback",
@@ -91,7 +90,7 @@
             },
             {
               "t": "raw",
-              "html": "<form name=\"contact\" method=\"POST\" action=\"/contact/\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" data-contact-form=\"None\" data-error-service=\"یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».\" data-copy-label=\"کپی متن\" novalidate=\"None\"> <input type=\"hidden\" name=\"form-name\" value=\"contact\"> <p hidden=\"None\" aria-hidden=\"true\"><label>برای ربات ها: <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p> <div class=\"form-errors\" data-form-summary=\"None\" role=\"alert\" hidden=\"None\"><p>لطفاً این موارد را اصلاح کنید:</p><ul></ul></div> <div class=\"field\"> <label for=\"cf-name\">نام (الزامی)</label> <input id=\"cf-name\" name=\"name\" type=\"text\" autocomplete=\"name\" required=\"None\" data-error-name=\"لطفاً نام تان را بنویسید.\"> <p class=\"field-error\" data-error-for=\"name\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-email\">ایمیل (الزامی)</label> <input id=\"cf-email\" name=\"email\" type=\"email\" dir=\"ltr\" autocomplete=\"email\" required=\"None\" data-error-email=\"ایمیل معتبر وارد کنید، مثل name@example.com\"> <p class=\"field-hint\">پاسخ را به همین نشانی می فرستیم.</p> <p class=\"field-error\" data-error-for=\"email\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-service\">خدمت (الزامی)</label> <select id=\"cf-service\" name=\"service\" required=\"None\"> <option value=\"\"> </option> <option value=\"ساخت وب سایت\">ساخت وب سایت</option><option value=\"طراحی رابط و تجربه کاربری\">طراحی رابط و تجربه کاربری</option><option value=\"طراحی مدل کسب وکار\">طراحی مدل کسب وکار</option><option value=\"مستندسازی\">مستندسازی</option><option value=\"تست نفوذ\">تست نفوذ</option><option value=\"بازاریابی و تولید محتوا\">بازاریابی و تولید محتوا</option><option value=\"هنوز مطمئن نیستم\">هنوز مطمئن نیستم</option> </select> <p class=\"field-error\" data-error-for=\"service\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-message\">پیام (الزامی)</label> <textarea id=\"cf-message\" name=\"message\" rows=\"6\" required=\"None\" data-error-message=\"لطفاً پیام تان را بنویسید.\"></textarea> <p class=\"field-hint\">چه چیزی لازم دارید، برای چه کسی، و تا کی. رمز عبور یا اطلاعات ورود ننویسید.</p> <p class=\"field-error\" data-error-for=\"message\" hidden=\"None\"></p> </div> <fieldset class=\"field\"> <legend>راه ترجیحی برای پاسخ (اختیاری)</legend> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"ایمیل\"> <span>ایمیل</span></label> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"واتس اپ\"> <span>واتس اپ</span></label> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"تلگرام\"> <span>تلگرام</span></label> </fieldset> <button class=\"btn btn-primary\" type=\"submit\" data-submit=\"None\">فرستادن پیام</button> <p class=\"field-hint\"><a href=\"/privacy/\">فقط همین چند فیلد را می فرستیم و برای پاسخ به شما استفاده می کنیم. جزئیات در صفحه حریم خصوصی.</a></p> </form>",
+              "html": "<form name=\"contact\" method=\"POST\" action=\"/contact/\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" data-contact-form=\"None\" data-error-service=\"یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».\" data-copy-label=\"کپی متن\" novalidate=\"None\"> <input type=\"hidden\" name=\"form-name\" value=\"contact\"> <p hidden=\"None\" aria-hidden=\"true\"><label>برای ربات ها: <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p> <div class=\"form-errors\" data-form-summary=\"None\" role=\"alert\" hidden=\"None\"><p>لطفاً این موارد را اصلاح کنید:</p><ul></ul></div> <div class=\"field\"> <label for=\"cf-name\">نام (الزامی)</label> <input id=\"cf-name\" name=\"name\" type=\"text\" autocomplete=\"name\" required=\"None\" data-error-name=\"لطفاً نام تان را بنویسید.\"> <p class=\"field-error\" data-error-for=\"name\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-email\">ایمیل (الزامی)</label> <input id=\"cf-email\" name=\"email\" type=\"email\" dir=\"ltr\" autocomplete=\"email\" required=\"None\" data-error-email=\"ایمیل معتبر وارد کنید، مثل name@example.com\"> <p class=\"field-hint\">پاسخ را به همین نشانی می فرستیم.</p> <p class=\"field-error\" data-error-for=\"email\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-service\">خدمت (الزامی)</label> <select id=\"cf-service\" name=\"service\" required=\"None\"> <option value=\"\"> </option> <option value=\"ساخت وب سایت\">ساخت وب سایت</option><option value=\"طراحی رابط و تجربه کاربری\">طراحی رابط و تجربه کاربری</option><option value=\"طراحی مدل کسب وکار\">طراحی مدل کسب وکار</option><option value=\"مستندسازی\">مستندسازی</option><option value=\"تست نفوذ\">تست نفوذ</option><option value=\"بازاریابی و تولید محتوا\">بازاریابی و تولید محتوا</option><option value=\"ساخت اپلیکیشن و نرم‌افزار\">ساخت اپلیکیشن و نرم‌افزار</option><option value=\"ایجنت هوشمند و هوشمندسازی کسب‌وکار\">ایجنت هوشمند و هوشمندسازی کسب‌وکار</option><option value=\"هنوز مطمئن نیستم\">هنوز مطمئن نیستم</option> </select> <p class=\"field-error\" data-error-for=\"service\" hidden=\"None\"></p> </div> <div class=\"field\"> <label for=\"cf-message\">پیام (الزامی)</label> <textarea id=\"cf-message\" name=\"message\" rows=\"6\" required=\"None\" data-error-message=\"لطفاً پیام تان را بنویسید.\"></textarea> <p class=\"field-hint\">چه چیزی لازم دارید، برای چه کسی، و تا کی. رمز عبور یا اطلاعات ورود ننویسید.</p> <p class=\"field-error\" data-error-for=\"message\" hidden=\"None\"></p> </div> <fieldset class=\"field\"> <legend>راه ترجیحی برای پاسخ (اختیاری)</legend> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"ایمیل\"> <span>ایمیل</span></label> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"واتس اپ\"> <span>واتس اپ</span></label> <label class=\"radio\"><input type=\"radio\" name=\"channel\" value=\"تلگرام\"> <span>تلگرام</span></label> </fieldset> <button class=\"btn btn-primary\" type=\"submit\" data-submit=\"None\">فرستادن پیام</button> <p class=\"field-hint\"><a href=\"/privacy/\">فقط همین چند فیلد را می فرستیم و برای پاسخ به شما استفاده می کنیم. جزئیات در صفحه حریم خصوصی.</a></p> </form>",
               "class": "",
               "tag": "form"
             },
@@ -114,24 +113,39 @@
         },
         {
           "t": "group",
-          "class": "contact-steps",
+          "class": "contact-side",
           "blocks": [
             {
               "t": "heading",
               "level": 2,
-              "html": "چه اتفاقی بعد می افتد"
+              "html": "راه‌های دیگر"
             },
             {
               "t": "p",
-              "html": "در یک روز کاری پاسخ می دهیم."
+              "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه‌ها نفرستید. اول Scope را با هم می‌نویسیم."
             },
             {
-              "t": "list",
-              "ordered": true,
-              "items": [
-                "پیام تان را می خوانیم.",
-                "برای گفت وگوی Scope وقت می گذاریم.",
-                "پیشنهاد کتبی با Scope، خروجی ها و قیمت ثابت می فرستیم."
+              "t": "group",
+              "class": "contact-steps",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 2,
+                  "html": "چه اتفاقی بعد می افتد"
+                },
+                {
+                  "t": "p",
+                  "html": "در یک روز کاری پاسخ می دهیم."
+                },
+                {
+                  "t": "list",
+                  "ordered": true,
+                  "items": [
+                    "پیام تان را می خوانیم.",
+                    "برای گفت وگوی Scope وقت می گذاریم.",
+                    "پیشنهاد کتبی با Scope، خروجی ها و قیمت ثابت می فرستیم."
+                  ]
+                }
               ]
             }
           ]

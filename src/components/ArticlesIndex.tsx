@@ -153,6 +153,8 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
                     <img
                       src={a.cover}
                       alt={a.alt}
+                      width={900}
+                      height={600}
                       loading={data.articles.indexOf(a) === 0 ? undefined : 'lazy'}
                     />
                     <span className="art-card-chip">{a.category}</span>
