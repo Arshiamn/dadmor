@@ -18,7 +18,8 @@ What this does per file:
 
 Theme variables (defined in the app CSS):
   dark:  --lion-ink: #8c80ff; --lion-eyes: #00e676
-  light: --lion-ink: #3a3587; --lion-eyes: #3a3587  (owner: no green in light)
+  light: --lion-ink: #5f54e6; --lion-eyes: #008f4c  (owner 2026-12-08, Pale
+  Indigo palette 3; the 2026-11-28 "no green in light" rule is superseded)
 
 Mono variants are generated from the same files with var() replaced by a
 single colour (#111111 for mono-black, #ffffff for mono-white).

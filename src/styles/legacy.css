@@ -1095,7 +1095,7 @@ button.btn[disabled] { opacity: 0.6; }
 .hero h1 .w:nth-child(odd) { color: #FFFFFF; }
 .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd) { color: var(--color-foreground); }
-:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: #7c6cf0; }
+:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
 .hero-eyebrow { color: var(--acc-cyan); }
 .dot-tag .dot-ring { box-shadow: 0 0 8px rgba(140, 128, 255, 0.45); }
 

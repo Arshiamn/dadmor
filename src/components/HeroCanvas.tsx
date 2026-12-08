@@ -271,7 +271,7 @@ function Aurora({ dark }: { dark: boolean }) {
   const uniforms = useMemo(
     () => ({
       uTime: { value: 0 },
-      uColor: { value: new THREE.Color(dark ? '#8c80ff' : '#3a3587') },
+      uColor: { value: new THREE.Color(dark ? '#8c80ff' : '#4a3fd1') }, // Pale Indigo (owner 2026-12-08): light aurora is the deepened brand violet
       uOpacity: { value: dark ? 0.14 : 0.08 },
     }),
     [dark],
