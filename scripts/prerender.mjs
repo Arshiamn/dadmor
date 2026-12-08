@@ -115,7 +115,10 @@ for (const p of pages) {
   const data = JSON.parse(readFileSync(join(dataRoot, jsonFile), 'utf-8'))
   if (route !== '/404.html' && !data.noindex) {
     const articleSchema = (data.jsonld || []).find((item) => item?.['@type'] === 'Article')
-    const lastmod = articleSchema?.dateModified || articleSchema?.datePublished
+    // lastmod for every indexable route (SEO batch 2026-12-08): article
+    // schema dates first, then an explicit page lastmod, then the last
+    // full-content merge date for the standing pages.
+    const lastmod = articleSchema?.dateModified || articleSchema?.datePublished || data.lastmod || '2026-12-07'
     sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod, hreflang: data.hreflang || {} })
   }
   const head = headFor(data, route)

@@ -547,6 +547,20 @@
       "hero": false
     },
     {
+      "path": "articles/hosting-iran-or-abroad/index.html",
+      "lang": "fa",
+      "title": "هاست ایران بگیرم یا خارج؟ چطور انتخاب کنید که سایتتان هم سریع باشد هم در دسترس | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/app-or-website-for-shop/index.html",
+      "lang": "fa",
+      "title": "برای فروشگاهم اپلیکیشن لازم است یا سایت کافی است؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "en/articles/index.html",
       "lang": "en",
       "title": "Articles | dadmor",
@@ -676,6 +690,20 @@
       "path": "en/articles/website-design-timeline/index.html",
       "lang": "en",
       "title": "How long does a website take? From Brief to handover | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/hosting-iran-or-abroad/index.html",
+      "lang": "en",
+      "title": "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/app-or-website-for-shop/index.html",
+      "lang": "en",
+      "title": "Does my shop need an app, or is a website enough? | dadmor",
       "blocks": 16,
       "hero": false
     }

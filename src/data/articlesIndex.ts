@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/hosting-iran-or-abroad/",
+      cover: "/covers/cover-hosting-iran-or-abroad-card.webp",
+      alt: "کاور مقاله: سروری سبز و سروری بنفش روی دو تکه زمین با یک پل خاکی بینشان",
+      category: "قبل از سفارش سایت",
+      title: "هاست ایران بگیرم یا خارج؟ چطور انتخاب کنید که سایتتان هم سریع باشد هم در دسترس",
+      excerpt: "هاست ایران ارزان‌تر و نزدیک‌تر است، هاست خارج پایدارتر و آزادتر. این مقاله می‌گوید سرعت، قطعی، پرداخت و تحریم را چطور بسنجید و برای یک فروشگاه کوچک کدام انتخاب عاقلانه‌تر است.",
+      date: "۱۷ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
+      href: "/articles/app-or-website-for-shop/",
+      cover: "/covers/cover-app-or-website-card.webp",
+      alt: "کاور مقاله: ترازوی بنفش بین یک گوشی سبز و یک مغازه صورتی",
+      category: "قبل از سفارش سایت",
+      title: "برای فروشگاهم اپلیکیشن لازم است یا سایت کافی است؟",
+      excerpt: "خیلی از فروشگاه‌ها قبل از این که سایتشان جان بگیرد، سراغ اپلیکیشن می‌روند. این مقاله می‌گوید سایت و اپلیکیشن چه فرقی با هم دارند، چه وقتی اپلیکیشن واقعا لازم می‌شود و چرا برای بیشتر فروشگاه‌های کوچک، یک سایت خوب اول کار کافی است.",
+      date: "۱۷ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/website-design-timeline/",
       cover: "/covers/cover-website-design-timeline-card.webp",
       alt: "تصویر مقاله درباره مدت زمان طراحی سایت از Brief تا تحویل",
@@ -226,6 +246,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/hosting-iran-or-abroad/",
+      cover: "/covers/cover-hosting-iran-or-abroad-card.webp",
+      alt: "Article cover: a green server and a purple server on two clay patches with a clay bridge between them",
+      category: "Before you order a website",
+      title: "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable",
+      excerpt: "Hosting in Iran is cheaper and closer; hosting abroad is more stable and freer. This article shows how to weigh speed, outages, payment and sanctions, and which choice is wiser for a small shop.",
+      date: "8 December 2026",
+      read: "8 min read",
+    },
+    {
+      href: "/en/articles/app-or-website-for-shop/",
+      cover: "/covers/cover-app-or-website-card.webp",
+      alt: "Article cover: a purple balance scale between a green phone and a pink shop",
+      category: "Before you order a website",
+      title: "Does my shop need an app, or is a website enough?",
+      excerpt: "Many shops turn to an app before their website has even taken off. This article shows how a website and an app differ, when an app is genuinely needed, and why for most small shops a good website is enough to start with.",
+      date: "8 December 2026",
+      read: "8 min read",
+    },
     {
       href: "/en/articles/website-design-timeline/",
       cover: "/covers/cover-website-design-timeline-card.webp",

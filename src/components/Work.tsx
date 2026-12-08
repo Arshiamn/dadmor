@@ -23,7 +23,13 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
       <span className="wk-card-media">
         {cover.webp ? (
           <picture>
-            <source srcSet={cover.webp} type="image/webp" />
+            {/* SEO batch 2026-12-08: 640w variant for small screens,
+                generated beside each cover as <name>-640.webp. */}
+            <source
+              srcSet={`${cover.webp.replace(/\.webp$/, '-640.webp')} 640w, ${cover.webp} 1280w`}
+              sizes="(max-width: 720px) 100vw, (max-width: 1200px) 50vw, 640px"
+              type="image/webp"
+            />
             <img src={cover.src} alt={cover.alt} loading="lazy" width={cover.w} height={cover.h} />
           </picture>
         ) : (

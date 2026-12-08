@@ -8,7 +8,6 @@
    pulse lives in v5.css and runs only in dark mode (class
    lion-breathing on the wrapper); in light mode only the eyes glow. */
 
-import iconSvgRaw from '/img/dadmor-halftone-icon.svg?raw'
 import wordmarkSvgRaw from '/img/dadmor-halftone-wordmark.svg?raw'
 /* v33: only d3 is ever rendered (Hero + 404 both pass density="d3").
    d0–d2 were imported via ?raw and sat in the main bundle unused
@@ -25,7 +24,6 @@ import wordmarkSvgRaw from '/img/dadmor-halftone-wordmark.svg?raw'
    strip them at inline time and keep the document valid. */
 const stripIds = (svg: string) =>
   svg.replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
-const iconSvg = stripIds(iconSvgRaw)
 const wordmarkSvg = stripIds(wordmarkSvgRaw)
 
 export function LionIcon({
@@ -37,14 +35,24 @@ export function LionIcon({
   className?: string
   label?: string
 }) {
+  /* SEO batch 2026-12-08: the header lion is a static mark, so it now
+     references the external SVG sprite file instead of inlining the
+     full 48 KB halftone markup into every page's HTML and the shared
+     bundle. CSS custom properties (--lion-ink / --lion-eyes) inherit
+     into the <use> shadow tree, so dark and light themes keep their
+     exact colours; the breathing hero lion stays inline in
+     HeroLion.tsx where its class-based animation needs the markup. */
   return (
     <span
       className={`lion-inline lion-icon${breathing ? ' lion-breathing' : ''} ${className}`}
       aria-hidden={label ? undefined : true}
       role={label ? 'img' : undefined}
       aria-label={label}
-      dangerouslySetInnerHTML={{ __html: iconSvg }}
-    />
+    >
+      <svg viewBox="123 74 312 356" focusable="false" aria-hidden="true">
+        <use href="/img/dadmor-halftone-icon.svg#lion-root" />
+      </svg>
+    </span>
   )
 }
 
