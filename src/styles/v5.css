@@ -973,52 +973,117 @@ html, body {
 :root[data-theme="light"] .work-item::before { mix-blend-mode: multiply; }
 :root[data-theme="light"] .work-item:hover::before { opacity: 0.18; }
 
-/* Instant hero backdrop: a violet glow + dot field that paints on the
-   very first frame, so the animated canvas (lazy-loaded) never appears
-   late or leaves the hero empty. The canvas fades in over it
-   (.hero-canvas). The dot layers drift very slowly — alive, not busy. */
+/* Hero 01 + 03 + 06 (2026-12-08, owner choice) — the aurora backdrop.
+   The three.js HeroCanvas is gone; this is the FAR parallax layer: a
+   soft glow, three drifting ribbons and two light streaks, all CSS
+   gradients animated with transform only (compositor work, no
+   repaints). Colours come from --color-primary / --color-live, so the
+   aurora follows the theme automatically (dark: violet #8c80ff /
+   live #00e676; light Pale Indigo: #4a3fd1 / #006b43, softer). The
+   old dot-tile backgrounds are gone — the 2D dot-field canvas
+   (HeroDotField) is the dot layer now, on every device. */
 .hero-backdrop {
   position: absolute;
   inset: 0;
+  z-index: 0;
+  overflow: hidden;
   pointer-events: none;
-  background:
-    radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--violet) 22%, transparent), transparent 70%),
-    radial-gradient(2px 2px at 20% 40%, color-mix(in srgb, var(--violet) 55%, transparent), transparent),
-    radial-gradient(2px 2px at 70% 25%, color-mix(in srgb, var(--violet) 45%, transparent), transparent),
-    radial-gradient(2px 2px at 85% 60%, color-mix(in srgb, var(--live) 50%, transparent), transparent);
-  background-size: auto, 72px 72px, 96px 96px, 120px 120px;
-  animation: backdrop-drift 14s ease-in-out infinite alternate;
 }
-@keyframes backdrop-drift {
-  from { background-position: 0 0, 0 0, 0 0, 0 0; opacity: 0.85; }
-  to { background-position: 0 0, 24px 12px, -16px 20px, 12px -8px; opacity: 1; }
+.hero-backdrop .aurora-glow {
+  position: absolute;
+  inset: -10% -5%;
+  background: radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--color-primary) 20%, transparent), transparent 70%);
 }
-/* v28 (2026-11-06): the hero canvas fade is a TRANSITION gated on the
-   first rendered frame, not an animation. The old `canvas-in` /
-   `hero-canvas-in` animations started the 800ms fade the moment the
-   <canvas> element mounted — but on mobile the first WebGL frame can
-   land AFTER the animation already finished, so the dot field popped in
-   at full opacity. HeroCanvas now adds .is-ready after its first
-   useFrame, so the fade is of real content.
-   v31 (2026-11-06): the theme wave is GONE (see App.tsx) — the toggle
-   is an instant swap, so there is no View Transition snapshot and no
-   preserveDrawingBuffer anymore. The canvas fades in once on first
-   frame (is-ready) and then stays put. */
-.hero .hero-canvas {
+.hero-backdrop .aurora-ribbon {
+  position: absolute;
+  left: -15%;
+  width: 130%;
+  height: 120px;
+  border-radius: 50%;
+  filter: blur(28px);
+  will-change: transform;
+}
+.hero-backdrop .aurora-ribbon.r1 {
+  top: 4%;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-primary) 55%, transparent) 30%, color-mix(in srgb, var(--violet-bright) 45%, transparent) 62%, transparent);
+  animation: aurora-drift-a 26s ease-in-out infinite alternate;
+}
+.hero-backdrop .aurora-ribbon.r2 {
+  top: 36%;
+  height: 90px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-live) 38%, transparent) 35%, color-mix(in srgb, var(--color-primary) 40%, transparent) 65%, transparent);
+  animation: aurora-drift-b 32s ease-in-out infinite alternate;
+}
+.hero-backdrop .aurora-ribbon.r3 {
+  top: 66%;
+  height: 100px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--violet-bright) 40%, transparent) 30%, color-mix(in srgb, var(--color-primary) 45%, transparent) 68%, transparent);
+  animation: aurora-drift-a 38s ease-in-out infinite alternate-reverse;
+}
+.hero-backdrop .aurora-streak {
+  position: absolute;
+  left: -10%;
+  width: 120%;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-live) 75%, transparent) 50%, transparent);
+  filter: blur(0.5px);
+  transform: rotate(-8deg);
+  will-change: transform;
+}
+.hero-backdrop .aurora-streak.s1 {
+  top: 22%;
+  animation: aurora-streak-a 14s ease-in-out infinite alternate;
+}
+.hero-backdrop .aurora-streak.s2 {
+  top: 58%;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--violet-bright) 80%, transparent) 50%, transparent);
+  animation: aurora-streak-b 18s ease-in-out infinite alternate;
+}
+:root[data-theme="light"] .hero-backdrop .aurora-glow {
+  background: radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--color-primary) 13%, transparent), transparent 70%);
+}
+:root[data-theme="light"] .hero-backdrop .aurora-ribbon {
+  opacity: 0.6;
+}
+:root[data-theme="light"] .hero-backdrop .aurora-streak {
+  opacity: 0.5;
+}
+/* The 2D dot-field canvas (HeroDotField): the same first-frame fade
+   the old WebGL canvas had (.is-ready after the first painted frame),
+   so the field never pops in. */
+.hero-dotfield {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
   opacity: 0;
   transition: opacity 800ms ease-out;
 }
-.hero .hero-canvas.is-ready {
+.hero-dotfield.is-ready {
   opacity: 1;
 }
-@media (prefers-reduced-motion: reduce) {
-  .hero-backdrop {
-    animation: none !important;
-  }
-  .hero .hero-canvas {
-    opacity: 1;
-    transition: none;
-  }
+/* The giant dadmor watermark (06 far layer, desktop only — the small
+   hero stays clean; see the 767.98px rule in the section at the end
+   of this file). */
+.hero-watermark {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -3%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(120px, 22vw, 260px);
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--color-foreground) 6%, transparent);
 }
 
 /* ---- (15) v9 — WORK SCREENSHOT (owner order 2026-11-06). The featured
@@ -1219,27 +1284,12 @@ html, body {
   .foil {
     display: none;
   }
-  /* v28 (2026-11-06): the mobile hero keeps a static dot field — the
-     backdrop WITHOUT its radial glow. The glow is what read as a square
-     frame around the lion (v15), so it stays off, but the dots stay:
-     before v28 the backdrop was hidden entirely on mobile, so the hero
-     had NO background until the R3F chunk downloaded and the canvas
-     mounted — the dot field then appeared late and the whole hero looked
-     refreshed / flickered. Now the dots are there from the first paint
-     and the canvas fades in over them.
-     v29 (2026-11-06, owner report: the background still loads very late
-     on a real phone): the v28 dots were far too sparse (72/96/120px
-     spacing — a handful of dots that did not read as a background at
-     all). The tile is now much denser (28/36/48px), so the hero clearly
-     shows a dot field from the first paint; the canvas arriving later is
-     an enhancement (it comes alive), not a rescue of an empty hero. */
-  .hero-backdrop {
-    background:
-      radial-gradient(2px 2px at 20% 40%, color-mix(in srgb, var(--violet) 55%, transparent), transparent),
-      radial-gradient(2px 2px at 70% 25%, color-mix(in srgb, var(--violet) 45%, transparent), transparent),
-      radial-gradient(2px 2px at 85% 60%, color-mix(in srgb, var(--live) 50%, transparent), transparent);
-    background-size: 28px 28px, 36px 36px, 48px 48px;
-  }
+  /* 2026-12-08 (hero 01 + 03 + 06): the mobile dot tile is gone — the
+     2D dot-field canvas (HeroDotField) now supplies the living dot
+     field on mobile too, from the first paint, so no static tile is
+     needed as a stand-in. The aurora ribbons stay, dimmed (see the
+     section at the end of this file). The foil stays hidden on mobile
+     per the v17 owner order above. */
 }
 
 /* (4) Hero stats labels («پروژه تحویل شده»…) and the name-story
@@ -3306,15 +3356,14 @@ html[lang="en"] .art-summary li::before {
   }
 }
 
-/* Hero canvas: the WebGL field is drawn in neon violet with additive
-   blending; over paper that washes into a grey-lavender slab behind
-   the headline. On light it runs at reduced strength and saturation,
-   so it reads as a faint printed dot field under the text. */
-:root[data-theme="light"] .hero .hero-canvas {
+/* Hero dot field: the 2D field draws in --color-dot violet with its
+   own light-mode alpha (HeroDotField: 0.38 vs 0.5 dark), so over paper
+   it reads as a faint printed dot field under the text. The old WebGL
+   canvas carried the same treatment here via saturate + opacity 0.45;
+   the canvas is gone (hero 01 + 03 + 06, 2026-12-08) — only the
+   saturate stays, the strength now lives in the canvas code. */
+:root[data-theme="light"] .hero .hero-dotfield {
   filter: saturate(0.72);
-}
-:root[data-theme="light"] .hero .hero-canvas.is-ready {
-  opacity: 0.45;
 }
 
 /* Hero text scrim: the 0.85 paper radial drew a visible pale patch
@@ -4599,4 +4648,163 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   .site-header .nav-actions { gap: 0; }
   .site-header .lang-switch { gap: 0; }
   .site-header .lang-switch a { padding-inline: 2px; }
+}
+
+/* ============================================================
+   Hero 01 + 03 + 06 (2026-12-08, owner choice) — the combination.
+   01 dot-field: the lion assembles from a drifting dot cloud
+      (per-circle CSS, Hero.tsx) over the 2D ambient field
+      (HeroDotField). 03 aurora: the ribbons + streaks in the
+      backdrop above, drifting on transform-only keyframes.
+   06 parallax: three depth layers sliding at different rates.
+   The lion and its breathing (lion-breathe / lion-eyes-glow,
+   --duration-breath 3000ms) are NOT touched anywhere in this
+   section — the assemble runs ALONGSIDE breathing, never instead
+   of it. No element here carries a `view-transition-name`, so the
+   ink-bleed theme transition snapshots the hero like any other
+   element. Nothing here may set `opacity` on .lion-dots,
+   .lion-face or .lion-eyes (breathing owns those).
+   ============================================================ */
+
+/* ---- 03 aurora drift (transform-only; ribbons are blurred
+   gradients, so moving them costs a composited layer, not paint). ---- */
+@keyframes aurora-drift-a {
+  from { transform: translate3d(-4%, 0, 0); }
+  to { transform: translate3d(4%, -8px, 0); }
+}
+@keyframes aurora-drift-b {
+  from { transform: translate3d(5%, 6px, 0); }
+  to { transform: translate3d(-5%, -4px, 0); }
+}
+@keyframes aurora-streak-a {
+  from { transform: translate3d(-6%, 0, 0) rotate(-8deg); }
+  to { transform: translate3d(6%, 0, 0) rotate(-8deg); }
+}
+@keyframes aurora-streak-b {
+  from { transform: translate3d(7%, 0, 0) rotate(-8deg); }
+  to { transform: translate3d(-7%, 0, 0) rotate(-8deg); }
+}
+
+/* ---- 01 assemble — the lion's own dots fly in from a scattered
+   cloud. Per-circle offsets/delays come from Hero.tsx (--dx/--dy/
+   --dd, seeded). Dots animate opacity + transform on the CIRCLES
+   (breathing owns opacity on the .lion-dots GROUP, so they never
+   fight). Face and eyes share their `animation` property with
+   breathing, so their assemble runs as an EXTRA animation in the
+   same list — breathing is preserved, never restarted. The
+   .hero-assemble class is added once at mount and never removed
+   (removing it would restart breathing from its 0.35 trough).
+   Re-entry scatter uses .hero-scatter with its own keyframe name
+   so toggling it restarts only the circles. ---- */
+.hero-assemble .lion-dots circle,
+.hero-scatter .lion-dots circle {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.hero-assemble .lion-dots circle {
+  animation: lion-dot-in 700ms var(--ease-out) var(--dd, 0ms) both;
+}
+.hero-scatter .lion-dots circle {
+  animation: lion-dot-scatter 700ms var(--ease-out) var(--dd, 0ms) both;
+}
+@keyframes lion-dot-in {
+  from { transform: translate(var(--dx, 0px), var(--dy, 0px)) scale(0.2); opacity: 0; }
+  to { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+@keyframes lion-dot-scatter {
+  from { transform: translate(var(--dx, 0px), var(--dy, 0px)) scale(0.2); opacity: 0; }
+  to { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+.hero-assemble .lion-face,
+.hero-assemble .lion-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+/* Eyes ignite LAST: the eyes pop in at 700ms, after the dots have
+   mostly arrived (max dot stagger 520ms). Face slides in at 120ms. */
+:root[data-theme="dark"] .hero-lion-svg.hero-assemble .lion-face {
+  animation: lion-breathe var(--duration-breath) ease-in-out infinite, lion-face-in 700ms var(--ease-out) 120ms both;
+}
+:root[data-theme="dark"] .hero-lion-svg.hero-assemble .lion-eyes {
+  animation: lion-eyes-glow var(--duration-breath) ease-in-out infinite, lion-eyes-in 500ms var(--ease-out) 700ms both;
+}
+:root[data-theme="light"] .hero-lion-svg.hero-assemble .lion-face {
+  animation: lion-face-in 700ms var(--ease-out) 120ms both;
+}
+:root[data-theme="light"] .hero-lion-svg.hero-assemble .lion-eyes {
+  animation: lion-eyes-glow-light var(--duration-breath) ease-in-out infinite, lion-eyes-in 500ms var(--ease-out) 700ms both;
+}
+@keyframes lion-face-in {
+  from { transform: translateY(10px) scale(0.97); }
+  to { transform: translateY(0) scale(1); }
+}
+@keyframes lion-eyes-in {
+  from { transform: scale(0.3); }
+  to { transform: scale(1); }
+}
+
+/* ---- 06 parallax — per-layer multipliers on the --px/--py pointer
+   vars (rAF-lerped in Hero.tsx) and the --sy scroll var. The
+   `translate` PROPERTY (not transform) is deliberate: GSAP owns
+   `transform` on .hero-text (y -80) and .hero-lion (scale 1.12) in
+   the scroll story, and the tilt owns `transform` on .lion-stack —
+   `translate` composes with all of them instead of fighting.
+   Far aurora ×small, mid dot-field + lion ×medium, near copy ×large. ---- */
+.hero .hero-backdrop {
+  translate: calc(var(--px, 0) * 10px) calc(var(--py, 0) * 8px + var(--sy, 0) * 12px);
+  will-change: translate;
+}
+.hero .hero-watermark {
+  translate: calc(var(--px, 0) * 14px) calc(var(--py, 0) * 10px + var(--sy, 0) * 16px);
+  will-change: translate;
+}
+.hero .hero-dotfield {
+  translate: calc(var(--px, 0) * 22px) calc(var(--py, 0) * 16px + var(--sy, 0) * 24px);
+  will-change: translate;
+}
+.hero .hero-lion {
+  translate: calc(var(--px, 0) * 26px) calc(var(--py, 0) * 18px + var(--sy, 0) * 30px);
+  will-change: translate;
+}
+.hero .hero-text {
+  translate: calc(var(--px, 0) * 34px) calc(var(--py, 0) * 22px + var(--sy, 0) * 38px);
+  will-change: translate;
+}
+
+/* ---- Mobile: the aurora stays but quieter (ribbons shorter and
+   softer, streaks off — the small hero stays clean and the lion
+   keeps NO frame, per the v17 owner order). The watermark is
+   desktop-only. The dot-field canvas runs on mobile too — it is
+   the living field the old gated WebGL canvas never gave phones. ---- */
+@media (max-width: 767.98px) {
+  .hero-backdrop .aurora-ribbon {
+    height: 80px;
+    filter: blur(22px);
+  }
+  .hero-backdrop .aurora-streak {
+    display: none;
+  }
+  .hero-watermark {
+    display: none;
+  }
+}
+
+/* ---- Reduced motion: all three concepts off, static end states.
+   (The JS gates already skip mounting the canvas and adding the
+   assemble class; this is the belt-and-braces half for anything
+   that renders anyway.) ---- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-backdrop .aurora-ribbon,
+  .hero-backdrop .aurora-streak,
+  .hero-assemble .lion-dots circle,
+  .hero-scatter .lion-dots circle {
+    animation: none !important;
+  }
+  .hero .hero-backdrop,
+  .hero .hero-watermark,
+  .hero .hero-dotfield,
+  .hero .hero-lion,
+  .hero .hero-text {
+    translate: 0 0;
+  }
 }

@@ -1,35 +1,42 @@
-/* Hero — word-level typing tagline, breathing lion, living 3D canvas.
+/* Hero — word-level typing tagline, breathing lion, living dot field.
    Typing is WORD-level for Persian (never split a Persian word into
    characters — joining breaks). The h1 words reveal one by one with a
-   caret; the glitch scheduler (lib/glitch) takes over after. */
-import { Fragment, Suspense, lazy, useEffect, useState } from 'react'
+   caret; the glitch scheduler (lib/glitch) takes over after.
+
+   Hero 01 + 03 + 06 (2026-12-08, owner choice): the three.js HeroCanvas
+   is GONE — its ~925 KB chunk, its WebGL terrain/rain/aurora and its
+   LCP-gated mount are replaced by three light layers that combine:
+     01 dot-field — the lion assembles from a drifting dot cloud
+        (per-circle CSS assemble on the lion's own 194 halftone dots,
+        eyes ignite last) over a 2D-canvas ambient dot field
+        (HeroDotField, ~2 KB, every device including phones);
+     03 aurora — violet/green aurora ribbons + light streaks flowing
+        BEHIND the logo, pure CSS gradients, compositor-animated;
+     06 parallax — three depth layers (aurora watermark / dot mane /
+        copy) sliding at different rates on pointer + scroll.
+   The lion and its breathing are EXACTLY as before (HeroLion.tsx,
+   v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms —
+   do NOT touch). The holographic foil stays. No element in the hero
+   carries a `view-transition-name`, and the dot-field canvas re-reads
+   its theme colours on every data-theme change, so the hero survives
+   the ink-bleed theme transition (View Transition, 1400ms) intact. */
+import { Fragment, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
+import HeroDotField from './HeroDotField'
 
-/* The 3D canvas is lazy-loaded: three.js splits out of the main bundle
-   into its own chunk. Since the 2026-12-03 performance order it also
-   MOUNTS conditionally (see the effect below): the hero text is the
-   LCP element and must paint from the prerendered HTML + CSS alone,
-   so the canvas starts the moment that paint has happened (LCP
-   trigger), over the instant CSS backdrop, and weak devices never
-   fetch it at all — they keep the static lion + CSS aurora hero. On
-   a capable device the canvas, once mounted, is the same scene as
-   always. */
-const HeroCanvas = lazy(() => import('./HeroCanvas'))
-
-/* Cheap WebGL probe, mirroring the one inside HeroCanvas: if no WebGL
-   context can be created, the canvas chunk (the heaviest file on the
-   site) is not even fetched. */
-function probeWebGL(): boolean {
-  try {
-    const c = document.createElement('canvas')
-    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
-    if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext()
-    return !!gl
-  } catch {
-    return false
+/* Deterministic PRNG (mulberry32) so the assemble scatter is stable
+   across re-mounts instead of reshuffling on every render. */
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0
+  return () => {
+    a |= 0
+    a = (a + 0x6d2b79f5) | 0
+    let t = Math.imul(a ^ (a >>> 15), 1 | a)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
   }
 }
 
@@ -54,68 +61,124 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // 2026-11-28) so the full headline reads complete within ~0.8s.
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
-  const [canvasReady, setCanvasReady] = useState(false)
+  const sectionRef = useRef<HTMLElement | null>(null)
+  /* Assemble re-entry state: effect callbacks mutate the ref's
+     properties (the sanctioned shape — never a reassigned `let`). */
+  const assembleStateRef = useRef({ wasOut: false, outSince: 0 })
+  const parallaxRafRef = useRef(0)
 
-  // Canvas mount (performance order 2026-12-03, trigger revised the
-  // same night on owner report): the site must come up at full speed
-  // on the weakest phones first, so the canvas stays gated — but the
-  // first version's trigger (window load + idle callback) landed the
-  // dot field many seconds after the text on a real connection,
-  // which read as broken ("the animations behind the hero load
-  // late"). The trigger is now the hero text's own paint: a buffered
-  // Largest-Contentful-Paint observer fires the moment the subtitle
-  // has painted (for a prerendered page that entry already exists
-  // when this effect runs, so the chunk starts downloading at once —
-  // but never BEFORE the text is on screen, so the three.js download
-  // and parse still never compete with the LCP paint). A 1500ms
-  // backstop covers browsers without the LCP API. The canvas then
-  // fades in over the static lion + CSS backdrop on its first
-  // rendered frame (.is-ready in HeroCanvas), so there is no pop.
-  // Gates — the canvas never starts when: reduced motion is on, the
-  // viewport is narrower than 768px (the site's mobile breakpoint in
-  // v5.css, `@media (max-width: 767.98px)` — small screens keep the
-  // static lion + CSS backdrop and never fetch the three.js chunk),
-  // the connection is data-saver, the device reports <= 2 CPU cores
-  // or <= 2 GB of memory, or WebGL is unavailable. Those visitors
-  // keep the static hero (lion + CSS backdrop), which is the designed
-  // no-WebGL fallback.
+  // Concept 01 — the lion assembles from a drifting dot cloud.
+  // On mount each of the lion's 194 halftone circles gets a random
+  // scatter offset (--dx/--dy) and stagger (--dd); adding
+  // .hero-assemble starts the per-circle fly-in (v5.css: lion-dot-in)
+  // while the face slides in and the eyes pop in LAST
+  // (lion-eyes-in, 650ms delay — the eyes ignite last, as in the
+  // concept). The class is NEVER removed: the face/eyes assemble
+  // animations share the `animation` property with the breathing
+  // pulse, so removing it would restart breathing from its 0.35
+  // trough (a visible dim). The dots re-scatter on re-entry after
+  // scrolling away, through a separate .hero-scatter class with its
+  // own keyframes (lion-dot-scatter) — toggling it restarts only the
+  // circles, never the breathing. Reduced-motion: no assemble at all,
+  // the lion simply renders at home.
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    // Viewport gate (speed item 5): below 768px the canvas never
-    // starts — the static hero is the designed small-screen fallback.
-    if (!window.matchMedia('(min-width: 768px)').matches) return
-    const nav = navigator as Navigator & {
-      deviceMemory?: number
-      connection?: { saveData?: boolean }
+    const heroEl = sectionRef.current
+    if (!heroEl) return
+    const lionSvg = heroEl.querySelector('.hero-lion-svg') as HTMLElement | null
+    if (!lionSvg) return
+    const circles = Array.from(
+      lionSvg.querySelectorAll('.lion-dots circle'),
+    ) as SVGCircleElement[]
+    if (circles.length === 0) return
+    const rand = mulberry32(20261208)
+    const scatter = () => {
+      for (const c of circles) {
+        c.style.setProperty('--dx', `${((rand() - 0.5) * 180).toFixed(1)}px`)
+        c.style.setProperty('--dy', `${((rand() - 0.5) * 140).toFixed(1)}px`)
+        c.style.setProperty('--dd', `${(rand() * 520).toFixed(0)}ms`)
+      }
     }
-    if (nav.connection?.saveData) return
-    if (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2) return
-    if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
-    if (!probeWebGL()) return
-    let on = true
-    let started = false
-    let timer: number | undefined
-    let po: PerformanceObserver | null = null
-    const start = () => {
-      if (!on || started) return
-      started = true
-      if (timer !== undefined) window.clearTimeout(timer)
-      if (po) po.disconnect()
-      setCanvasReady(true)
+    scatter()
+    lionSvg.classList.add('hero-assemble')
+    const st = assembleStateRef.current
+    const io = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) {
+        st.wasOut = true
+        st.outSince = Date.now()
+      } else if (st.wasOut && Date.now() - st.outSince > 1000) {
+        st.wasOut = false
+        scatter()
+        lionSvg.classList.remove('hero-scatter')
+        void lionSvg.getBoundingClientRect() // reflow: restart the animation
+        lionSvg.classList.add('hero-scatter')
+      }
+    })
+    io.observe(heroEl)
+    return () => io.disconnect()
+  }, [])
+
+  // Concept 06 — parallax depth layers, pointer + scroll.
+  // One rAF-lerped pointer target (--px/--py, -0.5..0.5) and a scroll
+  // progress (--sy, 0 at the top, 1 when the hero has scrolled out);
+  // v5.css gives each layer its own multiplier (far aurora ×small,
+  // mid dot-field + lion ×medium, near copy ×large), transform-only
+  // so it stays composited. The pointer loop runs only while the
+  // pointer is settling (it stops itself at rest); --sy is written
+  // from a passive scroll listener, so there is no permanent rAF
+  // while the hero sits still. Fine pointer only for the pointer
+  // half; scroll parallax runs on touch too. Reduced-motion: off.
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const heroEl = sectionRef.current
+    if (!heroEl) return
+    const fine = window.matchMedia('(pointer: fine)').matches
+    const target = { x: 0, y: 0 }
+    const current = { x: 0, y: 0 }
+    const rafBox = parallaxRafRef
+    const writeSy = () => {
+      const r = heroEl.getBoundingClientRect()
+      const sy = Math.max(0, Math.min(1, (64 - r.top) / Math.max(1, r.height)))
+      heroEl.style.setProperty('--sy', sy.toFixed(3))
     }
-    try {
-      po = new PerformanceObserver((list) => {
-        if (list.getEntries().length > 0) start()
-      })
-      po.observe({ type: 'largest-contentful-paint', buffered: true })
-    } catch {
-      po = null
+    const loop = () => {
+      current.x += (target.x - current.x) * 0.08
+      current.y += (target.y - current.y) * 0.08
+      heroEl.style.setProperty('--px', current.x.toFixed(3))
+      heroEl.style.setProperty('--py', current.y.toFixed(3))
+      if (Math.abs(target.x - current.x) > 0.001 || Math.abs(target.y - current.y) > 0.001) {
+        rafBox.current = requestAnimationFrame(loop)
+      } else {
+        rafBox.current = 0
+      }
     }
-    timer = window.setTimeout(start, 1500)
+    const kick = () => {
+      if (!rafBox.current) rafBox.current = requestAnimationFrame(loop)
+    }
+    const onMove = (e: PointerEvent) => {
+      const r = heroEl.getBoundingClientRect()
+      target.x = Math.max(-0.5, Math.min(0.5, (e.clientX - r.left) / r.width - 0.5))
+      target.y = Math.max(-0.5, Math.min(0.5, (e.clientY - r.top) / r.height - 0.5))
+      kick()
+    }
+    const onLeave = () => {
+      target.x = 0
+      target.y = 0
+      kick()
+    }
+    writeSy()
+    window.addEventListener('scroll', writeSy, { passive: true })
+    if (fine) {
+      heroEl.addEventListener('pointermove', onMove)
+      heroEl.addEventListener('pointerleave', onLeave)
+    }
     return () => {
-      on = false
-      if (timer !== undefined) window.clearTimeout(timer)
-      if (po) po.disconnect()
+      if (rafBox.current) cancelAnimationFrame(rafBox.current)
+      window.removeEventListener('scroll', writeSy)
+      if (fine) {
+        heroEl.removeEventListener('pointermove', onMove)
+        heroEl.removeEventListener('pointerleave', onLeave)
+      }
     }
   }, [])
 
@@ -160,16 +223,27 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   const brandHtml = hero.paragraphs[3] ?? ''
 
   return (
-    <section className="hero container">
-      {/* Instant CSS backdrop: the animated canvas is lazy-loaded, so
-          this violet glow + dot field is what the hero shows on the very
-          first paint — the background never appears late or empty. */}
-      <div className="hero-backdrop" aria-hidden="true" />
-      {canvasReady ? (
-        <Suspense fallback={null}>
-          <HeroCanvas dark={dark} />
-        </Suspense>
-      ) : null}
+    <section className="hero container" ref={sectionRef}>
+      {/* 03 aurora (far layer): violet/green ribbons + light streaks
+          flowing behind the logo — CSS gradients only, no JS, no
+          canvas. Paints on the very first frame, so the hero is never
+          empty while the dot field mounts. */}
+      <div className="hero-backdrop" aria-hidden="true">
+        <span className="aurora-glow" />
+        <span className="aurora-ribbon r1" />
+        <span className="aurora-ribbon r2" />
+        <span className="aurora-ribbon r3" />
+        <span className="aurora-streak s1" />
+        <span className="aurora-streak s2" />
+      </div>
+      {/* 01 dot field (mid layer): the drifting cloud the lion
+          assembles out of. 2D canvas, theme-aware, every device. */}
+      <HeroDotField dark={dark} />
+      {/* 06 far layer: the giant outlined dadmor watermark, sliding
+          slowest of all. Hidden on mobile — the small hero stays clean. */}
+      <div className="hero-watermark" aria-hidden="true">
+        dadmor
+      </div>
       <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
         {hero.eyebrow ? <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p> : null}
