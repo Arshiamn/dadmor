@@ -189,9 +189,6 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
       {/* Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
           no borders, no panels around text or the lion. */}
       <div className="hero-hud" aria-hidden="true">
-        <span className="hero-hud-status">
-          SYS://NEON_FIELD · ONLINE<span className="hero-hud-cursor">▊</span>
-        </span>
         <span className="hero-hud-coords">
           <span ref={coordsRef}>X 0000 · Y 0000</span>
         </span>
