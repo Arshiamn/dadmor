@@ -1,4 +1,4 @@
-/* dadmor design tokens — NEON FIELD identity, v5 (React rebuild)
+/* dadmor design tokens, NEON FIELD identity, v5 (React rebuild)
    Ported from v4 tokens.css (same measured palette) + v5 display scale,
    harmonised accents and lion variables. Dark is the brand's home; light
    stays a fully working secondary theme.
@@ -31,10 +31,10 @@
   font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+2190-2193, U+20AC, U+2122;
 }
-/* Lalezar — the BUTTON font (v27, owner order 2026-11-06). All buttons
+/* Lalezar, the BUTTON font (v27, owner order 2026-11-06). All buttons
    use it; it is NOT used anywhere in the body text, so buttons have
    their own voice. A display face (single weight 400, already bold in
-   character) — Persian + Latin, self-hosted like the other fonts. */
+   character), Persian + Latin, self-hosted like the other fonts. */
 @font-face {
   font-family: "Lalezar";
   src: url("/fonts/lalezar-arabic.woff2") format("woff2");
@@ -59,12 +59,12 @@
   --violet: #8c80ff;
   --violet-bright: #b7a6ff;
   --live: #00e676;            /* THE LIVE SIGNAL: eyes, D3, success, rare rain drops */
-  /* One warm accent, used sparingly (max one element per view) — the reels'
+  /* One warm accent, used sparingly (max one element per view), the reels'
      single warm signal. Never a second palette. */
   --warm: #ff6b4a;
   --warm-deep: #e04a2a;
 
-  /* Semantic — DARK is the default face now */
+  /* Semantic, DARK is the default face now */
   color-scheme: dark;
   --color-background: var(--night);
   --hero-bg: var(--night); /* hero shader field (HeroAurora) */
@@ -85,9 +85,9 @@
 
   /* lion ink hooks (the v5 lion SVGs read these; fallbacks keep files self-sufficient) */
   --lion-ink: #8c80ff;
-  --lion-eyes: #00ff41;  /* Matrix green (owner 2026-11-06) — the eyes only; --live stays #00e676 for D3/success */
+  --lion-eyes: #00ff41;  /* Matrix green (owner 2026-11-06), the eyes only; --live stays #00e676 for D3/success */
 
-  /* Harmonised accents — theme-aware, always >= 4.5:1 for text in BOTH themes.
+  /* Harmonised accents, theme-aware, always >= 4.5:1 for text in BOTH themes.
      v4's cyan/magenta/amber are DELETED: they were 1.67–2.65:1 on white and
      clashed with the identity. Section colour now comes from violet tints,
      live green (verified states only) and the single warm accent. */
@@ -103,7 +103,7 @@
   --glass-panel-bg: var(--glass-fallback);
   --glass-panel-filter: none;
 
-  /* Typography — v5 display scale (headings are BIG now) */
+  /* Typography, v5 display scale (headings are BIG now) */
   --font-sans: "Inter", "Vazirmatn", Tahoma, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", "Vazirmatn", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   /* Buttons only (v27): Lalezar, a display face not used in any body
@@ -174,7 +174,7 @@
   --divider-height: var(--space-7);
 }
 
-/* The owner: "everything feels crowded and stuffed into the page" —
+/* The owner: "everything feels crowded and stuffed into the page",
    Persian needs the most air (its ascenders/descenders collide at tight
    leading). Base/EN get a smaller bump. */
 [lang|="fa"] {
@@ -207,7 +207,7 @@
    hurt the eyes, so the face becomes the daylight version of #0B0A14
    itself: pale indigo background #E9EBF7, deep indigo ink, brand violet
    deepened to #4A3FD1, green deepened to #006B43, lion dots #5F54E6,
-   lion eyes deep green #008F4C (the sample as shown — this changes the
+   lion eyes deep green #008F4C (the sample as shown, this changes the
    2026-11-28 ink-eyes rule). Elevation shadows turn cool/indigo to match.
    Measured on the new background: ink 12.6:1, muted 6.1:1, primary 6.1:1
    (white text on primary 7.2:1), primary-bright 4.5:1, live text 5.6:1.
@@ -233,7 +233,7 @@
   --color-dot: #5f54e6;
   --color-selection: #d8dcf3;
   --lion-ink: #5f54e6;
-  --lion-eyes: #008f4c;  /* owner 2026-12-08: Pale Indigo sample as shown —
+  --lion-eyes: #008f4c;  /* owner 2026-12-08: Pale Indigo sample as shown,
                             deep green eyes in light mode too. The 2026-11-28
                             ink-eyes rule is replaced by the palette the
                             owner picked. The glow lives in v5.css

@@ -1,6 +1,6 @@
-/* Hero — word-level typing tagline, breathing lion, aurora.
+/* Hero, word-level typing tagline, breathing lion, aurora.
    Typing is WORD-level for Persian (never split a Persian word into
-   characters — joining breaks). The h1 words reveal one by one with a
+   characters, joining breaks). The h1 words reveal one by one with a
    caret; the glitch scheduler (lib/glitch) takes over after.
 
    Hero 03 only (2026-12-08, owner order - after viewing the preview
@@ -60,7 +60,7 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // The h1 typing entrance is CSS-only (v27, owner order 2026-11-06).
   // It used to be React state: the server rendered all words visible
   // while the client started at shown=0, so hydration ERASED the
-  // prerendered title and typed it back in — on every refresh the full
+  // prerendered title and typed it back in, on every refresh the full
   // title flashed, vanished, and re-appeared word by word (the hero
   // flicker). The words are now always rendered visible in the HTML
   // (good for SEO / no-JS) and the staggered fade-in is a CSS animation
@@ -114,11 +114,11 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // travels with the turn, so the material reads as holographic foil.
   // v12 (owner order 2026-11-06 01:04: stronger + faster mouse response):
   // tilt ±6deg -> ±10deg. v13: px/py are computed relative to the LION
-  // itself, not the whole hero — over the lion (near the hero's centre)
+  // itself, not the whole hero, over the lion (near the hero's centre)
   // the hero-relative px was small, so the tilt only ever reached ~2-3deg
   // (v12 QA). Now hovering the lion spans the full ±10deg. Fine pointer
   // only; the tilt is on .lion-stack so it never fights the GSAP scale
-  // on .hero-lion. No CSS transition on the transform — the tilt follows
+  // on .hero-lion. No CSS transition on the transform, the tilt follows
   // the pointer immediately.
   useEffect(() => {
     if (window.matchMedia('(pointer: fine)').matches === false) return
@@ -180,17 +180,17 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
       {/* 03 aurora (far layer): the WebGL2 shader canvas (HeroAurora,
           shader-lab) plus a static CSS fallback glow that paints on
           the very first frame, so the hero is never empty while the
-          shader mounts — and is the whole aurora when WebGL2 is
+          shader mounts, and is the whole aurora when WebGL2 is
           unavailable (the lab component renders nothing then). */}
       <div className="hero-backdrop" aria-hidden="true">
         <span className="aurora-glow" />
         <HeroAurora className="hero-aurora" pointerRef={pointerRef} />
       </div>
-      {/* Cyberpunk HUD — typographic/data overlays ONLY. No boxes,
+      {/* Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
           no borders, no panels around text or the lion. */}
       <div className="hero-hud" aria-hidden="true">
         <span className="hero-hud-status">
-          SYS://NEON_FIELD — ONLINE<span className="hero-hud-cursor">▊</span>
+          SYS://NEON_FIELD · ONLINE<span className="hero-hud-cursor">▊</span>
         </span>
         <span className="hero-hud-coords">
           <span ref={coordsRef}>X 0000 · Y 0000</span>
@@ -211,7 +211,7 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
           {words.map((w, i) => (
             <Fragment key={i}>
               {/* The accent phrase is the verb: «می ماند» / "lasts." is
-                  violet; the middle word («که» / "that") is NOT — the v4
+                  violet; the middle word («که» / "that") is NOT, the v4
                   nth-child(odd/even) alternation coloured every even word
                   (so «که» was purple). Owner order 2026-11-06. FA «می ماند»
                   is two words (see accentWords above), so both are violet. */}

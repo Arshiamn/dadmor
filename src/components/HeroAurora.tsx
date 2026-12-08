@@ -1,11 +1,11 @@
 /**
- * HeroAurora — dadmor hero concept 03: flowing aurora ribbons + light streaks.
+ * HeroAurora, dadmor hero concept 03: flowing aurora ribbons + light streaks.
  *
  * A standalone, dependency-free (React only) WebGL2 fullscreen-quad shader that
  * renders the NEON FIELD aurora behind the lion: layered translucent ribbon
  * bands (violet / lavender / vivid green) with bright glowing cores flowing
  * horizontally in S-curves, 2-3 razor-thin diagonal light streaks, and soft
- * bokeh dots — the look of `hero-logo-03-aurora.png`, not flat CSS gradients.
+ * bokeh dots, the look of `hero-logo-03-aurora.png`, not flat CSS gradients.
  *
  * Behaviour:
  *  - DPR capped at 1.5 (1 on coarse pointers / small screens).
@@ -17,7 +17,7 @@
  *  - `prefers-reduced-motion`: renders ONE static frame (time frozen) and
  *    never animates. Pointer parallax is also off in that mode.
  *  - Theme: colours are re-read from CSS variables `--color-primary`
- *    (violet) and `--color-live` (green) — plus `--hero-bg` for the field —
+ *    (violet) and `--color-live` (green), plus `--hero-bg` for the field,
  *    on mount and on every `data-theme` change on <html> (MutationObserver).
  *    Dark defaults are NEON FIELD (#8C80FF / #00FF41 on #0B0A14); light
  *    defaults are Pale Indigo (#4A3FD1 / #006B43 on #E9EBF7), softer.
@@ -57,7 +57,7 @@ export interface HeroAuroraProps {
   pointerRef?: React.RefObject<HeroPointer | null>;
   /** Cap on device pixel ratio (default 1.5). */
   maxDpr?: number;
-  /** Freeze the flow at this time (seconds) — used by the reduced-motion
+  /** Freeze the flow at this time (seconds), used by the reduced-motion
    *  path and by the proof harness. Default 7.3 (a good-looking frame). */
   staticTime?: number;
 }
@@ -124,11 +124,11 @@ vec3 ribbon(vec2 p, float baseY, float amp, float freq, float phase,
     + amp * 0.9 * (fbm(vec2(px * 1.6 + seed * 13.7, uTime * 0.045 + seed * 7.0)) - 0.5)
     + uPointer.y * 0.022 * depth;
   float d = p.y - cy;
-  // Brightness varies along the band — silk, not a uniform tube.
+  // Brightness varies along the band, silk, not a uniform tube.
   float along = 0.55 + 0.45 * fbm(vec2(px * 2.4 + seed * 31.0, uTime * 0.03 + seed));
   float core = exp(-(d * d) / (2.0 * coreW * coreW));
   float halo = exp(-abs(d) / haloW);
-  // A faint parallel sub-filament offset from the core — the layered silk
+  // A faint parallel sub-filament offset from the core, the layered silk
   // look of the sample (several fine lines per band, not one neon tube).
   float sub = exp(-abs(d - coreW * 7.0) / (haloW * 0.55)) * 0.35;
   float i = (core * 1.25 + halo * 0.35 + sub) * along * alpha;
@@ -159,8 +159,8 @@ void main() {
   vec3 glow = vec3(0.0);
 
   // --- 7 ribbon bands, alternating violet / lavender / green --------------
-  // More, finer bands than the first draft: the sample is silk — many thin
-  // intertwined filaments — not a few thick neon tubes.
+  // More, finer bands than the first draft: the sample is silk, many thin
+  // intertwined filaments, not a few thick neon tubes.
   vec3 c0 = ribbon(p, 0.13, 0.085, 2.4, 0.0, 0.055, 1.0, uViolet,   0.4, 0.007, 0.100, 0.85);
   vec3 c1 = ribbon(p, 0.25, 0.080, 2.6, 0.9, 0.048, 6.0, uLavender, 0.55, 0.005, 0.075, 0.70);
   vec3 c2 = ribbon(p, 0.36, 0.095, 2.1, 1.7, 0.042, 2.0, uLavender, 0.7, 0.007, 0.110, 0.95);
@@ -313,7 +313,7 @@ export default function HeroAurora({
 }: HeroAuroraProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   // Remount key: if the WebGL context is lost (GPU process crash, resource
-  // pressure — it happens on real devices too), the canvas is replaced with
+  // pressure, it happens on real devices too), the canvas is replaced with
   // a fresh one and the effect re-runs, rebuilding all GL state. After 3
   // consecutive losses we stop remounting and leave the plain hero
   // background rather than spinning.
