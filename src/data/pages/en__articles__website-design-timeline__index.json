@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-website-design-timeline.jpg\" alt=\"Article cover about how long a website takes, from Brief to handover\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-website-design-timeline.webp\" type=\"image/webp\"><img src=\"/covers/cover-website-design-timeline.jpg\" alt=\"Article cover about how long a website takes, from Brief to handover\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }

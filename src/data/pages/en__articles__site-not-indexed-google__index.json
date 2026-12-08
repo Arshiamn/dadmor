@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-site-not-indexed-google.webp\" type=\"image/webp\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }

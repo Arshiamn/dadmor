@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-ir-or-com-domain.webp\" type=\"image/webp\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }
