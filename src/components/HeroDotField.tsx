@@ -1,5 +1,5 @@
 /* HeroDotField — concept 01's ambient dot cloud as a light 2D canvas.
-   (dadmor hero 01 + 03 + 06, 2026-12-08.) This REPLACES the three.js
+   (dadmor hero 01 + 03 + 07, 2026-12-08.) This REPLACES the three.js
    HeroCanvas (~925 KB chunk, terrain + rain + aurora in WebGL): a few
    hundred drifting halftone dots on a plain 2D canvas, ~2 KB of code,
    no dependency, and it runs on EVERY device — including the phones
