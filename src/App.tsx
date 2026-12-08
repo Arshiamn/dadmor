@@ -212,6 +212,17 @@ function Shell() {
     scrollToTopImmediate()
   }, [loc.pathname, loc.hash, lang, meta])
 
+  // 2026-12-08 (ink-bleed): the owner ordered the theme-change wave
+  // REPLACED by an ink-bleed transition (same View Transition, same
+  // 1400ms, same origin at the toggle icon — only the visual changed:
+  // the new theme now spreads as an irregular ink blot with a violet
+  // pigment rim, via the dadmor-theme-ink keyframes and the noise
+  // mask in legacy.css). This supersedes the
+  // v32 'wave MUST be there' order FOR THE THEME-CHANGE EFFECT ONLY.
+  // The wave is NOT deleted: it is preserved verbatim in
+  // src/styles/wave-theme-transition.preserved.css — to restore it,
+  // re-import that file's rules into legacy.css and swap theme-ink /
+  // --ink-x / --ink-y back to theme-anim / --wave-x / --wave-y here.
   // v32 (2026-11-06): the wave animation is RESTORED per owner order
   // ('the wave animation of the colour change MUST be there'). v31
   // removed it (instant swap) because the View Transition snapshot of
@@ -227,22 +238,22 @@ function Shell() {
   // the latest toggle's safety net can run. The `next` theme is read
   // from the live DOM attribute (set synchronously by apply()), not
   // from React state, so rapid clicks can never compute a stale target.
-  // Wave duration (1400ms), origin and preserveDrawingBuffer are
+  // Ink duration (1400ms), origin and preserveDrawingBuffer are
   // unchanged.
   const themeTimers = useRef<ReturnType<typeof setTimeout>[]>([])
   // v34 (2026-12-04): second-click jump fix. A click landing while the
-  // wave is still running must NOT start a second view transition: the
+  // ink is still spreading must NOT start a second view transition: the
   // browser tears the running transition down the instant the new one
-  // starts (measured: VT1 finished at the second click, its 1400ms wave
+  // starts (measured: VT1 finished at the second click, its 1400ms ink
   // ~40% shown), flashes the bare intermediate theme until the new
-  // transition is ready, then restarts the wave from zero — the visible
+  // transition is ready, then restarts the ink from zero — the visible
   // "jump". It also fixes the residual stale-read race: apply() runs
   // inside the VT update callback, which lands 200-500ms after the
   // click on this heavy page, so a fast second click read the OLD
   // data-theme and computed the same target as the first click (two
-  // clicks from dark ended on light). Now a mid-wave click only flips
+  // clicks from dark ended on light). Now a mid-ink click only flips
   // a pending flag; when the running transition settles, one queued
-  // toggle runs with its own full wave. The wave itself (CSS keyframes,
+  // toggle runs with its own full ink spread. The ink itself (CSS keyframes,
   // 1400ms, origin from the toggle button) is untouched.
   const themeVtInFlight = useRef(false)
   const themeFlipPending = useRef(false)
@@ -269,17 +280,32 @@ function Shell() {
     }
     if (doc.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       try {
-        // The wave spreads from the toggle button itself (--wave-x /
-        // --wave-y from its centre). 1400ms, gentler deceleration.
+        // The ink spreads from the toggle button itself (--ink-x /
+        // --ink-y from its centre). 1400ms, gentler deceleration.
+        // --ink-r-end is the farthest-corner distance in px: the ink
+        // radius the keyframes in legacy.css animate --ink-r to, so
+        // the spread always covers the viewport from any origin. The
+        // 1.3x covers the blob's shortest lobe (0.83x in legacy.css):
+        // even the shortest lobe must reach the farthest corner.
         const toggleBtn = document.querySelector('.theme-toggle')
         if (toggleBtn) {
           const r = toggleBtn.getBoundingClientRect()
-          const x = ((r.left + r.width / 2) / window.innerWidth) * 100
-          const y = ((r.top + r.height / 2) / window.innerHeight) * 100
-          document.documentElement.style.setProperty('--wave-x', `${x.toFixed(1)}%`)
-          document.documentElement.style.setProperty('--wave-y', `${y.toFixed(1)}%`)
+          const cx = r.left + r.width / 2
+          const cy = r.top + r.height / 2
+          const x = (cx / window.innerWidth) * 100
+          const y = (cy / window.innerHeight) * 100
+          document.documentElement.style.setProperty('--ink-x', `${x.toFixed(1)}%`)
+          document.documentElement.style.setProperty('--ink-y', `${y.toFixed(1)}%`)
+          const maxDist =
+            Math.max(
+              Math.hypot(cx, cy),
+              Math.hypot(window.innerWidth - cx, cy),
+              Math.hypot(cx, window.innerHeight - cy),
+              Math.hypot(window.innerWidth - cx, window.innerHeight - cy),
+            ) * 1.3 + 4
+          document.documentElement.style.setProperty('--ink-r-end', `${maxDist.toFixed(1)}px`)
         }
-        document.documentElement.classList.add('theme-anim')
+        document.documentElement.classList.add('theme-ink')
         const vt = doc.startViewTransition(apply)
         // v34: mark the transition in flight and wire the settle hook
         // that releases the guard and runs one queued flip, if any.
@@ -297,10 +323,10 @@ function Shell() {
           }
         }
         vt.finished.then(settleVt, settleVt)
-        // Do NOT remove theme-anim on vt.finished: it resolved at
-        // ~800ms while the wave is 1400ms, which cut the wave off
+        // Do NOT remove theme-ink on vt.finished: it resolved at
+        // ~800ms while the ink is 1400ms, which cut the ink off
         // mid-flight and flickered. Removed by timers instead: 1500ms
-        // covers the 1400ms wave, and the 2000ms safety net re-applies
+        // covers the 1400ms ink, and the 2000ms safety net re-applies
         // the theme if the transition stalled.
         // v33 race fix: clear any timers from a previous toggle first,
         // so a stale safety net can never revert this toggle.
@@ -308,13 +334,13 @@ function Shell() {
         themeTimers.current = []
         themeTimers.current.push(
           window.setTimeout(() => {
-            document.documentElement.classList.remove('theme-anim')
+            document.documentElement.classList.remove('theme-ink')
           }, 1500),
         )
         themeTimers.current.push(
           window.setTimeout(() => {
             if (document.documentElement.getAttribute('data-theme') !== next) apply()
-            document.documentElement.classList.remove('theme-anim')
+            document.documentElement.classList.remove('theme-ink')
             // v34 safety net for the guard itself: if this transition's
             // finished promise somehow never settled, release the guard
             // here so the toggle can never get stuck.
@@ -328,7 +354,7 @@ function Shell() {
         themeVtGen.current++
         themeVtInFlight.current = false
         themeFlipPending.current = false
-        document.documentElement.classList.remove('theme-anim')
+        document.documentElement.classList.remove('theme-ink')
         apply()
       }
     } else {

@@ -318,12 +318,14 @@ h2 {
   50% { opacity: 1; transform: scale(1.15); }
 }
 
-/* v32 (2026-11-06): the theme wave is BACK (see legacy.css). The
-   dangling `::view-transition-old(root),` selector left by the v27
-   deletion stays removed — it had silently merged with the
-   :focus-visible rule below. The wave rules themselves live only in
-   legacy.css (single source of truth, 1400ms, origin from --wave-x /
-   --wave-y set by App.tsx from the toggle button). */
+/* 2026-12-08: the theme wave is REPLACED by the ink-bleed transition
+   (see legacy.css). The wave itself is preserved verbatim in
+   src/styles/wave-theme-transition.preserved.css. The dangling
+   `::view-transition-old(root),` selector left by the v27 deletion
+   stays removed — it had silently merged with the :focus-visible rule
+   below. The ink rules themselves live only in legacy.css (single
+   source of truth, 1400ms, origin from --ink-x / --ink-y set by
+   App.tsx from the toggle button). */
 
 /* ---- Focus: the 3px ring is never replaced by glow. ---- */
 :focus-visible {

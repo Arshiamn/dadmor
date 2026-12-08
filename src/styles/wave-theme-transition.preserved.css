@@ -1,0 +1,40 @@
+/* PRESERVED — the dadmor theme-change WAVE (2026-11-06 v32 – 2026-12-08).
+   DO NOT IMPORT THIS FILE. It is kept verbatim so the wave can be
+   restored if the owner changes his mind about the ink-bleed
+   transition that replaced it on 2026-12-08 (owner order; the
+   replacement supersedes the v32 'wave MUST be there' order FOR THE
+   THEME-CHANGE EFFECT ONLY).
+
+   TO RESTORE THE WAVE:
+   1. Copy the three rules + keyframes below back into
+      src/styles/legacy.css, replacing the ink-bleed block
+      (html.theme-ink / dadmor-theme-ink).
+   2. In src/App.tsx, swap `theme-ink` back to `theme-anim` and
+      `--ink-x` / `--ink-y` back to `--wave-x` / `--wave-y`.
+   3. The #dadmor-ink SVG filter defs in the Shell JSX can stay —
+      nothing references them once the wave is back — or be removed.
+
+   Original wave, exactly as it shipped (v32, restored 2026-11-06;
+   v30 origin, 1400ms, gentler deceleration; origin from --wave-x /
+   --wave-y set by App.tsx from the toggle button centre): */
+
+/* theme-change wave: the new theme spreads from the toggle button
+   (user click only, scoped to html.theme-anim set around a
+   same-document View Transition). v32 (2026-11-06): RESTORED per owner
+   order — the wave MUST be there. v31 removed it (instant swap) because
+   the snapshot froze the page and iOS Safari reloaded it, but the owner
+   loves the wave and accepts it may still flicker/reload on his own
+   iPhone Safari. 1400ms, gentler deceleration; ALL CSS transitions are
+   frozen while theme-anim is present, or the page's own colour
+   transitions double-animate inside the View Transition and flicker.
+   The safety timeout in App.tsx (2000ms) must stay LONGER than this
+   wave, or it cuts the wave off mid-flight. */
+html.theme-anim * { transition: none !important; }
+html.theme-anim::view-transition-old(root) { animation: none; }
+html.theme-anim::view-transition-new(root) {
+  animation: dadmor-theme-wave 1400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes dadmor-theme-wave {
+  from { clip-path: circle(0 at var(--wave-x, 50%) var(--wave-y, 0%)); }
+  to { clip-path: circle(160% at var(--wave-x, 50%) var(--wave-y, 0%)); }
+}

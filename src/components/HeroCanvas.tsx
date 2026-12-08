@@ -370,7 +370,7 @@ export default function HeroCanvas({ dark }: { dark: boolean }) {
         alpha: true,
         powerPreference: 'high-performance',
         // v32 (2026-11-06): preserveDrawingBuffer RESTORED (was v29, removed
-        // in v31). The wave animation is back per owner order, and the
+        // in v31). The theme-change transition is back per owner order, and the
         // canvas must snapshot correctly in the View Transition — without
         // this the buffer is cleared after each frame and the theme-change
         // snapshot is blank (the landing-only flicker). The owner accepts
