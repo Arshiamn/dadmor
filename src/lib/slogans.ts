@@ -4,14 +4,14 @@
    "A structure that lasts") and ALL other approved copy stay word-for-word.
    Every change is listed here so the delivery notes can quote it.
    Spelling (owner order 2026-11-06 00:49, revoking the 2026-11-05 22:32
-   half-space exception): NO half-space (ZWNJ) anywhere — the slogans
+   half-space exception): NO half-space (ZWNJ) anywhere, the slogans
    are colloquial with plain spaces («پروژه ت»، «می سازیم»، «می کنیم»).
    EXCEPTION (owner order 2026-11-06 00:59, "فقط همین شعار چسبیده
    باشه"): the home contact-strip heading alone is JOINED, no space
-   and no ZWNJ — «پروژت رو بگو، بقیش با ما». The tagline and the
+   and no ZWNJ, «پروژت رو بگو، بقیش با ما». The tagline and the
    other three slogans stay spaced.
    EXCEPTION 2 (owner order 2026-11-06 07:25): the hero primary CTA is
-   ALSO joined — «Scope پروژت رو بساز», not «Scope پروژه ت رو بساز»
+   ALSO joined, «Scope پروژت رو بساز», not «Scope پروژه ت رو بساز»
    (spaced «پروژه ت» is wrong). So TWO slogans are joined now: the
    contact heading and the hero primary CTA. The eyebrow and the
    secondary CTA stay spaced.
@@ -49,7 +49,7 @@ export const SLOGAN_CHANGES: SloganChange[] = [
     faBefore: 'پروژه تان را در چند خط بنویسید',
     faAfter: 'پروژت رو بگو، بقیش با ما',
     enBefore: 'Describe your project in a few lines',
-    enAfter: 'Tell us your project — the rest is on us.',
+    enAfter: 'Tell us your project, the rest is on us.',
   },
 ]
 

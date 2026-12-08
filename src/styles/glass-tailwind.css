@@ -4,7 +4,7 @@
    cascade), and a global reset would restyle the whole site. This file
    is imported ONLY by src/components/SiteSearch.tsx, so the generated
    utilities ship inside the lazy search chunk and load the first time
-   a visitor opens search — the main bundle and the prerendered HTML
+   a visitor opens search, the main bundle and the prerendered HTML
    never see them.
    The `dark:` variant is rebound to dadmor's own theme switch (the
    data-theme attribute set by the pre-paint script), not to the OS

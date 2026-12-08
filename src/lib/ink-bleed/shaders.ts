@@ -1,5 +1,5 @@
 /**
- * Ink-bleed shaders — VERBATIM from codemure-official/ink-bleed-theme-changer
+ * Ink-bleed shaders, VERBATIM from codemure-official/ink-bleed-theme-changer
  * (MIT, HEAD 40e537e), ported into dadmor 2026-12-08. Do not "simplify":
  * the organic ink character (domain-warped fbm blob, direction-only lobes,
  * ridged-fbm tendrils, fibre feathering, thinning band, haze, speckles,
@@ -8,7 +8,7 @@
  */
 import { NOISE_CELLS } from './noiseTexture';
 
-/** Fullscreen triangle generated from gl_VertexID — no buffers needed. */
+/** Fullscreen triangle generated from gl_VertexID, no buffers needed. */
 export const FULLSCREEN_VERT = /* glsl */ `#version 300 es
 void main() {
   vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));

@@ -1,17 +1,17 @@
-/* DotStream — the marquee dot divider, rebuilt 2026-11-05 (owner order):
-   a LIVING, INTERACTIVE, continuous loop — third version.
+/* DotStream, the marquee dot divider, rebuilt 2026-11-05 (owner order):
+   a LIVING, INTERACTIVE, continuous loop, third version.
    v1 drew the field as a background gradient: it did not paint on the
    live site. v2 used real dots on a translating 30s track: the dots were
    in the DOM (2592, verified) but the strip still read as empty for
    ~20s of each 30s cycle in screenshots, and the cause could not be
    isolated to the track (the two tiles are identical). v3 removes the
-   unknown entirely: the field is STATIC — one fixed row-set that can
+   unknown entirely: the field is STATIC, one fixed row-set that can
    never translate away, so the strip is dense at every moment. The life
    is the per-dot pulse (each dot breathes on its own cycle), the two
    glow dots travelling the strip on a loop, the pointer glow, and scroll
    velocity speeding the pulse up while you scroll.
    v4 (2026-11-06, animejs research): an Anime.js grid-stagger wave
-   ripples out from the cursor as it crosses the strip — the direct
+   ripples out from the cursor as it crosses the strip, the direct
    answer to "the circles aren't alive". The wave animates the SPAN
    scale; the CSS pulse animates the ::after, so they never fight. */
 import { useEffect, useRef } from 'react'
@@ -19,7 +19,7 @@ import { useEffect, useRef } from 'react'
 /* Anime.js is used here for exactly one thing: the pointer-move ripple
    wave. It is dynamic-imported on the first pointer move that earns a
    wave (performance order 2026-12-03), so the library is not part of
-   the initial bundle — the strip itself (static field, CSS pulse,
+   the initial bundle, the strip itself (static field, CSS pulse,
    pointer glow, scroll velocity) is all vanilla and renders the same
    with or without it. The module is cached after the first load, and
    it is the same chunk the scroll-story motion half uses. */
@@ -49,7 +49,7 @@ export default function DotStream() {
       root.style.setProperty('--mx', `${e.clientX - r.left}px`)
       root.style.setProperty('--my', `${e.clientY - r.top}px`)
       // Grid-stagger wave from the cursor (Anime.js): a ripple radiating
-      // out across the dot grid. Throttled — a new wave only every 300ms
+      // out across the dot grid. Throttled, a new wave only every 300ms
       // and only when the cursor reached a different dot.
       if (reduced || dots.length === 0) return
       const now = performance.now()

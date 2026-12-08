@@ -1,11 +1,11 @@
-/* Scroll story, motion half — GSAP + ScrollTrigger + Lenis + Anime.js.
+/* Scroll story, motion half, GSAP + ScrollTrigger + Lenis + Anime.js.
    This module is a separate chunk, dynamic-imported by scroll-story.ts
    as soon as the first content has painted, so none of the animation
    engines are parsed or executed on the critical path (performance
    order 2026-12-03: the site must come up at full speed on the weakest
    phones first; the motion then starts over the already-visible page,
    exactly as it did when everything was one bundle, just a beat
-   later — and early enough that the hero pin is armed before the
+   later, and early enough that the hero pin is armed before the
    reader scrolls, never dropped on them mid-scroll). The
    dependency-free half of the scroll story (progress rail, scroll
    reveal, boot sweep, card tilt) lives in scroll-story.ts and still
@@ -26,7 +26,7 @@ import { lenisRef, lenisScrollSubs } from './lenis-ref'
 gsap.registerPlugin(ScrollTrigger)
 
 export function setupScrollStoryMotion(): () => void {
-  // v26 (2026-11-06, performance — owner order: the landing page felt
+  // v26 (2026-11-06, performance, owner order: the landing page felt
   // heavy, scrolling stuck and jumped): lerp 0.16 -> 0.2. A higher lerp
   // follows the wheel more closely, so scrolling feels less laggy / less
   // like the page is stuck and then jumping. The smooth-scroll feel is
@@ -50,7 +50,7 @@ export function setupScrollStoryMotion(): () => void {
        shifted down and its text vanished). This chunk arms after the
        first paint; if the reader is already beyond the hero's pin
        start when it lands, creating the pin (or the mobile scrub
-       fade) would apply the scrolled state in a single frame — the
+       fade) would apply the scrolled state in a single frame, the
        pin snapped the hero 295px back to the top of the viewport in
        the measured repro, and the fade cut the text to 6% opacity at
        once. Past the hero, the effects simply stay off for this page
@@ -90,7 +90,7 @@ export function setupScrollStoryMotion(): () => void {
           })
           .to('.hero-text', { y: -80, opacity: 0, ease: 'none' }, 0)
           // fromTo (v13): the old .to() recorded the lion's CURRENT scale
-          // as its start — at setup the entrance left .hero-lion at
+          // as its start, at setup the entrance left .hero-lion at
           // scale 0.92, so at rest it rendered 331px instead of the
           // 360px box (v12 QA + a live Playwright measurement). The pin
           // now starts explicitly at scale 1.
@@ -107,11 +107,11 @@ export function setupScrollStoryMotion(): () => void {
 
     // Section h2s are handled by Anime.js (anime-fx.ts): word-level
     // kinetic flip-in on scroll-enter. The GSAP word reveal that lived
-    // here was removed 2026-11-06 (owner order: animejs research) —
+    // here was removed 2026-11-06 (owner order: animejs research),
     // Anime.js splitText + stagger is the livelier entrance, and the
     // eyebrow scramble lives there too.
 
-    // E5 scroll-velocity headline warp — REMOVED in v26 (2026-11-06,
+    // E5 scroll-velocity headline warp, REMOVED in v26 (2026-11-06,
     // performance, owner order). It set an SVG feDisplacementMap filter
     // on the h1 and re-rendered that filter on every scroll frame,
     // which is expensive (notably on iOS Safari) for a max-4px wobble
@@ -119,12 +119,12 @@ export function setupScrollStoryMotion(): () => void {
     // dress up. The filter def in App.tsx is now unused; the h1 gets
     // no filter. (It used to warp every h2 too, and during the scroll
     // fade-in the filter + opacity transition rendered a
-    // chromatic-aberration double-vision on headings — QA 2026-11-05.)
+    // chromatic-aberration double-vision on headings, QA 2026-11-05.)
   })
 
   // Anime.js effects: eyebrow scramble + h2 word flip-in (anime-fx.ts).
   // Runs per page like the rest of this setup. v20 (2026-11-06): its
-  // cleanup must NOT revert() the split text — revert() restores the
+  // cleanup must NOT revert() the split text, revert() restores the
   // innerHTML from split time (the OLD language), and the cleanup runs
   // after React has set the NEW language's text, so it overwrote the
   // new headings with the old ones until a refresh. The cleanup only

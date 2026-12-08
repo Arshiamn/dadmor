@@ -45,7 +45,7 @@ button:disabled, select:disabled { cursor: not-allowed; }
 }
 
 /* z-index scale: nav 50, progress 30. Nothing else stacks. (v33: the
-   skip-link rules were removed — no skip-link element is rendered.) */
+   skip-link rules were removed, no skip-link element is rendered.) */
 
 .container {
   max-width: var(--container);
@@ -261,7 +261,7 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
 }
 .tool-row:hover, .service-row:hover { transition: none; transform: translateY(-2px); }
 
-/* v33: the v4 .js-anim reveal gate is deleted — no JS ever added the
+/* v33: the v4 .js-anim reveal gate is deleted, no JS ever added the
    js-anim class, so every rule here was inert. The reduced-motion rule
    for buttons/rows is kept (it is not js-anim-gated). */
 @media (prefers-reduced-motion: reduce) {
@@ -278,7 +278,7 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
 }
 
 /* theme-change ink bleed (2026-12-08, faithful port of
-   codemure-official/ink-bleed-theme-changer, MIT — REPLACES the
+   codemure-official/ink-bleed-theme-changer, MIT, REPLACES the
    clip-path approximation that lived here before, which the owner
    rejected: a View Transition clip-path blob cannot render the fluid
    tendrils, texture or pigment rim). The wave is NOT deleted: it is
@@ -289,7 +289,7 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
    WebGL2 canvas (.ink-canvas) shows the OLD snapshot, the live DOM flips
    to the new theme instantly underneath, and one GSAP tween (power3.out,
    1400ms) drives a fragment shader blending the two snapshots through an
-   organic ink mask — domain-warped fbm blob, direction-only lobes,
+   organic ink mask, domain-warped fbm blob, direction-only lobes,
    ridged-fbm tendrils, fibre feathering, thinning band, diffusion haze,
    speckles, violet pigment rim. 150ms fade onto the flipped DOM at the
    end. No View Transition is involved in the theme change any more (the
@@ -300,7 +300,7 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
    viewport textures. html.theme-fade is the no-WebGL2 / ?gl=0 fallback:
    a plain 0.45s colour cross-fade, applied only for the flip. The toggle
    ghost (.ink-toggle-ghost) is a fixed clone of the theme button riding
-   above the overlay — the sticky header's stacking context means the
+   above the overlay, the sticky header's stacking context means the
    live button can never escape it. */
 .ink-canvas {
   position: fixed;
@@ -505,7 +505,7 @@ html.theme-fade *::after {
 }
 
 /* ---------------------------------------------------------------- dot system */
-/* E7: data-stream dividers — dots drift horizontally (two strips, transform only) */
+/* E7: data-stream dividers, dots drift horizontally (two strips, transform only) */
 .dot-divider {
   position: relative;
   overflow: hidden;
@@ -558,7 +558,7 @@ html.theme-fade *::after {
 .scroll-progress {
   position: fixed;
   inset-block: var(--space-6);
-  /* Aesthetic fix 2026-11-16: was 4px — the dots sat cropped on the very
+  /* Aesthetic fix 2026-11-16: was 4px, the dots sat cropped on the very
      edge of the screen and read as a rendering artifact. 12px in, the rail
      reads as a deliberate element. */
   inset-inline-end: 12px;
@@ -574,7 +574,7 @@ html.theme-fade *::after {
 }
 /* No ::before/::after dots here: they were two extra always-dim dots
    (top and bottom), so the rail read as 14 dots and the bottom one could
-   never light — the "last dot doesn't fill at the footer" bug. The rail
+   never light, the "last dot doesn't fill at the footer" bug. The rail
    is exactly the 12 JS-controlled .prog-dot spans. */
 .scroll-progress.visible { opacity: 1; }
 .scroll-progress .prog-dot {
@@ -1126,7 +1126,7 @@ button.btn[disabled] { opacity: 0.6; }
 
 
 /* ===== v4 owner pass: scroll text in/out, accent variety, every-button hover ===== */
-/* v33: the scroll text in/out @supports block below was deleted — every
+/* v33: the scroll text in/out @supports block below was deleted, every
    rule in it was .js-anim-gated and no JS ever added that class. */
 
 :root { --acc-cyan: #22D3EE; --acc-magenta: #F472B6; --acc-amber: #FBBF24; }
@@ -1149,10 +1149,10 @@ button.btn[disabled] { opacity: 0.6; }
   width: 45%; background: linear-gradient(100deg, transparent, rgba(140, 128, 255, 0.35), transparent);
   transform: skewX(-18deg); pointer-events: none;
   /* v27 (2026-11-06, owner order): the shine CUT OFF abruptly. It was an
-     animation on :hover with no fill mode — when the mouse left (or the
+     animation on :hover with no fill mode, when the mouse left (or the
      550ms ended) the ::after snapped back to -60% mid-sweep. Now it is a
      transition on inset-inline-start: hovering sweeps it across, and
-     leaving sweeps it back just as smoothly — it never snaps off. */
+     leaving sweeps it back just as smoothly, it never snaps off. */
   transition: inset-inline-start 550ms var(--ease-out-signature);
 }
 .btn-ghost:hover::after { inset-inline-start: 130%; }

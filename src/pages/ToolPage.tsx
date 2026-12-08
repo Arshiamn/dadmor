@@ -11,7 +11,7 @@ export function EstimatorPage({ page }: { page: PageData }) {
     <main>
       {page.blocks.map((b, i) => {
         if (b.t === 'group' && String(b.class || '').includes('tool-layout')) {
-          // Keep the group's own class (container tool-layout) — dropping it
+          // Keep the group's own class (container tool-layout), dropping it
           // made the tool full-bleed and clipped at the right edge (QA FAIL).
           return (
             <div key={i} className={String(b.class)}>
@@ -44,7 +44,7 @@ export function SecurityPage({ page }: { page: PageData }) {
 
 /* Services index: the page blocks + the finder at the #finder anchor
    (the v4 finder root div is skipped by the Blocks renderer).
-   The finder title is the approved Stage B copy — v4 left the h2/p empty,
+   The finder title is the approved Stage B copy, v4 left the h2/p empty,
    so it is restored here verbatim, not invented. */
 const FINDER_HEAD = {
   fa: {
@@ -60,7 +60,7 @@ const FINDER_HEAD = {
 export function ServicesPage({ page, lang }: { page: PageData; lang: Lang }) {
   const head = FINDER_HEAD[lang]
   // The finder group in the page data holds the (empty) v4 heading/p and
-  // the JSON payload — the finder itself is rendered below, so drop it.
+  // the JSON payload, the finder itself is rendered below, so drop it.
   const blocks = page.blocks.filter(
     (b) => !(b.t === 'group' && String(b.class || '').split(' ').includes('finder')),
   )

@@ -1,10 +1,10 @@
-# Netlify headers — v30 (2026-11-06, owner order: speed up the site).
+# Netlify headers, v30 (2026-11-06, owner order: speed up the site).
 # Hashed assets (JS/CSS/fonts in /assets) are content-addressed: a new
 # build gets a new filename, so the old file is never reused. Cache them
-# immutably for a year — repeat visits load them from disk, not the
+# immutably for a year, repeat visits load them from disk, not the
 # network. HTML pages are NOT hashed, so they revalidate every time
 # (visitors always see the latest version with a single ordinary refresh
-# — the standing caching rule). Fonts and images are versioned by the
+#, the standing caching rule). Fonts and images are versioned by the
 # build (they change rarely); cache them for a year but revalidate, so
 # an updated file is picked up without a hard refresh.
 # Note: Netlify already applies immutable caching to fingerprinted

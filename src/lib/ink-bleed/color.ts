@@ -3,17 +3,17 @@
  *
  * Why this file exists: dadmor's CSS uses color-mix() everywhere. Chrome
  * serializes a *resolved* color-mix() in computed styles as the CSS Color 4
- * `color(srgb r g b / a)` function — and html2canvas 1.4.1 only parses
+ * `color(srgb r g b / a)` function, and html2canvas 1.4.1 only parses
  * rgb()/rgba()/hsl()/hsla(). A single unresolved `color(` in any computed
  * background/border/text colour throws the WHOLE capture ("Attempting to
  * parse an unsupported color function"). Measured on the home page:
- * 96 occurrences, all `color(srgb ...)` — and one of them kills every
+ * 96 occurrences, all `color(srgb ...)`, and one of them kills every
  * capture before a single pixel is painted.
  *
  * Fix (in capture.ts's onclone): read each cloned element's computed style,
  * rewrite every unsupported colour function to rgba() and set it inline, so
  * html2canvas only ever sees functions it parses. This module is pure
- * string/number math — no DOM — so it is unit-testable in isolation.
+ * string/number math, no DOM, so it is unit-testable in isolation.
  */
 
 const clamp01 = (v: number): number => Math.min(1, Math.max(0, v));
@@ -58,7 +58,7 @@ function alphaOf(alpha: string | undefined): number {
   return t.endsWith('%') ? parseFloat(t) / 100 : parseFloat(t);
 }
 
-/** color(srgb r g b [/ a]) — the resolved form of every color-mix() on this site.
+/** color(srgb r g b [/ a]), the resolved form of every color-mix() on this site.
  * `inner` is the channel list WITHOUT the "srgb" prefix (the caller strips it). */
 function colorSrgb(inner: string): string | null {
   const { channels, alpha } = parts(inner);
@@ -66,7 +66,7 @@ function colorSrgb(inner: string): string | null {
   return toRgbaString(num(channels[0]), num(channels[1]), num(channels[2]), alphaOf(alpha));
 }
 
-/** color(display-p3 r g b [/ a]) — linearize, P3->sRGB matrix, re-encode.
+/** color(display-p3 r g b [/ a]), linearize, P3->sRGB matrix, re-encode.
  * `inner` is the channel list WITHOUT the "display-p3" prefix. */
 function colorDisplayP3(inner: string): string | null {
   const { channels, alpha } = parts(inner);
@@ -104,7 +104,7 @@ function oklchOrOklab(inner: string, isCh: boolean): string | null {
   return oklabToRgba(l, num(channels[1]), num(channels[2]), alphaOf(alpha));
 }
 
-/** hwb(h w b [/ a]) — via HSV: v = 1 - b, s = 1 - w/v. */
+/** hwb(h w b [/ a]), via HSV: v = 1 - b, s = 1 - w/v. */
 function hwb(inner: string): string | null {
   const { channels, alpha } = parts(inner);
   if (channels.length < 3) return null;
@@ -137,12 +137,12 @@ function hwb(inner: string): string | null {
  * Replaces every unsupported colour function in a computed CSS value with
  * an equivalent rgba(). Supported inputs: color(srgb …), color(display-p3 …),
  * oklch(…), oklab(…), hwb(…). lab()/lch() are NOT converted (not present in
- * this site's computed styles — if one ever appears the capture falls back
+ * this site's computed styles, if one ever appears the capture falls back
  * to the CSS cross-fade instead of throwing mid-render).
  */
 export function toRgba(value: string): string {
   let out = value;
-  // color(srgb …) / color(display-p3 …) — balanced-paren match, no nesting inside.
+  // color(srgb …) / color(display-p3 …), balanced-paren match, no nesting inside.
   out = out.replace(/color\(\s*(srgb|display-p3)\s+([^)]*)\)/g, (_m, space: string, inner: string) =>
     space === 'srgb' ? (colorSrgb(inner) ?? _m) : (colorDisplayP3(inner) ?? _m),
   );

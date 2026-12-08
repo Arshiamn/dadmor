@@ -1,6 +1,6 @@
 /* Work samples system (owner report 2026-12-04): the /work/ index is
-   a design-gallery style showcase — large visuals, minimal chrome,
-   category filter pills like the articles index — and every sample
+   a design-gallery style showcase, large visuals, minimal chrome,
+   category filter pills like the articles index, and every sample
    has its own detail page under /work/<slug>/ where it is shown in
    full. Service pages reuse the same cards for their samples
    sections. All copy comes verbatim from WORK_INDEX (the site's

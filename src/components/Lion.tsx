@@ -1,8 +1,8 @@
 /* The dadmor lion, inlined so CSS variables pierce it.
    The v5 lion SVGs (scripts/build-lions.py) carry:
-     .lion-dots  — the 194 halftone circles (breathing target)
-     .lion-face  — the 53-subpath face, fill var(--lion-ink)
-     .lion-eyes  — the 2-subpath eyes, fill var(--lion-eyes), id="eyes"
+     .lion-dots: the 194 halftone circles (breathing target)
+     .lion-face: the 53-subpath face, fill var(--lion-ink)
+     .lion-eyes: the 2-subpath eyes, fill var(--lion-eyes), id="eyes"
    Dark: violet ink + green eyes. Light: indigo ink + green eyes (the
    light shade of the signature green, owner 2026-11-28). The breathing
    pulse lives in v5.css and runs only in dark mode (class
@@ -48,7 +48,7 @@ export function LionIcon({
   )
 }
 
-/* The wordmark alone (dadmor-halftone-wordmark.svg, 301x78) — the brand
+/* The wordmark alone (dadmor-halftone-wordmark.svg, 301x78), the brand
    lockup is ONE lion icon + this wordmark. The old LionWord inlined the
    FULL logo SVG (lion + wordmark) into the wordmark's wide box, so the
    header showed TWO lions and the wordmark rendered clipped ("dadn r").

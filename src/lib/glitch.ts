@@ -1,4 +1,4 @@
-/* Glitch scheduler — the v4 bug B1 fix, by construction.
+/* Glitch scheduler, the v4 bug B1 fix, by construction.
    The .glitchable class is set in JSX at render time; this scheduler only
    toggles .glitching. Fires on load (tagline, then lion), on scroll-enter,
    and then one random element every 8–14s. Never on body copy or inputs.

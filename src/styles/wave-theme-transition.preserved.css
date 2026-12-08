@@ -1,4 +1,4 @@
-/* PRESERVED — the dadmor theme-change WAVE (2026-11-06 v32 – 2026-12-08).
+/* PRESERVED, the dadmor theme-change WAVE (2026-11-06 v32 – 2026-12-08).
    DO NOT IMPORT THIS FILE. It is kept verbatim so the wave can be
    restored if the owner changes his mind about the ink-bleed
    transition that replaced it on 2026-12-08 (owner order; the
@@ -11,8 +11,8 @@
       (html.theme-ink / dadmor-theme-ink).
    2. In src/App.tsx, swap `theme-ink` back to `theme-anim` and
       `--ink-x` / `--ink-y` back to `--wave-x` / `--wave-y`.
-   3. The #dadmor-ink SVG filter defs in the Shell JSX can stay —
-      nothing references them once the wave is back — or be removed.
+   3. The #dadmor-ink SVG filter defs in the Shell JSX can stay,
+      nothing references them once the wave is back, or be removed.
 
    Original wave, exactly as it shipped (v32, restored 2026-11-06;
    v30 origin, 1400ms, gentler deceleration; origin from --wave-x /
@@ -21,7 +21,7 @@
 /* theme-change wave: the new theme spreads from the toggle button
    (user click only, scoped to html.theme-anim set around a
    same-document View Transition). v32 (2026-11-06): RESTORED per owner
-   order — the wave MUST be there. v31 removed it (instant swap) because
+   order, the wave MUST be there. v31 removed it (instant swap) because
    the snapshot froze the page and iOS Safari reloaded it, but the owner
    loves the wave and accepts it may still flicker/reload on his own
    iPhone Safari. 1400ms, gentler deceleration; ALL CSS transitions are

@@ -1,8 +1,8 @@
 /* Work galleries (owner order 2026-11-30): each portfolio sample's
    screenshots become ONE flip-through gallery in a fixed desktop-ratio
    frame, instead of a long vertical stack of full-length shots. The
-   work entries are raw HTML (Blocks.tsx), so — like the tilt and the
-   reveal in scroll-story.ts — this is a client-side enhancer over the
+   work entries are raw HTML (Blocks.tsx), so, like the tilt and the
+   reveal in scroll-story.ts, this is a client-side enhancer over the
    shared article/figure markup: every .work-item outside the homepage
    work section gets the same treatment, Ghazal included. Without JS
    the shots simply stack with air between them (v5.css), so nothing

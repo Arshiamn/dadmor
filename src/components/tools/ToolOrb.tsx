@@ -1,4 +1,4 @@
-/* Thinking orb (dissolve) for the two interactive tools — owner request
+/* Thinking orb (dissolve) for the two interactive tools, owner request
    2026-12-04: the orb sits at the top of the tool's result column so the
    visitor sees the tool "working". It breathes (idle) while the visitor
    answers; when the answers first become complete it thinks for about a

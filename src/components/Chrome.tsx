@@ -1,6 +1,6 @@
 /* Site chrome: sticky glass header + footer, built as React from the
    extracted v4 chrome (exact labels/links). The HUD corner brackets are
-   NOT rendered (v4 bug B8 — the stray L-shaped lines). */
+   NOT rendered (v4 bug B8, the stray L-shaped lines). */
 
 import { lazy, Suspense, useEffect, useRef, useState, type DetailedHTMLProps, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
@@ -19,7 +19,7 @@ declare module 'react' {
   }
 }
 
-/* Site search (2026-12-04): a lazy chunk — the Liquid Glass engine
+/* Site search (2026-12-04): a lazy chunk, the Liquid Glass engine
    and its Tailwind utilities load on the first summon, never with
    the page. Preloaded when the search button is hovered or focused,
    so the field still arrives instantly on click. */
@@ -110,10 +110,10 @@ function NavIcon({ href }: { href: string }) {
 }
 
 /* The plucked string (microinteractions.dev, ported 2026-12-04): one
-   quadratic path under each centre nav link's TEXT only — it lives
+   quadratic path under each centre nav link's TEXT only, it lives
    inside the .nav-link-text span, so its box is exactly the text's
    width and it starts where the text starts, after the icon. The
-   path's `d` never changes while it rings — the
+   path's `d` never changes while it rings, the
    <plucked-underline> element (plucked-underline-element.ts) bends
    it once at the pluck point and the CSS in v5.css flattens it with
    scaleY on a damped-oscillation linear() easing whose duration is
@@ -143,7 +143,7 @@ function MenuIcon({ open }: { open: boolean }) {
 }
 
 /* Channel purpose texts (v25/v27, owner order 2026-11-06): one caption
-   per button, WITHOUT the channel name — the pill already names it.
+   per button, WITHOUT the channel name, the pill already names it.
    Shared by the home strip (Home.tsx) and the contact page (Blocks.tsx,
    vertical layout), so the wording stays identical in both places. */
 export const CHANNEL_CAPTIONS: Record<Lang, { email: string; telegram: string; whatsapp: string; instagram: string }> = {
@@ -161,15 +161,15 @@ export const CHANNEL_CAPTIONS: Record<Lang, { email: string; telegram: string; w
   },
 }
 
-/* Channel links with their designed icons — used in the footer, on the
+/* Channel links with their designed icons, used in the footer, on the
    contact page and under the home contact strip (not footer-only).
    `captions` (home strip only, v25, owner order 2026-11-06): when given,
-   each pill gets its purpose text directly underneath it — the channel
+   each pill gets its purpose text directly underneath it, the channel
    name is NOT repeated in the caption, the pill already names it. The
    single caption line under the whole row (v24) was removed; the owner
    called it lifeless and wants one caption per button.
-   `layout` (v27): 'horizontal' (default — footer, home strip) or
-   'vertical' (contact page — Email, then Telegram, then WhatsApp, each
+   `layout` (v27): 'horizontal' (default, footer, home strip) or
+   'vertical' (contact page, Email, then Telegram, then WhatsApp, each
    with its caption underneath). */
 export function ChannelLinks({
   captions,
@@ -408,7 +408,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     void import('./plucked-underline-element')
   }, [])
   const [menuOpen, setMenuOpen] = useState(false)
-  /* Services MEGA panel (owner order 2026-12-04): three open sources —
+  /* Services MEGA panel (owner order 2026-12-04): three open sources,
      click/keyboard (subOpen), desktop hover (hoverOpen) and the
      post-Escape suppression of that hover (hoverOff), so Escape can
      close a hover-opened panel while the pointer is still over the
@@ -420,7 +420,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   const subRef = useRef<HTMLLIElement>(null)
   const subToggleRef = useRef<HTMLButtonElement>(null)
   /* Hover close delay (vibe navbar test, 2026-12-04): leaving the
-     services item does not close the panel at once — a 240ms timer
+     services item does not close the panel at once, a 240ms timer
      does, and re-entering the item (or its panel, a DOM child of the
      item) cancels it, so crossing the gap between the bar and the
      wide panel never flickers it shut. */
@@ -500,7 +500,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     window.setTimeout(() => searchBtnRef.current?.focus(), 0)
   }
   // v33: Escape closes the mobile menu and returns focus to the menu
-  // button (R-39 — the menu already closed on link click and carried
+  // button (R-39, the menu already closed on link click and carried
   // correct aria-expanded/aria-controls, but had no keyboard close).
   useEffect(() => {
     if (!menuOpen) return
@@ -516,13 +516,13 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
   const labels = THEME_LABELS[lang]
   const homeHref = lang === 'fa' ? '/' : '/en/'
   // The language switch must keep the query string (e.g. ?service= on the
-  // estimator) — the v5 QA caught it being dropped.
+  // estimator), the v5 QA caught it being dropped.
   const otherHref = otherLangPath(loc.pathname === '' ? '/' : loc.pathname, lang) + loc.search
   const cta = CTA_ESTIMATOR[lang]
   const mega = SERVICES_MEGA[lang]
   /* Nav order (owner's written report, 2026-12-04): «تماس» sits IN
-     the centre links row, directly after «پرسش ها» — NAV already
-     orders it last — with its envelope NavIcon like every other
+     the centre links row, directly after «پرسش ها», NAV already
+     orders it last, with its envelope NavIcon like every other
      centre link. The actions group carries only the estimator CTA,
      the search button, the FA | EN switch and the theme toggle, in
      that order from the links toward the edge. */
@@ -558,7 +558,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
               )
             }
             /* Services panel (vibe navbar test, 2026-12-04): the
-               wide HORIZONTAL mega panel is back — the six services
+               wide HORIZONTAL mega panel is back, the six services
                in columns across a full-width panel under the bar,
                the two free tools as slim rows along its bottom edge.
                Desktop opens it on HOVER (mouseover in, mouseleave
@@ -726,7 +726,7 @@ export function Footer({ lang }: { lang: Lang }) {
               <ul>
                 {col.links.map((l) => {
                   // Contact links (WhatsApp number, email, Telegram) are
-                  // Latin text with digits — in an RTL footer the bidi
+                  // Latin text with digits, in an RTL footer the bidi
                   // algorithm scrambles the phone-number groups, so force
                   // LTR on the link text. Owner report 2026-11-06 01:10.
                   const contact = /^(https:\/\/wa\.me\/|mailto:|https:\/\/t\.me\/)/.test(l.href)
@@ -742,7 +742,7 @@ export function Footer({ lang }: { lang: Lang }) {
         </div>
         <div className="footer-contact">
           <h2 className="footer-h glitchable">{lang === 'fa' ? 'ارتباط' : 'Contact'}</h2>
-          {/* Aesthetic fix 2026-11-16: was iconOnly — three bare icons with
+          {/* Aesthetic fix 2026-11-16: was iconOnly, three bare icons with
               no visible address/handle/number, so visitors had to click
               blind. Show the text labels, stacked vertically. */}
           <ChannelLinks layout="vertical" />

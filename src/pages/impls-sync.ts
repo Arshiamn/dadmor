@@ -1,4 +1,4 @@
-/* Page components, synchronous flavour — used by the SSR build only.
+/* Page components, synchronous flavour, used by the SSR build only.
    The prerenderer renders with renderToString, which cannot await
    lazy chunks, so the server bundle holds every page component
    eagerly (its size never reaches a browser) behind the same cache

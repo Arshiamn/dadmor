@@ -126,7 +126,7 @@ def extract_list(n):
 def extract_cards(container, kind):
     items = []
     # The container itself can BE the row (a lone .tool-row div is passed
-    # straight here) — its descendants alone never match, so the row was
+    # straight here), its descendants alone never match, so the row was
     # silently dropped (home tool rows). Check it too.
     # Use the row's OUTER html so the wrapper div (and its class) survives;
     # inner html alone loses .tool-row / .service-row-main styling.

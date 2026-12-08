@@ -1,4 +1,4 @@
-/* dadmor v5 — React rebuild. Dark-first NEON FIELD, FA root + /en/,
+/* dadmor v5, React rebuild. Dark-first NEON FIELD, FA root + /en/,
    35 pages prerendered to static HTML (see scripts/prerender.mjs). */
 import { useEffect, useLayoutEffect, useRef, useState, type ComponentType } from 'react'
 import { BrowserRouter, useLocation, StaticRouter } from 'react-router-dom'
@@ -23,7 +23,7 @@ type Theme = 'dark' | 'light'
 
 /* Load-failure recovery (bug fix 2026-12-04): when a route's data or
    component chunk has failed even after the loaders' retry, fall back
-   to a full document navigation to the same route — the prerendered
+   to a full document navigation to the same route, the prerendered
    page then loads fresh (a clean module map, and the current chunk
    names after a deploy), which is the path that already works. The
    fallback is guarded to once per route per session so a permanently
@@ -47,7 +47,7 @@ function clearNavFallback(pathname: string): void {
       sessionStorage.removeItem(NAV_FALLBACK_KEY)
     }
   } catch {
-    /* storage unavailable — nothing to clear */
+    /* storage unavailable, nothing to clear */
   }
 }
 
@@ -61,8 +61,8 @@ function Shell() {
   /* The initial theme state is ALWAYS the server's ('dark'), so the
      hydration render matches the prerendered tree node for node even
      for a returning light-theme reader. The visual theme itself is
-     already correct before React runs — the pre-paint script in
-     index.html set data-theme and the CSS keys off the attribute —
+     already correct before React runs, the pre-paint script in
+     index.html set data-theme and the CSS keys off the attribute,
      so this state only drives the toggle icon and the canvas palette;
      the layout effect below syncs it from the attribute the moment
      hydration commits, before the next paint. */
@@ -77,7 +77,7 @@ function Shell() {
 
   /* Page data loads per route now (performance, 2026-12-03): the shell
      renders from the metadata immediately (header, footer, title), and
-     the page body swaps in when its data chunk lands — from the cache
+     the page body swaps in when its data chunk lands, from the cache
      when the prerenderer or an earlier visit already loaded it. The
      effect hooks key on contentPath, which only advances once the new
      page's content is actually in the DOM, so the scroll story, the
@@ -215,7 +215,7 @@ function Shell() {
   // Ink-bleed warm-up (2026-12-08): the ink module (GSAP + html2canvas)
   // loads after first paint and pre-captures both themes, so the first
   // toggle morphs instantly instead of paying two captures on click.
-  // Client-only effect — never runs during SSR/prerender — and a dynamic
+  // Client-only effect, never runs during SSR/prerender, and a dynamic
   // import, so the ink chunk stays out of the initial bundle.
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -227,7 +227,7 @@ function Shell() {
   }, [])
 
   // 2026-12-08 (ink-bleed, faithful port): the owner ordered the
-  // theme-change wave REPLACED by an ink-bleed transition — first as a
+  // theme-change wave REPLACED by an ink-bleed transition, first as a
   // clip-path View Transition approximation (same 1400ms, same origin
   // at the toggle icon), which he REJECTED, then as a faithful port of
   // codemure-official/ink-bleed-theme-changer (MIT): a WebGL2 shader
@@ -237,18 +237,18 @@ function Shell() {
   // (src/lib/ink-bleed/). This supersedes the v32 'wave MUST be there'
   // order FOR THE THEME-CHANGE EFFECT ONLY. The wave is NOT deleted:
   // it is preserved verbatim in
-  // src/styles/wave-theme-transition.preserved.css — to restore it,
+  // src/styles/wave-theme-transition.preserved.css, to restore it,
   // re-import that file's rules into legacy.css and swap the morph
   // call below back to the wave.
   // v32 (2026-11-06): the wave animation is RESTORED per owner order
   // ('the wave animation of the colour change MUST be there'). v31
   // removed it (instant swap) because the View Transition snapshot of
-  // the WebGL canvas froze the page and iOS Safari reloaded it — but
+  // the WebGL canvas froze the page and iOS Safari reloaded it, but
   // the owner loves the wave (it spreads from the toggle icon) and
   // accepts that it may still flicker/reload on his own iPhone Safari.
   // It is most likely a Safari/iOS-only issue: desktop browsers handle
   // the transition fine. So the v30 wave is back, unchanged.
-  // v33: double-click race fix — the 1500/2000ms timers were never
+  // v33: double-click race fix, the 1500/2000ms timers were never
   // stored or cleared, so toggling twice within ~2s let the FIRST
   // toggle's 2000ms safety net fire after the second toggle and revert
   // the theme. Every toggle now clears the previous timers, so only
@@ -264,7 +264,7 @@ function Shell() {
   // browser tears the running transition down the instant the new one
   // starts (measured: VT1 finished at the second click, its 1400ms ink
   // ~40% shown), flashes the bare intermediate theme until the new
-  // transition is ready, then restarts the ink from zero — the visible
+  // transition is ready, then restarts the ink from zero, the visible
   // "jump". It also fixes the residual stale-read race: apply() used to
   // run inside the VT update callback, which landed 200-500ms after the
   // click on this heavy page, so a fast second click read the OLD
@@ -272,8 +272,8 @@ function Shell() {
   // clicks from dark ended on light). Now a mid-ink click only flips
   // a pending flag; when the running morph settles, one queued toggle
   // runs with its own full ink spread. (2026-12-08 port: apply() now
-  // runs synchronously inside the morph's own task — overlay and flipped
-  // DOM hit the screen together — so the stale-read race is gone at the
+  // runs synchronously inside the morph's own task, overlay and flipped
+  // DOM hit the screen together, so the stale-read race is gone at the
   // source; the queue stays as the mid-morph discipline.)
   const themeVtInFlight = useRef(false)
   const themeFlipPending = useRef(false)
@@ -292,12 +292,12 @@ function Shell() {
       try {
         localStorage.setItem('dadmor-theme', next)
       } catch {
-        /* storage unavailable — theme still applies for this visit */
+        /* storage unavailable, theme still applies for this visit */
       }
     }
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       // The ink spreads from the toggle button itself (its centre, in
-      // viewport px — the morph origin). 1400ms spread + 150ms fade.
+      // viewport px, the morph origin). 1400ms spread + 150ms fade.
       const toggleBtn = document.querySelector('.theme-toggle')
       const origin = toggleBtn
         ? (() => {
@@ -309,7 +309,7 @@ function Shell() {
       // that releases the guard and runs one queued flip, if any.
       // The generation counter keeps a stale settle (an older
       // transition's onDone / watchdog / safety net) from releasing the
-      // guard of a newer transition — and keeps a morph that starts
+      // guard of a newer transition, and keeps a morph that starts
       // after the safety net fired from running at all. Every timer
       // below re-checks the generation before acting, for the same
       // reason: the morph starts asynchronously (dynamic import), so a
@@ -325,7 +325,7 @@ function Shell() {
         }
       }
       // The ink module is dynamically imported (client-only, after
-      // first paint — see the init effect below): GSAP + html2canvas
+      // first paint, see the init effect below): GSAP + html2canvas
       // must never sit in the initial bundle or the server bundle.
       // The same promise feeds the watchdog and the safety net.
       const inkModule = import('./lib/ink-bleed/transition')
@@ -336,7 +336,7 @@ function Shell() {
       themeTimers.current.push(
         window.setTimeout(() => {
           // 1500ms watchdog: the spread tween completes at 1400ms and
-          // only the 150ms fade is running now — force-finish only if
+          // only the 150ms fade is running now, force-finish only if
           // the spread itself is somehow still running (GSAP stalled).
           if (themeVtGen.current !== vtGen) return
           void inkModule
@@ -351,7 +351,7 @@ function Shell() {
         window.setTimeout(() => {
           // 2000ms safety net: if the morph's onDone somehow never
           // fired, release the guard here so the toggle can never get
-          // stuck. If a morph is actually running, its onDone settles —
+          // stuck. If a morph is actually running, its onDone settles,
           // do not cut in. Bumping the generation invalidates a morph
           // that has not started yet.
           if (themeVtGen.current !== vtGen) return

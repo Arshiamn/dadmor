@@ -1,4 +1,4 @@
-/* Scroll story — light half. Everything here is dependency-free and
+/* Scroll story, light half. Everything here is dependency-free and
    runs immediately, exactly as it did when the scroll story was one
    module:
    - Scroll progress: 12-dot vertical rail, lit as you scroll.
@@ -67,7 +67,7 @@ export function useScrollStory(dep: string) {
            of the (tall) footer is in view, the last dot is lit. A fixed
            48px threshold left it dark while the footer was already on
            screen. (The other half of this bug was the rail's ::before /
-           ::after pseudo-dots in legacy.css — always dim, so the bottom
+           ::after pseudo-dots in legacy.css, always dim, so the bottom
            dot could never light. They are removed; the rail is exactly
            the 12 JS-controlled dots.) */
         const footer = document.querySelector('footer')
@@ -89,7 +89,7 @@ export function useScrollStory(dep: string) {
       window.addEventListener('scroll', onScrollProgress, { passive: true })
       // Lenis drives the scroll once the motion chunk lands, so paint on
       // its scroll events too (the native event can lag during smooth
-      // scrolling), and on resize — the mobile toolbar changes
+      // scrolling), and on resize, the mobile toolbar changes
       // innerHeight and scrollHeight.
       lenisScrollSubs.add(onScrollProgress)
       window.addEventListener('resize', onScrollProgress)
@@ -126,7 +126,7 @@ export function useScrollStory(dep: string) {
     // Scroll fade-in (owner order 2026-11-05 22:32): every section, text
     // and block fades in as it enters the viewport. IntersectionObserver,
     // so it costs nothing while idle. The hidden state is applied by JS
-    // only — without JS (or with reduced motion, handled by the early
+    // only, without JS (or with reduced motion, handled by the early
     // return above) everything stays visible. h2s are excluded: Anime.js
     // (anime-fx.ts) reveals them word by word. Hero descendants are excluded:
     // the hero has its own entrance choreography.
@@ -165,7 +165,7 @@ export function useScrollStory(dep: string) {
 
     // Heavy motion (Lenis + GSAP + Anime.js): imported as soon as the
     // first content has painted, so it never competes with first
-    // paint or LCP — but also never lands minutes later. The first
+    // paint or LCP, but also never lands minutes later. The first
     // version waited for window load + an idle callback; on a real
     // connection that set the pin and the smooth scroll up long after
     // the reader had started scrolling, and the late setup visibly

@@ -2,7 +2,7 @@
   "path": "en/articles/shop-content-that-sells/index.html",
   "lang": "en",
   "title": "Content for a small shop: what should I write so it sells?",
-  "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+  "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do, plus a few things you should not write.",
   "canonical": "https://dadmor.com/en/articles/shop-content-that-sells/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/shop-content-that-sells/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "Content for a small shop: what should I write so it sells?",
-    "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+    "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do, plus a few things you should not write.",
     "url": "https://dadmor.com/en/articles/shop-content-that-sells/",
     "image": "https://dadmor.com/covers/cover-shop-content.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "Content for a small shop: what should I write so it sells?",
       "image": "https://dadmor.com/covers/cover-shop-content.jpg",
-      "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do — plus a few things you should not write.",
+      "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do, plus a few things you should not write.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -177,7 +177,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good product description answers the customer's real question — material, size, use and care — not empty adjectives.</li><li>An honest buying guide leads the customer to the right choice, and even recommending the cheaper product builds trust.</li><li>Real photos and unique text are half the sale; copied text, a hidden price and fake urgency break trust.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good product description answers the customer's real question, material, size, use and care, not empty adjectives.</li><li>An honest buying guide leads the customer to the right choice, and even recommending the cheaper product builds trust.</li><li>Real photos and unique text are half the sale; copied text, a hidden price and fake urgency break trust.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -189,7 +189,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "In a real shop, when a customer hesitates, the salesperson talks: they tell them the material, show the size and say who this model suits. In an online shop, that salesperson is not you; it is your text. The customer opens the product page, looks for a few seconds, and if they do not find the answers to their questions, they leave — without asking anything and without you knowing why they left. Most small shops lose customers right here: not because of the price and not because of the product, but because of text that says nothing."
+          "html": "In a real shop, when a customer hesitates, the salesperson talks: they tell them the material, show the size and say who this model suits. In an online shop, that salesperson is not you; it is your text. The customer opens the product page, looks for a few seconds, and if they do not find the answers to their questions, they leave, without asking anything and without you knowing why they left. Most small shops lose customers right here: not because of the price and not because of the product, but because of text that says nothing."
         },
         {
           "t": "p",
@@ -275,7 +275,7 @@
         },
         {
           "t": "p",
-          "html": "Some customers do not know what they want; they know what problem they have. Someone looking for a “reading lamp” may really be looking for the right light for their eyes, not for a specific model. A buying guide is written for that customer: a short article or page that says how to choose, what to pay attention to, and which model suits which need. A guide is a silent salesperson that leads the customer to the right choice — without pushing anything on them."
+          "html": "Some customers do not know what they want; they know what problem they have. Someone looking for a “reading lamp” may really be looking for the right light for their eyes, not for a specific model. A buying guide is written for that customer: a short article or page that says how to choose, what to pay attention to, and which model suits which need. A guide is a silent salesperson that leads the customer to the right choice, without pushing anything on them."
         },
         {
           "t": "p",
@@ -375,7 +375,7 @@
         },
         {
           "t": "p",
-          "html": "You do not have to fix every product in one day; start with one product — the best-selling one. Refresh its photos, write its description in four parts, make the price and stock clear, and add a link to the choosing guide on its page. Then repeat the same work for the next product. In a few weeks, your shop turns from a set of empty pages into a set of small salespeople, each answering the customer's question."
+          "html": "You do not have to fix every product in one day; start with one product: the best-selling one. Refresh its photos, write its description in four parts, make the price and stock clear, and add a link to the choosing guide on its page. Then repeat the same work for the next product. In a few weeks, your shop turns from a set of empty pages into a set of small salespeople, each answering the customer's question."
         },
         {
           "t": "p",

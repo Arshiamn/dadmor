@@ -1,4 +1,4 @@
-/* Contact form — React port of the v4 form (same field names, same
+/* Contact form, React port of the v4 form (same field names, same
    Netlify attributes, same copy). Unlike the raw v4 form it submits with
    fetch and shows an inline success message instead of reloading to an
    empty form. The static HTML in the prerender still carries

@@ -42,7 +42,7 @@ const template = readFileSync(join(DIST, 'index.html'), 'utf-8')
 
 /* Modulepreload map (performance, 2026-12-03): page components and
    page data are per-route chunks now, discovered by the client only
-   after the main bundle executes — on a slow link that serial chain
+   after the main bundle executes, on a slow link that serial chain
    cost more than the bytes themselves (measured: the second wave
    landed ~2.3s after the bundle on the throttled lab profile). The
    Vite manifest names each route's chunks, so the prerenderer can
@@ -138,7 +138,7 @@ for (const p of pages) {
   // Font preloads are language-conditional: index.html carries both
   // languages' text + display faces (Vazirmatn / Inter, Lalezar
   // Arabic / Latin), and each page keeps only its own language's
-  // pair — an FA page never renders the Latin faces nor an EN page
+  // pair, an FA page never renders the Latin faces nor an EN page
   // the Arabic ones, so the other language's preloads would only
   // compete with real content.
   const dropFonts =
@@ -163,7 +163,7 @@ for (const p of pages) {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
     const robots = data.noindex ? '    <meta name="robots" content="noindex" />\n' : ''
-    // Redirect pages (data.redirect): a repo-level redirect, not a 301 —
+    // Redirect pages (data.redirect): a repo-level redirect, not a 301,
     // the prerenderer emits a meta refresh to the target, with the
     // canonical already pointing at it (see headFor). A server-level 301
     // in nginx is the proper fix when server access is available.

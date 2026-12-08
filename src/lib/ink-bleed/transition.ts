@@ -1,5 +1,5 @@
 /**
- * Ink-bleed theme transition orchestrator — ported from the reference's
+ * Ink-bleed theme transition orchestrator, ported from the reference's
  * ui/inkTransition.ts and adapted to dadmor.
  *
  * The mechanism is the reference's, unchanged: two viewport html2canvas
@@ -20,8 +20,8 @@
  *   reference's freeze-the-frame-into-a-framebuffer path is not needed.
  * - The toggle button cannot sit above the overlay the way the reference's
  *   can: dadmor's sticky header (z-index 50) forms a stacking context, so
- *   a child z-index can never escape it. Instead a "ghost" — a fixed clone
- *   of the button at its exact rect — rides above the overlay for the
+ *   a child z-index can never escape it. Instead a "ghost", a fixed clone
+ *   of the button at its exact rect, rides above the overlay for the
  *   morph, holding the old icon/chrome until the ink front reaches it
  *   (the reference's inkArrival math), then cross-fades to the new icon.
  *   The live button stays clickable underneath (the overlay is
@@ -32,7 +32,7 @@
  *   surgery renders at the same peak.
  * - Lenis is stopped for the morph (a scroll mid-morph would desync the
  *   viewport textures) and restarted when the overlay lifts.
- * - Fallback is the reference's 0.45 s CSS colour cross-fade — NOT the
+ * - Fallback is the reference's 0.45 s CSS colour cross-fade, NOT the
  *   rejected clip-path ink (deleted from legacy.css with this port).
  *   `?gl=0` forces it, like the reference.
  */
@@ -106,6 +106,7 @@ export class InkTransition {
   private capturing = false;
   private captureQueued = false;
   private scheduleTimer = 0;
+  private assembleWaits = 0;
 
   constructor(canvas: HTMLCanvasElement, toggleButton: HTMLButtonElement | null, opts: { webgl?: boolean } = {}) {
     this.toggleButton = toggleButton;
@@ -159,12 +160,12 @@ export class InkTransition {
    * Toggle the theme, spreading from `point` (viewport CSS px) or from the
    * toggle button. `apply` is App's theme switch (React state + data-theme
    * + localStorage); `onDone` fires exactly once when the visual transition
-   * has fully completed (overlay gone) — App releases its in-flight guard
+   * has fully completed (overlay gone), App releases its in-flight guard
    * there and runs one queued flip, if any.
    */
   toggle(opts: { point?: Point; apply: () => void; onDone: () => void }): void {
     // Defensive: App's v34 guard means this never fires mid-morph. If it
-    // somehow does, do nothing — App's 2000 ms safety net is the backstop.
+    // somehow does, do nothing, App's 2000 ms safety net is the backstop.
     if (this.frame) return;
     const to = otherTheme(getTheme());
     const renderer = this.renderer;
@@ -235,7 +236,7 @@ export class InkTransition {
   /**
    * App's 1500 ms watchdog: if the spread tween is somehow still running
    * (tab throttled, GSAP stalled), jump to the end instead of leaving the
-   * overlay up. No-op in the happy path — the tween completes at 1400 ms
+   * overlay up. No-op in the happy path, the tween completes at 1400 ms
    * and only the 150 ms fade is running at 1500 ms.
    */
   forceFinishIfStuck(): boolean {
@@ -338,7 +339,7 @@ export class InkTransition {
    * toggle can never sit above the fixed overlay canvas the way the
    * reference's button does. The ghost is a fixed clone of the button at
    * its exact rect, holding the OLD icon and chrome until the ink front
-   * reaches it, then cross-fading to the new icon. Pointer-events: none —
+   * reaches it, then cross-fading to the new icon. Pointer-events: none,
    * clicks pass through to the live button underneath, so the v34
    * pending-flip logic keeps working.
    */
@@ -420,6 +421,24 @@ export class InkTransition {
       return;
     }
 
+    // Hero 07's lion assembles over ~2.6 s on mount and re-scatters on
+    // re-entry after scrolling away; the lens wrap carries .is-armed only
+    // once the lion is complete (disarmed during a re-scatter, re-armed
+    // 2600 ms later). Never bake a half-formed lion into a snapshot:
+    // defer while the wrap exists but is not armed yet. Bounded (5 × 1 s)
+    // so a hero bug can never starve captures entirely, after that the
+    // capture proceeds and the morph falls back to CSS if it was stale.
+    // Pages without a hero have no wrap, so the gate is open at once.
+    if (document.querySelector('.hero-lens-wrap:not(.is-armed)')) {
+      if (this.assembleWaits < 5) {
+        this.assembleWaits += 1;
+        this.captureQueued = true;
+        this.scheduleCapture(1000);
+        return;
+      }
+    }
+    this.assembleWaits = 0;
+
     const scale = renderScale();
     const key = layoutKey(scale);
     const current = getTheme();
@@ -468,10 +487,10 @@ let singleton: InkTransition | null = null;
 
 /**
  * Creates the overlay canvas + renderer and starts pre-capture. Idempotent.
- * Returns the instance (whose isWebGL is false when WebGL2 is unavailable —
+ * Returns the instance (whose isWebGL is false when WebGL2 is unavailable,
  * the caller then uses the CSS fallback). Client-side only: call from an
  * effect or an event handler, never during SSR. The canvas is created
- * imperatively and appended to <body> — it never appears in SSR HTML.
+ * imperatively and appended to <body>, it never appears in SSR HTML.
  */
 export function initInkTransition(): InkTransition | null {
   if (typeof window === 'undefined' || typeof document === 'undefined') return null;

@@ -1,6 +1,6 @@
 /* Site search (owner order 2026-12-04): the Liquid Glass GlassSearch
    field (components/liquid-glass, copied verbatim from the kit) over
-   dadmor's own content — articles, services, pages & tools, in the
+   dadmor's own content, articles, services, pages & tools, in the
    visitor's language (lib/search-data). Summoned from the header's
    search button or Ctrl+K; this whole component is a lazy chunk, so
    nothing of it (the glass engine, the Tailwind utilities) loads
@@ -72,7 +72,7 @@ export default function SiteSearch({ lang, onClose }: { lang: Lang; onClose: () 
   )
 
   /* Escape closes the summoned search outright (the field's own
-     Escape only clears the text, then the chosen layer — inside a
+     Escape only clears the text, then the chosen layer, inside a
      dialog the visitor expects one press to leave). Capture phase so
      it wins over the field's handler. */
   useEffect(() => {

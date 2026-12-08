@@ -1,10 +1,10 @@
 'use client'
 
-// GlassSearch — a search field that looks in several layers at once (apps, files, people: whatever
+// GlassSearch, a search field that looks in several layers at once (apps, files, people: whatever
 // you name) and opens into its results, one body of liquid glass throughout.
 //
 //   empty, waited on   [ Search          ] (A) (F) (P)   the layers bud off its end as droplets
-//   typing             [ no|tes — Apps              ]    they melt back in; the best match completes the text
+//   typing             [ no|tes - Apps              ]    they melt back in; the best match completes the text
 //   results            [ notes                      ]    the field grows down into the list, and the
 //                      | Apps  Files  People        |    layers that answered line up as chips
 //                      | Notes                      |
@@ -36,7 +36,7 @@
 // announcements, ARIA); the kit's engine owns the material. The field is a surface, droplets
 // included: a press lights it where it lands and nothing is pulled. Needs @ui-sdk/core and
 // @ui-sdk/react. Without WebGL2 it is a plain frosted field with round buttons at its end.
-// COPY VERBATIM. MIT — https://github.com/bilalgursen/liquid-glass
+// COPY VERBATIM. MIT, https://github.com/bilalgursen/liquid-glass
 
 import { Command, CommandEmpty, CommandInput, CommandItem, CommandList, createCommandController } from '@ui-sdk/react/command'
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
@@ -602,7 +602,7 @@ export function GlassSearch({
                 <span aria-hidden className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-medium whitespace-pre">
                   <span className="invisible">{query}</span>
                   <span className="rounded-[5px] bg-current/15">{completion}</span>
-                  <span className="truncate font-normal opacity-50"> — {top.layer.label}</span>
+                  <span className="truncate font-normal opacity-50"> · {top.layer.label}</span>
                 </span>
               )}
             </div>

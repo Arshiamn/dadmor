@@ -1,5 +1,5 @@
-/* Custom desktop cursor (owner order, 2026-11-17): a small green dot —
-   the lion's eye colour — with a violet ring that trails it. The ring
+/* Custom desktop cursor (owner order, 2026-11-17): a small green dot,
+   the lion's eye colour, with a violet ring that trails it. The ring
    grows over interactive elements and turns into a slim bar over text
    fields. Only activates on fine pointers (mouse/trackpad) and never
    under prefers-reduced-motion; touch devices and no-JS keep the native

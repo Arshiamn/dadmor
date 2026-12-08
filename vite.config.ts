@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url'
 /* Pages manifest (performance, 2026-12-03): the client used to eager-glob
    all 53 page JSONs into the main bundle (1.1 MB of data parsed on every
    page, on every phone). The manifest carries only each page's metadata
-   (path, lang, title, meta tags — everything except `hero` and `blocks`),
+   (path, lang, title, meta tags, everything except `hero` and `blocks`),
    which is all the router needs up front; the full page data loads per
    route from its own chunk (see src/lib/site.ts). The manifest is built
    from the JSON files at build/dev start, so it can never drift from

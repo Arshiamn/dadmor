@@ -1,5 +1,5 @@
 /**
- * WebGL2 renderer for the ink-bleed transition — ported from the reference
+ * WebGL2 renderer for the ink-bleed transition, ported from the reference
  * (gl/renderer.ts), adapted to dadmor in three ways:
  *
  * 1. No freeze/composite framebuffers. The reference freezes the on-screen
@@ -10,13 +10,13 @@
  * 2. Viewport snapshots, not full-document ones. The sampler offsets are
  *    the scroll delta since the snapshot was taken (so a scroll mid-morph
  *    keeps the texture glued to the page for the overlapping region; the
- *    newly revealed strip clamps to the texture edge — Lenis is stopped
+ *    newly revealed strip clamps to the texture edge, Lenis is stopped
  *    during the morph, so this is a backstop, not the normal path).
  * 3. Violet pigment rim (RIM_COLOR in params.ts) instead of the reference's
  *    black/white rim.
  *
- * Everything else — context attributes, the noise texture, the two theme
- * textures, the per-frame uniform upload, context-loss handling — is the
+ * Everything else, context attributes, the noise texture, the two theme
+ * textures, the per-frame uniform upload, context-loss handling, is the
  * reference's, unchanged.
  */
 import type { Snapshot } from './capture';

@@ -170,7 +170,7 @@
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"https://ghazalalidoost.art\" target=\"_blank\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">وب‌سایت پورتفولیو</p> <a class=\"service-link\" href=\"/work/ghazalalidoost/\">دیدن نمونه کار</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/ghazal-home-dark-en.webp\" type=\"image/webp\"><img src=\"/img/ghazal-home-dark-en.jpg\" alt=\"صفحه اصلی وب سایت غزل علی دوست — حالت شب، زبان انگلیسی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"https://ghazalalidoost.art\" target=\"_blank\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">وب‌سایت پورتفولیو</p> <a class=\"service-link\" href=\"/work/ghazalalidoost/\">دیدن نمونه کار</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/ghazal-home-dark-en.webp\" type=\"image/webp\"><img src=\"/img/ghazal-home-dark-en.jpg\" alt=\"صفحه اصلی وب سایت غزل علی دوست، حالت شب، زبان انگلیسی\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },

@@ -1,4 +1,4 @@
-/* FAQ presentation — the Dissolve accordion on every Q&A section
+/* FAQ presentation, the Dissolve accordion on every Q&A section
    (owner order 2026-12-04: the dissolve.rselmi.com accordion component
    «برای بخش سوالات و کلا هرجای سایت که سوال بود و سوال جواب میدیم»).
 
@@ -6,7 +6,7 @@
    renders an empty host until mount), so a naive swap would empty the
    prerendered pages: the FAQ answers on the home page and in articles
    are part of the served HTML today and crawlers read them there.
-   This wrapper keeps that contract — the server render (and no-JS, and
+   This wrapper keeps that contract, the server render (and no-JS, and
    the first client render, so hydration matches) is a static list with
    every question and answer in the HTML; once mounted, a layout effect
    swaps in the live accordion. Visual collapse only, never content

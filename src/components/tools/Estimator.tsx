@@ -1,4 +1,4 @@
-/* Project estimator — React port of the v4 logic (main.js), rules unchanged:
+/* Project estimator, React port of the v4 logic (main.js), rules unchanged:
    - per-service band thresholds (svc.band [2,5]); pen-test has NO band
    - featPts from feat_pts [3,7]: <=3 -> 0, <=7 -> 1, else 2
    - integPts: 0 / <=2 -> 1 / >=3 -> 2; contentPts = chosen content value;
@@ -15,7 +15,7 @@ interface State {
   /* Features/integrations are keyed by INDEX, not by display label: the
      labels differ per language, so label keys broke on language switch
      (the "Web application" checkbox unchecked itself and the EN brief
-     printed the Persian label — QA FAIL). FA/EN feature arrays have
+     printed the Persian label, QA FAIL). FA/EN feature arrays have
      identical lengths and order (verified), so indices are stable. */
   features: Record<number, boolean>
   other: string
@@ -124,7 +124,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
   }, [st, S])
 
   /* v33: the chosen-features list is computed ONCE and shared by the
-     copy-text brief and the on-screen brief — they used to build it
+     copy-text brief and the on-screen brief, they used to build it
      twice in two places (a sync risk, not a current bug). The two
      briefs still format digits differently on purpose (copy-text uses
      Latin digits for pasting, the screen brief uses faDigits), so
@@ -351,7 +351,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
           </>
         )}
         {/* The brief renders once a service is chosen. It used to be gated
-            on `computed`, which is null for pen-test (no feat_pts) — so
+            on `computed`, which is null for pen-test (no feat_pts), so
             pen-test showed NO brief and NO fixed-scope line at all (QA FAIL).
             The band section itself still needs computed (non-pen-test only). */}
         {st.service && svc && (
