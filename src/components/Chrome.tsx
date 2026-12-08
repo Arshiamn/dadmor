@@ -684,6 +684,7 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
             type="button"
             className="theme-toggle"
             data-state={theme}
+            data-ink-live
             onClick={onToggleTheme}
             aria-label={theme === 'dark' ? labels.toLight : labels.toDark}
           >

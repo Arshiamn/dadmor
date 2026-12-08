@@ -277,112 +277,71 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   }
 }
 
-/* theme-change ink bleed: the new theme spreads from the toggle button
-   (user click only, scoped to html.theme-ink set around a
-   same-document View Transition). 2026-12-08: REPLACES the wave per
-   owner order (this supersedes the v32 'wave MUST be there' order FOR
-   THE THEME-CHANGE EFFECT ONLY). The wave is preserved verbatim in
-   src/styles/wave-theme-transition.preserved.css — to restore it,
-   swap this block for that file and theme-ink / --ink-x / --ink-y
-   back to theme-anim / --wave-x / --wave-y in App.tsx.
-   How it works (adapted from codemure-official/ink-bleed-theme-changer,
-   MIT — but WITHOUT its WebGL2 shader, html2canvas snapshots or GSAP:
-   this site is already heavy, so the browser's own View Transition
-   snapshots do the capture step for free): the new-theme snapshot is
-   clipped to a 48-point irregular blob (lobes 0.83–1.36x, two tendrils)
-   centred on the toggle button, and --ink-r animates 0 -> --ink-r-end
-   (1400ms, same timing the reference uses, same as the old wave), so
-   the new theme spreads like spilled ink, not a clean circle. The
-   reference's violet pigment rim could not be kept: like the SVG
-   filter, a drop-shadow on the pseudo does not paint in Chromium
-   (measured on mid-flight frames — the frontier is a clean edge with
-   no violet fringe), so no filter is declared at all.
-   Measured 2026-12-08 on this stack: NEITHER an SVG filter referenced
-   as url(#dadmor-ink) NOR a mask-image (radial gradient intersected
-   with tiled fractal noise) paints correctly on
-   ::view-transition-new(root) in Chromium — the filter declaration
-   applies but renders nothing, and the mask composited wrong (the
-   noise bled over the whole snapshot as camouflage instead of staying
-   at the frontier). So the ink edge must NOT depend on a filter or a
-   mask — the blob clip-path below is the real mechanism, using only
-   clip-path + an @property-animated length, both verified rendering
-   on the pseudo. Browsers without @property get the safe fallback:
-   --ink-r stays 0 during the transition and the new theme appears
-   when the transition finishes.
-   1400ms, gentler deceleration; ALL CSS transitions are frozen while
-   theme-ink is present, or the page's own colour transitions
-   double-animate inside the View Transition and flicker. The safety
-   timeout in App.tsx (2000ms) must stay LONGER than this ink, or it
-   cuts the ink off mid-flight.
-   Same known caveat as the wave: the View Transition snapshot can
-   freeze the WebGL hero canvas and iOS Safari may reload the page —
-   desktop browsers handle the transition fine. */
-@property --ink-r {
-  syntax: '<length>';
-  inherits: false;
-  initial-value: 0px;
+/* theme-change ink bleed (2026-12-08, faithful port of
+   codemure-official/ink-bleed-theme-changer, MIT — REPLACES the
+   clip-path approximation that lived here before, which the owner
+   rejected: a View Transition clip-path blob cannot render the fluid
+   tendrils, texture or pigment rim). The wave is NOT deleted: it is
+   preserved verbatim in src/styles/wave-theme-transition.preserved.css.
+   How it works (src/lib/ink-bleed/): two viewport html2canvas snapshots
+   (one per theme, theme flipped only inside html2canvas's cloned
+   document), uploaded as GPU textures; on toggle a fixed fullscreen
+   WebGL2 canvas (.ink-canvas) shows the OLD snapshot, the live DOM flips
+   to the new theme instantly underneath, and one GSAP tween (power3.out,
+   1400ms) drives a fragment shader blending the two snapshots through an
+   organic ink mask — domain-warped fbm blob, direction-only lobes,
+   ridged-fbm tendrils, fibre feathering, thinning band, diffusion haze,
+   speckles, violet pigment rim. 150ms fade onto the flipped DOM at the
+   end. No View Transition is involved in the theme change any more (the
+   FA<->EN cross-document transition above is untouched).
+   html.ink-freeze pauses every live animation/transition for the morph
+   (the lion is wound to its breathing peak first, so the live page at
+   lift matches the snapshots) and stops Lenis from desyncing the
+   viewport textures. html.theme-fade is the no-WebGL2 / ?gl=0 fallback:
+   a plain 0.45s colour cross-fade, applied only for the flip. The toggle
+   ghost (.ink-toggle-ghost) is a fixed clone of the theme button riding
+   above the overlay — the sticky header's stacking context means the
+   live button can never escape it. */
+.ink-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  visibility: hidden;
 }
-html.theme-ink * { transition: none !important; }
-html.theme-ink::view-transition-old(root) { animation: none; }
-html.theme-ink::view-transition-new(root) {
-  animation: dadmor-theme-ink 1400ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  clip-path: polygon(
-    calc(var(--ink-x) + var(--ink-r) * 1.125) calc(var(--ink-y) + var(--ink-r) * 0.000),
-    calc(var(--ink-x) + var(--ink-r) * 1.108) calc(var(--ink-y) + var(--ink-r) * 0.146),
-    calc(var(--ink-x) + var(--ink-r) * 1.055) calc(var(--ink-y) + var(--ink-r) * 0.283),
-    calc(var(--ink-x) + var(--ink-r) * 0.994) calc(var(--ink-y) + var(--ink-r) * 0.412),
-    calc(var(--ink-x) + var(--ink-r) * 0.953) calc(var(--ink-y) + var(--ink-r) * 0.550),
-    calc(var(--ink-x) + var(--ink-r) * 0.932) calc(var(--ink-y) + var(--ink-r) * 0.715),
-    calc(var(--ink-x) + var(--ink-r) * 0.891) calc(var(--ink-y) + var(--ink-r) * 0.891),
-    calc(var(--ink-x) + var(--ink-r) * 0.789) calc(var(--ink-y) + var(--ink-r) * 1.028),
-    calc(var(--ink-x) + var(--ink-r) * 0.624) calc(var(--ink-y) + var(--ink-r) * 1.081),
-    calc(var(--ink-x) + var(--ink-r) * 0.436) calc(var(--ink-y) + var(--ink-r) * 1.053),
-    calc(var(--ink-x) + var(--ink-r) * 0.266) calc(var(--ink-y) + var(--ink-r) * 0.991),
-    calc(var(--ink-x) + var(--ink-r) * 0.123) calc(var(--ink-y) + var(--ink-r) * 0.933),
-    calc(var(--ink-x) + var(--ink-r) * 0.000) calc(var(--ink-y) + var(--ink-r) * 0.896),
-    calc(var(--ink-x) + var(--ink-r) * -0.116) calc(var(--ink-y) + var(--ink-r) * 0.883),
-    calc(var(--ink-x) + var(--ink-r) * -0.239) calc(var(--ink-y) + var(--ink-r) * 0.893),
-    calc(var(--ink-x) + var(--ink-r) * -0.378) calc(var(--ink-y) + var(--ink-r) * 0.913),
-    calc(var(--ink-x) + var(--ink-r) * -0.532) calc(var(--ink-y) + var(--ink-r) * 0.922),
-    calc(var(--ink-x) + var(--ink-r) * -0.689) calc(var(--ink-y) + var(--ink-r) * 0.898),
-    calc(var(--ink-x) + var(--ink-r) * -0.825) calc(var(--ink-y) + var(--ink-r) * 0.825),
-    calc(var(--ink-x) + var(--ink-r) * -0.920) calc(var(--ink-y) + var(--ink-r) * 0.706),
-    calc(var(--ink-x) + var(--ink-r) * -0.962) calc(var(--ink-y) + var(--ink-r) * 0.556),
-    calc(var(--ink-x) + var(--ink-r) * -0.958) calc(var(--ink-y) + var(--ink-r) * 0.397),
-    calc(var(--ink-x) + var(--ink-r) * -0.927) calc(var(--ink-y) + var(--ink-r) * 0.248),
-    calc(var(--ink-x) + var(--ink-r) * -0.901) calc(var(--ink-y) + var(--ink-r) * 0.119),
-    calc(var(--ink-x) + var(--ink-r) * -0.912) calc(var(--ink-y) + var(--ink-r) * 0.000),
-    calc(var(--ink-x) + var(--ink-r) * -0.992) calc(var(--ink-y) + var(--ink-r) * -0.131),
-    calc(var(--ink-x) + var(--ink-r) * -1.126) calc(var(--ink-y) + var(--ink-r) * -0.302),
-    calc(var(--ink-x) + var(--ink-r) * -1.222) calc(var(--ink-y) + var(--ink-r) * -0.506),
-    calc(var(--ink-x) + var(--ink-r) * -1.174) calc(var(--ink-y) + var(--ink-r) * -0.678),
-    calc(var(--ink-x) + var(--ink-r) * -0.997) calc(var(--ink-y) + var(--ink-r) * -0.765),
-    calc(var(--ink-x) + var(--ink-r) * -0.796) calc(var(--ink-y) + var(--ink-r) * -0.796),
-    calc(var(--ink-x) + var(--ink-r) * -0.633) calc(var(--ink-y) + var(--ink-r) * -0.825),
-    calc(var(--ink-x) + var(--ink-r) * -0.506) calc(var(--ink-y) + var(--ink-r) * -0.876),
-    calc(var(--ink-x) + var(--ink-r) * -0.391) calc(var(--ink-y) + var(--ink-r) * -0.943),
-    calc(var(--ink-x) + var(--ink-r) * -0.272) calc(var(--ink-y) + var(--ink-r) * -1.015),
-    calc(var(--ink-x) + var(--ink-r) * -0.142) calc(var(--ink-y) + var(--ink-r) * -1.077),
-    calc(var(--ink-x) + var(--ink-r) * -0.000) calc(var(--ink-y) + var(--ink-r) * -1.112),
-    calc(var(--ink-x) + var(--ink-r) * 0.145) calc(var(--ink-y) + var(--ink-r) * -1.101),
-    calc(var(--ink-x) + var(--ink-r) * 0.279) calc(var(--ink-y) + var(--ink-r) * -1.039),
-    calc(var(--ink-x) + var(--ink-r) * 0.387) calc(var(--ink-y) + var(--ink-r) * -0.935),
-    calc(var(--ink-x) + var(--ink-r) * 0.468) calc(var(--ink-y) + var(--ink-r) * -0.810),
-    calc(var(--ink-x) + var(--ink-r) * 0.529) calc(var(--ink-y) + var(--ink-r) * -0.689),
-    calc(var(--ink-x) + var(--ink-r) * 0.589) calc(var(--ink-y) + var(--ink-r) * -0.589),
-    calc(var(--ink-x) + var(--ink-r) * 0.667) calc(var(--ink-y) + var(--ink-r) * -0.511),
-    calc(var(--ink-x) + var(--ink-r) * 0.770) calc(var(--ink-y) + var(--ink-r) * -0.444),
-    calc(var(--ink-x) + var(--ink-r) * 0.890) calc(var(--ink-y) + var(--ink-r) * -0.369),
-    calc(var(--ink-x) + var(--ink-r) * 1.006) calc(var(--ink-y) + var(--ink-r) * -0.269),
-    calc(var(--ink-x) + var(--ink-r) * 1.090) calc(var(--ink-y) + var(--ink-r) * -0.144)
-  );
+.ink-canvas.is-active { visibility: visible; }
+
+/* Freeze the live page for the morph window (capture + 1.4s spread +
+   150ms fade): animations hold their phase, colour transitions cannot
+   double-animate under the overlay. The ghost's icon cross-fade is
+   GSAP-driven (inline styles), so transition:none here is what it wants. */
+html.ink-freeze *,
+html.ink-freeze *::before,
+html.ink-freeze *::after {
+  transition: none !important;
+  animation-play-state: paused !important;
 }
-@keyframes dadmor-theme-ink {
-  from { --ink-r: 0px; }
-  to { --ink-r: var(--ink-r-end, 2200px); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .theme-toggle svg { transition: none; }
+
+/* Toggle ghost: fixed clone of .theme-toggle above the overlay (z 1001),
+   pointer-events none so clicks reach the live button underneath. */
+.ink-toggle-ghost { position: fixed; z-index: 1001; pointer-events: none; }
+
+/* CSS fallback transition (no WebGL2, ?gl=0, snapshots not ready).
+   Only applied for the duration of a flip so it never leaks into
+   snapshots. */
+html.theme-fade,
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color var(--theme-fade, 0.45s) ease,
+    border-color var(--theme-fade, 0.45s) ease,
+    color var(--theme-fade, 0.45s) ease,
+    fill var(--theme-fade, 0.45s) ease,
+    stroke var(--theme-fade, 0.45s) ease,
+    box-shadow var(--theme-fade, 0.45s) ease !important;
 }
 
 /* lion inline instances (header/footer/404/hero): one file set, themed by
