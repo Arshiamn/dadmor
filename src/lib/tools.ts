@@ -1,4 +1,4 @@
-/* Tool data loaders — the estimator / security-check / finder JSON payloads
+/* Tool data loaders, the estimator / security-check / finder JSON payloads
    extracted verbatim from the v4 pages (scripts/extract.py + the JSON
    extraction in src/data/tools/). Bilingual ([fa, en] pairs) everywhere. */
 

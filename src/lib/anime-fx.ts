@@ -1,13 +1,13 @@
 /* Anime.js effects (owner order 2026-11-06: research animejs.com).
    Adopted À LA CARTE (MIT, v4.5.0): only scrambleText, splitText and
-   stagger — GSAP + ScrollTrigger + Lenis stay the general engine, and
+   stagger, GSAP + ScrollTrigger + Lenis stay the general engine, and
    Anime.js is worth adding only for the effects GSAP doesn't do as
    easily. Two effects live here:
-   (1) Scramble — the hero eyebrow decodes out of random characters
+   (1) Scramble, the hero eyebrow decodes out of random characters
        (the cyberpunk "decoding" look, the single most on-brand effect).
-   (2) Split-text — section h2s flip in WORD by WORD on scroll-enter
+   (2) Split-text, section h2s flip in WORD by WORD on scroll-enter
        (rotateX + translateY + stagger). WORDS, not chars: Persian is
-       cursive — splitting into letters would break the joining. This
+       cursive, splitting into letters would break the joining. This
        REPLACES the GSAP word reveal that used to live in scroll-story.
    The marquee grid-stagger wave lives in DotStream.tsx (it needs the
    strip's refs). H1 typing stays as-is (owner-ordered). */
@@ -18,7 +18,7 @@ export function initAnimeFx(): () => void {
   const cleanups: Array<() => void> = []
 
   // (1) Scramble the hero eyebrow on load. scrambleText() returns a
-  // function-based tween value for the `text` property of animate() —
+  // function-based tween value for the `text` property of animate(),
   // it is NOT called with (target, params).
   const eyebrow = document.querySelector('.hero-eyebrow') as HTMLElement | null
   if (eyebrow && !eyebrow.dataset.scrambled) {
@@ -39,7 +39,7 @@ export function initAnimeFx(): () => void {
   // (2) Section h2s: word-level kinetic flip-in on scroll-enter.
   // v33: never split a heading that wraps INTERACTIVE content. The FAQ
   // accordion questions are h2 > button and the Ghazal work-item title
-  // is h2 > a — splitText clones the whole heading into a
+  // is h2 > a, splitText clones the whole heading into a
   // visually-hidden span (for accessibility), which DUPLICATES the
   // button/link and its aria-controls id. Interactive headings render
   // plain, without the flip-in.
@@ -57,11 +57,11 @@ export function initAnimeFx(): () => void {
   if (h2s.length > 0) {
     // Split + set the "from" state on mount, so there is no flash of the
     // full heading before the flip-in. Below-the-fold headings are hidden
-    // until they enter — same pattern as the GSAP reveal this replaces.
+    // until they enter, same pattern as the GSAP reveal this replaces.
     // v20 (2026-11-06, owner order: headings stayed in the OLD language
     // after a language switch until a refresh): the cleanup used to call
     // TextSplitter.revert(), which restores the innerHTML the element had
-    // when splitText ran — i.e. the OLD language's text. The cleanup runs
+    // when splitText ran, i.e. the OLD language's text. The cleanup runs
     // AFTER React has already set the NEW language's text, so revert()
     // overwrote the new text with the old one. The cleanup now only
     // disconnects the observer; React replaces innerHTML on a language
@@ -77,7 +77,7 @@ export function initAnimeFx(): () => void {
       const existing = Array.from(el.querySelectorAll('span[data-word]')) as HTMLElement[]
       if (existing.length > 0) {
         // Already split with the CURRENT text (React reused the node and
-        // the text did not change) — reuse its word spans; splitting again
+        // the text did not change), reuse its word spans; splitting again
         // would nest spans inside spans.
         wordsByEl.set(el, existing)
       } else {
@@ -111,8 +111,8 @@ export function initAnimeFx(): () => void {
     h2s.forEach((h) => io.observe(h))
     /* Safety net (aesthetic fix 2026-11-16): the words start hidden
        (opacity 0 / rotateX -90), so if the observer never fires for a
-       heading that IS on screen — a slow device, a threshold edge
-       case, a screenshot mid-load — the heading would stay invisible
+       heading that IS on screen, a slow device, a threshold edge
+       case, a screenshot mid-load, the heading would stay invisible
        and the page reads as broken. After 1.8s, any heading already
        inside the viewport that has not been revealed is snapped to
        its final state. Below-the-fold headings are untouched and

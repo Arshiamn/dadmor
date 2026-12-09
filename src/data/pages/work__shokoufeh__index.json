@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "شکوفه",
+      "description": "شکوفه یک بوتیک گل به سبک فرانسوی است: دسته گل را می شود شاخه به شاخه ساخت، برای هر مناسبت فیلتر کرد، یا اشتراک گل هفتگی گرفت تا هر هفته در روز و ساعت ثابت برسد.",
+      "url": "https://dadmor.com/work/shokoufeh/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/shokoufeh/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "شکوفه",
+          "item": "https://dadmor.com/work/shokoufeh/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

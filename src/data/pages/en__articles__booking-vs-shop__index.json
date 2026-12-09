@@ -2,7 +2,7 @@
   "path": "en/articles/booking-vs-shop/index.html",
   "lang": "en",
   "title": "How is a booking site for a salon or clinic different from a shop?",
-  "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+  "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment, with dadmor's clinic and salon work.",
   "canonical": "https://dadmor.com/en/articles/booking-vs-shop/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/booking-vs-shop/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "How is a booking site for a salon or clinic different from a shop?",
-    "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+    "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment, with dadmor's clinic and salon work.",
     "url": "https://dadmor.com/en/articles/booking-vs-shop/",
     "image": "https://dadmor.com/covers/cover-booking.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How is a booking site for a salon or clinic different from a shop?",
       "image": "https://dadmor.com/covers/cover-booking.jpg",
-      "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment — with dadmor's clinic and salon work.",
+      "description": "How is a booking site for a salon or clinic different from a shop? Calendar versus cart, reminders versus shipping, and deposit versus full payment, with dadmor's clinic and salon work.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -301,7 +301,7 @@
             "<strong>Automatic reminders:</strong> a text message or a message one day before and a few hours before the appointment, with a one-tap confirm or cancel.",
             "<strong>A clear cancellation policy:</strong> the customer knows from the start until when they can cancel, and what happens after that.",
             "<strong>A waiting list:</strong> when an hour is full, the next customer can join the list and be told if a slot opens.",
-            "<strong>A record of why:</strong> if cancellations grow, the reason should be visible — the wrong hour, the price, or simple forgetfulness."
+            "<strong>A record of why:</strong> if cancellations grow, the reason should be visible: the wrong hour, the price, or simple forgetfulness."
           ]
         },
         {
@@ -377,7 +377,7 @@
         },
         {
           "t": "p",
-          "html": "See two examples in dadmor's work: the <a href=\"/en/work/clinic/\">clinic site documentation</a> and the <a href=\"/en/work/salon/\">salon site documentation</a>. In both, the path from arrival to a confirmed booking is kept short, and medical or specialist information sits exactly where the customer needs it, not on a separate page nobody reads."
+          "html": "See two examples in dadmor's work: the <a href=\"/en/work/clinic/\">Labkhand dental clinic business plan</a> and the <a href=\"/en/work/salon/\">Morvarid beauty salon business plan</a>. In both, the path from arrival to a confirmed booking is kept short, and medical or specialist information sits exactly where the customer needs it, not on a separate page nobody reads."
         },
         {
           "t": "p",

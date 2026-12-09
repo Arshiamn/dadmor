@@ -1,9 +1,10 @@
-/* dadmor design tokens — NEON FIELD identity, v5 (React rebuild)
+/* dadmor design tokens, NEON FIELD identity, v5 (React rebuild)
    Ported from v4 tokens.css (same measured palette) + v5 display scale,
    harmonised accents and lion variables. Dark is the brand's home; light
    stays a fully working secondary theme.
    Measured pairs: ink 17.23 on night, muted 9.10, violet 6.23,
-   violet-bright 9.28, live 11.78. Light: ink 10.30 on white; live-text #006B43 6.60. */
+   violet-bright 9.28, live 11.78. Light (Pale Indigo #E9EBF7): ink 12.6,
+   muted 6.1, primary 6.1 (white on primary 7.2), live-text #006B43 5.6. */
 
 @font-face {
   font-family: "Inter";
@@ -30,10 +31,10 @@
   font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F, U+2190-2193, U+20AC, U+2122;
 }
-/* Lalezar — the BUTTON font (v27, owner order 2026-11-06). All buttons
+/* Lalezar, the BUTTON font (v27, owner order 2026-11-06). All buttons
    use it; it is NOT used anywhere in the body text, so buttons have
    their own voice. A display face (single weight 400, already bold in
-   character) — Persian + Latin, self-hosted like the other fonts. */
+   character), Persian + Latin, self-hosted like the other fonts. */
 @font-face {
   font-family: "Lalezar";
   src: url("/fonts/lalezar-arabic.woff2") format("woff2");
@@ -58,14 +59,15 @@
   --violet: #8c80ff;
   --violet-bright: #b7a6ff;
   --live: #00e676;            /* THE LIVE SIGNAL: eyes, D3, success, rare rain drops */
-  /* One warm accent, used sparingly (max one element per view) — the reels'
+  /* One warm accent, used sparingly (max one element per view), the reels'
      single warm signal. Never a second palette. */
   --warm: #ff6b4a;
   --warm-deep: #e04a2a;
 
-  /* Semantic — DARK is the default face now */
+  /* Semantic, DARK is the default face now */
   color-scheme: dark;
   --color-background: var(--night);
+  --hero-bg: var(--night); /* hero shader field (HeroAurora) */
   --color-surface: var(--panel);
   --color-foreground: #f0eff7;
   --color-muted-foreground: #b0aec6;
@@ -83,9 +85,9 @@
 
   /* lion ink hooks (the v5 lion SVGs read these; fallbacks keep files self-sufficient) */
   --lion-ink: #8c80ff;
-  --lion-eyes: #00ff41;  /* Matrix green (owner 2026-11-06) — the eyes only; --live stays #00e676 for D3/success */
+  --lion-eyes: #00ff41;  /* Matrix green (owner 2026-11-06), the eyes only; --live stays #00e676 for D3/success */
 
-  /* Harmonised accents — theme-aware, always >= 4.5:1 for text in BOTH themes.
+  /* Harmonised accents, theme-aware, always >= 4.5:1 for text in BOTH themes.
      v4's cyan/magenta/amber are DELETED: they were 1.67–2.65:1 on white and
      clashed with the identity. Section colour now comes from violet tints,
      live green (verified states only) and the single warm accent. */
@@ -101,7 +103,7 @@
   --glass-panel-bg: var(--glass-fallback);
   --glass-panel-filter: none;
 
-  /* Typography — v5 display scale (headings are BIG now) */
+  /* Typography, v5 display scale (headings are BIG now) */
   --font-sans: "Inter", "Vazirmatn", Tahoma, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", "Vazirmatn", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   /* Buttons only (v27): Lalezar, a display face not used in any body
@@ -172,7 +174,7 @@
   --divider-height: var(--space-7);
 }
 
-/* The owner: "everything feels crowded and stuffed into the page" —
+/* The owner: "everything feels crowded and stuffed into the page",
    Persian needs the most air (its ascenders/descenders collide at tight
    leading). Base/EN get a smaller bump. */
 [lang|="fa"] {
@@ -194,64 +196,60 @@
 
 /* Light theme: fully working secondary theme, chosen explicitly via data-theme.
    2026-11-23 comfort pass (owner: the light theme "is not interesting at
-   all and hurts the eyes"). The old light face was pure white on pure
-   white with every text role in saturated indigo #3a3587: no tonal
-   layering, maximum glare, and long text that fatigues. The new face is
-   a warm paper with a soft violet-souled ink, and the brand violet
-   retuned richer and calmer for light. Measured on the new paper
-   (#f6f4ef): ink 12.3:1, muted 5.8:1, primary 6.0:1 (white text on
-   primary 6.6:1), primary-bright 4.8:1, live text 6.0:1.
-   2026-11-30 paper pass (owner, again: the light face still looks
-   "severely fake and artificial" and hurts the eyes). Diagnosis from
-   screenshots: the paper still rendered near-white with pure-white
-   cards (glare, no warm layering), the brand violet stayed at screen
-   saturation in large fills and headings, the glow tokens were still
-   neon halos, and the glass filter boosted saturation 140%. This pass
-   deepens and warms the paper, takes the clinical white off the cards,
-   deepens + desaturates the violet roles, deepens the text roles a
-   step so every measured ratio is >= the 2026-11-23 figures, replaces
-   both glow tokens with warm layered elevation shadows, and calms the
-   glass filter. Measured on the new paper (#f3efe6): ink 12.9:1,
-   muted 6.3:1, primary 7.1:1 (white text on primary 8.2:1),
-   primary-bright 5.7:1, live text 6.8:1. The effect-level fixes
-   (rainbow foil, eye halos, hero canvas strength) live in v5.css. */
+   all and hurts the eyes") and 2026-11-30 paper pass (owner, again: the
+   light face still looks "severely fake and artificial") deepened the
+   original pure-white face into a warm paper (#f3efe6) with warm layered
+   elevation. Measured on that paper: ink 12.9:1, muted 6.3:1, primary
+   7.1:1 (white text on primary 8.2:1), primary-bright 5.7:1, live text
+   6.8:1.
+   2026-12-08 Pale Indigo pass (owner decision: light mode = palette 3,
+   «نیلی روشن», of the five light-mode samples). The warm paper still
+   hurt the eyes, so the face becomes the daylight version of #0B0A14
+   itself: pale indigo background #E9EBF7, deep indigo ink, brand violet
+   deepened to #4A3FD1, green deepened to #006B43, lion dots #5F54E6,
+   lion eyes deep green #008F4C (the sample as shown, this changes the
+   2026-11-28 ink-eyes rule). Elevation shadows turn cool/indigo to match.
+   Measured on the new background: ink 12.6:1, muted 6.1:1, primary 6.1:1
+   (white text on primary 7.2:1), primary-bright 4.5:1, live text 5.6:1.
+   The effect-level fixes (rainbow foil, eye halos, hero canvas strength)
+   live in v5.css. */
 :root[data-theme="light"] {
   color-scheme: light;
-  --color-background: #f3efe6;
-  --color-surface: #fdfbf5;
-  --color-foreground: #282636;
-  --color-muted-foreground: #58546c;
-  --color-primary: #4f3fa3;
-  --color-primary-bright: #5d4db8;
-  --color-live: #005f3a;            /* green as TEXT on light: 6.8 on the paper */
-  --color-live-graphics: #008a5a;   /* green as graphics on light: 4.39 (>=3:1) */
+  --color-background: #e9ebf7;
+  --hero-bg: #e9ebf7; /* hero shader field (HeroAurora) */
+  --color-surface: #f7f8fd;
+  --color-foreground: #1f2447;
+  --color-muted-foreground: #4f5578;
+  --color-primary: #4a3fd1;
+  --color-primary-bright: #5f54e6;
+  --color-live: #006b43;            /* green as TEXT on light: 5.6 on the indigo */
+  --color-live-graphics: #007a4d;   /* green as graphics on light: 4.6 (>=3:1) */
   --color-primary-foreground: #ffffff;
-  --color-primary-soft: #efe9f4;
-  --color-border: #ded5c4;
-  --color-border-control: #7d7a8c;
-  --color-ring: #4f3fa3;
+  --color-primary-soft: #e6e9fa;
+  --color-border: #d3d8f0;
+  --color-border-control: #767ca6;
+  --color-ring: #4a3fd1;
   --color-error: #b3261e;
-  --color-dot: #6a5cc0;
-  --color-selection: #ddd3f0;
-  --lion-ink: #43389b;
-  --lion-eyes: #00a651;  /* owner 2026-11-28: the eyes are the signature green in
-                            light mode too. The dark #00ff41 measures only 1.24:1
-                            on this paper and washes out, so the light shade is
-                            the same green deepened to ~2.9:1 on the paper and
-                            ~2.9:1 against the indigo ink; the glow lives in
-                            v5.css (lion-eyes-glow-light). */
-  --acc-section: #4f3fa3;
+  --color-dot: #5f54e6;
+  --color-selection: #d8dcf3;
+  --lion-ink: #5f54e6;
+  --lion-eyes: #008f4c;  /* owner 2026-12-08: Pale Indigo sample as shown,
+                            deep green eyes in light mode too. The 2026-11-28
+                            ink-eyes rule is replaced by the palette the
+                            owner picked. The glow lives in v5.css
+                            (lion-eyes-glow-light). */
+  --acc-section: #4a3fd1;
   --acc-warm: var(--warm-deep);
-  --glass-tint: rgba(246, 241, 231, 0.85);
-  --glass-fallback: #fdfbf5;
-  --glass-border: #ded5c4;
+  --glass-tint: rgba(233, 235, 247, 0.85);
+  --glass-fallback: #f7f8fd;
+  --glass-border: #d3d8f0;
   --glass-filter: blur(12px) saturate(108%);
-  /* Elevation on paper is warm and layered, never a neon halo: the two
+  /* Elevation on indigo is cool and layered, never a neon halo: the two
      "glow" tokens keep their names (hover/focus call sites unchanged)
-     but now resolve to soft warm shadows with a whisper of the hue. */
-  --shadow-soft: 0 1px 2px rgba(80, 64, 38, 0.05), 0 6px 16px rgba(80, 64, 38, 0.05), 0 18px 38px rgba(80, 64, 38, 0.06);
-  --shadow-glow-violet: 0 8px 22px rgba(80, 64, 38, 0.14), 0 2px 6px rgba(79, 63, 163, 0.12);
-  --shadow-glow-live: 0 8px 22px rgba(80, 64, 38, 0.12), 0 2px 6px rgba(0, 95, 58, 0.12);
+     but now resolve to soft indigo shadows with a whisper of the hue. */
+  --shadow-soft: 0 1px 2px rgba(31, 36, 71, 0.05), 0 6px 16px rgba(31, 36, 71, 0.05), 0 18px 38px rgba(31, 36, 71, 0.06);
+  --shadow-glow-violet: 0 8px 22px rgba(31, 36, 71, 0.14), 0 2px 6px rgba(74, 63, 209, 0.12);
+  --shadow-glow-live: 0 8px 22px rgba(31, 36, 71, 0.12), 0 2px 6px rgba(0, 107, 67, 0.12);
 }
 
 :root[data-theme="dark"] {

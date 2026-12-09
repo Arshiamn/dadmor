@@ -1,4 +1,4 @@
-/* Block renderer — turns the extracted v4 page blocks into React.
+/* Block renderer, turns the extracted v4 page blocks into React.
    Copy is verbatim (inner HTML preserved). Presentation is v5. */
 import type { Block, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
@@ -117,11 +117,11 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       const level = (b.level as number) ?? 2
       const html = slogan(b.html as string)
       // v4 leaves some headings empty (the finder h2); an empty heading
-      // is a defect in the DOM, never content — skip it.
+      // is a defect in the DOM, never content, skip it.
       if (!html.replace(/<[^>]+>/g, '').trim()) return null
       if (level === 2) {
         /* .glitchable restored 2026-11-06 (owner order: the glitch effects
-           are back — «خیلی خوب بودن»). The v7 removal had fixed the
+           are back, «خیلی خوب بودن»). The v7 removal had fixed the
            Finder-heading double-vision, but the owner prefers the glitch;
            it stays on h1, eyebrow, lion AND section headings. */
         return <h2 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
@@ -139,7 +139,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       /* The extractor drops the <ul>/<li> classes, so the legacy row
          styles never applied: the home services rendered as a plain
          bulleted list (the violet dots in the owner's screenshot) with no
-         borders, no padding and no 2-column field — and the process steps
+         borders, no padding and no 2-column field, and the process steps
          lost their step styling too. Restore the classes by content:
          service rows carry service-row-main, process steps carry step-head.
          Plain content lists keep their bullets/numbers. */
@@ -255,14 +255,14 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
         )
       }
       /* The contact page's channels section ("other ways") gets the
-         channel index right after its heading — the contact options are
+         channel index right after its heading, the contact options are
          not footer-only. v27 (owner order 2026-11-06) stacked the three
          channels VERTICALLY (Email, then Telegram, then WhatsApp), each
          with its purpose caption; the redesign of 2026-12-04 keeps that
          order and those captions but presents them as an editorial
          index of large hairline rows (ChannelIndex) instead of pills,
          which the owner read as AI-generated. The three purpose
-         sentences stay out of the contact data — the captions carry
+         sentences stay out of the contact data, the captions carry
          that text, so it is not duplicated. */
       const side = cls.includes('contact-side') ? (
         <ChannelIndex captions={CHANNEL_CAPTIONS[lang]} lang={lang} />
@@ -326,7 +326,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
         return <WorkSamples key={key} lang={lang} category={workSamples[1] as WorkCategory} />
       }
       /* The contact form lives in the data as raw v4 <form> markup. Render
-         the React form instead — same field names, same copy, but it
+         the React form instead, same field names, same copy, but it
          submits with fetch and shows an inline success message rather than
          reloading to an empty form. The prerender still contains the form
          markup, so Netlify Forms detection registers it on deploy. */
@@ -336,7 +336,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
       /* The wrapper div carries NO class: the extractor stored the root
          element's class on the block as well as in the html, so the old
          code rendered e.g. <div class="service-link"><a
-         class="service-link"> — a pill inside a pill, the "double button"
+         class="service-link">, a pill inside a pill, the "double button"
          the owner reported (also on work-item cards and the copy button).
          The inner element already carries every class it needs. */
       return <div key={key} dangerouslySetInnerHTML={{ __html: withGlitch(html) }} />

@@ -1,4 +1,4 @@
-/* Security self-check — React port of the v4 logic (main.js), rules unchanged:
+/* Security self-check, React port of the v4 logic (main.js), rules unchanged:
    - 12 questions, answers Yes(2) / Partly(1) / No(0) / Not sure(0), max 24
    - result only when all 12 answered; bands 20-24 / 12-19 / 0-11
    - actions in the verified order (HTTPS is priority 3, manual test last);
@@ -81,7 +81,7 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
   return (
     <div className="tool-app">
       {/* Aesthetic fix 2026-11-16: questions in their own column
-          (.tool-fields), result (.tool-output) beside them — see
+          (.tool-fields), result (.tool-output) beside them, see
           Estimator.tsx. */}
       <div className="tool-fields">
       {SC.questions.map((q) => (
@@ -112,7 +112,7 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
         {score.answered === 12 && (
           <>
             <h2 className="glitchable">{(T.result as string).replace('{score}', faDigits(score.score, lang))}</h2>
-            {/* The band sentence IS the verdict — set it apart so it reads
+            {/* The band sentence IS the verdict, set it apart so it reads
                 as one, and number the actions by their verified priority so
                 the order (HTTPS 3rd, manual test last) is checkable. */}
             <p className="band-line">{band[0]}</p>

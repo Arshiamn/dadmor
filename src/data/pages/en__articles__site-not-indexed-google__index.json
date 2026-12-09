@@ -15,7 +15,7 @@
     "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
     "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing; fix the cause and request indexing the right way.",
     "url": "https://dadmor.com/en/articles/site-not-indexed-google/",
-    "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+    "image": "https://dadmor.com/covers/cover-site-not-indexed-google.webp",
     "image:width": "1200",
     "image:height": "600",
     "locale": "en_US"
@@ -25,7 +25,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Why is my site not showing on Google? From checking to requesting indexing",
-      "image": "https://dadmor.com/covers/cover-site-not-indexed-google.jpg",
+      "image": "https://dadmor.com/covers/cover-site-not-indexed-google.webp",
       "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing; fix the cause and request indexing the right way.",
       "author": {
         "@type": "Organization",
@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-site-not-indexed-google.webp\" type=\"image/webp\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }

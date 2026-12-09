@@ -72,7 +72,7 @@ async function boot() {
     </StrictMode>
   )
   /* Hydrate, never re-render (load-jumble fix, 2026-12-03): the
-     prerendered DOM IS the page — the reader has been looking at it
+     prerendered DOM IS the page, the reader has been looking at it
      since the first paint. The old createRoot() call threw that DOM
      away and rebuilt the whole tree the moment the bundle landed,
      so the hero entrance replayed, every section repainted and the

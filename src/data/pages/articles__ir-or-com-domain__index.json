@@ -15,7 +15,7 @@
     "title": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
     "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید؛ همراه با نکته هایی برای ثبت دامنه به نام خودتان.",
     "url": "https://dadmor.com/articles/ir-or-com-domain/",
-    "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+    "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
     "image:width": "1200",
     "image:height": "600",
     "locale": "fa_IR"
@@ -25,7 +25,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
-      "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+      "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
       "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید؛ همراه با نکته هایی برای ثبت دامنه به نام خودتان.",
       "author": {
         "@type": "Organization",
@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-ir-or-com-domain.webp\" type=\"image/webp\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }

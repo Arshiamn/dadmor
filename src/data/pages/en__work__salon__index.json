@@ -1,8 +1,8 @@
 {
   "path": "en/work/salon/index.html",
   "lang": "en",
-  "title": "Morvarid Beauty Salon | dadmor",
-  "description": "Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave…",
+  "title": "Morvarid beauty salon business plan | dadmor",
+  "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/salon/",
   "hreflang": {
     "fa": "https://dadmor.com/work/salon/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Morvarid Beauty Salon | dadmor",
-    "description": "Handover package for the Morvarid salon booking system: the project Scope document and the salon reception user guide, from booking and specialist calendars to leave…",
+    "title": "Morvarid beauty salon business plan | dadmor",
+    "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/salon/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,12 +21,51 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Morvarid beauty salon business plan",
+      "description": "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
+      "url": "https://dadmor.com/en/work/salon/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/salon/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Morvarid beauty salon business plan",
+          "item": "https://dadmor.com/en/work/salon/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Morvarid Beauty Salon</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Morvarid beauty salon business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

@@ -15,7 +15,7 @@
     "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
     "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
     "url": "https://dadmor.com/en/articles/ir-or-com-domain/",
-    "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+    "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
     "image:width": "1200",
     "image:height": "600",
     "locale": "en_US"
@@ -25,7 +25,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
-      "image": "https://dadmor.com/covers/cover-ir-or-com-domain.jpg",
+      "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
       "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
       "author": {
         "@type": "Organization",
@@ -152,7 +152,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-ir-or-com-domain.webp\" type=\"image/webp\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }

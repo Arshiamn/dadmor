@@ -18,7 +18,8 @@ What this does per file:
 
 Theme variables (defined in the app CSS):
   dark:  --lion-ink: #8c80ff; --lion-eyes: #00e676
-  light: --lion-ink: #3a3587; --lion-eyes: #3a3587  (owner: no green in light)
+  light: --lion-ink: #5f54e6; --lion-eyes: #008f4c  (owner 2026-12-08, Pale
+  Indigo palette 3; the 2026-11-28 "no green in light" rule is superseded)
 
 Mono variants are generated from the same files with var() replaced by a
 single colour (#111111 for mono-black, #ffffff for mono-white).
@@ -67,13 +68,13 @@ def process(text):
         f = fill.group(1).lower() if fill else ""
         tag = re.sub(r'\sfill="[^"]+"', "", tag)
         # The source tags are self-closed (<path ... />). Strip the WHOLE
-        # self-close (2 chars), not just the ">" — stripping 1 char left a
+        # self-close (2 chars), not just the ">", stripping 1 char left a
         # "/" in front of the new attributes, so the class/id/fill landed
         # OUTSIDE the tag: the eyes inherited the violet group fill and
         # had no .lion-eyes class, so no green and no glow (QA FAIL).
         # The rebuilt tag MUST stay self-closed ("/>"): ending it with a
         # bare ">" left the face path OPEN, so the eyes path nested INSIDE
-        # it in the HTML parse — and SVG does not render children of a
+        # it in the HTML parse, and SVG does not render children of a
         # <path>. The face rendered, the eyes never did (QA FAIL again,
         # 2026-11-05 23:28: blank face, no green pixels at all).
         base = tag[:-2] if tag.endswith('/>') else tag[:-1]
@@ -106,7 +107,7 @@ def process(text):
 def verify(text, name):
     n_circles = len(re.findall(r"<circle", text))
     # The eyes/face attributes must be INSIDE one well-formed SELF-CLOSED
-    # tag — a plain substring check passed the malformed '"/ class='
+    # tag, a plain substring check passed the malformed '"/ class='
     # version, and a bare ">" passed the tag-shaped check while leaving
     # the face path OPEN (the eyes nested inside it and never rendered).
     has_eyes = bool(re.search(r'<path[^>]*class="lion-eyes"[^>]*fill="var\(--lion-eyes\)"[^>]*/>', text))

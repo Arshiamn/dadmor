@@ -1,8 +1,8 @@
 {
   "path": "work/online-shop-docs/index.html",
   "lang": "fa",
-  "title": "فروشگاه اینترنتی آوا | dadmor",
-  "description": "بسته تحویل فروشگاه اینترنتی آوا: سند Scope پروژه و راهنمای کاربر مدیر فروشگاه، از ثبت سفارش و پرداخت تا آماده سازی و تحویل به پیک.",
+  "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
+  "description": "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/online-shop-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/online-shop-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "فروشگاه اینترنتی آوا | dadmor",
-    "description": "بسته تحویل فروشگاه اینترنتی آوا: سند Scope پروژه و راهنمای کاربر مدیر فروشگاه، از ثبت سفارش و پرداخت تا آماده سازی و تحویل به پیک.",
+    "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
+    "description": "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/online-shop-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">فروشگاه اینترنتی آوا</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری فروشگاه اینترنتی لیانا</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

@@ -1,6 +1,6 @@
 /* Search index for the Liquid Glass site search (components/SiteSearch).
-   Built entirely from the site's own data — the articles index, the
-   header's service nav and the pages manifest — in the visitor's
+   Built entirely from the site's own data, the articles index, the
+   header's service nav and the pages manifest, in the visitor's
    current language, so it can never drift from the published content.
    Items are plain data here; SiteSearch attaches each layer's icon. */
 
@@ -74,8 +74,8 @@ export function searchLayers(lang: Lang): SearchLayerData[] {
     if (p.lang !== lang || p.path === '404.html') continue
     const route = pagePath(p.path)
     /* Article details live in the articles layer; the six services in
-       the services layer. Everything else — home, articles index,
-       process, work, about, FAQ, contact, privacy, the two tools —
+       the services layer. Everything else, home, articles index,
+       process, work, about, FAQ, contact, privacy, the two tools,
        is listed here once. */
     if (/\/articles\/[^/]+\/$/.test(route)) continue
     if (serviceRoutes.has(route)) continue

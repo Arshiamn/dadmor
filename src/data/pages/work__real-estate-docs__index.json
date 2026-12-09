@@ -1,8 +1,8 @@
 {
   "path": "work/real-estate-docs/index.html",
   "lang": "fa",
-  "title": "آژانس املاک آشیانه | dadmor",
-  "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
+  "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
+  "description": "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/real-estate-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/real-estate-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "آژانس املاک آشیانه | dadmor",
-    "description": "بسته تحویل سامانه آژانس املاک آشیانه: سند Scope پروژه و راهنمای کاربر مشاور املاک، از آگهی ملک و جستجو تا درخواست بازدید و تخصیص مشاور.",
+    "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
+    "description": "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/real-estate-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">آژانس املاک آشیانه</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری مشاور املاک آشیانه</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

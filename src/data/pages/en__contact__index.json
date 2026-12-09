@@ -53,7 +53,19 @@
       ]
     },
     {
-      "t": "divider"
+      "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Other ways to reach us"
+        },
+        {
+          "t": "p",
+          "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
+        }
+      ]
     },
     {
       "t": "group",
@@ -78,7 +90,7 @@
                 },
                 {
                   "t": "p",
-                  "html": "Email: <a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a> · WhatsApp: <a href=\"https://wa.me/989391400826\" rel=\"noopener\" dir=\"ltr\">+98 939 140 0826</a>"
+                  "html": "Email: <a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a> · WhatsApp: <a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\" dir=\"ltr\">+989101865200</a>"
                 },
                 {
                   "t": "raw",
@@ -113,39 +125,24 @@
         },
         {
           "t": "group",
-          "class": "contact-side",
+          "class": "contact-steps",
           "blocks": [
             {
               "t": "heading",
               "level": 2,
-              "html": "Other ways to reach us"
+              "html": "What happens next"
             },
             {
               "t": "p",
-              "html": "For penetration testing, do not send technical system details or login details through any of these channels. We write the scope together first."
+              "html": "We reply within one working day."
             },
             {
-              "t": "group",
-              "class": "contact-steps",
-              "blocks": [
-                {
-                  "t": "heading",
-                  "level": 2,
-                  "html": "What happens next"
-                },
-                {
-                  "t": "p",
-                  "html": "We reply within one working day."
-                },
-                {
-                  "t": "list",
-                  "ordered": true,
-                  "items": [
-                    "We read your message.",
-                    "We set a time for a scoping conversation.",
-                    "We send a written proposal with the scope, deliverables and a fixed price."
-                  ]
-                }
+              "t": "list",
+              "ordered": true,
+              "items": [
+                "We read your message.",
+                "We set a time for a scoping conversation.",
+                "We send a written proposal with the scope, deliverables and a fixed price."
               ]
             }
           ]

@@ -13,7 +13,7 @@ export default function Page({ page, lang }: { page: PageData; lang: Lang }) {
   )
 }
 
-/* 404: v34 (owner order 2026-12-04) — an editorial composition, not
+/* 404: v34 (owner order 2026-12-04), an editorial composition, not
    the old centred card: ghost 404 + folio rule + Lalezar verdict +
    ruled exit index from the data blocks, with the halftone lion as
    the graphic counterweight in the grid's second column. The generic
@@ -21,11 +21,11 @@ export default function Page({ page, lang }: { page: PageData; lang: Lang }) {
    edge (QA FAIL) before p404-main existed.
    v33: the data carries BOTH language blocks (p404-fa + p404-en), so
    both h1s rendered (double h1, R-39). Only the block matching the
-   current route's language renders now — /en/* shows EN, everything
+   current route's language renders now, /en/* shows EN, everything
    else FA. The static 404.html is prerendered from '/__not-found__'
    (not /en), so it carries the FA block.
    The exit index's search row is a raw-HTML button ([data-open-search]
-   in 404.json); this delegated handler summons the header search —
+   in 404.json); this delegated handler summons the header search,
    the header's own .search-toggle click, with the Ctrl+K keydown the
    header listens for as the fallback. */
 export function NotFound({ page }: { page: PageData }) {

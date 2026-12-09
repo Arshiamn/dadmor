@@ -1,4 +1,4 @@
-/* Service finder (prototype) — React port of the v4 logic (main.js),
+/* Service finder (prototype), React port of the v4 logic (main.js),
    weights unchanged: 6 questions -> 1 primary + 1 secondary service.
    "security" maps to the security self-check tool, not a service page. */
 import { useMemo, useState } from 'react'
@@ -61,7 +61,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
     if (!keys.length) return null
     const primary = keys[0]
     /* The Stage B spec promises 1 primary + 1 secondary, but some answer
-       sets weight only ONE service (e.g. security alone) — then keys[1] is
+       sets weight only ONE service (e.g. security alone), then keys[1] is
        undefined and the second card never renders (QA FAIL). The weights
        themselves stay exactly as v4; only when no second service has any
        weight, the closest companion service is shown as the second

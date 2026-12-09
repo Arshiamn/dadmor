@@ -1,4 +1,4 @@
-/* Page components, lazy flavour — used by the client build only.
+/* Page components, lazy flavour, used by the client build only.
    Each route family is its own chunk, so a visitor downloads only the
    components for the page they are on (performance order 2026-12-03):
    the home hero + canvas wiring, the three tool apps and the generic
@@ -6,7 +6,7 @@
    The components are resolved through a small cache, NOT React.lazy:
    boot (main.tsx) awaits loadPageComponent() for the landing route in
    parallel with the page data, so the first render is complete and
-   synchronous — a Suspense fallback here would blank the prerendered
+   synchronous, a Suspense fallback here would blank the prerendered
    main for a frame and hand back every layout-shift point the split
    was meant to save. Later navigations load through the same cache
    behind the shell's existing empty-main placeholder. The server
@@ -43,7 +43,7 @@ function load(kind: PageKind): Promise<AnyComponent> {
     pending.set(kind, p)
     /* A settled promise must not stay in the pending map (bug fix
        2026-12-04): a REJECTED import left here poisoned the route for
-       the whole session — one failed Home chunk at logo-click time
+       the whole session, one failed Home chunk at logo-click time
        made every later visit to the homepage render an empty main
        (navbar + footer only) until a full reload, because callers
        kept being handed the same cached rejection. */
@@ -67,7 +67,7 @@ export function loadPageComponent(kind: PageKind): Promise<AnyComponent> {
   return load(kind).catch(() =>
     /* One retry: the failed attempt cleared its pending entry above,
        so this is a genuinely fresh import, not the cached rejection.
-       If the retry also fails, the rejection propagates — the shell
+       If the retry also fails, the rejection propagates, the shell
        (App.tsx) falls back to a full document navigation to the
        target route, the path that already works. The old behaviour
        (resolving to a null-render component) mounted an empty body

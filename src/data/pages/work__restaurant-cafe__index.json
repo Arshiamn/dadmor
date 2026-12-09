@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "سفره",
+      "description": "سفره یک رستوران کافه کامل است: منوی دیجیتال با عکس و قیمت هر غذا، رزرو میز با انتخاب روز و ساعت، و سفارش آنلاین با پیگیری سفارش، همه در یک دنیای گرم و اشتها آور.",
+      "url": "https://dadmor.com/work/restaurant-cafe/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/restaurant-cafe/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "سفره",
+          "item": "https://dadmor.com/work/restaurant-cafe/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

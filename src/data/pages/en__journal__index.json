@@ -1,0 +1,52 @@
+{
+  "path": "en/journal/index.html",
+  "lang": "en",
+  "title": "dadmor journal moved to articles | dadmor",
+  "description": "The dadmor journal has moved to the articles section; you are being redirected to the articles page.",
+  "canonical": "https://dadmor.com/en/articles/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/",
+    "en": "https://dadmor.com/en/articles/",
+    "x-default": "https://dadmor.com/articles/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "dadmor journal moved to articles | dadmor",
+    "description": "The dadmor journal has moved to the articles section; you are being redirected to the articles page.",
+    "url": "https://dadmor.com/en/articles/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [],
+  "redirect": "https://dadmor.com/en/articles/",
+  "noindex": true,
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li aria-current=\"page\">Journal</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>The journal moved to articles</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "If you are not redirected automatically, <a href=\"/en/articles/\">go to the articles page</a>."
+        }
+      ]
+    }
+  ]
+}

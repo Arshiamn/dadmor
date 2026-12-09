@@ -1,8 +1,8 @@
 {
   "path": "en/work/clinic/index.html",
   "lang": "en",
-  "title": "Labkhand Dental Clinic | dadmor",
-  "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+  "title": "Labkhand dental clinic business plan | dadmor",
+  "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
   "canonical": "https://dadmor.com/en/work/clinic/",
   "hreflang": {
     "fa": "https://dadmor.com/work/clinic/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Labkhand Dental Clinic | dadmor",
-    "description": "Handover package for the Labkhand clinic appointment system: the project Scope document and the reception user guide, from booking an appointment to the waiting list…",
+    "title": "Labkhand dental clinic business plan | dadmor",
+    "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
     "url": "https://dadmor.com/en/work/clinic/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,12 +21,51 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Labkhand dental clinic business plan",
+      "description": "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
+      "url": "https://dadmor.com/en/work/clinic/",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/clinic/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://dadmor.com/en/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Labkhand dental clinic business plan",
+          "item": "https://dadmor.com/en/work/clinic/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Labkhand Dental Clinic</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Labkhand dental clinic business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

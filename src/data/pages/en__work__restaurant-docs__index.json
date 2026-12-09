@@ -1,8 +1,8 @@
 {
   "path": "en/work/restaurant-docs/index.html",
   "lang": "en",
-  "title": "Aftab Cafe Restaurant | dadmor",
-  "description": "Handover package for the Aftab cafe restaurant system: the project Scope document and the reception and waiter user guide, from the digital menu and table reservations to online orders and kitchen tickets.",
+  "title": "Sofreh restaurant business plan | dadmor",
+  "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
   "canonical": "https://dadmor.com/en/work/restaurant-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/restaurant-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Aftab Cafe Restaurant | dadmor",
-    "description": "Handover package for the Aftab cafe restaurant system: the project Scope document and the reception and waiter user guide, from the digital menu and table reservations to online orders and kitchen tickets.",
+    "title": "Sofreh restaurant business plan | dadmor",
+    "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
     "url": "https://dadmor.com/en/work/restaurant-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Aftab Cafe Restaurant</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Sofreh restaurant business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

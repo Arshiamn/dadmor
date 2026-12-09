@@ -4,7 +4,7 @@
    Each route gets its own index.html with the right lang/dir, title, meta
    description, canonical, hreflang, OG tags and JSON-LD, so the site works
    with JS disabled; published CMS pages receive the same SEO metadata. */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -42,7 +42,7 @@ const template = readFileSync(join(DIST, 'index.html'), 'utf-8')
 
 /* Modulepreload map (performance, 2026-12-03): page components and
    page data are per-route chunks now, discovered by the client only
-   after the main bundle executes — on a slow link that serial chain
+   after the main bundle executes, on a slow link that serial chain
    cost more than the bytes themselves (measured: the second wave
    landed ~2.3s after the bundle on the throttled lab profile). The
    Vite manifest names each route's chunks, so the prerenderer can
@@ -112,13 +112,18 @@ for (const p of pages) {
   const route = pagePath(p.path)
   const jsonFile = p.path.replace(/\//g, '__').replace('.html', '.json')
   const dataRoot = p.cms ? CMS_DIR : PAGES_DIR
-  const data = JSON.parse(readFileSync(join(dataRoot, jsonFile), 'utf-8'))
+  const jsonPath = join(dataRoot, jsonFile)
+  const data = JSON.parse(readFileSync(jsonPath, 'utf-8'))
   if (route !== '/404.html' && !data.noindex) {
     const articleSchema = (data.jsonld || []).find((item) => item?.['@type'] === 'Article')
-    // lastmod for every indexable route (SEO batch 2026-12-08): article
-    // schema dates first, then an explicit page lastmod, then the last
-    // full-content merge date for the standing pages.
-    const lastmod = articleSchema?.dateModified || articleSchema?.datePublished || data.lastmod || '2026-12-07'
+    // Articles keep their JSON-LD dates; every other sitemap entry falls
+    // back to the page JSON file's modification time, YYYY-MM-DD like the
+    // articles. Caveat: mtime resets on a fresh checkout, so lastmod reads
+    // as the checkout date until the file is next edited.
+    const lastmod =
+      articleSchema?.dateModified ||
+      articleSchema?.datePublished ||
+      statSync(jsonPath).mtime.toISOString().slice(0, 10)
     sitemapEntries.push({ loc: data.canonical || `https://dadmor.com${route}`, lastmod, hreflang: data.hreflang || {} })
   }
   const head = headFor(data, route)
@@ -133,7 +138,7 @@ for (const p of pages) {
   // Font preloads are language-conditional: index.html carries both
   // languages' text + display faces (Vazirmatn / Inter, Lalezar
   // Arabic / Latin), and each page keeps only its own language's
-  // pair — an FA page never renders the Latin faces nor an EN page
+  // pair, an FA page never renders the Latin faces nor an EN page
   // the Arabic ones, so the other language's preloads would only
   // compete with real content.
   const dropFonts =
@@ -158,9 +163,16 @@ for (const p of pages) {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
     const robots = data.noindex ? '    <meta name="robots" content="noindex" />\n' : ''
+    // Redirect pages (data.redirect): a repo-level redirect, not a 301,
+    // the prerenderer emits a meta refresh to the target, with the
+    // canonical already pointing at it (see headFor). A server-level 301
+    // in nginx is the proper fix when server access is available.
+    const refresh = data.redirect
+      ? `    <meta http-equiv="refresh" content="0; url=${esc(data.redirect)}" />\n`
+      : ''
     out = out.replace(
       '</head>',
-      `${robots}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
+      `${robots}${refresh}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
     )
   }
   out = out.replace('<div id="root"></div>', `<div id="root">${html}</div>`)

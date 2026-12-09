@@ -53,7 +53,19 @@
       ]
     },
     {
-      "t": "divider"
+      "t": "group",
+      "class": "container contact-side",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "راه های دیگر"
+        },
+        {
+          "t": "p",
+          "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه ها نفرستید. اول Scope را با هم می نویسیم."
+        }
+      ]
     },
     {
       "t": "group",
@@ -78,7 +90,7 @@
                 },
                 {
                   "t": "p",
-                  "html": "ایمیل: <a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a> · WhatsApp: <a href=\"https://wa.me/989391400826\" rel=\"noopener\" dir=\"ltr\">+98 939 140 0826</a>"
+                  "html": "ایمیل: <a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a> · WhatsApp: <a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\" dir=\"ltr\">+989101865200</a>"
                 },
                 {
                   "t": "raw",
@@ -113,39 +125,24 @@
         },
         {
           "t": "group",
-          "class": "contact-side",
+          "class": "contact-steps",
           "blocks": [
             {
               "t": "heading",
               "level": 2,
-              "html": "راه‌های دیگر"
+              "html": "چه اتفاقی بعد می افتد"
             },
             {
               "t": "p",
-              "html": "برای تست نفوذ، جزئیات فنی سیستم یا اطلاعات ورود را در هیچ کدام از این راه‌ها نفرستید. اول Scope را با هم می‌نویسیم."
+              "html": "در یک روز کاری پاسخ می دهیم."
             },
             {
-              "t": "group",
-              "class": "contact-steps",
-              "blocks": [
-                {
-                  "t": "heading",
-                  "level": 2,
-                  "html": "چه اتفاقی بعد می افتد"
-                },
-                {
-                  "t": "p",
-                  "html": "در یک روز کاری پاسخ می دهیم."
-                },
-                {
-                  "t": "list",
-                  "ordered": true,
-                  "items": [
-                    "پیام تان را می خوانیم.",
-                    "برای گفت وگوی Scope وقت می گذاریم.",
-                    "پیشنهاد کتبی با Scope، خروجی ها و قیمت ثابت می فرستیم."
-                  ]
-                }
+              "t": "list",
+              "ordered": true,
+              "items": [
+                "پیام تان را می خوانیم.",
+                "برای گفت وگوی Scope وقت می گذاریم.",
+                "پیشنهاد کتبی با Scope، خروجی ها و قیمت ثابت می فرستیم."
               ]
             }
           ]

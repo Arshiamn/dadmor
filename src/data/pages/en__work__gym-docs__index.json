@@ -1,8 +1,8 @@
 {
   "path": "en/work/gym-docs/index.html",
   "lang": "en",
-  "title": "Tavan Gym | dadmor",
-  "description": "Handover package for the Tavan gym system: the project Scope document and the gym reception user guide, from memberships and class bookings to trainers and payments.",
+  "title": "Tavan gym business plan | dadmor",
+  "description": "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
   "canonical": "https://dadmor.com/en/work/gym-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/gym-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Tavan Gym | dadmor",
-    "description": "Handover package for the Tavan gym system: the project Scope document and the gym reception user guide, from memberships and class bookings to trainers and payments.",
+    "title": "Tavan gym business plan | dadmor",
+    "description": "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
     "url": "https://dadmor.com/en/work/gym-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tavan Gym</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/work/\">Work</a></li><li aria-current=\"page\">Tavan gym business plan</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

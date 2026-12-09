@@ -1,39 +1,55 @@
-/* Hero — word-level typing tagline, breathing lion, living 3D canvas.
+/* Hero, word-level typing tagline, breathing lion, aurora.
    Typing is WORD-level for Persian (never split a Persian word into
-   characters — joining breaks). The h1 words reveal one by one with a
-   caret; the glitch scheduler (lib/glitch) takes over after. */
-import { Fragment, Suspense, lazy, useEffect, useState } from 'react'
+   characters, joining breaks). The h1 words reveal one by one with a
+   caret; the glitch scheduler (lib/glitch) takes over after.
+
+   Hero 03 only (2026-12-08, owner order - after viewing the preview
+   on his iPhone he removed 01 and 07):
+     03 aurora - violet/green aurora ribbons + light streaks flowing
+        BEHIND the logo as a real WebGL2 GLSL shader (HeroAurora,
+        shader-lab proven: 7 fBm ribbon bands with bright cores,
+        3 razor streaks, 2 bokeh layers, pointer parallax by depth).
+   Removed the same day:
+     01 dot-field - the lion's assemble entrance (per-circle scatter,
+        eyes igniting last at ~2.2s) and the ambient 2D dot-field
+        canvas (HeroDotField). The lion is now the static halftone-dot
+        logo, all dots at full opacity - no entrance, no scatter.
+     07 liquid glass - the WebGL2 shader lens over the lion's face
+        (HeroLens) and the hidden still image that fed it.
+   Why the eyes are fixed by this removal (owner bug report: the
+   logo's eyes rendered too small on his phone): the assemble owned
+   the eyes' transform - `lion-eyes-in` scaled them from 0.3, with a
+   2200ms delay and `both` fill, so they sat at 30% size for the
+   first 2.2s of every hero mount AND shrank back to 30% for another
+   2.2s on every theme flip (the animation list changes with the
+   theme, restarting the one-shot); and the lens refracted the eyes
+   ~17% smaller than the SVG on mobile (measured). With both gone
+   nothing scales the eyes any more: they render at their natural
+   SVG size (28.5 x 19.8 user units each) with the breathing glow
+   only - exactly as in the v27 hero the owner was happy with.
+   Cyberpunk HUD: typographic/data overlays ONLY - a status line, a
+   live pointer-coordinate readout, a hex stream and a scanline.
+   NO boxes, NO borders, NO panels around text or the lion (the
+   owner explicitly hates framing/boxing in the hero, especially on
+   mobile).
+   The lion and its breathing are EXACTLY as before (HeroLion.tsx,
+   v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms -
+   do NOT touch). The holographic foil stays. No element in the hero
+   carries a `view-transition-name`, and the aurora canvas re-reads
+   its theme colours on every data-theme change, so the hero survives
+   the ink-bleed theme transition intact. */
+import { Fragment, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
+import HeroAurora from './HeroAurora'
 
-/* The 3D canvas is lazy-loaded: three.js splits out of the main bundle
-   into its own chunk. Since the 2026-12-03 performance order it also
-   MOUNTS conditionally (see the effect below): the hero text is the
-   LCP element and must paint from the prerendered HTML + CSS alone,
-   so the canvas starts the moment that paint has happened (LCP
-   trigger), over the instant CSS backdrop, and weak devices never
-   fetch it at all — they keep the static lion + CSS aurora hero. On
-   a capable device the canvas, once mounted, is the same scene as
-   always. */
-const HeroCanvas = lazy(() => import('./HeroCanvas'))
-
-/* Cheap WebGL probe, mirroring the one inside HeroCanvas: if no WebGL
-   context can be created, the canvas chunk (the heaviest file on the
-   site) is not even fetched. */
-function probeWebGL(): boolean {
-  try {
-    const c = document.createElement('canvas')
-    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
-    if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext()
-    return !!gl
-  } catch {
-    return false
-  }
-}
-
-export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang; dark: boolean }) {
+/* `dark` is passed by the parent (Home) but not read here any more:
+   the aurora shader reads the theme from CSS variables, so the hero
+   no longer needs the prop - it stays in the type so the call site
+   (`<Hero … dark={dark} />`) keeps compiling. */
+export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
   const words = hero.h1_text.split(/\s+/).filter(Boolean)
   // The accent phrase is the verb: FA «می ماند» is TWO space-separated
@@ -44,7 +60,7 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // The h1 typing entrance is CSS-only (v27, owner order 2026-11-06).
   // It used to be React state: the server rendered all words visible
   // while the client started at shown=0, so hydration ERASED the
-  // prerendered title and typed it back in — on every refresh the full
+  // prerendered title and typed it back in, on every refresh the full
   // title flashed, vanished, and re-appeared word by word (the hero
   // flicker). The words are now always rendered visible in the HTML
   // (good for SEO / no-JS) and the staggered fade-in is a CSS animation
@@ -54,62 +70,42 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // 2026-11-28) so the full headline reads complete within ~0.8s.
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
-  const [canvasReady, setCanvasReady] = useState(false)
+  const sectionRef = useRef<HTMLElement | null>(null)
+  /* Live pointer-coordinate readout for the HUD (written straight
+     into the span's textContent, never React state). */
+  const coordsRef = useRef<HTMLSpanElement | null>(null)
+  /* Shared pointer for the aurora shader: one normalised -1..1 ref,
+     hero-relative (x: left -1 → right +1; y: bottom -1 → top +1, the
+     lab component's convention). The shader lerps it internally, so
+     raw writes are fine. */
+  const pointerRef = useRef<{ x: number; y: number } | null>({ x: 0, y: 0 })
 
-  // Canvas mount (performance order 2026-12-03, trigger revised the
-  // same night on owner report): the site must come up at full speed
-  // on the weakest phones first, so the canvas stays gated — but the
-  // first version's trigger (window load + idle callback) landed the
-  // dot field many seconds after the text on a real connection,
-  // which read as broken ("the animations behind the hero load
-  // late"). The trigger is now the hero text's own paint: a buffered
-  // Largest-Contentful-Paint observer fires the moment the subtitle
-  // has painted (for a prerendered page that entry already exists
-  // when this effect runs, so the chunk starts downloading at once —
-  // but never BEFORE the text is on screen, so the three.js download
-  // and parse still never compete with the LCP paint). A 1500ms
-  // backstop covers browsers without the LCP API. The canvas then
-  // fades in over the static lion + CSS backdrop on its first
-  // rendered frame (.is-ready in HeroCanvas), so there is no pop.
-  // Gates — the canvas never starts when: reduced motion is on, the
-  // connection is data-saver, the device reports <= 2 CPU cores or
-  // <= 2 GB of memory, or WebGL is unavailable. Those visitors keep
-  // the static hero (lion + CSS backdrop), which is the designed
-  // no-WebGL fallback.
+  // Shared pointer writer: one hero-relative pointermove feeds the
+  // aurora parallax, the tilt and the HUD readout (each through its
+  // own effect below). Any pointer type: the lab shader falls back
+  // to its own window listener only when no pointerRef is passed,
+  // and here one always is.
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const nav = navigator as Navigator & {
-      deviceMemory?: number
-      connection?: { saveData?: boolean }
+    const heroEl = sectionRef.current
+    if (!heroEl) return
+    const onMove = (e: PointerEvent) => {
+      const r = heroEl.getBoundingClientRect()
+      if (r.width === 0 || r.height === 0) return
+      if (!pointerRef.current) pointerRef.current = { x: 0, y: 0 }
+      pointerRef.current.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1))
+      pointerRef.current.y = Math.max(-1, Math.min(1, 1 - ((e.clientY - r.top) / r.height) * 2))
     }
-    if (nav.connection?.saveData) return
-    if (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2) return
-    if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
-    if (!probeWebGL()) return
-    let on = true
-    let started = false
-    let timer: number | undefined
-    let po: PerformanceObserver | null = null
-    const start = () => {
-      if (!on || started) return
-      started = true
-      if (timer !== undefined) window.clearTimeout(timer)
-      if (po) po.disconnect()
-      setCanvasReady(true)
+    const onLeave = () => {
+      if (pointerRef.current) {
+        pointerRef.current.x = 0
+        pointerRef.current.y = 0
+      }
     }
-    try {
-      po = new PerformanceObserver((list) => {
-        if (list.getEntries().length > 0) start()
-      })
-      po.observe({ type: 'largest-contentful-paint', buffered: true })
-    } catch {
-      po = null
-    }
-    timer = window.setTimeout(start, 1500)
+    heroEl.addEventListener('pointermove', onMove)
+    heroEl.addEventListener('pointerleave', onLeave)
     return () => {
-      on = false
-      if (timer !== undefined) window.clearTimeout(timer)
-      if (po) po.disconnect()
+      heroEl.removeEventListener('pointermove', onMove)
+      heroEl.removeEventListener('pointerleave', onLeave)
     }
   }, [])
 
@@ -118,11 +114,11 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
   // travels with the turn, so the material reads as holographic foil.
   // v12 (owner order 2026-11-06 01:04: stronger + faster mouse response):
   // tilt ±6deg -> ±10deg. v13: px/py are computed relative to the LION
-  // itself, not the whole hero — over the lion (near the hero's centre)
+  // itself, not the whole hero, over the lion (near the hero's centre)
   // the hero-relative px was small, so the tilt only ever reached ~2-3deg
   // (v12 QA). Now hovering the lion spans the full ±10deg. Fine pointer
   // only; the tilt is on .lion-stack so it never fights the GSAP scale
-  // on .hero-lion. No CSS transition on the transform — the tilt follows
+  // on .hero-lion. No CSS transition on the transform, the tilt follows
   // the pointer immediately.
   useEffect(() => {
     if (window.matchMedia('(pointer: fine)').matches === false) return
@@ -149,21 +145,58 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
     }
   }, [])
 
+  // HUD pointer-coordinate readout: a rAF-throttled direct DOM write
+  // (no React state, no re-render per mouse move). Fine pointer only.
+  useEffect(() => {
+    if (window.matchMedia('(pointer: fine)').matches === false) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const heroEl = sectionRef.current
+    const span = coordsRef.current
+    if (!heroEl || !span) return
+    const rafBox = { current: 0 }
+    const onMove = (e: PointerEvent) => {
+      if (rafBox.current) return
+      rafBox.current = requestAnimationFrame(() => {
+        rafBox.current = 0
+        const r = heroEl.getBoundingClientRect()
+        const x = Math.round(e.clientX - r.left)
+        const y = Math.round(e.clientY - r.top)
+        span.textContent = `X ${String(x).padStart(4, '0')} · Y ${String(y).padStart(4, '0')}`
+      })
+    }
+    heroEl.addEventListener('pointermove', onMove)
+    return () => {
+      if (rafBox.current) cancelAnimationFrame(rafBox.current)
+      heroEl.removeEventListener('pointermove', onMove)
+    }
+  }, [])
+
   const sub = hero.paragraphs[1] ?? ''
   const statsHtml = hero.paragraphs[2] ?? ''
   const brandHtml = hero.paragraphs[3] ?? ''
 
   return (
-    <section className="hero container">
-      {/* Instant CSS backdrop: the animated canvas is lazy-loaded, so
-          this violet glow + dot field is what the hero shows on the very
-          first paint — the background never appears late or empty. */}
-      <div className="hero-backdrop" aria-hidden="true" />
-      {canvasReady ? (
-        <Suspense fallback={null}>
-          <HeroCanvas dark={dark} />
-        </Suspense>
-      ) : null}
+    <section className="hero container" ref={sectionRef} data-hero>
+      {/* 03 aurora (far layer): the WebGL2 shader canvas (HeroAurora,
+          shader-lab) plus a static CSS fallback glow that paints on
+          the very first frame, so the hero is never empty while the
+          shader mounts, and is the whole aurora when WebGL2 is
+          unavailable (the lab component renders nothing then). */}
+      <div className="hero-backdrop" aria-hidden="true">
+        <span className="aurora-glow" />
+        <HeroAurora className="hero-aurora" pointerRef={pointerRef} />
+      </div>
+      {/* Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
+          no borders, no panels around text or the lion. */}
+      <div className="hero-hud" aria-hidden="true">
+        <span className="hero-hud-coords">
+          <span ref={coordsRef}>X 0000 · Y 0000</span>
+        </span>
+        <span className="hero-hud-hex">
+          8C80FF · 00FF41 · B7A6FF · 0B0A14 · 00E676 · 5F54E6
+        </span>
+      </div>
+      <div className="hero-scanline" aria-hidden="true" />
       <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
         {hero.eyebrow ? <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p> : null}
@@ -175,7 +208,7 @@ export default function Hero({ page, lang, dark }: { page: PageData; lang: Lang;
           {words.map((w, i) => (
             <Fragment key={i}>
               {/* The accent phrase is the verb: «می ماند» / "lasts." is
-                  violet; the middle word («که» / "that") is NOT — the v4
+                  violet; the middle word («که» / "that") is NOT, the v4
                   nth-child(odd/even) alternation coloured every even word
                   (so «که» was purple). Owner order 2026-11-06. FA «می ماند»
                   is two words (see accentWords above), so both are violet. */}

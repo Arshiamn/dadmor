@@ -1,8 +1,8 @@
 {
   "path": "work/gym-docs/index.html",
   "lang": "fa",
-  "title": "باشگاه توان | dadmor",
-  "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
+  "title": "برنامه تجاری باشگاه توان | dadmor",
+  "description": "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
   "canonical": "https://dadmor.com/work/gym-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/gym-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "باشگاه توان | dadmor",
-    "description": "بسته تحویل سامانه باشگاه توان: سند Scope پروژه و راهنمای کاربر پذیرش باشگاه، از عضویت و رزرو کلاس تا مربی ها و پرداخت.",
+    "title": "برنامه تجاری باشگاه توان | dadmor",
+    "description": "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
     "url": "https://dadmor.com/work/gym-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">باشگاه توان</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری باشگاه توان</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

@@ -5,7 +5,7 @@
 /* ---- B8: the stray lines are GONE. The HUD corner brackets (.hud::before /
    .hud::after) are the L-shaped lines the owner reported (top-start corner
    sits top-right in RTL, right under the header logo; bottom-end corner sits
-   bottom-left). They are removed entirely — no hud class is rendered. ---- */
+   bottom-left). They are removed entirely, no hud class is rendered. ---- */
 .hud::before,
 .hud::after {
   display: none !important;
@@ -78,7 +78,7 @@ h2 {
   z-index: -1;
 }
 /* The FA/EN + moon/sun hover must NOT draw a box-shadow rectangle
-   (owner order 2026-11-06 00:49): no border, no box — only the glyph
+   (owner order 2026-11-06 00:49): no border, no box, only the glyph
    itself glows, like the other menu buttons (text-shadow, legacy.css). */
 .theme-toggle:hover,
 .lang-switch a:hover {
@@ -96,7 +96,7 @@ h2 {
    but the eyes are the signature green with their own soft glow pulse
    (owner 2026-11-28; the light eye shade lives in tokens.css).
    v15 (2026-11-06 06:49, owner order): the face blobs (.lion-face,
-   53 subpaths) never faded, so only SOME dots seemed to pulse — the
+   53 subpaths) never faded, so only SOME dots seemed to pulse, the
    face now breathes with the dots, ALL of them fade and brighten
    together. ---- */
 :root[data-theme="dark"] .lion-breathing .lion-dots,
@@ -108,16 +108,16 @@ h2 {
 }
 @keyframes lion-breathe {
   /* v17 (2026-11-06 07:12, owner order): the fade was too subtle
-     (trough 0.62) to read as a breath — the WHOLE lion (dots + face)
+     (trough 0.62) to read as a breath, the WHOLE lion (dots + face)
      must clearly dim and then brighten, uniformly. Trough is now 0.35. */
   0%, 100% { opacity: 0.35; }
   50% { opacity: 1; }
 }
 @keyframes lion-eyes-glow {
-  /* v15 (2026-11-06 06:47, owner order): the pulse was barely visible —
+  /* v15 (2026-11-06 06:47, owner order): the pulse was barely visible,
      the eyes must shine MUCH more at the peak. Trough is dimmer and
      tighter, peak is far brighter with a wide halo (3 stacked
-     drop-shadows). Still glow/brightness only — never a blink, never
+     drop-shadows). Still glow/brightness only, never a blink, never
      position/scale. Eyes are Matrix green (#00ff41) now.
      v17 (2026-11-06 07:12, owner order): the eyes STILL do not shine
      enough, and the fade must be uniform with the rest of the lion.
@@ -184,13 +184,13 @@ h2 {
   filter: drop-shadow(-4px 0 rgba(0, 230, 118, 0.6)) drop-shadow(4px 0 rgba(140, 128, 255, 0.6));
 }
 
-/* ---- Boot sweep (E2): the .js-anim gate from v4 is dropped — React owns
+/* ---- Boot sweep (E2): the .js-anim gate from v4 is dropped, React owns
    the class now, and the hook adds .run at 700ms. ---- */
 .hero-boot-sweep.run {
   animation: dadmor-scan 700ms var(--ease-out-signature) both;
 }
 
-/* ---- B7: marquee dot strip — seamless by construction. The legacy
+/* ---- B7: marquee dot strip, seamless by construction. The legacy
    ::before/::after layers are disabled; the React DotStream renders two
    identical tracks and animates translateX(-50%). ---- */
 .dot-divider::before,
@@ -205,7 +205,7 @@ h2 {
   height: var(--divider-height);
   /* Faint violet wash so the strip reads as a band even where no dot
      happens to be at peak brightness (QA 2026-11-05 23:28: the field
-     read as empty in screenshots — the dots were rendering but too
+     read as empty in screenshots, the dots were rendering but too
      dim/small to see). */
   background: color-mix(in srgb, var(--color-primary) 8%, transparent);
 }
@@ -213,7 +213,7 @@ h2 {
   background: color-mix(in srgb, var(--color-primary) 6%, transparent);
 }
 /* ---- LIVING MARQUEE (rebuilt 2026-11-05 23:55, owner order) ----
-   v3: the field is STATIC — one fixed row-set, no translating track.
+   v3: the field is STATIC, one fixed row-set, no translating track.
    v2's track (two identical 2880px tiles, 30s loop) still read as empty
    for ~20s of each cycle in screenshots, and the cause could not be
    isolated to the track. A static field can never translate away, so
@@ -248,7 +248,7 @@ h2 {
   animation: dot-pulse calc(var(--d, 3s) * var(--pulse, 1)) ease-in-out infinite;
   animation-delay: var(--dl, 0ms);
 }
-/* Size cycle (8) — bigger than the first version: 3-6px dots on
+/* Size cycle (8), bigger than the first version: 3-6px dots on
    near-black read as empty in screenshots; 5-8px read as a field. */
 .marquee-dot:nth-child(8n+1) { --s: 5px; }
 .marquee-dot:nth-child(8n+2) { --s: 6px; }
@@ -280,7 +280,7 @@ h2 {
 .marquee-row:nth-child(3) .marquee-dot::after {
   animation-delay: calc(var(--dl, 0ms) + 1300ms);
 }
-/* Live (green) dots, middle row only — the green rule: green is the
+/* Live (green) dots, middle row only, the green rule: green is the
    live/verified signal, never decoration. */
 .marquee-row:nth-child(2) .marquee-dot:nth-child(24n+1) {
   --dot-bg: var(--color-live);
@@ -318,12 +318,13 @@ h2 {
   50% { opacity: 1; transform: scale(1.15); }
 }
 
-/* v32 (2026-11-06): the theme wave is BACK (see legacy.css). The
-   dangling `::view-transition-old(root),` selector left by the v27
-   deletion stays removed — it had silently merged with the
-   :focus-visible rule below. The wave rules themselves live only in
-   legacy.css (single source of truth, 1400ms, origin from --wave-x /
-   --wave-y set by App.tsx from the toggle button). */
+/* 2026-12-08: the theme change is a faithful WebGL2 ink-bleed port
+   (codemure-official/ink-bleed-theme-changer, MIT, html2canvas viewport
+   snapshots + GSAP-driven ink shader, src/lib/ink-bleed/). The rules live
+   in legacy.css (overlay canvas, freeze class, CSS fallback), this file
+   holds no ink rules. The clip-path approximation is gone; the wave
+   itself stays preserved verbatim in
+   src/styles/wave-theme-transition.preserved.css. */
 
 /* ---- Focus: the 3px ring is never replaced by glow. ---- */
 :focus-visible {
@@ -334,7 +335,7 @@ h2 {
 /* ---- v5.1 QA fixes (2026-11-05) ----
    (a) Header CTA text: .nav-links a (0,1,1) beats .btn-primary (0,1,0),
        so in light mode the CTA text took --color-foreground (near-black)
-       on an indigo background — invisible. This override restores the
+       on an indigo background, invisible. This override restores the
        button's own foreground colour in both themes and states. */
 .nav-links a.btn-primary,
 .nav-links a.btn-primary:hover {
@@ -423,13 +424,13 @@ h2 {
 }
 
 /* ================================================================
-   Owner bug list, 2026-11-05 21:37 — every item addressed here.
+   Owner bug list, 2026-11-05 21:37, every item addressed here.
    ================================================================ */
 
-/* ---- (1) HERO LION — the containing-block trap. Legacy put a glow
+/* ---- (1) HERO LION, the containing-block trap. Legacy put a glow
    filter on .hero-lion-svg, which in v5 is a <span> wrapping the inline
    <svg>. A filter makes the span the containing block for its absolute
-   child — but the span had no size (its only child is absolute), so the
+   child, but the span had no size (its only child is absolute), so the
    svg resolved against a 0x0 box and the lion rendered invisible. The
    span now fills its sized parent (.lion-stack, position:relative, 312px),
    so the filter is harmless and the E2 glow stays. ---- */
@@ -467,7 +468,7 @@ h2 {
   text-shadow: 0 1px 12px rgba(246, 244, 239, 0.75);
 }
 
-/* ---- (3) BRAND LOCKUP — one lion + the correct wordmark. LionWord used
+/* ---- (3) BRAND LOCKUP, one lion + the correct wordmark. LionWord used
    to inline the FULL logo SVG (lion + wordmark) into the wordmark's wide
    box, so the header showed TWO lions and the wordmark squashed to
    "dadn r". The brand now uses LionWordmark (the wordmark-only SVG,
@@ -476,14 +477,14 @@ h2 {
   flex: none;
 }
 
-/* ---- (4) LINKS — a special style with its own animation, not plain text.
+/* ---- (4) LINKS, a special style with its own animation, not plain text.
    Service/about links become pills: bold, soft background, border, and on
    hover they grow (scale 1.05), fill violet and glow, with a
    direction-aware arrow. In-text links get one continuous thin (1px)
-   underline — skip-ink off so the line runs unbroken under the Persian
+   underline, skip-ink off so the line runs unbroken under the Persian
    letterforms (owner report 2026-12-04: the old bold 2px line broke
    into chunky segments per word; her ruling was a clean thin line or
-   none) — and a tinted background on hover. Footer links get a bolder
+   none), and a tinted background on hover. Footer links get a bolder
    weight and grow slightly on hover. ---- */
 .service-link {
   display: inline-flex;
@@ -551,7 +552,7 @@ main li a:not(.btn):not(.service-link):not(.channel-pill):hover {
   color: var(--color-primary-bright);
 }
 
-/* ---- (5) CHANNEL PILLS — Telegram / WhatsApp / Email with their designed
+/* ---- (5) CHANNEL PILLS, Telegram / WhatsApp / Email with their designed
    icons, used in the footer AND on the contact page AND under the home
    contact strip (not footer-only). ---- */
 .channel-row {
@@ -592,12 +593,12 @@ main li a:not(.btn):not(.service-link):not(.channel-pill):hover {
   margin-block: var(--space-3) var(--space-5);
 }
 
-/* Band letters (S/M/L) in RTL — the correct rendering.
+/* Band letters (S/M/L) in RTL, the correct rendering.
    An inline-flex row lays its items out right-to-left in DOM order, so a
    Persian reader reads S first (S is rightmost) while the source stays in
    logical S, M, L order (good for screen readers and for the data).
    Do NOT "fix" this with a dir="ltr" span: that renders S leftmost,
-   which an RTL reader reads as L first (owner report 2026-11-06 — the
+   which an RTL reader reads as L first (owner report 2026-11-06, the
    v21/v22 dir="ltr" wrap was exactly that mistake). Verified by bidi
    screenshot test (bidi-rtl-test3.png): flex renders S rightmost. */
 .band-letters {
@@ -719,7 +720,7 @@ main section > div:last-child > p:last-child {
   margin-block-end: 0;
 }
 
-/* ---- (8) MOTION HARMONY — one shared easing, one orchestrated entrance.
+/* ---- (8) MOTION HARMONY, one shared easing, one orchestrated entrance.
    The hero text children stagger in (0.6s, expo-out curve) and the lion
    fades/scales in once (0.9s), both with fill backwards so they never
    fight the GSAP scroll scale. Calmer canvas + rarer glitch live in
@@ -749,7 +750,7 @@ main section > div:last-child > p:last-child {
 
 /* ---- (12) SCROLL FADE-IN (owner order 2026-11-05 22:32). Every section,
    text and block fades in as it enters the viewport. The .reveal class is
-   added by JS only (scroll-story.ts, IntersectionObserver) — without JS
+   added by JS only (scroll-story.ts, IntersectionObserver), without JS
    the content is simply visible. h2s are excluded (GSAP reveals them);
    hero descendants are excluded (the hero has its own entrance). ---- */
 .reveal {
@@ -828,7 +829,7 @@ html, body {
   flex-wrap: wrap;
 }
 
-/* ---- (14) v8 — TAGLINE ACCENT, HOLOGRAPHIC FOIL, INSTANT HERO BACKDROP
+/* ---- (14) v8, TAGLINE ACCENT, HOLOGRAPHIC FOIL, INSTANT HERO BACKDROP
    (owner orders 2026-11-06). ---- */
 
 /* Tagline accent: the LAST word of the hero tagline («می ماند» /
@@ -837,7 +838,7 @@ html, body {
    coloured every even word (so «که» was purple). The .w-accent class is
    set on the last word in Hero.tsx; the nth-child rules below neutralise
    the alternation for all words. Dark accent is violet-bright 9.28:1.
-   v17 (2026-11-06 07:02, v15 QA): the light accent WAS indigo #3A3587 —
+   v17 (2026-11-06 07:02, v15 QA): the light accent WAS indigo #3A3587,
    but the light-mode foreground IS #3A3587, so base and accent were
    identical and the accent was invisible in light mode. The light
    accent is now vivid violet #7C4DFF (4.81:1 on white, AA; 2.14:1
@@ -845,8 +846,8 @@ html, body {
    v19 (2026-11-06 07:33, owner order): the light #7C4DFF was garish
    (زننده) and did not harmonise with the other light-mode headings.
    The light accent is now the SAME refined violet as the service
-   headings — #7C3AED (hue 262°, 5.70:1 on white, AA; 1.81:1 against
-   the indigo base) — so the tagline and the headings harmonise. */
+   headings, #7C3AED (hue 262°, 5.70:1 on white, AA; 1.81:1 against
+   the indigo base), so the tagline and the headings harmonise. */
 .hero h1 .w:nth-child(odd),
 .hero h1 .w:nth-child(even) { color: #FFFFFF; }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd),
@@ -864,16 +865,16 @@ html, body {
    faster mouse response, more detail): THREE layers, all driven by
    --fx/--fy. (a) The base rainbow gradient, now a bigger 300% sweep so
    a pointer move shifts the colours further. (b) A fine diffraction
-   grating (::before) — thin rainbow bands; a small position shift is
+   grating (::before), thin rainbow bands; a small position shift is
    very visible in a fine repeating pattern, so the foil reacts
-   strongly to the mouse. (c) A specular glint (::after) — a bright
+   strongly to the mouse. (c) A specular glint (::after), a bright
    spot that follows the pointer 1:1. The foil also brightens on hover. */
-/* Holographic foil on the hero lion — 3 layers (v8 base, v12 grating +
+/* Holographic foil on the hero lion, 3 layers (v8 base, v12 grating +
    glint, v13 visibility fix). v13 root cause (2026-11-06, from the v12
    QA + a live Playwright measurement): the old .foil carried
    opacity: 0.32, which MULTIPLIED the ::before (0.28) and ::after (0.5)
-   opacities, so the grating rendered at 0.09 and the glint at 0.16 —
-   too faint to see — and the base's background-size: 300% showed only
+   opacities, so the grating rendered at 0.09 and the glint at 0.16,
+   too faint to see, and the base's background-size: 300% showed only
    ~2 gradient stops at once, so the foil read as a smooth two-stop
    gradient whose hue rotates instead of a simultaneous rainbow. Fix:
    NO opacity on .foil itself (each layer carries its own strength via
@@ -887,7 +888,7 @@ html, body {
   pointer-events: none;
   /* v17 (2026-11-06 07:12, owner order): the desktop foil must be more
      subtle ("a bit more invisible") and its edge must not be a sharp
-     square — the foil is a rounded card (32px corners) on all three
+     square, the foil is a rounded card (32px corners) on all three
      layers. Parent opacity 0.6 dims every layer together. */
   opacity: 0.6;
   border-radius: 32px;
@@ -971,55 +972,53 @@ html, body {
 :root[data-theme="light"] .work-item::before { mix-blend-mode: multiply; }
 :root[data-theme="light"] .work-item:hover::before { opacity: 0.18; }
 
-/* Instant hero backdrop: a violet glow + dot field that paints on the
-   very first frame, so the animated canvas (lazy-loaded) never appears
-   late or leaves the hero empty. The canvas fades in over it
-   (.hero-canvas). The dot layers drift very slowly — alive, not busy. */
+/* Hero 01 + 03 + 07 (2026-12-08, owner choice, the 01+03+06
+   CSS-gradient aurora was REJECTED the same day as "garbage,
+   nothing like the sample"). The three.js HeroCanvas is gone; the
+   FAR layer is now a real WebGL2 aurora (HeroAurora, shader-lab:
+   one fullscreen quad, 7 fBm ribbon bands with bright cores,
+   3 razor streaks, 2 bokeh layers, pointer parallax by depth).
+   The .aurora-glow underneath is a STATIC CSS fallback that paints
+   on the very first frame, so the hero is never empty while the
+   shader mounts, and it is the whole aurora when WebGL2 is
+   unavailable (the lab component renders nothing then). Colours
+   come from --color-primary / --color-live / --hero-bg, so the
+   shader follows the theme automatically (dark: violet #8c80ff /
+   live #00e676; light Pale Indigo: #4a3fd1 / #006b43, softer).
+   The old dot-tile backgrounds are gone, the lion's own halftone
+   dots are the dot layer now. */
 .hero-backdrop {
   position: absolute;
   inset: 0;
+  z-index: 0;
+  overflow: hidden;
   pointer-events: none;
+}
+/* Static fallback glow: two soft diagonal washes, violet above and
+   green below, like the sample's ribbons at rest. No animation. */
+.hero-backdrop .aurora-glow {
+  position: absolute;
+  inset: -10% -5%;
   background:
-    radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--violet) 22%, transparent), transparent 70%),
-    radial-gradient(2px 2px at 20% 40%, color-mix(in srgb, var(--violet) 55%, transparent), transparent),
-    radial-gradient(2px 2px at 70% 25%, color-mix(in srgb, var(--violet) 45%, transparent), transparent),
-    radial-gradient(2px 2px at 85% 60%, color-mix(in srgb, var(--live) 50%, transparent), transparent);
-  background-size: auto, 72px 72px, 96px 96px, 120px 120px;
-  animation: backdrop-drift 14s ease-in-out infinite alternate;
+    radial-gradient(60% 45% at 68% 26%, color-mix(in srgb, var(--color-primary) 22%, transparent), transparent 70%),
+    radial-gradient(55% 40% at 30% 72%, color-mix(in srgb, var(--color-live) 14%, transparent), transparent 70%);
 }
-@keyframes backdrop-drift {
-  from { background-position: 0 0, 0 0, 0 0, 0 0; opacity: 0.85; }
-  to { background-position: 0 0, 24px 12px, -16px 20px, 12px -8px; opacity: 1; }
+/* The WebGL2 aurora canvas (HeroAurora, shader-lab): fills the
+   backdrop. It paints its own background (--hero-bg), so it covers
+   the static glow once its first frame lands. */
+.hero-aurora {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
-/* v28 (2026-11-06): the hero canvas fade is a TRANSITION gated on the
-   first rendered frame, not an animation. The old `canvas-in` /
-   `hero-canvas-in` animations started the 800ms fade the moment the
-   <canvas> element mounted — but on mobile the first WebGL frame can
-   land AFTER the animation already finished, so the dot field popped in
-   at full opacity. HeroCanvas now adds .is-ready after its first
-   useFrame, so the fade is of real content.
-   v31 (2026-11-06): the theme wave is GONE (see App.tsx) — the toggle
-   is an instant swap, so there is no View Transition snapshot and no
-   preserveDrawingBuffer anymore. The canvas fades in once on first
-   frame (is-ready) and then stays put. */
-.hero .hero-canvas {
-  opacity: 0;
-  transition: opacity 800ms ease-out;
+:root[data-theme="light"] .hero-backdrop .aurora-glow {
+  background:
+    radial-gradient(60% 45% at 68% 26%, color-mix(in srgb, var(--color-primary) 13%, transparent), transparent 70%),
+    radial-gradient(55% 40% at 30% 72%, color-mix(in srgb, var(--color-live) 8%, transparent), transparent 70%);
 }
-.hero .hero-canvas.is-ready {
-  opacity: 1;
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-backdrop {
-    animation: none !important;
-  }
-  .hero .hero-canvas {
-    opacity: 1;
-    transition: none;
-  }
-}
-
-/* ---- (15) v9 — WORK SCREENSHOT (owner order 2026-11-06). The featured
+/* ---- (15) v9, WORK SCREENSHOT (owner order 2026-11-06). The featured
    work item (ghazalalidoost.art) shows a screenshot of the site's home
    page (dark mode, English) OPPOSITE the address and description: on
    wide screens the text and the shot sit side by side (DOM order text
@@ -1194,50 +1193,34 @@ html, body {
 }
 
 /* ============================================================
-   (16) Owner bug list, 2026-11-06 00:49 — v11.
+   (16) Owner bug list, 2026-11-06 00:49, v11.
    ============================================================ */
 
-/* (3) v12 (2026-11-06 01:02, owner order): the foil is NOT silver —
+/* (3) v12 (2026-11-06 01:02, owner order): the foil is NOT silver,
    the dark-mode silver override from v11 is REMOVED, so the foil is
    back to the rainbow gradient in both themes. (The v11 silver build
    was deployed, but the owner changed his mind before seeing it live;
    v12 restores rainbow.) */
 
-/* (3b) No lion foil on mobile — the logo stays clean on small screens.
+/* (3b) No lion foil on mobile, the logo stays clean on small screens.
    v15 (2026-11-06 06:43, owner order): the .hero-backdrop's radial
    violet glow reads as a square-ish frame around the lion on mobile
-   (like the foil) — hide it on mobile too. The R3F canvas still
+   (like the foil), hide it on mobile too. The R3F canvas still
    supplies the live dot field, and the lion/text are in the HTML, so
    the hero is never empty. Desktop keeps the backdrop glow.
    v16 (2026-11-06 07:00) briefly brought the foil back on mobile as a
-   faint 0.2 shimmer — v17 REVERTS it (owner order 2026-11-06 07:12):
+   faint 0.2 shimmer, v17 REVERTS it (owner order 2026-11-06 07:12):
    the mobile lion must have NO background and NO frame at all; the
    subtle foil was a mistake. Both layers stay hidden on mobile. */
 @media (max-width: 767.98px) {
   .foil {
     display: none;
   }
-  /* v28 (2026-11-06): the mobile hero keeps a static dot field — the
-     backdrop WITHOUT its radial glow. The glow is what read as a square
-     frame around the lion (v15), so it stays off, but the dots stay:
-     before v28 the backdrop was hidden entirely on mobile, so the hero
-     had NO background until the R3F chunk downloaded and the canvas
-     mounted — the dot field then appeared late and the whole hero looked
-     refreshed / flickered. Now the dots are there from the first paint
-     and the canvas fades in over them.
-     v29 (2026-11-06, owner report: the background still loads very late
-     on a real phone): the v28 dots were far too sparse (72/96/120px
-     spacing — a handful of dots that did not read as a background at
-     all). The tile is now much denser (28/36/48px), so the hero clearly
-     shows a dot field from the first paint; the canvas arriving later is
-     an enhancement (it comes alive), not a rescue of an empty hero. */
-  .hero-backdrop {
-    background:
-      radial-gradient(2px 2px at 20% 40%, color-mix(in srgb, var(--violet) 55%, transparent), transparent),
-      radial-gradient(2px 2px at 70% 25%, color-mix(in srgb, var(--violet) 45%, transparent), transparent),
-      radial-gradient(2px 2px at 85% 60%, color-mix(in srgb, var(--live) 50%, transparent), transparent);
-    background-size: 28px 28px, 36px 36px, 48px 48px;
-  }
+  /* 2026-12-08 (hero 03 only): the mobile dot tile is gone and so
+     is the 2D dot-field canvas that replaced it, the lion's own
+     halftone dots are the dot layer now. The GLSL aurora (HeroAurora)
+     runs on mobile too, over the static fallback glow. The foil stays
+     hidden on mobile per the v17 owner order above. */
 }
 
 /* (4) Hero stats labels («پروژه تحویل شده»…) and the name-story
@@ -1274,7 +1257,7 @@ html, body {
 }
 
 /* ============================================================
-   (17) Owner orders, 2026-11-06 01:02–01:04 — v12.
+   (17) Owner orders, 2026-11-06 01:02–01:04, v12.
    ============================================================ */
 
 /* Bigger hero lion + foil (owner: "اندازه لوگو و فویل هولوگرامیش رو
@@ -1290,13 +1273,13 @@ html, body {
   }
 }
 
-/* (18) Tool rows on mobile — vertical card (v14, owner order 2026-11-06
+/* (18) Tool rows on mobile, vertical card (v14, owner order 2026-11-06
    01:33). Root cause: on a 390px screen the .tool-row flex row kept
    [icon 40px] [text flex:1] [button ~200px] on ONE line, so the button
-   hogged the width and the text column shrank to 42–91px — the title and
+   hogged the width and the text column shrank to 42–91px, the title and
    description fragmented into one-word lines and the card grew to
    438px / 1083px tall (live Playwright measurement). Fix: on mobile the
-   row becomes a grid — icon + text on row 1 (the text gets the full
+   row becomes a grid, icon + text on row 1 (the text gets the full
    remaining width), the button full-width on row 2. The service rows
    were never affected (they use the absolute-icon + padding layout). */
 @media (max-width: 767.98px) {
@@ -1335,7 +1318,7 @@ html, body {
      («S ≤ ۲ · M ۳ تا ۵ · L ≥ ۶») wraps cleanly instead of splitting
      mid-range. The formula's range is also non-breaking in the data.
      v17 (2026-11-06 07:16, owner order): tables are still cramped on
-     mobile — tighten the cell padding too (8px/12px → 4px/8px) so the
+     mobile, tighten the cell padding too (8px/12px → 4px/8px) so the
      five band columns get room, and the formula is now three short
      bidi-safe lines (S, then M, then L) instead of one jumbled line. */
   table th,
@@ -1347,7 +1330,7 @@ html, body {
 
 /* Tool rows: the icon + text were spread apart by the row's
    justify-content: space-between (icon at the far edge, text in the
-   middle) — that is why the icon read as "not centred" and "far from
+   middle), that is why the icon read as "not centred" and "far from
    the text" (owner order 2026-11-06 01:03). Group them: the icon sits
    next to the text, the text takes the space, the button goes to the
    far end. The 16px gap replaces the old 24px. */
@@ -1365,7 +1348,7 @@ html, body {
 /* Hero CTAs: the two buttons sat too close under the hero paragraph
    (only the paragraph's 24px bottom margin separated them). One extra
    16px above the button row gives the hero breathing room and a better
-   proportion — 40px total. Applies to both buttons on mobile + desktop. */
+   proportion, 40px total. Applies to both buttons on mobile + desktop. */
 .hero-ctas {
   margin-block-start: var(--space-4);
 }
@@ -1375,7 +1358,7 @@ html, body {
    redundant. The <a> is removed from the data; the heading is now plain
    text, violet, bolder and one size bigger (was 1.25rem / weight 600).
    Dark: violet-bright. Light: vivid violet #7C4DFF (same as the tagline
-   accent — the light foreground is indigo #3A3587, so indigo would be
+   accent, the light foreground is indigo #3A3587, so indigo would be
    invisible as an accent). */
 .service-row-main :is(h2, h3) {
   color: var(--violet-bright);
@@ -1384,7 +1367,7 @@ html, body {
 }
 :root[data-theme="light"] .service-row-main :is(h2, h3) {
   /* v18 (2026-11-06 07:26, owner order): the light violet #7C4DFF was
-     "not good" — too bright/neon (value 100) and too close in hue to the
+     "not good", too bright/neon (value 100) and too close in hue to the
      indigo base (256° vs 244°), so it read as a brighter indigo. The new
      light violet #7C3AED is a refined, clearly purple violet (hue 262°,
      5.70:1 on white, AA; 1.81:1 against the indigo base).
@@ -1402,7 +1385,7 @@ html, body {
    Single weight 400 (already bold in character). Applies to .btn
    (hero CTAs, nav CTA, tool buttons, form submit), .channel-pill
    (contact pills) and .service-link (the "درباره … ←" links). The FAQ
-   accordion buttons are headings, not action buttons — they keep the
+   accordion buttons are headings, not action buttons, they keep the
    body font. */
 .btn,
 .channel-pill,
@@ -1414,14 +1397,14 @@ html, body {
 /* --- (b) Home contact strip: three clear sections. The pills +
    captions were cramped and disproportionate (owner report). The strip
    is now three sections with real breathing room:
-   1. message — heading + intro + reply-time
-   2. form CTA — the "رفتن به فرم تماس" button, on its own
-   3. channels — the three pills, each with its caption underneath.
+   1. message, heading + intro + reply-time
+   2. form CTA, the "رفتن به فرم تماس" button, on its own
+   3. channels, the three pills, each with its caption underneath.
    Section 1 -> 2 and 2 -> 3 are separated by a full gap; the pill
    items are spread further apart and each caption sits further below
    its own pill. */
 /* --- (c) Channel column (contact page): the three channel items stack
-   vertically — Email, then Telegram, then WhatsApp — each with its
+   vertically, Email, then Telegram, then WhatsApp, each with its
    caption underneath. The row becomes a column; the per-item gap is
    generous so the three vertical items read as three separate rows. */
 .channel-column {
@@ -1431,16 +1414,16 @@ html, body {
 }
 
 /* --- (d) Hero load flicker (v27, owner order 2026-11-06). On refresh the
-   whole hero flickered several times in the first seconds — and even the
+   whole hero flickered several times in the first seconds, and even the
    background. Three causes, three fixes:
    1. The h1 typing started the client at shown=0 while the server
       rendered all words, so hydration ERASED the title and typed it back
       (Hero.tsx now hides the words before first paint via useLayoutEffect
       instead). The h1 ALSO had the CSS hero-enter fade on top of the word
-      typing — a double fade. The h1 is excluded from hero-enter now; its
+      typing, a double fade. The h1 is excluded from hero-enter now; its
       entrance is the typing alone.
    2. The lazy R3F canvas popped in abruptly when its chunk arrived (the
-      background flicker). It now fades in over 800ms — v28 SUPERSEDES
+      background flicker). It now fades in over 800ms, v28 SUPERSEDES
       the animation here: the fade is a transition gated on the first
       rendered frame (.hero .hero-canvas.is-ready, see the backdrop
       section above), because on mobile the first WebGL frame can land
@@ -1481,7 +1464,7 @@ html, body {
 }
 
 /* v33: the estimator "other" text input now has a visible label (R-39),
-   stacked above the field — it used to carry only an aria-label. */
+   stacked above the field, it used to carry only an aria-label. */
 .other-field {
   display: block;
   margin-top: var(--space-2);
@@ -1492,7 +1475,7 @@ html, body {
   font-size: var(--text-small);
 }
 
-/* Footer — shares the header's container and surface language. The
+/* Footer, shares the header's container and surface language. The
    brand block (logo lockup + slogan) was removed on the owner's order
    2026-12-04; the link columns and the contact column now fill the
    bar and the note row below is unchanged. */
@@ -1739,240 +1722,16 @@ html, body {
   row-gap: clamp(24px, 4vw, 36px);
   padding-block: clamp(44px, 5.5vw, 68px);
 }
-.home-contact-copy {
-  width: 100%;
-  max-width: 72ch;
-  margin-inline: auto;
-  text-align: center;
-}
-.home-contact-copy > h2 {
-  margin: 0 0 var(--space-4);
-  text-align: center;
-  text-wrap: balance;
-}
-.home-contact-copy > p {
-  max-width: 64ch;
-  margin: 0 auto 12px;
-  text-align: center;
-}
 /* Contact CTA: original Dadmor pointillist mark, not a newly drawn mascot. */
-.home-contact-copy > .home-lion-cta { margin: clamp(20px, 3vw, 32px) auto 0; }
-.home-lion-cta {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: min(100%, 760px);
-  min-height: 176px;
-  margin-inline: auto;
-  padding: 14px 24px;
-  overflow: visible;
-  border: 1px solid color-mix(in srgb, var(--lion-ink) 48%, transparent);
-  border-inline-start: 1px solid color-mix(in srgb, var(--lion-ink) 48%, transparent);
-  border-left: 4px solid var(--lion-ink);
-  border-radius: 0;
-  background: var(--color-primary-soft);
-  color: var(--lion-ink);
-  box-shadow: none;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  outline-offset: 5px;
-  -webkit-tap-highlight-color: transparent;
-  transition: transform 180ms var(--ease-out-signature), border-color 180ms ease, background-color 180ms ease;
-}
-.home-lion-cta:hover {
-  color: var(--lion-ink);
-  border-color: var(--lion-ink);
-  box-shadow: none;
-  transform: translateY(-1px);
-  text-decoration: none;
-}
-.home-lion-cta:active { transform: none; }
-.home-lion-cta:focus-visible { outline: 2px solid var(--color-ring); }
-.home-lion-cta-label {
-  position: relative;
-  z-index: 1;
-  display: block;
-  width: calc(100% - 220px);
-  margin-inline: auto;
-  color: inherit;
-  font-family: var(--font-button);
-  font-size: clamp(1.18rem, 1rem + 0.58vw, 1.52rem);
-  font-weight: 700;
-  line-height: 1.4;
-  text-align: center;
-  text-wrap: balance;
-}
-.home-lion-mark {
-  position: absolute;
-  z-index: 2;
-  top: 50%;
-  right: -7px;
-  display: block;
-  width: min(27%, 184px);
-  aspect-ratio: 312 / 356;
-  transform: translateY(-50%);
-  pointer-events: none;
-  transition: transform 220ms var(--ease-out-signature);
-}
-.home-lion-mark .lion-icon,
-.home-lion-mark svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.home-lion-mark svg { overflow: visible; }
-.home-lion-profile {
-  position: absolute;
-  inset: 0;
-  display: none;
-  overflow: hidden;
-  background: #000;
-}
-.home-lion-profile img {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 50%;
-  transition: opacity 180ms var(--ease-out-signature);
-  user-select: none;
-  pointer-events: none;
-}
-.home-lion-profile-open { opacity: 0; }
-.home-lion-cta:hover .home-lion-mark,
-.home-lion-cta:focus-visible .home-lion-mark { transform: translate(-2px, -50%) scale(1.02); }
-.home-lion-cta:active .home-lion-mark { transform: translateY(-50%) scale(0.97); }
-.home-lion-cta-arrow {
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: 22px;
-  width: 24px;
-  height: 24px;
-  color: inherit;
-  opacity: 0.74;
-  transform: translateY(-50%);
-  transition: opacity 180ms ease, transform 220ms var(--ease-out-signature);
-}
-[dir="rtl"] .home-lion-cta-arrow { transform: translateY(-50%) scaleX(-1); }
-.home-lion-cta:hover .home-lion-cta-arrow,
-.home-lion-cta:focus-visible .home-lion-cta-arrow { opacity: 1; }
-[dir="rtl"] .home-lion-cta:hover .home-lion-cta-arrow,
-[dir="rtl"] .home-lion-cta:focus-visible .home-lion-cta-arrow { transform: translate(-3px, -50%) scaleX(-1); }
-[dir="ltr"] .home-lion-cta:hover .home-lion-cta-arrow,
-[dir="ltr"] .home-lion-cta:focus-visible .home-lion-cta-arrow { transform: translate(3px, -50%); }
-[dir="rtl"] .home-lion-cta {
-  min-height: 176px;
-  display: grid;
-  grid-template-areas: "lion label arrow";
-  grid-template-columns: min(30%, 220px) minmax(0, 1fr) 44px;
-  align-items: stretch;
-  justify-content: stretch;
-  overflow: hidden;
-  padding-block: 0;
-  padding-inline-start: 0;
-  padding-inline-end: 24px;
-  border-color: color-mix(in srgb, var(--lion-ink) 72%, transparent);
-  border-left: 4px solid var(--lion-ink);
-  background: #000;
-  color: #f0eff7;
-}
-[dir="rtl"] .home-lion-cta:hover { background: #000; color: #fff; }
-[dir="rtl"] .home-lion-cta-label {
-  grid-area: label;
-  width: auto;
-  margin: 0;
-  align-self: center;
-  transform: none;
-}
-[dir="rtl"] .home-lion-mark {
-  position: relative;
-  grid-area: lion;
-  top: auto;
-  right: auto;
-  bottom: auto;
-  left: auto;
-  width: auto;
-  height: auto;
-  aspect-ratio: auto;
-  overflow: hidden;
-  transform: none;
-}
-[dir="rtl"] .home-lion-mark-front { display: none; }
-[dir="rtl"] .home-lion-cta-arrow {
-  position: static;
-  grid-area: arrow;
-  top: auto;
-  left: auto;
-  align-self: center;
-  justify-self: center;
-  transform: scaleX(-1);
-}
-[dir="rtl"] .home-lion-cta:hover .home-lion-cta-arrow,
-[dir="rtl"] .home-lion-cta:focus-visible .home-lion-cta-arrow { transform: translateX(-3px) scaleX(-1); }
-[dir="rtl"] .home-lion-profile {
-  display: block;
-  border-inline-end: 1px solid color-mix(in srgb, var(--lion-ink) 52%, transparent);
-}
-[dir="rtl"] .home-lion-cta:hover .home-lion-profile-open,
-[dir="rtl"] .home-lion-cta:focus-visible .home-lion-profile-open,
-[dir="rtl"] .home-lion-cta:active .home-lion-profile-open { opacity: 1; }
-[dir="rtl"] .home-lion-cta:hover .home-lion-profile-closed,
-[dir="rtl"] .home-lion-cta:focus-visible .home-lion-profile-closed,
-[dir="rtl"] .home-lion-cta:active .home-lion-profile-closed { opacity: 0; }
-[dir="rtl"] .home-lion-cta:hover .home-lion-mark,
-[dir="rtl"] .home-lion-cta:focus-visible .home-lion-mark,
-[dir="rtl"] .home-lion-cta:active .home-lion-mark { transform: none; }
 @media (max-width: 899.98px) {
   .home-contact { padding-block: 40px; }
-  .home-lion-cta { min-height: 156px; }
-  .home-lion-mark { width: min(28%, 172px); }
-  .home-lion-cta-label { width: calc(100% - 204px); }
-  [dir="rtl"] .home-lion-cta { grid-template-columns: min(30%, 200px) minmax(0, 1fr) 44px; }
-  [dir="rtl"] .home-lion-cta-label { width: auto; }
 }
 @media (max-width: 599.98px) {
   .home-contact { row-gap: 24px; padding-block: 32px; }
-  .home-lion-cta { min-height: 120px; padding: 10px 12px; }
-  .home-lion-mark { right: -6px; width: clamp(96px, 30vw, 124px); }
-  .home-lion-cta-label {
-    width: calc(100% - 144px);
-    font-size: clamp(0.94rem, 4.2vw, 1.08rem);
-    transform: translateX(-4px);
-  }
-  .home-lion-cta-arrow { left: 12px; width: 18px; height: 18px; }
-  [dir="rtl"] .home-lion-cta {
-    min-height: 156px;
-    padding-block: 0;
-    padding-inline-start: 0;
-    padding-inline-end: 12px;
-    grid-template-columns: clamp(116px, 34vw, 136px) minmax(0, 1fr) 30px;
-  }
-  [dir="rtl"] .home-lion-cta-label { width: auto; transform: none; }
-  [dir="rtl"] .home-lion-cta:hover .home-lion-cta-arrow,
-  [dir="rtl"] .home-lion-cta:focus-visible .home-lion-cta-arrow { transform: translateX(-2px) scaleX(-1); }
-  [dir="ltr"] .home-lion-cta:hover .home-lion-cta-arrow,
-  [dir="ltr"] .home-lion-cta:focus-visible .home-lion-cta-arrow { transform: translate(2px, -50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-lion-cta,
-  .home-lion-mark,
-  .home-lion-cta-arrow { transition: none !important; }
-  .home-lion-cta:hover,
-  .home-lion-cta:active { transform: none; }
-  .home-lion-cta:hover .home-lion-mark,
-  .home-lion-cta:focus-visible .home-lion-mark,
-  .home-lion-cta:active .home-lion-mark { transform: translateY(-50%); }
-  [dir="rtl"] .home-lion-profile img { transition: none !important; }
 }
 
 
-/* Homepage contact CTA — the only changed element in the contact section. */
+/* Homepage contact CTA, the only changed element in the contact section. */
 .contact-lion-cta {
   --contact-lion-fill: var(--color-primary);
   --contact-lion-fade-start: 220px;
@@ -2151,7 +1910,7 @@ html, body {
   opacity: 0.88;
   transition: transform var(--duration-micro) var(--ease-out), opacity var(--duration-micro) var(--ease-out);
 }
-/* Aesthetic fix 2026-11-16: the flip was on the wrong direction — the SVG
+/* Aesthetic fix 2026-11-16: the flip was on the wrong direction, the SVG
    path already points right (→), which is the forward direction in LTR,
    yet LTR was flipped to ← and RTL kept →. RTL is the one that must flip,
    and the hover nudge now moves toward the pointing direction in both. */
@@ -2445,14 +2204,14 @@ pre { overflow: auto; }
 }
 
 /* ================================================================
-   Aesthetic fixes — 2026-11-16 (prepared by Muse at the owner's
-   request; NOT deployed — owner reviews and ships herself).
+   Aesthetic fixes, 2026-11-16 (prepared by Muse at the owner's
+   request; NOT deployed, owner reviews and ships herself).
    Scope: spacing rhythm and tool-page composition. The theme
    wave, the holographic foil, the glitch effect and all copy are
    untouched, per the standing rules in DELIVERY.md.
    ================================================================ */
 
-/* (A) Spacing rhythm — adjacent home sections each carried
+/* (A) Spacing rhythm, adjacent home sections each carried
    var(--space-8) top AND bottom, so contents sat ~128px + a 48px
    dot-divider apart and the page read as loose/empty. One shared
    step down (space-6) tightens the rhythm without crowding. The
@@ -2465,7 +2224,7 @@ pre { overflow: auto; }
 }
 .service-section { padding-block: var(--space-5); }
 
-/* (B) Tool pages — .tool-layout was a 7fr/5fr grid but the React
+/* (B) Tool pages, .tool-layout was a 7fr/5fr grid but the React
    tool is a SINGLE child (.tool-app), so the whole tool sat in the
    first column and the second column stayed empty black on every
    screen. The layout wrapper is now one column, and .tool-app
@@ -2506,18 +2265,18 @@ pre { overflow: auto; }
   .tool-output { position: static; }
 }
 
-/* (C) Light-mode hero stats — REMOVED 2026-11-16 at the owner's
+/* (C) Light-mode hero stats, REMOVED 2026-11-16 at the owner's
    request: she reviewed the screenshot and did not want the chip
    background behind the light-mode hero stats. The stats keep
    their original styling. */
 
-/* Tool-row icons — 2026-11-16 (owner request): the two home tool
+/* Tool-row icons, 2026-11-16 (owner request): the two home tool
    rows now carry marks drawn in the same family as the six service
    marks (see SERVICE_ICON_MARKS in Blocks.tsx): stroke 1.55, a
    detailed composition and one live-green accent dot. The accent
    fill rule mirrors the service-list one so the dot renders green
    here too. And per the owner's follow-up, the icons sit BARE like
-   the service marks — no chip, no border, no background — at the
+   the service marks, no chip, no border, no background, at the
    same 44px box / 34px mark size. */
 .tool-row .row-icon {
   border: 0;
@@ -2727,9 +2486,6 @@ html[lang="en"] .art-kicker {
 .art-contents {
   padding-block: var(--space-2) var(--space-7);
 }
-.art-feature {
-  margin-bottom: 28px;
-}
 .art-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2808,24 +2564,6 @@ html[lang="en"] .art-kicker {
   padding-top: var(--space-3);
   font-size: 0.8125rem;
   color: var(--color-muted-foreground);
-}
-.art-card-feature {
-  flex-direction: row;
-}
-.art-card-feature .art-card-media {
-  flex: 0 0 45%;
-  aspect-ratio: auto;
-}
-.art-card-feature .art-card-body {
-  justify-content: center;
-  padding: var(--space-6);
-}
-.art-card-feature .art-card-title {
-  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
-  line-height: 1.4;
-}
-.art-card-feature .art-card-meta {
-  margin-top: var(--space-3);
 }
 
 /* ---------------------------------------------------------- index path strip
@@ -3426,16 +3164,6 @@ html[lang="en"] .art-summary li::before {
   .art-related > div {
     grid-template-columns: 1fr;
   }
-  .art-card-feature {
-    flex-direction: column;
-  }
-  .art-card-feature .art-card-media {
-    flex: none;
-    aspect-ratio: 3 / 2;
-  }
-  .art-card-feature .art-card-body {
-    padding: var(--space-5);
-  }
   .art-toc {
     padding: var(--space-4) var(--space-5);
   }
@@ -3459,7 +3187,7 @@ html[lang="en"] .art-summary li::before {
 
 /* Hero backdrop: the base layers are drawn with the dark primitives
    (var(--violet) at full neon saturation, and one dot layer in raw
-   --live #00e676) — on white the green layer read as dust specks
+   --live #00e676), on white the green layer read as dust specks
    scattered over the hero and the violet wash was candy-bright.
    Light gets the same four-layer composition in the retuned violet,
    with the fourth layer violet too (green stays a signal, never
@@ -3559,17 +3287,6 @@ html[lang="en"] .art-summary li::before {
   }
 }
 
-/* Hero canvas: the WebGL field is drawn in neon violet with additive
-   blending; over paper that washes into a grey-lavender slab behind
-   the headline. On light it runs at reduced strength and saturation,
-   so it reads as a faint printed dot field under the text. */
-:root[data-theme="light"] .hero .hero-canvas {
-  filter: saturate(0.72);
-}
-:root[data-theme="light"] .hero .hero-canvas.is-ready {
-  opacity: 0.45;
-}
-
 /* Hero text scrim: the 0.85 paper radial drew a visible pale patch
    with a hard falloff edge; softened so the field shows through. */
 :root[data-theme="light"] .hero-text::before {
@@ -3587,7 +3304,7 @@ html[lang="en"] .art-summary li::before {
    clearance, gallery-flip isolation, lion CTA reset, services submenu.
    ===================================================================== */
 
-/* Item 10: the rewritten per-sample description paragraph on /work/ —
+/* Item 10: the rewritten per-sample description paragraph on /work/,
    a real reading line, not another muted label. */
 .work-desc {
   color: var(--color-foreground);
@@ -3634,12 +3351,12 @@ html[lang="en"] .art-summary li::before {
 
 /* Item 14 (rebuilt 2026-12-04, UFO base): the services dropdown in
    the header nav. UFO Timeline is the base (owner pick): a compact
-   single-column panel hanging under «خدمت ها» — one column of rows,
+   single-column panel hanging under «خدمت ها», one column of rows,
    each the service's own homepage mark (bare, in a .row-icon span,
    dadmor violet, with its live-green accent dot), the title, and its
    one-line gloss in muted text; row hover is a soft highlight fill.
    The two free tools close the panel as a slim footer zone behind a
-   hairline. No group headings, no columns, no edge card, no band —
+   hairline. No group headings, no columns, no edge card, no band,
    the bar's own green estimator CTA stays in the bar. Open state is
    React-driven (the .open class): hover and click on desktop, tap
    in the mobile menu, Escape closes. The old plain .nav-submenu and
@@ -3683,8 +3400,8 @@ html[lang="en"] .art-summary li::before {
 }
 .nav-mega .mega-row:hover,
 .nav-mega .mega-tool:hover { background: var(--color-primary-soft); }
-/* The homepage's own icon presentation: the marks sit BARE — no
-   chip, no border, no background — in a 44px box with the 34px
+/* The homepage's own icon presentation: the marks sit BARE, no
+   chip, no border, no background, in a 44px box with the 34px
    mark, dadmor violet (primary-bright on dark, primary on light),
    the accent dot in live green. Mirrors the homepage's
    .service-list > .service-row > .row-icon and .tool-row .row-icon. */
@@ -3915,7 +3632,7 @@ html[lang="en"] .art-summary li::before {
    button (a bare icon in the same family as the theme toggle), the
    overlay that summons the field, and the tinted material painted in
    dadmor's violet. The kit's Tailwind utilities stay in the lazy
-   chunk (styles/glass-tailwind.css) — nothing here depends on them.
+   chunk (styles/glass-tailwind.css), nothing here depends on them.
    ===================================================================== */
 .search-toggle {
   position: relative;
@@ -3975,13 +3692,13 @@ html[lang="en"] .art-summary li::before {
 /* The site's global :focus-visible outline (v5.css, accessibility)
    would draw a box around the search INPUT, mid-field: the kit's
    field shows focus in the glass itself, so the input's own outline
-   is scoped off here — and only here. */
+   is scoped off here, and only here. */
 .dadmor-search-field input:focus-visible {
   outline: none;
 }
 /* No Tailwind preflight ships with the search chunk (see
    glass-tailwind.css), so the field's input and buttons would keep
-   their UA borders — a 2px inset box around the text room and outset
+   their UA borders, a 2px inset box around the text room and outset
    rims on the droplets. The kit's design has neither; scoped off
    here, for these two elements inside the field only. */
 .dadmor-search-field input,
@@ -3998,7 +3715,7 @@ html[lang="en"] .art-summary li::before {
 }
 
 /* =====================================================================
-   NAVBAR VIBE (TEST ONLY, 2026-12-04 — built locally for screenshot
+   NAVBAR VIBE (TEST ONLY, 2026-12-04, built locally for screenshot
    review, NOT pushed). The bar rebuilt on the vibeprompts locale-bar
    reference Roxana picked: wordmark on one side, the nav titles
    CENTRED as plain text links with real breathing room, and on the
@@ -4032,7 +3749,7 @@ html[lang="en"] .art-summary li::before {
   /* ---- Centre links: air, and a calmer font (owner complaint:
      the titles were stuck together and the font looked wrong).
      15px at weight 500, 26px between items plus the links' own
-     padding — the labels finally read as separate words. ---- */
+     padding, the labels finally read as separate words. ---- */
   .nav-links { gap: 26px; }
   .nav-links a {
     padding-inline: 8px;
@@ -4104,10 +3821,10 @@ html[lang="en"] .art-summary li::before {
 }
 
 /* =====================================================================
-   PLUCKED UNDERLINE (2026-12-04, owner order — the microinteractions
+   PLUCKED UNDERLINE (2026-12-04, owner order, the microinteractions
    .dev plucked string under the centre nav links). Each centre link
    carries an inline SVG string inside its .nav-link-text span, so
-   the string spans the TEXT only — it starts where the text starts
+   the string spans the TEXT only, it starts where the text starts
    (after the icon) and ends where the text ends; on the pointer's
    first real move over the link the string bends at the entry point
    and rings flat on a damped-oscillation linear() easing. The ring
@@ -4257,133 +3974,51 @@ plucked-underline {
 }
 
 /* =====================================================================
-   CONTACT PAGE, v2 (owner approved 2026-12-08: «خوبه اینو ببرش روی
-   اپدیت»). Same identity as the rest of the site, not a separate
-   design: the standard inner-page opening (breadcrumb, page-head at
-   the site h1 scale with a dot-tag and lead, dot divider), then the
-   contact-grid proportions the site already uses, form on a panel
-   surface with the standard boxed fields under a section heading,
-   and beside it the channels as the editorial index of hairline
-   rows, the security note, and the next steps as ledger rows.
-   Scoped to the contact page's own classes so no other page moves.
+   CONTACT PAGE, editorial redesign (owner order 2026-12-04: the page
+   read as AI-generated). The composition is a studio letter, not a
+   template: a typographic masthead (.contact-head, Lalezar at display
+   scale over a live-green rule), the direct channels as an editorial
+   index of large hairline rows (.channel-index, rendered by
+   ChannelIndex in Chrome.tsx), then the form as a document the visitor
+   fills, a paper surface with ledger fields (hairline row per field,
+   borderless inputs, the active row's line turning violet), beside
+   the "what happens next" steps as a numbered ledger list. Scoped to
+   the contact page's own classes so no other page moves.
    ===================================================================== */
 .contact-head {
-  position: relative;
+  padding-block: var(--space-7) var(--space-6);
 }
 .contact-head::before {
   content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.32;
-  background-image: radial-gradient(circle, var(--color-primary) 0.8px, transparent 1.3px);
-  background-size: 12px 12px;
-  -webkit-mask-image: linear-gradient(to bottom, black, transparent 85%);
-  mask-image: linear-gradient(to bottom, black, transparent 85%);
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: var(--color-live);
+  margin-bottom: var(--space-5);
 }
-.contact-head > * {
-  position: relative;
-}
-.contact-head .dot-tag {
-  font-family: var(--font-mono);
+.contact-head h1 {
+  font-family: var(--font-button);
+  font-weight: 400;
+  font-size: clamp(3.25rem, 8vw, 5rem);
+  line-height: 1.15;
   margin: 0 0 var(--space-4);
 }
-.contact-head .dot-ring {
-  background: radial-gradient(circle, var(--color-live) 0, var(--color-live) 3.2px, transparent 3.7px);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--color-live) 45%, transparent);
-}
-.contact-head > p {
+.contact-head p {
   font-size: var(--text-lead);
   max-width: var(--measure);
   margin: 0;
 }
-.contact-head > p strong {
-  color: var(--color-primary-bright);
-}
 
-/* Two columns at the site contact-grid proportions, form first. */
-.contact-grid {
-  align-items: start;
-  padding-block: var(--space-5) var(--space-8);
+/* Channels: an index, not a pill row. */
+.contact-side {
+  padding-block: var(--space-6) 0;
 }
-@media (max-width: 899.98px) {
-  .contact-grid {
-    gap: var(--space-8);
-  }
-}
-.contact-grid h2 {
+.contact-side > h2 {
   font-size: var(--text-h2);
   line-height: var(--leading-heading);
   color: var(--acc-section);
   margin: 0 0 var(--space-5);
 }
-
-/* The form: standard site fields on a panel surface. */
-.contact-form-col form {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card-lg);
-  padding: var(--space-6);
-}
-@media (max-width: 640px) {
-  .contact-form-col form {
-    padding: var(--space-5) var(--space-4);
-  }
-}
-.contact-form-col .field {
-  margin-block: var(--space-4);
-}
-.contact-form-col .field:first-of-type {
-  margin-top: 0;
-}
-.contact-form-col .field label,
-.contact-form-col .field legend {
-  font-weight: var(--weight-emphasis);
-  margin-bottom: var(--space-2);
-}
-.contact-form-col .field input[type="text"],
-.contact-form-col .field input[type="email"],
-.contact-form-col .field select,
-.contact-form-col .field textarea {
-  background: var(--color-background);
-}
-.contact-form-col .field textarea {
-  min-height: 132px;
-}
-.contact-form-col .field :is(input, select, textarea):focus-visible {
-  border-color: var(--color-primary);
-}
-.contact-form-col .radio {
-  display: inline-flex;
-  margin-inline-end: var(--space-5);
-}
-.contact-form-col form > .btn {
-  margin-top: var(--space-5);
-}
-.contact-form-col form > .field-hint {
-  margin-top: var(--space-3);
-}
-.contact-form-col form > .field-hint a {
-  color: var(--color-muted-foreground);
-  font-weight: 600;
-}
-.contact-form-col form > .field-hint a:hover {
-  color: var(--color-primary-bright);
-}
-.contact-form-col .form-errors {
-  border: 1px solid var(--color-error);
-  border-radius: var(--radius-button);
-  padding: var(--space-3) var(--space-4);
-  margin-bottom: var(--space-4);
-}
-.contact-form-col .form-success {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card-lg);
-  padding: var(--space-6);
-}
-
-/* Channels: an index, not a pill row. */
 .channel-index {
   border-top: 1px solid var(--color-border);
 }
@@ -4415,7 +4050,6 @@ plucked-underline {
   flex-direction: column;
   gap: 2px;
   min-width: 0;
-  flex: 1 1 180px;
 }
 .channel-index-name {
   font-family: var(--font-button);
@@ -4426,11 +4060,9 @@ plucked-underline {
 .channel-index-caption {
   font-size: var(--text-small);
   color: var(--color-muted-foreground);
-  line-height: 1.6;
 }
 .channel-index-value {
-  flex: none;
-  white-space: nowrap;
+  margin-inline-start: auto;
   font-family: var(--font-mono);
   font-size: var(--text-small);
   color: var(--color-muted-foreground);
@@ -4449,47 +4081,106 @@ plucked-underline {
 }
 .contact-side > p {
   margin: var(--space-4) 0 0;
+  max-width: var(--measure);
   color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  border-inline-start: 3px solid var(--color-live);
-  padding-inline-start: var(--space-3);
 }
 
-/* "What happens next": numbered ledger rows under the channels. */
-.contact-steps {
-  margin-top: var(--space-8);
+/* The form as a letter: paper surface, ledger fields. */
+.contact-form-col form {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  padding: var(--space-4) var(--space-6) var(--space-6);
+}
+@media (max-width: 640px) {
+  .contact-form-col form {
+    padding-inline: var(--space-4);
+  }
+}
+.contact-form-col .field {
+  margin: 0;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+.contact-form-col .field label,
+.contact-form-col .field legend {
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-muted-foreground);
+  margin-bottom: var(--space-2);
+}
+.contact-form-col .field input[type="text"],
+.contact-form-col .field input[type="email"],
+.contact-form-col .field select,
+.contact-form-col .field textarea {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: var(--space-1) 0;
+  min-height: 40px;
+}
+.contact-form-col .field textarea {
+  min-height: 120px;
+}
+.contact-form-col .field :is(input, select, textarea):focus-visible {
+  outline: none;
+  background: color-mix(in srgb, var(--color-primary) 7%, transparent);
+  box-shadow: inset 0 -2px 0 0 var(--color-ring);
+}
+.contact-form-col .radio {
+  display: inline-flex;
+  margin-inline-end: var(--space-5);
+}
+.contact-form-col form > .btn {
+  margin-top: var(--space-5);
+}
+.contact-form-col form > .field-hint {
+  margin-top: var(--space-3);
+}
+.contact-form-col .form-errors {
+  border: 1px solid var(--color-error);
+  border-radius: var(--radius-button);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-2);
+}
+.contact-form-col .form-success {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-live);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+}
+
+/* "What happens next": a numbered ledger list beside the letter. */
+.contact-steps h2 {
+  font-size: var(--text-h3);
+  margin-top: 0;
 }
 .contact-steps > p {
-  margin: 0 0 var(--space-4);
   color: var(--color-muted-foreground);
 }
 .contact-steps ol {
-  list-style: none;
-  counter-reset: contact-step;
-  margin: 0;
-  padding: 0;
+  list-style-type: persian;
+  margin: var(--space-3) 0 0;
+  padding-inline-start: 1.75em;
+}
+html[lang|="en"] .contact-steps ol {
+  list-style-type: decimal-leading-zero;
 }
 .contact-steps ol li {
-  counter-increment: contact-step;
-  position: relative;
-  padding-block: var(--space-4);
-  padding-inline-start: 3rem;
+  padding-block: var(--space-3);
   border-top: 1px solid var(--color-border);
+  padding-inline-start: var(--space-2);
 }
-.contact-steps ol li:last-child {
-  border-bottom: 1px solid var(--color-border);
-}
-.contact-steps ol li::before {
-  content: counter(contact-step, decimal-leading-zero);
-  position: absolute;
-  inset-inline-start: 0;
-  font-family: var(--font-mono);
-  font-size: var(--text-small);
-  color: var(--color-primary);
+.contact-steps ol li::marker {
+  font-family: var(--font-button);
+  font-size: 1.3em;
+  color: var(--acc-section);
 }
 
 /* =====================================================================
-   WORK SAMPLES — one design system (design-quality pass 2026-12-04).
+   WORK SAMPLES, one design system (design-quality pass 2026-12-04).
    The .wk-* rules were lost from this file by a later push, so the
    /work/ index, the service samples sections and the detail heads
    rendered unstyled; and the legacy .work-item panels were capped at
@@ -4511,11 +4202,6 @@ plucked-underline {
 /* ---------------------------------------------------------- index */
 .wk-index {
   padding-block: var(--space-2) var(--space-7);
-}
-.wk-note {
-  margin: 0 0 var(--space-6);
-  font-size: var(--text-small);
-  color: var(--color-muted-foreground);
 }
 /* The confidentiality note under the index is a bare <p> block (no
    container), so it ran the full viewport width while everything
@@ -4683,8 +4369,8 @@ plucked-underline {
 
 /* ------------------------------------- samples sections in services
    One arrangement on all three service pages, the documentation page
-   as the reference: a full-width panel per sample — text zone, media
-   zone, action zone — on the section's own rhythm. The website
+   as the reference: a full-width panel per sample, text zone, media
+   zone, action zone, on the section's own rhythm. The website
    section's cards take the same panel form (media over body). */
 .wk-grid-section {
   grid-template-columns: 1fr;
@@ -4883,4 +4569,97 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   .site-header .nav-actions { gap: 0; }
   .site-header .lang-switch { gap: 0; }
   .site-header .lang-switch a { padding-inline: 2px; }
+}
+
+/* ============================================================
+   Hero 03 only (2026-12-08, owner order - after viewing the
+   preview on his iPhone he removed 01 and 07). 03 aurora: the
+   WebGL2 shader canvas (HeroAurora, shader-lab) in the backdrop
+   above. Removed the same day: 01 dot-field (the lion's assemble
+   entrance + the ambient 2D dot-field canvas) and 07 liquid glass
+   (the WebGL2 lens over the lion's face + the still that fed it).
+   The lion is now the static halftone-dot logo - no entrance, no
+   scatter - and the eyes fix rides on that removal: the assemble
+   owned the eyes' transform (lion-eyes-in scaled them from 0.3
+   with a 2200ms delay, so they sat at 30% for the first 2.2s and
+   shrank again on every theme flip), and the lens refracted them
+   ~17% smaller on mobile. Nothing scales the eyes any more.
+   Cyberpunk HUD: typographic/data overlays ONLY - no boxes, no
+   borders, no panels (the owner explicitly hates framing/boxing
+   in the hero, especially mobile). The lion and its breathing
+   (lion-breathe / lion-eyes-glow, --duration-breath 3000ms) are
+   NOT touched anywhere in this section. No element here carries a
+   `view-transition-name`, so the ink-bleed theme transition
+   snapshots the hero like any other element. Nothing here may set
+   `opacity` on .lion-dots, .lion-face or .lion-eyes (breathing
+   owns those).
+   ============================================================ */
+
+/* ---- Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
+   no borders, no panels, no backgrounds behind text: plain mono
+   text floating on the hero, at low alpha, so nothing frames the
+   lion or the copy. Desktop only for the coords + hex stream. ---- */
+.hero-hud {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-mono);
+}
+.hero-hud-coords {
+  position: absolute;
+  bottom: 8px;
+  inset-inline-end: 6px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: color-mix(in srgb, var(--color-primary-bright) 70%, transparent);
+}
+.hero-hud-hex {
+  position: absolute;
+  bottom: 8px;
+  inset-inline-start: 6px;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: color-mix(in srgb, var(--color-muted-foreground) 75%, transparent);
+}
+/* Scanline: a single 1px violet line sweeping down the hero every
+   ~8s. Pure ambience, no box, no panel. */
+.hero-scanline {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(140, 128, 255, 0.55) 50%, transparent);
+  box-shadow: 0 0 12px 1px rgba(140, 128, 255, 0.35);
+  animation: hero-scanline 8s linear infinite;
+}
+@keyframes hero-scanline {
+  0% { transform: translateY(-2px); opacity: 0; }
+  6% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { transform: translateY(var(--hero-h, 520px)); opacity: 0; }
+}
+
+/* ---- Mobile: the HUD coords + hex stream go away, so the small
+   hero stays clean and the lion keeps NO frame. ---- */
+@media (max-width: 767.98px) {
+  .hero-hud-coords,
+  .hero-hud-hex {
+    display: none;
+  }
+  .hero-scanline {
+    animation-duration: 11s;
+  }
+}
+
+/* ---- Reduced motion: the aurora + HUD motion off, static end
+   states. (The JS gates already skip mounting the aurora canvas;
+   this is the belt-and-braces half for anything that renders
+   anyway.) ---- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-scanline {
+    animation: none !important;
+  }
 }

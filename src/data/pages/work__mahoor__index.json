@@ -21,7 +21,46 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "ماهور",
+      "description": "ماهور یک سالن زیبایی کامل است در قالب یک سیستم رزرو: مشتری در پنج قدم نوبتش را می بندد و سالن، همه رزروها را از یک پنل مدیریت می کند.",
+      "url": "https://dadmor.com/work/mahoor/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/mahoor/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ماهور",
+          "item": "https://dadmor.com/work/mahoor/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {

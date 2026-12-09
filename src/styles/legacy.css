@@ -45,7 +45,7 @@ button:disabled, select:disabled { cursor: not-allowed; }
 }
 
 /* z-index scale: nav 50, progress 30. Nothing else stacks. (v33: the
-   skip-link rules were removed — no skip-link element is rendered.) */
+   skip-link rules were removed, no skip-link element is rendered.) */
 
 .container {
   max-width: var(--container);
@@ -261,7 +261,7 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
 }
 .tool-row:hover, .service-row:hover { transition: none; transform: translateY(-2px); }
 
-/* v33: the v4 .js-anim reveal gate is deleted — no JS ever added the
+/* v33: the v4 .js-anim reveal gate is deleted, no JS ever added the
    js-anim class, so every rule here was inert. The reduced-motion rule
    for buttons/rows is kept (it is not js-anim-gated). */
 @media (prefers-reduced-motion: reduce) {
@@ -277,28 +277,71 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   }
 }
 
-/* theme-change wave: the new theme spreads from the toggle button
-   (user click only, scoped to html.theme-anim set around a
-   same-document View Transition). v32 (2026-11-06): RESTORED per owner
-   order — the wave MUST be there. v31 removed it (instant swap) because
-   the snapshot froze the page and iOS Safari reloaded it, but the owner
-   loves the wave and accepts it may still flicker/reload on his own
-   iPhone Safari. 1400ms, gentler deceleration; ALL CSS transitions are
-   frozen while theme-anim is present, or the page's own colour
-   transitions double-animate inside the View Transition and flicker.
-   The safety timeout in App.tsx (2000ms) must stay LONGER than this
-   wave, or it cuts the wave off mid-flight. */
-html.theme-anim * { transition: none !important; }
-html.theme-anim::view-transition-old(root) { animation: none; }
-html.theme-anim::view-transition-new(root) {
-  animation: dadmor-theme-wave 1400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+/* theme-change ink bleed (2026-12-08, faithful port of
+   codemure-official/ink-bleed-theme-changer, MIT, REPLACES the
+   clip-path approximation that lived here before, which the owner
+   rejected: a View Transition clip-path blob cannot render the fluid
+   tendrils, texture or pigment rim). The wave is NOT deleted: it is
+   preserved verbatim in src/styles/wave-theme-transition.preserved.css.
+   How it works (src/lib/ink-bleed/): two viewport html2canvas snapshots
+   (one per theme, theme flipped only inside html2canvas's cloned
+   document), uploaded as GPU textures; on toggle a fixed fullscreen
+   WebGL2 canvas (.ink-canvas) shows the OLD snapshot, the live DOM flips
+   to the new theme instantly underneath, and one GSAP tween (power3.out,
+   1400ms) drives a fragment shader blending the two snapshots through an
+   organic ink mask, domain-warped fbm blob, direction-only lobes,
+   ridged-fbm tendrils, fibre feathering, thinning band, diffusion haze,
+   speckles, violet pigment rim. 150ms fade onto the flipped DOM at the
+   end. No View Transition is involved in the theme change any more (the
+   FA<->EN cross-document transition above is untouched).
+   html.ink-freeze pauses every live animation/transition for the morph
+   (the lion is wound to its breathing peak first, so the live page at
+   lift matches the snapshots) and stops Lenis from desyncing the
+   viewport textures. html.theme-fade is the no-WebGL2 / ?gl=0 fallback:
+   a plain 0.45s colour cross-fade, applied only for the flip. The toggle
+   ghost (.ink-toggle-ghost) is a fixed clone of the theme button riding
+   above the overlay, the sticky header's stacking context means the
+   live button can never escape it. */
+.ink-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  visibility: hidden;
 }
-@keyframes dadmor-theme-wave {
-  from { clip-path: circle(0 at var(--wave-x, 50%) var(--wave-y, 0%)); }
-  to { clip-path: circle(160% at var(--wave-x, 50%) var(--wave-y, 0%)); }
+.ink-canvas.is-active { visibility: visible; }
+
+/* Freeze the live page for the morph window (capture + 1.4s spread +
+   150ms fade): animations hold their phase, colour transitions cannot
+   double-animate under the overlay. The ghost's icon cross-fade is
+   GSAP-driven (inline styles), so transition:none here is what it wants. */
+html.ink-freeze *,
+html.ink-freeze *::before,
+html.ink-freeze *::after {
+  transition: none !important;
+  animation-play-state: paused !important;
 }
-@media (prefers-reduced-motion: reduce) {
-  .theme-toggle svg { transition: none; }
+
+/* Toggle ghost: fixed clone of .theme-toggle above the overlay (z 1001),
+   pointer-events none so clicks reach the live button underneath. */
+.ink-toggle-ghost { position: fixed; z-index: 1001; pointer-events: none; }
+
+/* CSS fallback transition (no WebGL2, ?gl=0, snapshots not ready).
+   Only applied for the duration of a flip so it never leaks into
+   snapshots. */
+html.theme-fade,
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color var(--theme-fade, 0.45s) ease,
+    border-color var(--theme-fade, 0.45s) ease,
+    color var(--theme-fade, 0.45s) ease,
+    fill var(--theme-fade, 0.45s) ease,
+    stroke var(--theme-fade, 0.45s) ease,
+    box-shadow var(--theme-fade, 0.45s) ease !important;
 }
 
 /* lion inline instances (header/footer/404/hero): one file set, themed by
@@ -462,7 +505,7 @@ html.theme-anim::view-transition-new(root) {
 }
 
 /* ---------------------------------------------------------------- dot system */
-/* E7: data-stream dividers — dots drift horizontally (two strips, transform only) */
+/* E7: data-stream dividers, dots drift horizontally (two strips, transform only) */
 .dot-divider {
   position: relative;
   overflow: hidden;
@@ -515,7 +558,7 @@ html.theme-anim::view-transition-new(root) {
 .scroll-progress {
   position: fixed;
   inset-block: var(--space-6);
-  /* Aesthetic fix 2026-11-16: was 4px — the dots sat cropped on the very
+  /* Aesthetic fix 2026-11-16: was 4px, the dots sat cropped on the very
      edge of the screen and read as a rendering artifact. 12px in, the rail
      reads as a deliberate element. */
   inset-inline-end: 12px;
@@ -531,7 +574,7 @@ html.theme-anim::view-transition-new(root) {
 }
 /* No ::before/::after dots here: they were two extra always-dim dots
    (top and bottom), so the rail read as 14 dots and the bottom one could
-   never light — the "last dot doesn't fill at the footer" bug. The rail
+   never light, the "last dot doesn't fill at the footer" bug. The rail
    is exactly the 12 JS-controlled .prog-dot spans. */
 .scroll-progress.visible { opacity: 1; }
 .scroll-progress .prog-dot {
@@ -1083,7 +1126,7 @@ button.btn[disabled] { opacity: 0.6; }
 
 
 /* ===== v4 owner pass: scroll text in/out, accent variety, every-button hover ===== */
-/* v33: the scroll text in/out @supports block below was deleted — every
+/* v33: the scroll text in/out @supports block below was deleted, every
    rule in it was .js-anim-gated and no JS ever added that class. */
 
 :root { --acc-cyan: #22D3EE; --acc-magenta: #F472B6; --acc-amber: #FBBF24; }
@@ -1095,7 +1138,7 @@ button.btn[disabled] { opacity: 0.6; }
 .hero h1 .w:nth-child(odd) { color: #FFFFFF; }
 .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd) { color: var(--color-foreground); }
-:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: #7c6cf0; }
+:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
 .hero-eyebrow { color: var(--acc-cyan); }
 .dot-tag .dot-ring { box-shadow: 0 0 8px rgba(140, 128, 255, 0.45); }
 
@@ -1106,10 +1149,10 @@ button.btn[disabled] { opacity: 0.6; }
   width: 45%; background: linear-gradient(100deg, transparent, rgba(140, 128, 255, 0.35), transparent);
   transform: skewX(-18deg); pointer-events: none;
   /* v27 (2026-11-06, owner order): the shine CUT OFF abruptly. It was an
-     animation on :hover with no fill mode — when the mouse left (or the
+     animation on :hover with no fill mode, when the mouse left (or the
      550ms ended) the ::after snapped back to -60% mid-sweep. Now it is a
      transition on inset-inline-start: hovering sweeps it across, and
-     leaving sweeps it back just as smoothly — it never snaps off. */
+     leaving sweeps it back just as smoothly, it never snaps off. */
   transition: inset-inline-start 550ms var(--ease-out-signature);
 }
 .btn-ghost:hover::after { inset-inline-start: 130%; }

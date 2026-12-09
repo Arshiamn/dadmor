@@ -39,7 +39,7 @@ export interface ChromeData {
 
 /** Page metadata without the content: what the router needs up front
    (path, language, document title). The full data (hero + blocks) loads
-   per route — see loadPageData. */
+   per route, see loadPageData. */
 export interface PageMeta {
   path: string
   lang: Lang
@@ -176,7 +176,7 @@ export const SERVICES_NAV: Record<Lang, { text: string; href: string }[]> = {
 }
 
 /** Services dropdown data (owner order 2026-12-04: UFO Timeline is
-   the base — a compact single-column dropdown: icon, title, one-line
+   the base, a compact single-column dropdown: icon, title, one-line
    gloss; the two free tools sit in a hairline-separated footer zone).
    Titles are the SERVICES_NAV labels in nav order; descriptions are
    the services index's own one-liners, verbatim; icons are the
@@ -378,11 +378,11 @@ export function otherLangPath(path: string, lang: Lang): string {
 
 /** Contact values (owner-confirmed). */
 export const CONTACT = {
-  whatsapp: 'https://wa.me/989391400826',
-  whatsappLabel: '+98 939 140 0826',
+  whatsapp: 'https://wa.me/989101865200?s=p',
+  whatsappLabel: '+989101865200',
   email: 'roar@dadmor.com',
-  telegram: 'https://t.me/dadmor_ai',
-  telegramHandle: '@dadmor_ai',
+  telegram: 'https://t.me/dadmorco',
+  telegramHandle: '@dadmorco',
   instagram: 'https://www.instagram.com/dadmor.co/',
   instagramHandle: '@dadmor.co',
   siteUrl: 'https://dadmor.com',

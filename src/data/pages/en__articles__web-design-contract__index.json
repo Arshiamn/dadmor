@@ -2,7 +2,7 @@
   "path": "en/articles/web-design-contract/index.html",
   "lang": "en",
   "title": "How do I read a web design contract before signing?",
-  "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+  "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery, a general guide, not legal advice.",
   "canonical": "https://dadmor.com/en/articles/web-design-contract/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/web-design-contract/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "How do I read a web design contract before signing?",
-    "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+    "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery, a general guide, not legal advice.",
     "url": "https://dadmor.com/en/articles/web-design-contract/",
     "image": "https://dadmor.com/covers/cover-contract.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How do I read a web design contract before signing?",
       "image": "https://dadmor.com/covers/cover-contract.jpg",
-      "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery — a general guide, not legal advice.",
+      "description": "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery, a general guide, not legal advice.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -244,7 +244,7 @@
           "ordered": false,
           "items": [
             "<strong>List of pages:</strong> the name of each page, and whether it needs its own design or copies another page.",
-            "<strong>List of features:</strong> the payment gateway, text messages, forms, admin panel, multiple languages — each one written separately.",
+            "<strong>List of features:</strong> the payment gateway, text messages, forms, admin panel, multiple languages, each one written separately.",
             "<strong>Number of review rounds:</strong> how many times you can give feedback, and how extra revisions are priced.",
             "<strong>What is not included:</strong> write plainly what is not in this price.",
             "<strong>Content:</strong> who supplies the text and photos, and what happens to the timeline if they are not ready."
@@ -449,7 +449,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest — from scope to testing and handover.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest, from scope to testing and handover.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }

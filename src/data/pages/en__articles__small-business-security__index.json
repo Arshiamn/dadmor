@@ -1,8 +1,8 @@
 {
   "path": "en/articles/small-business-security/index.html",
   "lang": "en",
-  "title": "Basic security for a small business website — a checklist",
-  "description": "Small sites are targets too — just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
+  "title": "Basic security for a small business website: a checklist",
+  "description": "Small sites are targets too, just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
   "canonical": "https://dadmor.com/en/articles/small-business-security/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/small-business-security/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Basic security for a small business website — a checklist",
-    "description": "Small sites are targets too — just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
+    "title": "Basic security for a small business website: a checklist",
+    "description": "Small sites are targets too, just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
     "url": "https://dadmor.com/en/articles/small-business-security/",
     "image": "https://dadmor.com/covers/cover-security.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Basic security for a small business website — a checklist",
+      "headline": "Basic security for a small business website: a checklist",
       "image": "https://dadmor.com/covers/cover-security.jpg",
-      "description": "Small sites are targets too — just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
+      "description": "Small sites are targets too, just automated ones. This checklist walks through updates, passwords, backups and HTTPS, so your site has a solid lock on it.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -103,7 +103,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Basic security for a small business website — a checklist",
+          "name": "Basic security for a small business website: a checklist",
           "item": "https://dadmor.com/en/articles/small-business-security/"
         }
       ]
@@ -129,7 +129,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>Basic security for a small business website — a checklist</h1>",
+          "html": "<h1>Basic security for a small business website: a checklist</h1>",
           "class": "",
           "tag": "h1"
         },
@@ -189,7 +189,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "A common belief among small business owners is that “my site is small and nobody cares about it”. That belief is wrong, but not for the reason you think. No attacker sits at a desk and picks your site out of thousands. There are bots that scan the internet day and night looking for specific signs: an old version of a plugin, a simple admin password, or a form that was not closed properly. When they find one of those signs on your site, the attack begins — without anyone knowing who you are."
+          "html": "A common belief among small business owners is that “my site is small and nobody cares about it”. That belief is wrong, but not for the reason you think. No attacker sits at a desk and picks your site out of thousands. There are bots that scan the internet day and night looking for specific signs: an old version of a plugin, a simple admin password, or a form that was not closed properly. When they find one of those signs on your site, the attack begins, without anyone knowing who you are."
         },
         {
           "t": "p",
@@ -309,7 +309,7 @@
         },
         {
           "t": "p",
-          "html": "Everything this article talks about can happen; the question is how long it takes you to come back when it does. A backup is the answer to that question. A backup is a complete copy of your site — files and database — kept apart from the site itself. If the site breaks, gets hacked or something is deleted by mistake, the backup is the way back. A site with no backup is one mistake away from destruction."
+          "html": "Everything this article talks about can happen; the question is how long it takes you to come back when it does. A backup is the answer to that question. A backup is a complete copy of your site, files and database, kept apart from the site itself. If the site breaks, gets hacked or something is deleted by mistake, the backup is the way back. A site with no backup is one mistake away from destruction."
         },
         {
           "t": "p",
@@ -317,7 +317,7 @@
         },
         {
           "t": "p",
-          "html": "And most important of all is testing the restore. A backup that has never been restored is only a file you hope is healthy. Every few months, actually try restoring the backup — on a test copy, for example. That test shows the file is healthy, that you know the restore steps, and that when the day really comes, you will not be searching for a guide in the dark. Many site owners first learn their backup was broken at the moment of disaster; do not be one of them."
+          "html": "And most important of all is testing the restore. A backup that has never been restored is only a file you hope is healthy. Every few months, actually try restoring the backup, on a test copy, for example. That test shows the file is healthy, that you know the restore steps, and that when the day really comes, you will not be searching for a guide in the dark. Many site owners first learn their backup was broken at the moment of disaster; do not be one of them."
         },
         {
           "t": "list",
@@ -379,7 +379,7 @@
         },
         {
           "t": "p",
-          "html": "And one step further: these basic jobs prepare you, but they do not replace a professional review. Penetration testing means a specialist, from the outside, looks like a real attacker for the ways in that you have not seen, and reports which door is really open. If your site takes sales, keeps customer information, or it is vital for you that it is always up, it is time for a professional review too. See the dadmor <a href=\"/en/services/penetration-testing/\">penetration testing service</a> and find out what specialists find in your site — before someone else does."
+          "html": "And one step further: these basic jobs prepare you, but they do not replace a professional review. Penetration testing means a specialist, from the outside, looks like a real attacker for the ways in that you have not seen, and reports which door is really open. If your site takes sales, keeps customer information, or it is vital for you that it is always up, it is time for a professional review too. See the dadmor <a href=\"/en/services/penetration-testing/\">penetration testing service</a> and find out what specialists find in your site, before someone else does."
         }
       ]
     },
@@ -432,7 +432,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest — from scope to testing and handover.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest, from scope to testing and handover.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }

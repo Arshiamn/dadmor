@@ -1,8 +1,8 @@
 {
   "path": "work/ghazalalidoost/index.html",
   "lang": "fa",
-  "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
-  "description": "وب‌سایت پورتفولیوی غزل علی‌دوست.",
+  "title": "وبسایت پورتفولیوی غزل علیدوست | dadmor",
+  "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
   "canonical": "https://dadmor.com/work/ghazalalidoost/",
   "hreflang": {
     "fa": "https://dadmor.com/work/ghazalalidoost/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "وب‌سایت پورتفولیوی غزل علی‌دوست | dadmor",
-    "description": "وب‌سایت پورتفولیوی غزل علی‌دوست.",
+    "title": "وبسایت پورتفولیوی غزل علیدوست | dadmor",
+    "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
     "url": "https://dadmor.com/work/ghazalalidoost/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -21,12 +21,51 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "وبسایت پورتفولیوی غزل علیدوست",
+      "description": "وب سایت پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، در سه زبان انگلیسی و فارسی و فرانسوی در نشانی ghazalalidoost.art منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده. نسخه زنده آن از همین صفحه در دسترس است.",
+      "url": "https://dadmor.com/work/ghazalalidoost/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/ghazalalidoost/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://dadmor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نمونه کار",
+          "item": "https://dadmor.com/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "وبسایت پورتفولیوی غزل علیدوست",
+          "item": "https://dadmor.com/work/ghazalalidoost/"
+        }
+      ]
+    }
+  ],
   "hero": null,
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">وب‌سایت پورتفولیوی غزل علی‌دوست</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">وبسایت پورتفولیوی غزل علیدوست</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },

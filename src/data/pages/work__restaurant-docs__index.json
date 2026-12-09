@@ -1,8 +1,8 @@
 {
   "path": "work/restaurant-docs/index.html",
   "lang": "fa",
-  "title": "رستوران کافه آفتاب | dadmor",
-  "description": "بسته تحویل سامانه رستوران کافه آفتاب: سند Scope پروژه و راهنمای کاربر پذیرش و گارسون، از منوی دیجیتال و رزرو میز تا سفارش آنلاین و بلیت آشپزخانه.",
+  "title": "برنامه تجاری رستوران سفره | dadmor",
+  "description": "مستندسازی کسب و کار رستوران سفره: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
   "canonical": "https://dadmor.com/work/restaurant-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/restaurant-docs/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "رستوران کافه آفتاب | dadmor",
-    "description": "بسته تحویل سامانه رستوران کافه آفتاب: سند Scope پروژه و راهنمای کاربر پذیرش و گارسون، از منوی دیجیتال و رزرو میز تا سفارش آنلاین و بلیت آشپزخانه.",
+    "title": "برنامه تجاری رستوران سفره | dadmor",
+    "description": "مستندسازی کسب و کار رستوران سفره: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
     "url": "https://dadmor.com/work/restaurant-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">رستوران کافه آفتاب</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">برنامه تجاری رستوران سفره</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },
