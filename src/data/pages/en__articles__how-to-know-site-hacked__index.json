@@ -1,0 +1,450 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Was my site hacked?</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Website security</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>How do I know if my site has been hacked? The signs and the first steps</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">One morning you open your site and something is out of place: a strange page has appeared, customers say their browser is warning them, or traffic has suddenly multiplied with no orders at all. A hack usually does not start with a big explosion; it starts with a few small signs that are easy to clean up if you see them that day, and a big headache weeks later if you do not.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-how-to-know-site-hacked-card.webp\" alt=\"Article cover: a small shop with a half-open door, a broken padlock and footprints\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why small shops are also a target</a></li><li><a href=\"#sec-2\">Signs you can see on the site itself</a></li><li><a href=\"#sec-3\">Signs your customers and Google tell you about</a></li><li><a href=\"#sec-4\">What to do on the very first day</a></li><li><a href=\"#sec-5\">After the cleanup, how not to get hacked again</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A hack usually starts with small signs: an unfamiliar page or link, sudden slowness, strange traffic, and a browser or Google warning.</li><li>The first move is to stay calm and change access: change passwords from a clean device, keep a healthy backup safe, and delete nothing before it has been checked.</li><li>The best defence is simple, constant habits: keeping everything updated, strong unique passwords, regular backups, and access limited to the people who really need it.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Many shop owners think hacking is something that happens to big sites, and that their small site is not worth attacking. The reality is the opposite: most attacks are automated and do not care how big the site is. A bot tries thousands of sites one by one and walks into whichever one has an open door. A small site with a weak password or old software is easier for that bot than a big site with a security team.",
+          "t": "p"
+        },
+        {
+          "html": "The good news is that most signs of a hack are in plain sight, and if you know what to look for, you will see them on the first day. This article lists those signs and those first steps.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why small shops are also a target</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "There are three simple reasons attackers come for small sites:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Your site is a tool for them, not a target.</strong> A hacked site is used to send spam, hide links to other sites, or attack the next sites. For that, a small undefended site is better than a big guarded one.",
+            "<strong>The attacks are automated.</strong> Nobody sits down and examines your site one by one; software automatically tries simple passwords and finds old versions. Any site with an open door joins the list.",
+            "<strong>Customer data has value.</strong> Even a small shop holds customer emails and phone numbers, and sometimes payment details. That data is enough to misuse."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "So the right question is not “why my site?”; the right question is “where is my site's open door, and what are the signs it has been opened?”",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Signs you can see on the site itself</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "These you can spot yourself with a short walk through the site:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>An unfamiliar page, post or link.</strong> A page you did not create, a link to a site you do not know, or text in another language in the middle of your page. This is the clearest sign.",
+            "<strong>Sudden slowness with no reason.</strong> The site has become much slower from one day to the next, although you added no new products and traffic did not grow. Code doing extra work behind the scenes eats the site's resources.",
+            "<strong>Changes you did not make.</strong> Settings have changed, a user you do not know has been added, or a plugin is installed that you did not install. Every change you did not make is a question mark.",
+            "<strong>The site redirects to strange places.</strong> Sometimes a visitor arriving at the site is sent to an advertising site or another page; even if you never see it yourself, because it may only happen for new visitors."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "If you see one of these, assume something is wrong until proven otherwise. Ignoring a sign does not fix the problem; it only makes it bigger.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Signs your customers and Google tell you about</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Some signs you do not see; your customers and Google do:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>A customer says their browser warned them.</strong> If a customer says that when opening the site, their browser or antivirus showed an “unsafe site” warning, take it seriously. Even one message from one customer is enough to check.",
+            "<strong>Google has flagged the site.</strong> A warning appears next to your address in search results, or a security message has arrived in Search Console. Check Search Console from time to time; security messages arrive there first.",
+            "<strong>Spam emails sent in your site's name.</strong> Customers say they received an email from your shop that you did not send. That means someone is using your site or your email to send.",
+            "<strong>Traffic is up but sales are not.</strong> Your stats show visits have multiplied but there are no orders, and the visits come from countries or pages that have nothing to do with you. That traffic is usually bots, not customers."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "If a customer or Google reports something you had not seen, it means the sign was hidden from your eyes, not that it does not exist.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">A hack usually does not start with a big explosion; it starts with a few small signs that are easy to clean up if you see them that same day.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to do on the very first day</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "If you suspect a hack, stay calm and follow this order:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Change passwords from a clean device.</strong> Change the passwords for the site admin panel, the hosting and your email. Do it from a device you are sure is not infected; if your own device is suspect, use another one. The new password should be strong and unique, and kept somewhere safe.",
+            "<strong>Keep a healthy backup safe.</strong> If you have a backup, first keep a separate copy of it, then check that it was taken before the infection. A backup taken after the infection is infected itself.",
+            "<strong>Delete nothing before it is checked.</strong> Do not delete the suspicious file or page right away; first find out where it came from and what it changed. Deleting too early destroys the trail and can break the site further.",
+            "<strong>Tell your host and whoever built the site.</strong> The hosting company usually has checking tools and logs and can say where the suspicious entry came from. If someone built the site for you, tell them that same day; every hour of delay gives the problem more room.",
+            "<strong>Tell your customers the truth.</strong> If customer data may be involved, hiding it is worse. Send a short, honest message saying what happened and what you have done. Customers trust an honest seller more than one who hid something."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "One important note: no security measure is one hundred percent, and nobody can promise that a site will stay safe forever. What is achievable is seeing the attack early, cleaning it up fast, and closing the open door.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">After the cleanup, how not to get hacked again</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Being hacked once is a warning; twice means the habits did not change. Make these simple habits permanent:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Keep everything updated.</strong> Update the site software, the theme and the plugins. Most attacks enter through old versions whose weaknesses are known. Do not postpone updates.",
+            "<strong>A strong, unique password for every access.</strong> The admin panel, hosting and email passwords should each be separate and strong. Do not use one password everywhere; if one leaks, every door opens.",
+            "<strong>Limit access.</strong> Only the people who really need it should have panel access, and when someone's work with you ends, remove their access that same day. Every extra user is an extra door.",
+            "<strong>Regular backups, kept away from the site.</strong> Back up regularly and keep a copy separate from the hosting; if the site and the backup are both on the same host, one attack loses both.",
+            "<strong>Watch the logins.</strong> Take many failed logins, or a login from a strange place, seriously. Many hosts and security plugins show this; you only have to look from time to time."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "These things do not cost much; most of them are habits, not purchases. Site security is more a routine than a purchase.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Small sites are also attack targets, because attacks are automated and look for an open door. Know the signs: an unfamiliar page or link, sudden slowness, changes you did not make, a browser or Google warning, and traffic that is not customers. If you are suspicious, stay calm: change passwords from a clean device, keep a healthy backup safe, delete nothing before it is checked, and tell your host and your builder. After that, make the simple habits permanent: updates, strong unique passwords, limited access and separate backups. Complete security does not exist; but seeing it early and keeping good habits puts a long distance between you and a big headache.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you want to check your site's security state right now, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down what your site needs, so the Brief and the rough range of the work become clear. In our <a href=\"/en/services/penetration-testing/\">penetration testing and security</a> service, a written Scope defines the check of the current state and the exact list of work needed; before that, dadmor's free <a href=\"/en/tools/security-check/\">security self-check</a> gives you a first picture of where your site stands.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/penetration-testing/",
+              "t": "cta",
+              "text": "Penetration testing and security"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>My site got slow; does that mean it is definitely hacked?</h3><p>No, slowness alone is not proof of a hack; weak hosting, heavy photos or too many plugins also slow a site down. But if the slowness arrived suddenly with no clear reason and comes with one of the other signs, it must be checked. Do not ignore slowness, but do not draw conclusions from it alone.</p></div><div class=\"art-faq-item\"><h3>If I was hacked, do my customers need to know?</h3><p>If customer data may be involved, yes; hiding it is worse. Send a short, honest message saying what happened, what you have done, and what the customer should do, for example changing their account password. Customers trust an honest seller more.</p></div><div class=\"art-faq-item\"><h3>Is taking backups enough?</h3><p>A backup is a rescuer, but it does not replace prevention. If you have a backup and the site is hacked, you can come back; but if the open door is still the same, you will be hacked again. Put regular backups together with updates, strong passwords and limited access.</p></div><div class=\"art-faq-item\"><h3>Can I clean up a hack myself, or do I definitely need a specialist?</h3><p>If the signs are simple, for example one unfamiliar page or one extra user, changing passwords and removing the suspicious access sometimes cleans it up yourself. But if you are not sure where the infection went, or the site gets infected again, a security specialist must check it. Guessing in security is a risk.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/site-security-customer-data/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How does customer data stay safe on your website?</h3><span class=\"art-card-excerpt\">Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-maintenance-support/\"><span class=\"art-card-media\"><img src=\"/covers/cover-support-card.webp\" alt=\"Article cover: a small shop with a smiling wrench and a checklist clipboard with a green checkmark\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After your site launches</span><h3 class=\"art-card-title\">What does website support include? And how do you know it got done</h3><span class=\"art-card-excerpt\">You took delivery of your site and pay for support every month, but you do not know exactly what work should be done. This article lists the fixed support tasks, draws the line between support and new work, and shows how a simple report lets you check it got done.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
+  "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
+    "fa": "https://dadmor.com/articles/how-to-know-site-hacked/",
+    "x-default": "https://dadmor.com/articles/how-to-know-site-hacked/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+      "headline": "How do I know if my site has been hacked? The signs and the first steps",
+      "image": "https://dadmor.com/covers/cover-how-to-know-site-hacked.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, slowness alone is not proof of a hack; weak hosting, heavy photos or too many plugins also slow a site down. But if the slowness arrived suddenly with no clear reason and comes with one of the other signs, it must be checked. Do not ignore slowness, but do not draw conclusions from it alone."
+          },
+          "name": "My site got slow; does that mean it is definitely hacked?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If customer data may be involved, yes; hiding it is worse. Send a short, honest message saying what happened, what you have done, and what the customer should do, for example changing their account password. Customers trust an honest seller more."
+          },
+          "name": "If I was hacked, do my customers need to know?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A backup is a rescuer, but it does not replace prevention. If you have a backup and the site is hacked, you can come back; but if the open door is still the same, you will be hacked again. Put regular backups together with updates, strong passwords and limited access."
+          },
+          "name": "Is taking backups enough?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the signs are simple, for example one unfamiliar page or one extra user, changing passwords and removing the suspicious access sometimes cleans it up yourself. But if you are not sure where the infection went, or the site gets infected again, a security specialist must check it. Guessing in security is a risk."
+          },
+          "name": "Can I clean up a hack myself, or do I definitely need a specialist?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
+          "name": "How do I know if my site has been hacked? The signs and the first steps",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+    "image": "https://dadmor.com/covers/cover-how-to-know-site-hacked.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/how-to-know-site-hacked/"
+  },
+  "path": "en/articles/how-to-know-site-hacked/index.html",
+  "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor"
+}
