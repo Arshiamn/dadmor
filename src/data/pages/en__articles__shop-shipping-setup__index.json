@@ -1,0 +1,435 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How do I set shipping cost and methods in an online shop so customers do not abandon at payment</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Online shop</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How do I set shipping cost and methods in an online shop so customers do not abandon at payment?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">The customer has chosen the product, added it to the cart and, at the last step, only then finds out how much shipping costs and when the parcel arrives. Right there, they close the page. Most cart abandonment comes from surprise, not from expense.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"Article cover: a parcel box and a delivery route on a map\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why shipping cost at the last moment drives the customer away</a></li><li><a href=\"#sec-2\">How to choose shipping methods</a></li><li><a href=\"#sec-3\">Where and how to show the shipping cost</a></li><li><a href=\"#sec-4\">Free shipping above an amount: when it is worth it</a></li><li><a href=\"#sec-5\">Make delivery time and parcel tracking clear</a></li><li><a href=\"#sec-6\">Summary: a checklist for setting up shop shipping</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer is not upset by the shipping cost, they are upset by finding out late. Show the cost and delivery time before the payment stage, on the product page and in the cart.</li><li>To start, one or two clear shipping methods are enough. Many vague choices make the decision harder.</li><li>Free shipping above an amount is worth it when the profit margin on larger orders covers the shipping cost. Work this out with your own shop's numbers, not by guessing.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "In direct messages, you state the shipping cost right at the start and the customer decides with open eyes. On a website, if the shipping cost only becomes clear on the last page, the customer feels something was hidden from them. Even if the amount is small, that feeling alone is enough to put off the purchase.",
+     "t": "p"
+    },
+    {
+     "html": "Setting up shipping is not only a technical task in the website panel. It is part of the customer's trust: how much do I pay, when does it reach me, and if it does not arrive, how do I follow it up. This article puts all three in order, step by step.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why shipping cost at the last moment drives the customer away</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The customer has built a number in their mind: the product price. When they see a bigger number at the payment stage, their brain puts it down to the shop being expensive, even if the postal company takes the shipping cost and you do not take a single toman of it.",
+     "t": "p"
+    },
+    {
+     "html": "The three common surprises are these: the shipping cost only becomes clear on the payment page, the delivery time is written nowhere, and it is not clear whether the cost differs for different cities or not. Each of these is a reason to close the page.",
+     "t": "p"
+    },
+    {
+     "html": "The solution is simple: show the same information on the website at the start that you state at the start in direct messages.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">How to choose shipping methods</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "For most small shops, starting with one or two methods is enough:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Postal shipping to all cities:</strong> the default choice for most shops. The cost is calculated based on weight and destination, and it has a tracking code.",
+      "<strong>Fast shipping within your own city:</strong> if most of your customers are in the same city, a faster option with a clear cost can be a reason to buy from you.",
+      "<strong>In-person pickup:</strong> if you have a shop or office, this option is both free and reassuring for nearby customers. Just write the address and pickup hours clearly."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Do not add methods to the website that you cannot really do every day. An option that is late in practice is worse than not having it, because it calls the website's promise into question.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Where and how to show the shipping cost</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The rule is this: before pressing the payment button, the customer should know the final number. That means:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "On the product page, a short line under the price: how the shipping cost is calculated and usually how long it takes.",
+      "In the cart, before entering payment, the shipping cost and the final total are seen side by side.",
+      "If the cost differs for different cities, the customer sees their own number right there by choosing their city, not after filling in the whole form."
+     ],
+     "ordered": true,
+     "t": "list"
+    },
+    {
+     "html": "If the shipping cost is fixed, write that same fixed number identically everywhere. If it is calculated based on weight, each product's weight must be entered correctly in the panel, otherwise the website shows the wrong number and you either pay the difference out of your own pocket or haggle with the customer.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">The customer is not afraid of the shipping cost. They are afraid of a number that appears in front of them at the last step, without any prior notice.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Free shipping above an amount: when it is worth it</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Free shipping above a specific amount encourages the customer to add one more product to the cart. But if you choose that amount wrongly, it comes off your profit on every order.",
+     "t": "p"
+    },
+    {
+     "html": "The calculation is simple: look at the average amount of your orders and set the threshold a little above it, so the customer reaches it by adding a small product. Then check whether the profit margin on an order at that amount covers the shipping cost or not. If it does not cover it, raise the threshold or do not go near it at all.",
+     "t": "p"
+    },
+    {
+     "html": "One important point: write the free shipping condition on the product page and in the cart, and show in the cart how much is left until shipping becomes free. A condition the customer does not see does not create sales either.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Make delivery time and parcel tracking clear</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "After payment, the customer's question changes: when does my parcel arrive and where is it? If the website answers that question, follow-up messages in direct messages drop.",
+     "t": "p"
+    },
+    {
+     "html": "Define these three things from the start: how many working days after being placed the order is shipped; how long the parcel usually takes to reach different cities; and how the tracking code reaches the customer, by SMS or inside their account on the website.",
+     "t": "p"
+    },
+    {
+     "html": "Write the working days honestly. If preparing an order takes two days, write exactly that. The customer can live with the real time, not with a false promise. And if a delay happens, let them know yourself early, before the customer asks.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary: a checklist for setting up shop shipping</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before showing the shop to customers, check this list: the shipping methods are real and doable, the shipping cost is seen on the product page and in the cart, the final total is clear before payment, preparation and delivery times are written, and the tracking code reaches the customer.",
+     "t": "p"
+    },
+    {
+     "html": "If these are in place, the payment stage is no longer a place of surprise, and a customer who has reached the cart has less reason to abandon it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you are setting up a shop, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your shop's features so shipping and payment methods come into that same list. In our <a href=\"/en/services/website-building/\">website building service</a>, shipping setup, payment and order messages are fixed in a written Scope and checked before handover with one complete test order.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Should I charge a fixed shipping cost or calculate it based on weight and city?</h3><p>If your products are close in weight and size, a fixed cost is simpler and the customer decides faster. If the weights differ a lot or you ship to distant cities often, calculating based on weight and destination is fairer, provided each product's weight is entered correctly in the panel.</p></div><div class=\"art-faq-item\"><h3>Is free shipping for all orders a good idea?</h3><p>Only when your profit margin covers it. For most small shops, free shipping above a specific amount is safer, because it encourages the customer to buy more and the shipping cost does not come off your profit on small orders.</p></div><div class=\"art-faq-item\"><h3>How should I write the delivery time so the customer is not unhappy?</h3><p>Write the preparation time and the parcel arrival time separately, based on working days, and allow a little extra. If it arrives earlier, the customer is happy. If it arrives later than your promise, even by one day, their trust in the shop drops.</p></div><div class=\"art-faq-item\"><h3>How should the customer track their parcel after payment?</h3><p>Give them the tracking code by SMS or in their website account, and put a short guide on the order tracking page too. The more the customer finds the answer themselves, the fewer follow-up messages you get in direct messages.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/shop-shipping-setup/",
+ "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/shop-shipping-setup/",
+  "fa": "https://dadmor.com/articles/shop-shipping-setup/",
+  "x-default": "https://dadmor.com/articles/shop-shipping-setup/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
+   "headline": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment?",
+   "image": "https://dadmor.com/covers/cover-shop-shipping-setup.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/shop-shipping-setup/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If your products are close in weight and size, a fixed cost is simpler and the customer decides faster. If the weights differ a lot or you ship to distant cities often, calculating based on weight and destination is fairer, provided each product's weight is entered correctly in the panel."
+     },
+     "name": "Should I charge a fixed shipping cost or calculate it based on weight and city?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only when your profit margin covers it. For most small shops, free shipping above a specific amount is safer, because it encourages the customer to buy more and the shipping cost does not come off your profit on small orders."
+     },
+     "name": "Is free shipping for all orders a good idea?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Write the preparation time and the parcel arrival time separately, based on working days, and allow a little extra. If it arrives earlier, the customer is happy. If it arrives later than your promise, even by one day, their trust in the shop drops."
+     },
+     "name": "How should I write the delivery time so the customer is not unhappy?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Give them the tracking code by SMS or in their website account, and put a short guide on the order tracking page too. The more the customer finds the answer themselves, the fewer follow-up messages you get in direct messages."
+     },
+     "name": "How should the customer track their parcel after payment?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/shop-shipping-setup/",
+     "name": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
+  "image": "https://dadmor.com/covers/cover-shop-shipping-setup.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/shop-shipping-setup/"
+ },
+ "path": "en/articles/shop-shipping-setup/index.html",
+ "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor"
+}

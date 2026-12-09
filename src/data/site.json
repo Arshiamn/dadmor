@@ -561,6 +561,83 @@
       "hero": false
     },
     {
+      "path": "articles/customer-reviews-on-site/index.html",
+      "lang": "fa",
+      "title": "نظرات مشتری‌ها را کجا و چطور در سایت نشان بدهم؟ راهنمای اعتمادسازی برای فروشگاه | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/choose-domain-name/index.html",
+      "lang": "fa",
+      "title": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/first-customers-after-launch/index.html",
+      "lang": "fa",
+      "title": "بعد از راه‌اندازی سایت، اولین مشتری‌ها را از کجا بیاورم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/booking-site-salon-clinic/index.html",
+      "lang": "fa",
+      "title": "سایت نوبت‌دهی برای سالن و کلینیک چه فرقی با فروشگاه دارد؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/site-security-customer-data/index.html",
+      "lang": "fa",
+      "title": "اطلاعات مشتری‌ها در سایت چطور امن می‌ماند؟ راهنمای صاحب فروشگاه | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/website-redesign-signs/index.html",
+      "lang": "fa",
+      "title": "بازطراحی سایت کی لازم است؟ نشانه‌هایی که سایت فعلی دارد فروش را کم می‌کند | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/shop-shipping-setup/index.html",
+      "lang": "fa",
+      "title": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/discount-code-festival-setup/index.html",
+      "lang": "fa",
+      "title": "کد تخفیف و جشنواره فروش در سایت را چطور تنظیم کنم که سودم نسوزد؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/product-photos-for-website/index.html",
+      "lang": "fa",
+      "title": "عکس محصول برای سایت: با موبایل چطور عکسی بگیریم که مشتری اعتماد کند؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/content-needed-before-website/index.html",
+      "lang": "fa",
+      "title": "برای سفارش سایت چه متن و عکس‌هایی باید آماده کنم؟ چک‌لیست قبل از شروع | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/return-policy-page-shop/index.html",
+      "lang": "fa",
+      "title": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "en/articles/index.html",
       "lang": "en",
       "title": "Articles | dadmor",
@@ -704,6 +781,83 @@
       "path": "en/articles/app-or-website-for-shop/index.html",
       "lang": "en",
       "title": "Does my shop need an app, or is a website enough? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/customer-reviews-on-site/index.html",
+      "lang": "en",
+      "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/choose-domain-name/index.html",
+      "lang": "en",
+      "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/first-customers-after-launch/index.html",
+      "lang": "en",
+      "title": "After launching my site, where do I get the first customers from? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/booking-site-salon-clinic/index.html",
+      "lang": "en",
+      "title": "How is a booking site for a salon and clinic different from a shop? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/site-security-customer-data/index.html",
+      "lang": "en",
+      "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/website-redesign-signs/index.html",
+      "lang": "en",
+      "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/shop-shipping-setup/index.html",
+      "lang": "en",
+      "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/discount-code-festival-setup/index.html",
+      "lang": "en",
+      "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/product-photos-for-website/index.html",
+      "lang": "en",
+      "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/content-needed-before-website/index.html",
+      "lang": "en",
+      "title": "What text and photos should I prepare to order a website? A checklist before you start | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/return-policy-page-shop/index.html",
+      "lang": "en",
+      "title": "How should I write the return policy for an online shop? | dadmor",
       "blocks": 16,
       "hero": false
     }
