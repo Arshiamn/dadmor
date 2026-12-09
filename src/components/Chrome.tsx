@@ -196,8 +196,8 @@ export function ChannelLinks({
     <a className="channel-pill" href={CONTACT.whatsapp} target="_blank" rel="noreferrer" aria-label={iconOnly ? CONTACT.whatsappLabel : 'WhatsApp'}>
       <WhatsAppIcon />
       {/* dir="ltr": the phone number's digit groups are reordered by
-          the bidi algorithm in an RTL page ("0826 140 939 98+");
-          forcing LTR keeps "+98 939 140 0826" in order. Owner
+          the bidi algorithm in an RTL page ("5200 186 910 98+");
+          forcing LTR keeps "+98 910 186 5200" in order. Owner
           report 2026-11-06 01:10. */}
       {!iconOnly && <span dir="ltr">WhatsApp {CONTACT.whatsappLabel}</span>}
     </a>

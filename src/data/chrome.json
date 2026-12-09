@@ -64,6 +64,10 @@
           {
             "text": "Contact",
             "href": "/en/contact/"
+          },
+          {
+            "text": "Privacy",
+            "href": "/en/privacy/"
           }
         ]
       },
@@ -162,6 +166,10 @@
           {
             "text": "تماس",
             "href": "/contact/"
+          },
+          {
+            "text": "حریم خصوصی",
+            "href": "/privacy/"
           }
         ]
       },

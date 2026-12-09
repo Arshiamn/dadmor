@@ -120,7 +120,7 @@
             "name": "How is privacy handled for forms and tools?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "By default this site collects no data about you and uses no cookies or trackers. The estimator and the security self-check run entirely in your own browser and send your answers nowhere."
+              "text": "This site uses Google Analytics 4, Microsoft Clarity and Cloudflare Web Analytics to measure visits. Details on the privacy page. The estimator and the security self-check run entirely in your own browser and send your answers nowhere."
             }
           }
         ]
@@ -546,7 +546,7 @@
                           "t": "list",
                           "ordered": false,
                           "items": [
-                            "By default this site collects no data about you and uses no cookies or trackers. The estimator and the security self-check run entirely in your own browser and send your answers nowhere.",
+                            "This site uses Google Analytics 4, Microsoft Clarity and Cloudflare Web Analytics to measure visits. Details on the privacy page. The estimator and the security self-check run entirely in your own browser and send your answers nowhere.",
                             "The contact form sends data only when you submit it. See the privacy page for details. <a href=\"/en/privacy/\">Privacy page</a>"
                           ]
                         }
