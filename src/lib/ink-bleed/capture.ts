@@ -100,7 +100,16 @@ export function renderScale(): number {
  */
 export function layoutKey(scale: number): string {
   const el = document.documentElement;
-  return `${el.clientWidth}x${el.clientHeight}@${scale}+${Math.round(window.scrollX)},${Math.round(window.scrollY)}`;
+  // Transient UI state (2026-12-09): a snapshot baked while the mobile
+  // menu, the services mega panel or the search overlay was open must
+  // never validate after it closes, or the morph replays it through
+  // the whole spread. Read from the DOM: this module runs outside React.
+  const transient = [
+    document.querySelector('#nav-links.open') ? 'm' : '',
+    document.querySelector('.nav-item-sub.open') ? 'p' : '',
+    document.querySelector('.search-overlay') ? 's' : '',
+  ].join('');
+  return `${el.clientWidth}x${el.clientHeight}@${scale}+${Math.round(window.scrollX)},${Math.round(window.scrollY)}${transient ? `:${transient}` : ''}`;
 }
 
 /**
@@ -321,26 +330,11 @@ export async function captureViewport(
     onclone: (doc) => {
       cloneSurgery(doc, theme);
       rewriteCloneColors(doc, color.toRgba, color.hasUnsupportedColor);
-      // Diagnostic: name any colour function the converter could not reach, so a
-      // capture failure is debuggable instead of a bare html2canvas parse error.
-      if (typeof console !== 'undefined' && console.warn) {
-        const win = doc.defaultView ?? window;
-        for (const el of doc.querySelectorAll('*')) {
-          const cs = win.getComputedStyle(el);
-          for (const prop of COLOR_PROPS) {
-            const value = cs[prop as keyof CSSStyleDeclaration] as unknown as string;
-            if (typeof value === 'string' && color.hasUnsupportedColor(value)) {
-              console.warn(
-                '[ink] unconverted colour in clone',
-                el.tagName,
-                el.className && typeof el.className === 'string' ? el.className : '',
-                prop,
-                value.slice(0, 240),
-              );
-            }
-          }
-        }
-      }
+      // NOTE (2026-12-09): a second full diagnostic walk used to run
+      // here, re-reading every computed style only to console.warn
+      // about unconverted colours. It doubled the main-thread cost of
+      // every capture for no production value, so it was deleted; a
+      // capture failure still surfaces as the html2canvas parse error.
     },
   });
 

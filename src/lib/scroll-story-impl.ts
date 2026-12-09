@@ -42,6 +42,27 @@ export function setupScrollStoryMotion(): () => void {
   gsap.ticker.add(raf)
   gsap.ticker.lagSmoothing(0)
 
+  // Pause the ticker while the tab is hidden (2026-12-09 hero perf fix):
+  // a hidden tab needs no smooth scroll or ScrollTrigger work, and a
+  // throttled rAF would otherwise wake the main thread for nothing.
+  // Resumed on visibility. (A visible-idle pause was deliberately not
+  // added: the scrub pin reads the ticker, and pausing it mid-scroll
+  // would leave stale pin state; the idle-frame cost of lenis.raf is
+  // a few number ops.)
+  let tickerRunning = true
+  const onVisibility = () => {
+    if (document.hidden) {
+      if (tickerRunning) {
+        gsap.ticker.remove(raf)
+        tickerRunning = false
+      }
+    } else if (!tickerRunning) {
+      gsap.ticker.add(raf)
+      tickerRunning = true
+    }
+  }
+  document.addEventListener('visibilitychange', onVisibility)
+
   const ctx = gsap.context(() => {
     const isDesktop = window.innerWidth >= 768
     const hero = document.querySelector('.hero')
@@ -134,6 +155,7 @@ export function setupScrollStoryMotion(): () => void {
   return () => {
     ctx.revert()
     animeCleanup()
+    document.removeEventListener('visibilitychange', onVisibility)
     gsap.ticker.remove(raf)
     lenis.destroy()
     if (lenisRef.current === lenis) lenisRef.current = null

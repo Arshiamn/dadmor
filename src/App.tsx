@@ -212,17 +212,37 @@ function Shell() {
     scrollToTopImmediate()
   }, [loc.pathname, loc.hash, lang, meta])
 
-  // Ink-bleed warm-up (2026-12-08): the ink module (GSAP + html2canvas)
-  // loads after first paint and pre-captures both themes, so the first
-  // toggle morphs instantly instead of paying two captures on click.
-  // Client-only effect, never runs during SSR/prerender, and a dynamic
-  // import, so the ink chunk stays out of the initial bundle.
+  // Ink-bleed warm-up (2026-12-08, idle timing 2026-12-09): the ink
+  // module (GSAP + html2canvas) loads after first paint and pre-captures
+  // both themes, so the first toggle morphs instantly instead of paying
+  // two captures on click. Client-only effect, never runs during
+  // SSR/prerender, and a dynamic import, so the ink chunk stays out of
+  // the initial bundle. Warms on idle (requestIdleCallback, 2500ms
+  // timeout backstop) instead of a fixed 1500ms timer, so the heavy
+  // pre-capture never lands in the middle of first paint on a slow
+  // machine; browsers without requestIdleCallback fall back to 800ms.
   useEffect(() => {
-    const timer = window.setTimeout(() => {
+    const warm = () => {
       void import('./lib/ink-bleed/transition')
         .then((m) => m.initInkTransition())
         .catch(() => {})
-    }, 1500)
+    }
+    const ric = (
+      window as unknown as {
+        requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number
+        cancelIdleCallback?: (id: number) => void
+      }
+    ).requestIdleCallback
+    if (typeof ric === 'function') {
+      const id = ric(warm, { timeout: 2500 })
+      return () => {
+        const cancel = (
+          window as unknown as { cancelIdleCallback?: (id: number) => void }
+        ).cancelIdleCallback
+        if (typeof cancel === 'function') cancel(id)
+      }
+    }
+    const timer = window.setTimeout(warm, 800)
     return () => window.clearTimeout(timer)
   }, [])
 
@@ -283,6 +303,13 @@ function Shell() {
       themeFlipPending.current = !themeFlipPending.current
       return
     }
+    // Close transient UI (mobile menu / mega panel / search) before the
+    // morph starts: a snapshot baked with one open would replay it
+    // through the whole 1.4 s spread (2026-12-09 hero bug fix). The
+    // header listens for this event; the snapshot cache key (capture.ts
+    // layoutKey) also carries the transient state, so even a snapshot
+    // taken while one was open can never validate after it closes.
+    window.dispatchEvent(new CustomEvent('dadmor:close-transient-ui'))
     const current: Theme =
       document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'
     const next: Theme = current === 'dark' ? 'light' : 'dark'

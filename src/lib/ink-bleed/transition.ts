@@ -58,7 +58,10 @@ export interface Point {
 
 const EASE = 'power3.out';
 const RESIZE_DEBOUNCE_MS = 250;
-const SCROLL_DEBOUNCE_MS = 500;
+// Scroll re-captures wait until scrolling has FULLY stopped (2026-12-09):
+// the old 500 ms debounce fired on every settle while the user was still
+// scrolling, so a slow laptop paid a full main-thread capture per flick.
+const SCROLL_DEBOUNCE_MS = 1500;
 
 /**
  * Spread shape over time. `growth`: base radius at progress 1 relative to
@@ -107,6 +110,10 @@ export class InkTransition {
   private captureQueued = false;
   private scheduleTimer = 0;
   private assembleWaits = 0;
+  // Scroll-settle tracking (2026-12-09): a capture taken mid-scroll
+  // bakes a half-scrolled viewport and its key is stale on arrival.
+  private scrolling = false;
+  private scrollSettleTimer = 0;
 
   constructor(canvas: HTMLCanvasElement, toggleButton: HTMLButtonElement | null, opts: { webgl?: boolean } = {}) {
     this.toggleButton = toggleButton;
@@ -130,11 +137,18 @@ export class InkTransition {
       if (this.frame) this.draw();
       this.scheduleCapture(RESIZE_DEBOUNCE_MS);
     });
-    // Viewport snapshots go stale on scroll: re-capture once scrolling settles.
+    // Viewport snapshots go stale on scroll: re-capture once scrolling
+    // has fully stopped (2026-12-09). While scrolling, captureAll defers
+    // (see the guard there) and the settle timer below is what retries.
     window.addEventListener(
       'scroll',
       () => {
-        if (!document.hidden) this.scheduleCapture(SCROLL_DEBOUNCE_MS);
+        this.scrolling = true;
+        window.clearTimeout(this.scrollSettleTimer);
+        this.scrollSettleTimer = window.setTimeout(() => {
+          this.scrolling = false;
+          if (!document.hidden) this.scheduleCapture(0);
+        }, SCROLL_DEBOUNCE_MS);
       },
       { passive: true },
     );
@@ -417,6 +431,14 @@ export class InkTransition {
     // Capturing blocks the main thread; never do it mid-animation (or mid
     // CSS fade, which would bake half-transitioned colours into the snapshot).
     if (this.capturing || this.frame || document.documentElement.classList.contains('theme-fade')) {
+      this.captureQueued = true;
+      return;
+    }
+
+    // Never capture mid-scroll either: the viewport is moving, so the
+    // snapshot would bake a half-scrolled frame. The scroll settle
+    // timer retries once scrolling has stopped.
+    if (this.scrolling) {
       this.captureQueued = true;
       return;
     }
