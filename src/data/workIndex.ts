@@ -20,6 +20,7 @@ export interface WorkImage {
 export interface WorkSample {
   slug: string
   category: WorkCategory
+  shop?: boolean
   title: string
   kind: string
   desc: string
@@ -34,6 +35,7 @@ export interface WorkSample {
 export interface WorkIndexData {
   categories: Record<WorkCategory, string>
   all: string
+  shop: string
   view: string
   liveSite: string
   pdfBtn: string
@@ -45,6 +47,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
   fa: {
     categories: { website: 'ساخت وب‌سایت', uiux: 'طراحی رابط و تجربه کاربری', documentation: 'مستندسازی' },
     all: 'همه',
+    shop: 'فروشگاه',
     view: 'دیدن نمونه کار',
     liveSite: 'دیدن سایت زنده',
     pdfBtn: 'دانلود PDF بسته تحویل',
@@ -72,6 +75,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'liana',
       category: 'website',
+      shop: true,
       title: "لیانا",
       kind: "قالب دادمور · فروشگاه اینترنتی لوازم آرایشی و زیبایی",
       desc: "لیانا فروشگاه آرایشی کاملی است که از روز اول برای فروش ساخته شده: کاتالوگ واقعی، سبد و تسویه کامل و پیگیری سفارش، در دنیای گلام رزگلد و آلویی که کارت هر محصولش تناژ، قیمت خط خورده و قیمت نهایی را کنار هم نشان می دهد.",
@@ -81,6 +85,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'shokoufeh',
       category: 'website',
+      shop: true,
       title: "شکوفه",
       kind: "قالب دادمور · بوتیک گل و اشتراک گل هفتگی",
       desc: "شکوفه یک بوتیک گل به سبک فرانسوی است: دسته گل را می شود شاخه به شاخه ساخت، برای هر مناسبت فیلتر کرد، یا اشتراک گل هفتگی گرفت تا هر هفته در روز و ساعت ثابت برسد.",
@@ -99,12 +104,14 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'coffee-shop',
       category: 'website',
+      shop: true,
       title: "ناکافی",
       kind: "پروژه واقعی · فروشگاه قهوه",
       desc: "ناکافی فروشگاه قهوه واقعی است که روی ووکامرس بالا بود؛ دادمور آن را به یک قالب فروشگاهی کامل تبدیل کرد: پنج ترکیب قهوه با پروفایل رست و درصد عربیکا و روبوستا، انتخاب وزن ۲۵۰ گرم و یک کیلوگرم، سبد و تسویه با کد پیگیری، و وبلاگ قهوه با مقاله های واقعی همان فروشگاه.",
       labels: ["فروشگاه پنج ترکیب قهوه با پروفایل طعمی هر ترکیب: درصد عربیکا و روبوستا، کافئین، اسیدیته و بادی، با انتخاب وزن ۲۵۰ گرم یا یک کیلوگرم و قیمت هر وزن", "سبد خرید و تسویه کامل با کد پیگیری برای هر سفارش، و صفحه پیگیری سفارش با شماره موبایل و کد پیگیری", "وبلاگ قهوه با ۱۶ مقاله واقعی فروشگاه، مشاوره انتخاب قهوه، صفحه درباره ما با داستان برند و پرسش های پرتکرار"],
       pdf: "/samples/nacoffee-catalog.pdf",
       pdfLabel: "دانلود کاتالوگ چاپی",
+      external: "https://nacoffee.com",
       images: [{ src: "/img/coffee-shop-home.jpg", alt: "صفحه اصلی ناکافی، فروشگاه قهوه با بنر آسمان شب", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "فروشگاه ناکافی، ترکیب های قهوه با فیلتر هدف و کافئین", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "صفحه ترکیب مطالعه در ناکافی، پروفایل طعمی و انتخاب وزن", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
@@ -119,6 +126,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'obscura',
       category: 'uiux',
+      shop: true,
       title: "ابسکورا",
       kind: "نمونه طراحی رابط و تجربه کاربری · فروشگاه اینترنتی لباس",
       desc: "ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده‌گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام‌صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.",
@@ -195,6 +203,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'boutique-jewelry',
       category: 'website',
+      shop: true,
       title: "گوهر",
       kind: "قالب دادمور · بوتیک جواهر و فروشگاه لوکس",
       desc: "گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.",
@@ -213,6 +222,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'auto-parts',
       category: 'website',
+      shop: true,
       title: "یدک",
       kind: "قالب دادمور · فروشگاه لوازم یدکی خودرو با جستجو بر اساس خودرو",
       desc: "یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.",
@@ -291,6 +301,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
   en: {
     categories: { website: 'Website building', uiux: 'UI/UX design', documentation: 'Documentation' },
     all: 'All',
+    shop: 'Shop',
     view: 'View the sample',
     liveSite: 'Visit the live site',
     pdfBtn: 'Download the handover package (PDF, in Persian)',
@@ -318,6 +329,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'liana',
       category: 'website',
+      shop: true,
       title: "Liana",
       kind: "Dadmor template · Online cosmetics and beauty store",
       desc: "Liana is a full cosmetics store built to sell from day one: a real catalog, cart and checkout with order tracking, wrapped in a rose gold and plum glam world whose product cards put shade, struck price and final price side by side.",
@@ -327,6 +339,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'shokoufeh',
       category: 'website',
+      shop: true,
       title: "Shokoufeh",
       kind: "Dadmor template · Flower boutique and weekly flower subscription",
       desc: "Shokoufeh is a French style flower boutique: build a bouquet stem by stem, filter by occasion, or take a weekly flower subscription that arrives on your chosen day and hour.",
@@ -345,12 +358,14 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'coffee-shop',
       category: 'website',
+      shop: true,
       title: "Nakafi",
       kind: "Real project · Coffee shop",
       desc: "Nakafi is a real coffee shop that ran on WooCommerce; Dadmor rebuilt it as a complete store template: five coffee blends with roast profiles and arabica and robusta percentages, 250 gram and 1 kilogram packs, cart and checkout with a tracking code, and a coffee blog with the shop's real articles.",
       labels: ["A shop of five coffee blends with each blend's taste profile: arabica and robusta percentages, caffeine, acidity and body, with a choice of 250 gram or 1 kilogram packs and the price of each pack", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number and tracking code", "A coffee blog with 16 real articles from the shop, a coffee choosing consultation, an about page with the brand story, and frequently asked questions"],
       pdf: "/samples/nacoffee-catalog.pdf",
       pdfLabel: "Download the printed catalogue",
+      external: "https://nacoffee.com",
       images: [{ src: "/img/coffee-shop-home.jpg", alt: "Nakafi home page, a coffee shop under a night sky banner", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "The Nakafi shop, coffee blends with purpose and caffeine filters", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "The Study blend page in Nakafi, taste profile and pack selection", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
@@ -365,6 +380,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'obscura',
       category: 'uiux',
+      shop: true,
       title: "OBSCURA",
       kind: "UI/UX design sample · Fashion e-commerce",
       desc: "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
@@ -441,6 +457,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'boutique-jewelry',
       category: 'website',
+      shop: true,
       title: "Gohar",
       kind: "Dadmor template · Luxury jewelry boutique and shop",
       desc: "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout, and order tracking. Shoppers can search by piece type, material and price range, and inspect every product's details before buying.",
@@ -459,6 +476,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
     {
       slug: 'auto-parts',
       category: 'website',
+      shop: true,
       title: "Yadak",
       kind: "Dadmor template · Auto spare parts store with search by vehicle",
       desc: "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make, model and year and only see parts compatible with that exact vehicle. A full catalog with brand and compatibility filters, cart and checkout, and order tracking, all in a dark industrial store with orange accents.",
