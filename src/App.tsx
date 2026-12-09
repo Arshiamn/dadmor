@@ -212,89 +212,38 @@ function Shell() {
     scrollToTopImmediate()
   }, [loc.pathname, loc.hash, lang, meta])
 
-  // Ink-bleed warm-up (2026-12-08, idle timing 2026-12-09): the ink
-  // module (GSAP + html2canvas) loads after first paint and pre-captures
-  // both themes, so the first toggle morphs instantly instead of paying
-  // two captures on click. Client-only effect, never runs during
-  // SSR/prerender, and a dynamic import, so the ink chunk stays out of
-  // the initial bundle. Warms on idle (requestIdleCallback, 2500ms
-  // timeout backstop) instead of a fixed 1500ms timer, so the heavy
-  // pre-capture never lands in the middle of first paint on a slow
-  // machine; browsers without requestIdleCallback fall back to 800ms.
-  useEffect(() => {
-    const warm = () => {
-      void import('./lib/ink-bleed/transition')
-        .then((m) => m.initInkTransition())
-        .catch(() => {})
-    }
-    const ric = (
-      window as unknown as {
-        requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number
-        cancelIdleCallback?: (id: number) => void
-      }
-    ).requestIdleCallback
-    if (typeof ric === 'function') {
-      const id = ric(warm, { timeout: 2500 })
-      return () => {
-        const cancel = (
-          window as unknown as { cancelIdleCallback?: (id: number) => void }
-        ).cancelIdleCallback
-        if (typeof cancel === 'function') cancel(id)
-      }
-    }
-    const timer = window.setTimeout(warm, 800)
-    return () => window.clearTimeout(timer)
-  }, [])
-
-  // 2026-12-08 (ink-bleed, faithful port): the owner ordered the
-  // theme-change wave REPLACED by an ink-bleed transition, first as a
-  // clip-path View Transition approximation (same 1400ms, same origin
-  // at the toggle icon), which he REJECTED, then as a faithful port of
-  // codemure-official/ink-bleed-theme-changer (MIT): a WebGL2 shader
-  // morphing between html2canvas before/after snapshots, GSAP-driven,
-  // 1400ms + 150ms fade, spreading from the toggle button with real
-  // fluid tendrils, texture and a violet pigment rim
-  // (src/lib/ink-bleed/). This supersedes the v32 'wave MUST be there'
-  // order FOR THE THEME-CHANGE EFFECT ONLY. The wave is NOT deleted:
-  // it is preserved verbatim in
-  // src/styles/wave-theme-transition.preserved.css, to restore it,
-  // re-import that file's rules into legacy.css and swap the morph
-  // call below back to the wave.
-  // v32 (2026-11-06): the wave animation is RESTORED per owner order
-  // ('the wave animation of the colour change MUST be there'). v31
-  // removed it (instant swap) because the View Transition snapshot of
-  // the WebGL canvas froze the page and iOS Safari reloaded it, but
-  // the owner loves the wave (it spreads from the toggle icon) and
-  // accepts that it may still flicker/reload on his own iPhone Safari.
-  // It is most likely a Safari/iOS-only issue: desktop browsers handle
-  // the transition fine. So the v30 wave is back, unchanged.
+  // 2026-12-09 (Direction 1): the theme change is a circular View
+  // Transition reveal from the toggle button, replacing the ink-bleed
+  // port (2026-12-08). The ink module (src/lib/ink-bleed/, html2canvas
+  // snapshots + GSAP shader morph) is deleted: it replayed stale
+  // snapshots (a menu open at capture time replayed through the whole
+  // morph) and its captures froze the main thread on every scroll.
+  // A View Transition takes no snapshots at all, so neither failure
+  // mode exists any more. History: the owner first had a wave spreading
+  // from the toggle icon (v30/v32, 'the wave animation of the colour
+  // change MUST be there'); v31 removed it (instant swap) because the
+  // View Transition snapshot of the WebGL canvas froze the page and iOS
+  // Safari reloaded it. The WebGL aurora is gone now (Direction 1), so
+  // the snapshot is plain DOM again. The wave itself is NOT deleted: it
+  // is preserved verbatim in src/styles/wave-theme-transition.preserved.css.
   // v33: double-click race fix, the 1500/2000ms timers were never
   // stored or cleared, so toggling twice within ~2s let the FIRST
-  // toggle's 2000ms safety net fire after the second toggle and revert
-  // the theme. Every toggle now clears the previous timers, so only
-  // the latest toggle's safety net can run. The `next` theme is read
-  // from the live DOM attribute (set synchronously by apply()), not
-  // from React state, so rapid clicks can never compute a stale target.
-  // Ink duration (1400ms) and origin are unchanged; the mechanism is
-  // now the WebGL2 morph (see the 2026-12-08 note above), not the
-  // View Transition.
+  // toggle's safety net fire after the second toggle and revert the
+  // theme. Every toggle now clears the previous timers, so only the
+  // latest toggle's safety net can run. The `next` theme is read from
+  // the live DOM attribute (set synchronously by apply()), not from
+  // React state, so rapid clicks can never compute a stale target.
+  // v34 (2026-12-04): second-click jump fix, kept for the View
+  // Transition. A click landing while a reveal is running must NOT
+  // start a second view transition: the browser tears the running
+  // transition down the instant the new one starts, flashes the bare
+  // intermediate theme until the new transition is ready, then
+  // restarts the reveal from zero, the visible "jump". Now a
+  // mid-reveal click only flips a pending flag; when the running
+  // reveal settles, one queued toggle runs with its own full reveal.
+  // settleVt also clears the timers, so a late safety net can never
+  // act after a normal settle.
   const themeTimers = useRef<ReturnType<typeof setTimeout>[]>([])
-  // v34 (2026-12-04): second-click jump fix. A click landing while the
-  // ink is still spreading must NOT start a second view transition: the
-  // browser tears the running transition down the instant the new one
-  // starts (measured: VT1 finished at the second click, its 1400ms ink
-  // ~40% shown), flashes the bare intermediate theme until the new
-  // transition is ready, then restarts the ink from zero, the visible
-  // "jump". It also fixes the residual stale-read race: apply() used to
-  // run inside the VT update callback, which landed 200-500ms after the
-  // click on this heavy page, so a fast second click read the OLD
-  // data-theme and computed the same target as the first click (two
-  // clicks from dark ended on light). Now a mid-ink click only flips
-  // a pending flag; when the running morph settles, one queued toggle
-  // runs with its own full ink spread. (2026-12-08 port: apply() now
-  // runs synchronously inside the morph's own task, overlay and flipped
-  // DOM hit the screen together, so the stale-read race is gone at the
-  // source; the queue stays as the mid-morph discipline.)
   const themeVtInFlight = useRef(false)
   const themeFlipPending = useRef(false)
   const themeVtGen = useRef(0)
@@ -304,11 +253,8 @@ function Shell() {
       return
     }
     // Close transient UI (mobile menu / mega panel / search) before the
-    // morph starts: a snapshot baked with one open would replay it
-    // through the whole 1.4 s spread (2026-12-09 hero bug fix). The
-    // header listens for this event; the snapshot cache key (capture.ts
-    // layoutKey) also carries the transient state, so even a snapshot
-    // taken while one was open can never validate after it closes.
+    // flip (2026-12-09 hero bug fix). The header listens for this event;
+    // closing first keeps the menu from covering the reveal.
     window.dispatchEvent(new CustomEvent('dadmor:close-transient-ui'))
     const current: Theme =
       document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'
@@ -322,108 +268,134 @@ function Shell() {
         /* storage unavailable, theme still applies for this visit */
       }
     }
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      // The ink spreads from the toggle button itself (its centre, in
-      // viewport px, the morph origin). 1400ms spread + 150ms fade.
-      const toggleBtn = document.querySelector('.theme-toggle')
-      const origin = toggleBtn
-        ? (() => {
-            const r = toggleBtn.getBoundingClientRect()
-            return { x: r.left + r.width / 2, y: r.top + r.height / 2 }
-          })()
-        : undefined
-      // v34: mark the transition in flight and wire the settle hook
-      // that releases the guard and runs one queued flip, if any.
-      // The generation counter keeps a stale settle (an older
-      // transition's onDone / watchdog / safety net) from releasing the
-      // guard of a newer transition, and keeps a morph that starts
-      // after the safety net fired from running at all. Every timer
-      // below re-checks the generation before acting, for the same
-      // reason: the morph starts asynchronously (dynamic import), so a
-      // timer armed by toggle N can fire after toggle N+1 has started.
-      const vtGen = ++themeVtGen.current
-      themeVtInFlight.current = true
-      const settleVt = () => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      apply()
+      return
+    }
+    // Circular reveal origin: the toggle button itself (its centre, in
+    // viewport px), like the old wave that spread from the toggle icon.
+    // Falls back to the viewport centre if the button is not found.
+    const toggleBtn = document.querySelector('.theme-toggle')
+    const origin = toggleBtn
+      ? (() => {
+          const r = toggleBtn.getBoundingClientRect()
+          return { x: r.left + r.width / 2, y: r.top + r.height / 2 }
+        })()
+      : { x: window.innerWidth / 2, y: window.innerHeight / 2 }
+    // v34: mark the transition in flight and wire the settle hook that
+    // releases the guard and runs one queued flip, if any. The
+    // generation counter keeps a stale settle / safety net from acting
+    // on a newer transition. Every timer below re-checks the generation
+    // before acting.
+    const vtGen = ++themeVtGen.current
+    themeVtInFlight.current = true
+    const settleVt = () => {
+      if (themeVtGen.current !== vtGen) return
+      themeTimers.current.forEach(clearTimeout)
+      themeTimers.current = []
+      themeVtInFlight.current = false
+      if (themeFlipPending.current) {
+        themeFlipPending.current = false
+        toggleTheme()
+      }
+    }
+    // v33 race fix: clear any timers from a previous toggle first, so a
+    // stale safety net can never revert this toggle.
+    themeTimers.current.forEach(clearTimeout)
+    themeTimers.current = []
+    themeTimers.current.push(
+      window.setTimeout(() => {
+        // 1500ms safety net: if the transition's finished promise
+        // somehow never resolves, release the guard here so the toggle
+        // can never get stuck. Bumping the generation invalidates a
+        // reveal that has not started yet.
         if (themeVtGen.current !== vtGen) return
+        themeVtGen.current++
+        if (document.documentElement.getAttribute('data-theme') !== next) apply()
+        document.documentElement.classList.remove('theme-vt', 'theme-fade')
         themeVtInFlight.current = false
         if (themeFlipPending.current) {
           themeFlipPending.current = false
           toggleTheme()
         }
+      }, 1500),
+    )
+    const doc = document as Document & {
+      startViewTransition?: (update: () => void) => {
+        ready: Promise<void>
+        finished: Promise<void>
+        updateCallbackDone: Promise<void>
       }
-      // The ink module is dynamically imported (client-only, after
-      // first paint, see the init effect below): GSAP + html2canvas
-      // must never sit in the initial bundle or the server bundle.
-      // The same promise feeds the watchdog and the safety net.
-      const inkModule = import('./lib/ink-bleed/transition')
-      // v33 race fix: clear any timers from a previous toggle first,
-      // so a stale safety net can never revert this toggle.
-      themeTimers.current.forEach(clearTimeout)
-      themeTimers.current = []
-      themeTimers.current.push(
-        window.setTimeout(() => {
-          // 1500ms watchdog: the spread tween completes at 1400ms and
-          // only the 150ms fade is running now, force-finish only if
-          // the spread itself is somehow still running (GSAP stalled).
-          if (themeVtGen.current !== vtGen) return
-          void inkModule
-            .then((m) => {
-              if (themeVtGen.current !== vtGen) return
-              m.getInkTransition()?.forceFinishIfStuck()
-            })
-            .catch(() => {})
-        }, 1500),
-      )
-      themeTimers.current.push(
-        window.setTimeout(() => {
-          // 2000ms safety net: if the morph's onDone somehow never
-          // fired, release the guard here so the toggle can never get
-          // stuck. If a morph is actually running, its onDone settles,
-          // do not cut in. Bumping the generation invalidates a morph
-          // that has not started yet.
-          if (themeVtGen.current !== vtGen) return
-          const release = () => {
-            themeVtGen.current++
-            if (document.documentElement.getAttribute('data-theme') !== next) apply()
-            themeVtInFlight.current = false
-            if (themeFlipPending.current) {
-              themeFlipPending.current = false
-              toggleTheme()
-            }
-          }
-          void inkModule
-            .then((m) => {
-              if (themeVtGen.current !== vtGen) return
-              if (!m.getInkTransition()?.isAnimating) release()
-            })
-            .catch(() => {
-              if (themeVtGen.current !== vtGen) return
-              release()
-            })
-        }, 2000),
-      )
-      void inkModule
-        .then((m) => {
-          if (themeVtGen.current !== vtGen) return
-          const ink = m.getInkTransition() ?? m.initInkTransition()
-          if (!ink) throw new Error('ink init failed')
-          // WebGL morph when snapshots are warm, else the 0.45s CSS
-          // cross-fade inside the same module; reduced motion never
-          // reaches here (instant apply in the else branch below).
-          ink.toggle({ point: origin, apply, onDone: settleVt })
-        })
-        .catch(() => {
-          themeTimers.current.forEach(clearTimeout)
-          themeTimers.current = []
-          // v34: never leave the in-flight guard stuck on the error path.
-          themeVtGen.current++
-          themeVtInFlight.current = false
-          themeFlipPending.current = false
+    }
+    if (typeof doc.startViewTransition === 'function') {
+      const root = document.documentElement
+      // html.theme-vt scopes the old/new animation:none rules in
+      // legacy.css to this transition only, so the FA<->EN
+      // cross-document transition is untouched.
+      root.classList.add('theme-vt')
+      let transition: { ready: Promise<void>; finished: Promise<void> }
+      try {
+        transition = doc.startViewTransition(() => {
           apply()
         })
-    } else {
-      apply()
+      } catch {
+        // Never leave the in-flight guard stuck on the error path.
+        root.classList.remove('theme-vt')
+        themeTimers.current.forEach(clearTimeout)
+        themeTimers.current = []
+        themeVtGen.current++
+        themeVtInFlight.current = false
+        themeFlipPending.current = false
+        apply()
+        return
+      }
+      // Circular reveal on the new snapshot, expanding from the toggle
+      // button to cover the viewport (600ms, ease-out). The old
+      // snapshot holds still underneath (animation: none via
+      // html.theme-vt), so the new theme spreads as a growing circle.
+      transition.ready
+        .then(() => {
+          if (themeVtGen.current !== vtGen) return
+          const maxR = Math.hypot(
+            Math.max(origin.x, window.innerWidth - origin.x),
+            Math.max(origin.y, window.innerHeight - origin.y),
+          )
+          root.animate(
+            {
+              clipPath: [
+                `circle(0px at ${origin.x}px ${origin.y}px)`,
+                `circle(${Math.ceil(maxR)}px at ${origin.x}px ${origin.y}px)`,
+              ],
+            },
+            {
+              duration: 600,
+              easing: 'ease-out',
+              pseudoElement: '::view-transition-new(root)',
+            },
+          )
+        })
+        .catch(() => {})
+      transition.finished
+        .then(() => {
+          root.classList.remove('theme-vt')
+          settleVt()
+        })
+        .catch(() => {
+          root.classList.remove('theme-vt')
+          settleVt()
+        })
+      return
     }
+    // No View Transition: the 0.45s CSS colour fade (html.theme-fade,
+    // legacy.css). Reduced motion never reaches here (instant apply
+    // above).
+    const root = document.documentElement
+    root.classList.add('theme-fade')
+    apply()
+    window.setTimeout(() => {
+      root.classList.remove('theme-fade')
+      settleVt()
+    }, 480)
   }
 
   const dark = theme === 'dark'

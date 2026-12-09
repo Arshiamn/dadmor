@@ -277,56 +277,21 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   }
 }
 
-/* theme-change ink bleed (2026-12-08, faithful port of
-   codemure-official/ink-bleed-theme-changer, MIT, REPLACES the
-   clip-path approximation that lived here before, which the owner
-   rejected: a View Transition clip-path blob cannot render the fluid
-   tendrils, texture or pigment rim). The wave is NOT deleted: it is
-   preserved verbatim in src/styles/wave-theme-transition.preserved.css.
-   How it works (src/lib/ink-bleed/): two viewport html2canvas snapshots
-   (one per theme, theme flipped only inside html2canvas's cloned
-   document), uploaded as GPU textures; on toggle a fixed fullscreen
-   WebGL2 canvas (.ink-canvas) shows the OLD snapshot, the live DOM flips
-   to the new theme instantly underneath, and one GSAP tween (power3.out,
-   1400ms) drives a fragment shader blending the two snapshots through an
-   organic ink mask, domain-warped fbm blob, direction-only lobes,
-   ridged-fbm tendrils, fibre feathering, thinning band, diffusion haze,
-   speckles, violet pigment rim. 150ms fade onto the flipped DOM at the
-   end. No View Transition is involved in the theme change any more (the
-   FA<->EN cross-document transition above is untouched).
-   html.ink-freeze pauses every live animation/transition for the morph
-   (the lion is wound to its breathing peak first, so the live page at
-   lift matches the snapshots) and stops Lenis from desyncing the
-   viewport textures. html.theme-fade is the no-WebGL2 / ?gl=0 fallback:
-   a plain 0.45s colour cross-fade, applied only for the flip. The toggle
-   ghost (.ink-toggle-ghost) is a fixed clone of the theme button riding
-   above the overlay, the sticky header's stacking context means the
-   live button can never escape it. */
-.ink-canvas {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  visibility: hidden;
+/* Theme change, Direction 1 (2026-12-09): a circular View Transition
+   reveal from the toggle button (App.tsx toggleTheme), replacing the
+   2026-12-08 ink-bleed port (html2canvas snapshots + WebGL2 shader,
+   src/lib/ink-bleed/, deleted with its .ink-canvas / html.ink-freeze /
+   .ink-toggle-ghost rules here). The reveal is a clip-path circle on
+   ::view-transition-new(root), applied by WAAPI at transition ready
+   time (600ms, ease-out), so nothing here sets it. html.theme-vt
+   scopes the old/new animation:none rules to this transition only,
+   so the FA<->EN cross-document transition above is untouched. The
+   wave is NOT deleted: it is preserved verbatim in
+   src/styles/wave-theme-transition.preserved.css. */
+html.theme-vt::view-transition-old(root),
+html.theme-vt::view-transition-new(root) {
+  animation: none;
 }
-.ink-canvas.is-active { visibility: visible; }
-
-/* Freeze the live page for the morph window (capture + 1.4s spread +
-   150ms fade): animations hold their phase, colour transitions cannot
-   double-animate under the overlay. The ghost's icon cross-fade is
-   GSAP-driven (inline styles), so transition:none here is what it wants. */
-html.ink-freeze *,
-html.ink-freeze *::before,
-html.ink-freeze *::after {
-  transition: none !important;
-  animation-play-state: paused !important;
-}
-
-/* Toggle ghost: fixed clone of .theme-toggle above the overlay (z 1001),
-   pointer-events none so clicks reach the live button underneath. */
-.ink-toggle-ghost { position: fixed; z-index: 1001; pointer-events: none; }
 
 /* CSS fallback transition (no WebGL2, ?gl=0, snapshots not ready).
    Only applied for the duration of a flip so it never leaks into
