@@ -11,7 +11,7 @@
    and no ZWNJ, «پروژت رو بگو، بقیش با ما». The tagline and the
    other three slogans stay spaced.
    EXCEPTION 2 (owner order 2026-11-06 07:25): the hero primary CTA is
-   ALSO joined, «Scope پروژت رو بساز», not «Scope پروژه ت رو بساز»
+   ALSO joined, «محدوده کار پروژت رو بساز», not «محدوده کار پروژه ت رو بساز»
    (spaced «پروژه ت» is wrong). So TWO slogans are joined now: the
    contact heading and the hero primary CTA. The eyebrow and the
    secondary CTA stay spaced.
@@ -32,8 +32,8 @@ export const SLOGAN_CHANGES: SloganChange[] = [
      («استودیوی مستقل و فنی طراحی و ساخت دیجیتال»). */
   {
     where: 'hero primary CTA',
-    faBefore: 'برآورد Scope بگیرید',
-    faAfter: 'Scope پروژت رو بساز',
+    faBefore: 'برآورد محدوده کار بگیرید',
+    faAfter: 'محدوده کار پروژت رو بساز',
     enBefore: 'Scope your project',
     enAfter: 'Scope your project',
   },
