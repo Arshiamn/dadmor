@@ -1,0 +1,446 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How should I choose a domain name</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Before ordering a site</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How should I choose a domain name? A guide to choosing a domain name for a shop</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">A customer has seen your shop's name on Instagram and wants to open your site, but types the address incorrectly and ends up on someone else's site instead of yours. A domain name is the thing the customer has to remember and write correctly. If those two things are hard, you are losing customers every day.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-choose-domain-name-card.webp\" alt=\"Article cover: a shop name sign and a key on a dark background\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What qualities a good domain name has</a></li><li><a href=\"#sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</a></li><li><a href=\"#sec-3\">Five common mistakes in choosing a domain name</a></li><li><a href=\"#sec-4\">How to choose a domain extension</a></li><li><a href=\"#sec-5\">Before registering a domain, check these four things</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good domain name is short, simple, and easy to say. Someone who hears the name should be able to write it correctly without asking again.</li><li>The best name is usually your shop or brand name itself, because the customer already knows it and does not need to remember two different names.</li><li>Before registering, be sure to check that the domain is available, that it can also be used on social media, and that it will not be confused with another brand's name.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "When you launch a shop on Instagram, you choose the page name in a few minutes, and if you do not like it later, you change it. A domain is not like that. A domain is the address that stays on your business card, on your product packaging, and in the customer's mind. Changing it means changing the address everywhere and losing the customers who have memorized the old address.",
+     "t": "p"
+    },
+    {
+     "html": "The good news is that choosing a good name has simple rules, and you do not need any strange creativity. Most of the good domains you see are simple names that are heard once and written correctly. This article gives those rules.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What qualities a good domain name has</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A good domain name has four qualities, and if a name has all four, it is the right choice:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>It is short.</strong> The shorter the name, the easier it is to type and the less often it is written incorrectly. In practice, nobody types a name with three words and two hyphens correctly.",
+      "<strong>It is easy to pronounce.</strong> Say the name out loud. If you have to spell it so the other person writes it correctly, that name is not suitable for a domain. In a shop, on a phone call, and in conversation with a friend, the customer must be able to say the name and the other person must be able to write it correctly on the spot.",
+      "<strong>It is memorable.</strong> Names that have an image or a meaning stay in the mind more easily. A name that is just a few meaningless letters next to each other is forgotten the same day.",
+      "<strong>It is related to the business.</strong> On seeing the name, the customer should be able to guess what you sell, or at least feel that it is related to your world. A completely unrelated name, even if it is beautiful, makes the shop's work harder."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Try these four qualities on a few candidate names. The name that scores well on all four is the right name.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A shop name is the name the customer sees on Instagram and on the packaging. A domain name is that same name, but without spaces and with an extension, for example dadmor.com. For most small shops, it is better for these two to be the same, because the customer only memorizes one name.",
+     "t": "p"
+    },
+    {
+     "html": "But sometimes being the same is not possible or not good:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Your shop name is very long.</strong> If the brand name is three words, its domain becomes long and hard. In this case you can take a shortened version of the name for the domain, provided the customer can reach it easily.",
+      "<strong>Your domain name has already been taken.</strong> If someone else has registered your brand name, you have to decide: take another name or another extension. Before this decision, read the article on whether to buy an ir domain or a com domain.",
+      "<strong>Your shop name is Persian and its spelling has several forms.</strong> Some Persian names can be written in English in several ways. In this case, choose the form that most customers write, and if the other forms matter, register them too so they lead to the main domain."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "The general rule is this: if the customer knows the shop name, they should reach the site with that same name. Every gap between these two names is a lost customer.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Five common mistakes in choosing a domain name</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "We have seen these five mistakes again and again in real shops:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>A hyphen and a number in the middle of the name.</strong> Nobody types a name like shope-man-2.com correctly. The customer does not know where the hyphen was and what the final number was. If the name you want is taken, instead of a hyphen and a number, add a meaningful word to it, for example shop or store.",
+      "<strong>Hard or unusual spelling.</strong> A name that starts with rarely used letters or has several letters in a row whose pronunciation is ambiguous will, in practice, be written incorrectly. Give the name to three people who do not know your business and tell them to write it. If two of them write it incorrectly, change the name.",
+      "<strong>A very generic name.</strong> A name like bestshop.com is neither memorable nor related to you, and it has probably been taken too. A generic name means that in the customer's mind you become one with a thousand other shops.",
+      "<strong>A name close to a famous brand.</strong> A name that resembles a big brand's name has two problems: first, the customer goes to that brand's site by mistake, and second, that brand may take legal action over the use of a similar name. Keep your distance from names close to famous brands.",
+      "<strong>Choosing a name only for today.</strong> A name that describes only one product will no longer work for you when you add a new product. If today you sell scarves but next year you are going to sell bags too, take a name that covers both."
+     ],
+     "ordered": true,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">Choose the domain name for the customer, not for yourself. The person who has to remember it and write it correctly is someone who does not know you.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to choose a domain extension</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The extension is the part after the dot, like .com or .ir or .shop. Choosing an extension depends on your customers and your plans:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>.com:</strong> This is the most common and best known extension, and most customers automatically guess it. If your customers are inside and outside Iran, .com is a safe choice.",
+      "<strong>.ir:</strong> This is Iran's national domain, it is registered with your own documents, and it is usually cheaper. If your customers are inside Iran, .ir is a good choice. In the article on whether to buy an ir domain or a com domain, we have written a full comparison of the two.",
+      "<strong>New extensions like .shop or .store:</strong> These convey the meaning of a shop, but many customers are still not used to seeing them and automatically write .com when typing. If you take such an extension, also take the .com or .ir version of the same name so the customer does not get lost."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "One important point: whichever extension you take, register the other important extensions of the same name too if you can. It costs little, and it prevents someone else from launching a site with your name and taking your customers.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Before registering a domain, check these four things</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before you pay to register a domain, do these four checks:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Check that the domain is available.</strong> On the registrar company's site, search for the name and extension you want. If it is taken, the company usually suggests similar names. Look at those suggestions with the same rules from the first section, not in a hurry.",
+      "<strong>Check the name on social media.</strong> If your shop name has one handle on Instagram and your domain is something else, the customer gets confused. Try to make the domain name and the Instagram handle the same or very close.",
+      "<strong>Search for the name on Google.</strong> See whether another business works under the same name or a very similar name. If another shop exists with a name almost like yours, customers will mix them up and orders will go to the wrong place.",
+      "<strong>Register ownership in your own name from the start.</strong> Register the domain in your own account and with your own email, not in the site builder's account. In the article on what a domain and hosting are, we have written in detail why domain ownership must be in your name and what access you must receive at handover."
+     ],
+     "ordered": true,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A domain name is meant to be your shop's address for years, so it is worth spending a day on it. It should be short and simple, it should be your shop name itself, it should have no hyphen or number, and before registering you should have checked its availability and its availability on Instagram. A name that a customer hears once and writes correctly brings you customers every day. A name you have to spell takes customers away from you every day.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you are still at the decision stage, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your site's features so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building service</a>, the domain is registered in your own name and account from day one, and at handover you receive all the access in full. As always, the final numbers and list are set by the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>If the name I want has already been registered, what should I do?</h3><p>First see whether that domain is actually in use or has only been registered and is empty. If it is empty, sometimes you can negotiate with its owner to buy it, but its price is usually high. The simpler way is to add a meaningful word to the name, like shop or store or your city, or to take another extension. Do not add a hyphen and a number.</p></div><div class=\"art-faq-item\"><h3>Is a Persian domain name better or an English one?</h3><p>Persian domains exist too, but most customers are used to typing an English name, and a Persian domain is sometimes not displayed correctly in text messages and on social media. For a shop, the English version of the name, written the way customers write it, is the more reliable choice.</p></div><div class=\"art-faq-item\"><h3>For how many years should I register a domain?</h3><p>At least one year, but if you are sure this is the name, registering for two or three years is better, because you will not forget the expiry date and your domain will not suddenly become available. Put the expiry date in your calendar on the day you buy it.</p></div><div class=\"art-faq-item\"><h3>Can the domain name be changed later?</h3><p>It can, but it has a cost: the address changes everywhere, customers who have memorized the old address get lost, and the credibility you have built up on Google is not built from scratch. That is why the first choice must be made carefully.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/choose-domain-name/",
+ "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/choose-domain-name/",
+  "fa": "https://dadmor.com/articles/choose-domain-name/",
+  "x-default": "https://dadmor.com/articles/choose-domain-name/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
+   "headline": "How should I choose a domain name? A guide to choosing a domain name for a shop",
+   "image": "https://dadmor.com/covers/cover-choose-domain-name.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/choose-domain-name/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First see whether that domain is actually in use or has only been registered and is empty. If it is empty, sometimes you can negotiate with its owner to buy it, but its price is usually high. The simpler way is to add a meaningful word to the name, like shop or store or your city, or to take another extension. Do not add a hyphen and a number."
+     },
+     "name": "If the name I want has already been registered, what should I do?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Persian domains exist too, but most customers are used to typing an English name, and a Persian domain is sometimes not displayed correctly in text messages and on social media. For a shop, the English version of the name, written the way customers write it, is the more reliable choice."
+     },
+     "name": "Is a Persian domain name better or an English one?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At least one year, but if you are sure this is the name, registering for two or three years is better, because you will not forget the expiry date and your domain will not suddenly become available. Put the expiry date in your calendar on the day you buy it."
+     },
+     "name": "For how many years should I register a domain?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can, but it has a cost: the address changes everywhere, customers who have memorized the old address get lost, and the credibility you have built up on Google is not built from scratch. That is why the first choice must be made carefully."
+     },
+     "name": "Can the domain name be changed later?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/choose-domain-name/",
+     "name": "How should I choose a domain name? A guide to choosing a domain name for a shop",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
+  "image": "https://dadmor.com/covers/cover-choose-domain-name.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/choose-domain-name/"
+ },
+ "path": "en/articles/choose-domain-name/index.html",
+ "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor"
+}

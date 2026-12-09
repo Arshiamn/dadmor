@@ -1,0 +1,442 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">After launching my site, where do I get the first customers from</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">After launching a site</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>After launching my site, where do I get the first customers from?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">Your site is ready, everything is in place, but days pass and no orders come in. Many shop owners think at exactly this point that the site does not work, while the problem is not the site. The problem is that nobody knows yet that the site exists.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"Article cover: an open shop door with a path of light leading to it\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a site on its own does not bring in customers</a></li><li><a href=\"#sec-2\">The first customers: the ones who already know you</a></li><li><a href=\"#sec-3\">Connect Instagram to the site instead of competing with it</a></li><li><a href=\"#sec-4\">Make the first purchase easy so the customer dares to buy</a></li><li><a href=\"#sec-5\">Search and being seen: work that starts from the first week</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A site is like a shop you have opened on a quiet side street. Until you give its address to someone, customers will not come, and that is natural, not a sign that the site is broken.</li><li>The first customers come from where you already are: your Instagram page, your old customers, and the people who know you.</li><li>The first purchase must be easy and low risk. A customer who does not trust the site yet is put off by a small reason, and also buys for a small reason.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Most shops that launch a site have a hidden expectation: that when the site goes live, customers will find it on their own. But a new site is like a shop that has opened on a new street and nobody has seen its sign yet. The customer must first understand that you have a site, then come to the site, then trust it, and then buy. Each of these steps is a separate job, and if one of them is not done, the order does not arrive.",
+     "t": "p"
+    },
+    {
+     "html": "The good news is that for the first customers you do not need to spend heavily on advertising. You already have an asset that many new shops do not have: customers who know you on Instagram. This article says to start from that asset.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a site on its own does not bring in customers</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A site does three things: it makes ordering easy, it builds trust, and it organizes sales. But there is one thing it does not do: draw the customer to itself. The customer must either have seen the site's address somewhere, or have found it in search, or have had someone recommend it to them.",
+     "t": "p"
+    },
+    {
+     "html": "In the first weeks, search does not know the new site well yet, and word of mouth recommendations have not started yet either. So the only real way to start is the customers you already have. This is not a weakness of the site. It is the natural order of things. Big shops started the same way at first too, only nobody remembers those days.",
+     "t": "p"
+    },
+    {
+     "html": "So if a week after launching the site no orders have come in, it is still too early to conclude that the site does not work. First see how many people have come to the site at all. If traffic is low, the problem is being seen, not the site. If there is traffic but no purchases, then the problem is somewhere else, and the article \"You have traffic but no sales\" examines exactly that.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">The first customers: the ones who already know you</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Your site's first customers are probably your Instagram customers. They know your product, they trust you, and they only need to know that now they can buy from the site too. So the first job is to let these people know:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Announce it on your page.</strong> Post a story and a post for the site launch and say that from now on ordering from the site is possible too. Do not just say \"our site has launched\". Say what difference buying from the site makes for the customer, for example that the product and price are always in place and they do not need to wait for a reply in direct messages.",
+      "<strong>Message your old customers.</strong> Customers who have bought from you before and were satisfied are the site's best first customers. Send them a short, personal message and say the site has launched and their first order from the site comes with a benefit. Do not send this message to everyone at once. A customer can tell the difference between a personal message and an advertising message.",
+      "<strong>Start with people you know.</strong> Friends and acquaintances who like your product are your site's first buyers and first reviewers. Their real reviews on the site build trust for later customers. We have written about the right place for customer reviews on a site in the article on customer reviews."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "The goal of the first week is not for a thousand customers to come. It is for ten real customers to buy from the site and for the buying experience on the site to be completed once in full. Those ten people bring orders, reviews, and recommendations.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Connect Instagram to the site instead of competing with it</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A common mistake after launching a site is to treat Instagram and the site as two separate shops and choose one of them. That is not how it works. Instagram is where the customer finds you, and the site is where they complete their purchase. The two must be connected to each other:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Put the site link in your page bio.</strong> This is the simplest step, and many people still have not done it. A customer who sees your post should reach the site with one tap, not by typing the address.",
+      "<strong>Show the way to the site in every post and story.</strong> When you post a new product, say its link is on the site. The customer learns to come to the site to see the price and to buy.",
+      "<strong>Keep prices and stock up to date on the site.</strong> If a customer comes from Instagram to the site and sees that the price is old or the product is out of stock, they go back to direct messages and no longer trust the site. In the article on how to bring my Instagram customers to the site, we have explained this connection step by step."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "When this connection is done properly, Instagram sends customers to the site every day and the site delivers the orders in an organized way every day. The two work together, not in place of each other.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">A site does not create customers. It takes the customers you have to a better place to buy.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Make the first purchase easy so the customer dares to buy</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A customer who enters your site for the first time does not trust you in this new space yet. They trusted you on Instagram, but the site is a new place for them. So the first purchase must be the easiest purchase possible:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Keep payment simple.</strong> Show a reputable payment gateway and the trust symbol right at the start of the page. Before the customer even thinks about buying, they must see that payment is secure. In the article on payment gateways and trust symbols, we have explained these points in full.",
+      "<strong>Encourage the first order.</strong> A small benefit for the first purchase from the site, like free shipping or a small gift, gives the customer a reason to try it right now. This benefit is not an advertising cost. It is the cost of gaining the first customers' trust.",
+      "<strong>Make the way to contact you clear.</strong> Put a phone number or WhatsApp somewhere the customer can find quickly at the moment of doubt. A customer who has a question in the middle of buying and gets no answer abandons the purchase. In the article on abandoned carts, we have written about exactly these moments of changing one's mind.",
+      "<strong>Buy from the site yourself once.</strong> Before the customer comes, play the role of the customer yourself: go from the homepage to payment and see where it gets stuck. With this one test, most shops find two or three simple problems that were losing them real customers."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "When the first customer buys easily, they bring the second customer too, because now they have a good experience of buying from your site and can tell others about it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Search and being seen: work that starts from the first week</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Being seen in search does not happen overnight, but it starts from the first week, and everything you do today shows its result in the months ahead. Do three simple things from the very start:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Introduce your site to Google.</strong> Make sure the site is registered with Google and its main pages are seen. If your site is not seen in search, we have written the common causes in the article on why my site is not seen on Google.",
+      "<strong>Write about customers' questions.</strong> Your customers ask questions on Google, for example \"how do I know if my site has been hacked\" or \"how much does website design cost\". Articles that answer these same questions gradually bring in customers who were looking for an answer and found your shop. This is exactly what we do in the dadmor journal.",
+      "<strong>Ask the customer to write their review.</strong> A review that a real customer writes on the site or on Google both builds trust and helps with being seen. After each successful purchase, send a short message and ask the customer to write their experience. Most satisfied customers do this if someone asks them."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "These things do not bring in orders in the first week, but they build a foundation so that in the third and fourth month, customers reach the site from search too. A shop that relies only on Instagram has one channel. A shop that adds search as well has two channels.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Your site's first customers already exist: on your Instagram page, in your list of old customers, and among the people who know you. First let them know the site has launched, connect Instagram to the site, make the first purchase easy and low risk, and from the very first week, start being seen in search. A site does not create customers in the first week. It takes the customers you have to a better place to buy. Once this cycle starts turning, the next customer comes on their own.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you are still at the decision stage, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your site's features so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building service</a>, your site is ready to attract customers from day one, and at handover you receive all the access and the maintenance document in full. As always, the final numbers and list are set by the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>My site has just launched and no orders are coming in. Does that mean the site is broken?</h3><p>Not necessarily. First see how many people have come to the site at all. If traffic is low, the problem is that nobody knows yet that the site exists, and you need to let your current customers know. If there is traffic but no purchases, then look at the buying experience and trust on the site.</p></div><div class=\"art-faq-item\"><h3>Do I have to pay for advertising for the first customers?</h3><p>There is no need. Start first with your Instagram customers and old customers. They are free, and you have their trust. Paid advertising is useful when buying on the site has been tested once in full and you know that when a customer comes, they buy easily.</p></div><div class=\"art-faq-item\"><h3>How long does it take for customers to come from Google?</h3><p>Being seen in search takes time, and for a new site it usually takes a few months for real customers to arrive from Google. That is why in the first weeks you should rely on Instagram and old customers and, at the same time, start the work of being seen in search so it pays off in the months ahead.</p></div><div class=\"art-faq-item\"><h3>If customers still prefer to buy in direct messages, what should I do?</h3><p>Give them their due. The direct message habit has been built over years and does not change in a day. Instead of closing direct messages, make buying from the site easier and more worthwhile, and each time in direct messages, guide the customer toward the site. Gradually the customer learns that the site is faster.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/first-customers-after-launch/",
+ "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/first-customers-after-launch/",
+  "fa": "https://dadmor.com/articles/first-customers-after-launch/",
+  "x-default": "https://dadmor.com/articles/first-customers-after-launch/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
+   "headline": "After launching my site, where do I get the first customers from?",
+   "image": "https://dadmor.com/covers/cover-first-customers-after-launch.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/first-customers-after-launch/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. First see how many people have come to the site at all. If traffic is low, the problem is that nobody knows yet that the site exists, and you need to let your current customers know. If there is traffic but no purchases, then look at the buying experience and trust on the site."
+     },
+     "name": "My site has just launched and no orders are coming in. Does that mean the site is broken?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no need. Start first with your Instagram customers and old customers. They are free, and you have their trust. Paid advertising is useful when buying on the site has been tested once in full and you know that when a customer comes, they buy easily."
+     },
+     "name": "Do I have to pay for advertising for the first customers?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Being seen in search takes time, and for a new site it usually takes a few months for real customers to arrive from Google. That is why in the first weeks you should rely on Instagram and old customers and, at the same time, start the work of being seen in search so it pays off in the months ahead."
+     },
+     "name": "How long does it take for customers to come from Google?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Give them their due. The direct message habit has been built over years and does not change in a day. Instead of closing direct messages, make buying from the site easier and more worthwhile, and each time in direct messages, guide the customer toward the site. Gradually the customer learns that the site is faster."
+     },
+     "name": "If customers still prefer to buy in direct messages, what should I do?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/first-customers-after-launch/",
+     "name": "After launching my site, where do I get the first customers from?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
+  "image": "https://dadmor.com/covers/cover-first-customers-after-launch.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "After launching my site, where do I get the first customers from? | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/first-customers-after-launch/"
+ },
+ "path": "en/articles/first-customers-after-launch/index.html",
+ "title": "After launching my site, where do I get the first customers from? | dadmor"
+}

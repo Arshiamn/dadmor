@@ -1,0 +1,428 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How do I set up discount codes and a sales festival on my website so my profit does not burn</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Sales and shop management</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How do I set up discount codes and a sales festival on my website so my profit does not burn?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">You ran a festival, orders increased, but at the end of the month you did the maths and saw your profit was less than the month before. The problem is usually not the discount itself. The problem is that the discount was opened with no cap, no end date and on every product.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-discount-code-festival-setup-card.webp\" alt=\"Article cover: a discount tag and festival lights\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Before the festival, work out the real profit on each product</a></li><li><a href=\"#sec-2\">A discount on everything means a discount on nothing</a></li><li><a href=\"#sec-3\">Limit the discount code: time, cap and conditions</a></li><li><a href=\"#sec-4\">Show the price before and after transparently</a></li><li><a href=\"#sec-5\">Free shipping is a discount too, cost it in</a></li><li><a href=\"#sec-6\">What to check after the festival</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A discount must come off the product's profit, not off your principal. Before any festival, work out how much room you have for a discount on each product.</li><li>A discount code with no end date and no usage cap gets out of control very quickly and trains the customer to wait for a discount.</li><li>With a good festival, it is clear in advance when it starts, when it ends, which products it covers and how its result is measured.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Most Instagram shops give discounts like this: they post a story, announce a code and wait for orders. In direct messages it may work, because you keep an eye on every order yourself. On a website, the discount code works on its own, night and day, for anyone who finds it.",
+     "t": "p"
+    },
+    {
+     "html": "That is why setting up discounts on a website is not a small technical task. It is a financial decision that must be clear on paper before it is activated.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Before the festival, work out the real profit on each product</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "For each product, write down three numbers: the purchase or production price, the shipping and packaging cost, and the gateway fee and incidental costs of each order. What is left after these is your real profit. A discount can only come off this part.",
+     "t": "p"
+    },
+    {
+     "html": "If you do not have this calculation, you choose the discount percentage by guessing. A seemingly small discount on a product with little profit can take the whole profit on the order, and you only notice when the festival is over.",
+     "t": "p"
+    },
+    {
+     "html": "The simple rule is this: first the discount cap for each product is worked out, then the festival percentage is chosen, not the other way round.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">A discount on everything means a discount on nothing</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A festival that gives one fixed percentage on every product looks simple but is usually to the shop's loss. Your best-selling product would have sold without a discount too. The discount on it has only reduced your profit.",
+     "t": "p"
+    },
+    {
+     "html": "Put the discount where it does a specific job: a product whose stock is left over and needs clearing, a new product the customer does not know yet, or a cart that becomes more complete with one extra product. Every festival should have one goal, and the products should be chosen based on that goal.",
+     "t": "p"
+    },
+    {
+     "html": "Write this clearly on the festival page too. When the customer understands what the discount is for, they trust more than when the whole website has become cheaper for no reason.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Limit the discount code: time, cap and conditions</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Every discount code on the website should have these limits:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "A clear start and end date, so the code does not stay alive after the festival.",
+      "A cap on the number of uses, for example only for a specific number of first orders.",
+      "A minimum cart amount condition, if your goal is a bigger cart.",
+      "A limit to a specific product or category, not the whole website, unless you have chosen that deliberately.",
+      "One use per customer, if the code is for previous customers or a first purchase."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "A code you announce in a story spreads very quickly in groups and discount code websites. The limits are for that day, not out of distrust of the customer.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">A good discount gets the customer to buy, but does not make the shop dependent on discounts.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Show the price before and after transparently</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "On the product page, the customer should see three things without any calculation: the price before, the price after the discount, and until when the discount is valid. If you artificially raise the before price so the discount looks bigger, your previous customers will notice and you will lose their trust.",
+     "t": "p"
+    },
+    {
+     "html": "At the payment stage too, the discount amount must be seen separately and clearly. The customer should not have to guess whether their code was applied or not. This small transparency prevents a large part of the \"my discount code did not work\" messages.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Free shipping is a discount too, cost it in</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Free shipping is attractive to the customer, but its cost comes out of your pocket. If you give both a percentage discount and free shipping, you are putting two discounts on one order. Before the festival, calculate that the two together do not go past the product's profit cap.",
+     "t": "p"
+    },
+    {
+     "html": "One healthy way is for free shipping to have a condition, for example for carts above a specific amount. That way, to reach free shipping, the customer makes their cart more complete and the shipping cost is spread across several products.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">What to check after the festival</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A festival does not end when it finishes. Check these three things: how many orders were placed with the discount code, what the real profit on those orders was, and how many of the festival buyers later came back without a discount too.",
+     "t": "p"
+    },
+    {
+     "html": "If orders increased but profit dropped, the next festival should be more limited. If customers only buy during festivals and are quiet between them, the problem is not price. It means the customer finds no reason to buy at normal times, and you need to work on presenting the product and building trust.",
+     "t": "p"
+    },
+    {
+     "html": "This simple review makes each festival more precise than the last, instead of the same mistake repeating every time.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you want festivals and discount codes on your website, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define the features you need so it becomes clear which settings you require. In our <a href=\"/en/services/website-building/\">website building service</a>, the discount rules, caps and conditions are fixed in a written Scope before starting, so you are not caught by surprise in the middle of a festival.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Should I give the discount code to everyone or only to previous customers?</h3><p>It depends on the festival's goal. To attract new customers, set a public code with a usage cap and an end date. To bring back a previous customer, a dedicated code with one use per person works better and spreads less.</p></div><div class=\"art-faq-item\"><h3>Why do customers only buy during festivals?</h3><p>Usually because festivals have become frequent and predictable, and the customer has learned to wait. Increase the gap between festivals, limit the discount to specific products, and between festivals work on presenting the product and the reason to buy.</p></div><div class=\"art-faq-item\"><h3>Is a percentage discount better or free shipping?</h3><p>Both come off your profit, so first work out the cost of each. Free shipping with a minimum cart amount usually makes the cart bigger. A percentage discount is more precise for clearing the stock of a specific product.</p></div><div class=\"art-faq-item\"><h3>What should I do if the discount code does not work on the website?</h3><p>First place a test order yourself like a customer and see whether the code is applied at the payment stage or not. Most of the time the reason is the end date, the usage cap or the minimum amount condition. These rules should be written for the customer on the festival page too.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/discount-code-festival-setup/",
+ "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/discount-code-festival-setup/",
+  "fa": "https://dadmor.com/articles/discount-code-festival-setup/",
+  "x-default": "https://dadmor.com/articles/discount-code-festival-setup/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
+   "headline": "How do I set up discount codes and a sales festival on my website so my profit does not burn?",
+   "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/discount-code-festival-setup/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the festival's goal. To attract new customers, set a public code with a usage cap and an end date. To bring back a previous customer, a dedicated code with one use per person works better and spreads less."
+     },
+     "name": "Should I give the discount code to everyone or only to previous customers?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because festivals have become frequent and predictable, and the customer has learned to wait. Increase the gap between festivals, limit the discount to specific products, and between festivals work on presenting the product and the reason to buy."
+     },
+     "name": "Why do customers only buy during festivals?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both come off your profit, so first work out the cost of each. Free shipping with a minimum cart amount usually makes the cart bigger. A percentage discount is more precise for clearing the stock of a specific product."
+     },
+     "name": "Is a percentage discount better or free shipping?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First place a test order yourself like a customer and see whether the code is applied at the payment stage or not. Most of the time the reason is the end date, the usage cap or the minimum amount condition. These rules should be written for the customer on the festival page too."
+     },
+     "name": "What should I do if the discount code does not work on the website?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/discount-code-festival-setup/",
+     "name": "How do I set up discount codes and a sales festival on my website so my profit does not burn?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
+  "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/discount-code-festival-setup/"
+ },
+ "path": "en/articles/discount-code-festival-setup/index.html",
+ "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor"
+}
