@@ -179,7 +179,7 @@
       "priority": 12,
       "from_q": 12,
       "action": [
-        "وقتی کارهای بالا انجام شد، یک تست دستی با Scope مشخص برای مهم ترین بخش ها در نظر بگیرید.",
+        "وقتی کارهای بالا انجام شد، یک تست دستی با محدوده آزمون مشخص برای مهم ترین بخش ها در نظر بگیرید.",
         "Once the steps above are done, consider a manual test with a defined scope for the most important parts."
       ]
     }
