@@ -330,11 +330,16 @@ html.ink-freeze *::after {
 
 /* CSS fallback transition (no WebGL2, ?gl=0, snapshots not ready).
    Only applied for the duration of a flip so it never leaks into
-   snapshots. */
+   snapshots. Scroll-reveal elements are excluded (2026-12-09): the
+   old `*` rule replaced EVERY transition with colour-only ones, so
+   a section caught mid-reveal jumped to full opacity at once instead
+   of fading in. .reveal keeps its own opacity/transform transition
+   during the flip (its colours just snap, which is invisible next
+   to the fade) and everything else still cross-fades. */
 html.theme-fade,
-html.theme-fade *,
-html.theme-fade *::before,
-html.theme-fade *::after {
+html.theme-fade *:not(.reveal),
+html.theme-fade *:not(.reveal)::before,
+html.theme-fade *:not(.reveal)::after {
   transition:
     background-color var(--theme-fade, 0.45s) ease,
     border-color var(--theme-fade, 0.45s) ease,
