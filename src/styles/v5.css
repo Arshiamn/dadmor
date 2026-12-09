@@ -318,12 +318,13 @@ h2 {
   50% { opacity: 1; transform: scale(1.15); }
 }
 
-/* 2026-12-08: the theme change is a faithful WebGL2 ink-bleed port
-   (codemure-official/ink-bleed-theme-changer, MIT, html2canvas viewport
-   snapshots + GSAP-driven ink shader, src/lib/ink-bleed/). The rules live
-   in legacy.css (overlay canvas, freeze class, CSS fallback), this file
-   holds no ink rules. The clip-path approximation is gone; the wave
-   itself stays preserved verbatim in
+/* 2026-12-09 (Direction 1): the theme change is a circular View
+   Transition reveal from the toggle button (App.tsx); the 2026-12-08
+   WebGL2 ink-bleed port (codemure-official/ink-bleed-theme-changer,
+   html2canvas snapshots + GSAP shader, src/lib/ink-bleed/) is deleted
+   with its legacy.css rules. The 0.45s CSS colour fade remains as the
+   fallback for browsers without View Transition. The wave itself
+   stays preserved verbatim in
    src/styles/wave-theme-transition.preserved.css. */
 
 /* ---- Focus: the 3px ring is never replaced by glow. ---- */
@@ -414,12 +415,18 @@ h2 {
   .glitchable.glitching,
   .marquee-dot::after,
   .hero-text > *,
-  .hero-lion {
+  .hero-lion,
+  .hero-wave-path {
     animation: none !important;
   }
   .lion-breathing .lion-eyes {
     opacity: 1;
     filter: none;
+  }
+  /* Direction 1 (2026-12-09): the wave shows fully drawn at once,
+     the lion stays static at full opacity (breathing off above). */
+  .hero-wave-path {
+    stroke-dashoffset: 0;
   }
 }
 
@@ -829,8 +836,10 @@ html, body {
   flex-wrap: wrap;
 }
 
-/* ---- (14) v8, TAGLINE ACCENT, HOLOGRAPHIC FOIL, INSTANT HERO BACKDROP
-   (owner orders 2026-11-06). ---- */
+/* ---- (14) v8, TAGLINE ACCENT (owner orders 2026-11-06); the
+   holographic foil and the instant hero backdrop that used to live
+   in this section were removed by Direction 1 (2026-12-09, see the
+   halo + wave rules above). ---- */
 
 /* Tagline accent: the LAST word of the hero tagline («می ماند» /
    "lasts.") is violet; the middle word («که» / "that") is NOT. This
@@ -848,113 +857,22 @@ html, body {
    The light accent is now the SAME refined violet as the service
    headings, #7C3AED (hue 262°, 5.70:1 on white, AA; 1.81:1 against
    the indigo base), so the tagline and the headings harmonise. */
+/* Direction 1 (2026-12-09): the headline is one solid colour per theme,
+   #F7F5FF on dark (18.23:1, Cue) and #1B1730 on light (14.60:1). The
+   accent words (.w-accent below) stay violet per the standing owner
+   order (the whole «می ماند» is violet). */
 .hero h1 .w:nth-child(odd),
-.hero h1 .w:nth-child(even) { color: #FFFFFF; }
+.hero h1 .w:nth-child(even) { color: #F7F5FF; }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd),
-:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: var(--color-foreground); }
+:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: #1B1730; }
 .hero h1 .w.w-accent { color: var(--violet-bright); }
 :root[data-theme="light"] .hero h1 .w.w-accent { color: var(--color-primary-bright); }
 
-/* Holographic foil: an iridescent gradient whose position follows the
-   element's 3D tilt (--fx/--fy set from the pointer), so the material
-   reads as holographic foil when it turns. On the hero lion it is a
-   .foil layer (Hero.tsx, driven by the lion tilt there); on work cards
-   it is the ::before sheen, shown on hover and driven by the E6 tilt
-   handler in scroll-story.ts.
-   v12 (owner order 2026-11-06 01:04: spend more time on it, stronger +
-   faster mouse response, more detail): THREE layers, all driven by
-   --fx/--fy. (a) The base rainbow gradient, now a bigger 300% sweep so
-   a pointer move shifts the colours further. (b) A fine diffraction
-   grating (::before), thin rainbow bands; a small position shift is
-   very visible in a fine repeating pattern, so the foil reacts
-   strongly to the mouse. (c) A specular glint (::after), a bright
-   spot that follows the pointer 1:1. The foil also brightens on hover. */
-/* Holographic foil on the hero lion, 3 layers (v8 base, v12 grating +
-   glint, v13 visibility fix). v13 root cause (2026-11-06, from the v12
-   QA + a live Playwright measurement): the old .foil carried
-   opacity: 0.32, which MULTIPLIED the ::before (0.28) and ::after (0.5)
-   opacities, so the grating rendered at 0.09 and the glint at 0.16,
-   too faint to see, and the base's background-size: 300% showed only
-   ~2 gradient stops at once, so the foil read as a smooth two-stop
-   gradient whose hue rotates instead of a simultaneous rainbow. Fix:
-   NO opacity on .foil itself (each layer carries its own strength via
-   its gradient alpha + its own opacity), and the base gradient now
-   holds the rainbow TWICE over 200%, so the visible window always
-   shows a full rainbow while still shifting with the pointer. */
-.foil {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  /* v17 (2026-11-06 07:12, owner order): the desktop foil must be more
-     subtle ("a bit more invisible") and its edge must not be a sharp
-     square, the foil is a rounded card (32px corners) on all three
-     layers. Parent opacity 0.6 dims every layer together. */
-  opacity: 0.6;
-  border-radius: 32px;
-  background: linear-gradient(115deg,
-    rgba(255, 0, 128, 0.55) 0%, rgba(255, 140, 0, 0.55) 9%, rgba(255, 238, 0, 0.55) 16%,
-    rgba(0, 230, 118, 0.55) 24%, rgba(0, 207, 255, 0.55) 32%, rgba(140, 128, 255, 0.55) 40%,
-    rgba(255, 0, 128, 0.55) 50%, rgba(255, 140, 0, 0.55) 59%, rgba(255, 238, 0, 0.55) 66%,
-    rgba(0, 230, 118, 0.55) 74%, rgba(0, 207, 255, 0.55) 82%, rgba(140, 128, 255, 0.55) 90%,
-    rgba(255, 0, 128, 0.55) 100%);
-  background-size: 200% 200%;
-  background-position: var(--fx, 50%) var(--fy, 50%);
-  mix-blend-mode: screen;
-}
-.foil::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: repeating-linear-gradient(115deg, rgba(255, 0, 128, 0.8) 0 2px, rgba(255, 140, 0, 0.8) 2px 4px, rgba(255, 238, 0, 0.8) 4px 6px, rgba(0, 230, 118, 0.8) 6px 8px, rgba(0, 207, 255, 0.8) 8px 10px, rgba(140, 128, 255, 0.8) 10px 12px);
-  background-size: 200% 200%;
-  background-position: var(--fx, 50%) var(--fy, 50%);
-  mix-blend-mode: screen;
-  opacity: 0.55;
-  border-radius: 32px;
-  transition: opacity 150ms ease;
-}
-.foil::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(circle at var(--fx, 50%) var(--fy, 50%), rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.4) 18%, transparent 45%);
-  mix-blend-mode: screen;
-  opacity: 0.85;
-  border-radius: 32px;
-  transition: opacity 150ms ease;
-}
-.lion-stack:hover .foil::before {
-  opacity: 0.75;
-}
-.lion-stack:hover .foil::after {
-  opacity: 1;
-}
-:root[data-theme="light"] .foil {
-  mix-blend-mode: multiply;
-  background: linear-gradient(115deg,
-    rgba(255, 0, 128, 0.3) 0%, rgba(255, 140, 0, 0.3) 9%, rgba(255, 238, 0, 0.3) 16%,
-    rgba(0, 230, 118, 0.3) 24%, rgba(0, 207, 255, 0.3) 32%, rgba(140, 128, 255, 0.3) 40%,
-    rgba(255, 0, 128, 0.3) 50%, rgba(255, 140, 0, 0.3) 59%, rgba(255, 238, 0, 0.3) 66%,
-    rgba(0, 230, 118, 0.3) 74%, rgba(0, 207, 255, 0.3) 82%, rgba(140, 128, 255, 0.3) 90%,
-    rgba(255, 0, 128, 0.3) 100%);
-}
-:root[data-theme="light"] .foil::before {
-  mix-blend-mode: multiply;
-  opacity: 0.35;
-}
-:root[data-theme="light"] .foil::after {
-  mix-blend-mode: screen;
-  opacity: 0.6;
-}
-:root[data-theme="light"] .lion-stack:hover .foil::before {
-  opacity: 0.5;
-}
-:root[data-theme="light"] .lion-stack:hover .foil::after {
-  opacity: 0.8;
-}
+/* Direction 1 (2026-12-09): the holographic foil on the hero lion is
+   REMOVED (desktop too, it was already hidden on mobile): it washed
+   the lion out on desktop. The .foil element is gone from Hero.tsx
+   and no .foil rules remain. The work-card ::before sheen below is a
+   different layer (driven by the scroll-story tilt) and is untouched. */
 .work-item::before {
   content: "";
   position: absolute;
@@ -972,51 +890,59 @@ html, body {
 :root[data-theme="light"] .work-item::before { mix-blend-mode: multiply; }
 :root[data-theme="light"] .work-item:hover::before { opacity: 0.18; }
 
-/* Hero 01 + 03 + 07 (2026-12-08, owner choice, the 01+03+06
-   CSS-gradient aurora was REJECTED the same day as "garbage,
-   nothing like the sample"). The three.js HeroCanvas is gone; the
-   FAR layer is now a real WebGL2 aurora (HeroAurora, shader-lab:
-   one fullscreen quad, 7 fBm ribbon bands with bright cores,
-   3 razor streaks, 2 bokeh layers, pointer parallax by depth).
-   The .aurora-glow underneath is a STATIC CSS fallback that paints
-   on the very first frame, so the hero is never empty while the
-   shader mounts, and it is the whole aurora when WebGL2 is
-   unavailable (the lab component renders nothing then). Colours
-   come from --color-primary / --color-live / --hero-bg, so the
-   shader follows the theme automatically (dark: violet #8c80ff /
-   live #00e676; light Pale Indigo: #4a3fd1 / #006b43, softer).
-   The old dot-tile backgrounds are gone, the lion's own halftone
-   dots are the dot layer now. */
-.hero-backdrop {
+/* Hero Direction 1 (2026-12-09, «میدان مات و موج آرام»): the WebGL2
+   aurora and the fullscreen static washes are gone. Behind the lion
+   only a confined radial violet halo (8% dark / 6% light) and one thin
+   SVG wave, drawn once in 900ms then static. Both live inside
+   .hero-lion (Hero.tsx), behind the lion-stack (z-index 1), so they
+   are confined to the lion area by construction and never run under
+   the headline or buttons. No fullscreen wash behind the hero any
+   more, no WebGL, no blur, no particles, no mouse tracking. The
+   lion's own halftone dots are the dot layer now. Colours come from
+   --color-primary (dark violet #8c80ff / light #4a3fd1); green stays
+   a signal only, in the lion's eyes. */
+.hero-halo {
   position: absolute;
-  inset: 0;
+  inset: -18% -14%;
   z-index: 0;
-  overflow: hidden;
   pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(ellipse 60% 50% at 50% 50%, color-mix(in srgb, var(--color-primary) 8%, transparent), transparent 70%);
 }
-/* Static fallback glow: two soft diagonal washes, violet above and
-   green below, like the sample's ribbons at rest. No animation. */
-.hero-backdrop .aurora-glow {
-  position: absolute;
-  inset: -10% -5%;
-  background:
-    radial-gradient(60% 45% at 68% 26%, color-mix(in srgb, var(--color-primary) 22%, transparent), transparent 70%),
-    radial-gradient(55% 40% at 30% 72%, color-mix(in srgb, var(--color-live) 14%, transparent), transparent 70%);
+:root[data-theme="light"] .hero-halo {
+  background: radial-gradient(ellipse 60% 50% at 50% 50%, color-mix(in srgb, var(--color-primary) 6%, transparent), transparent 70%);
 }
-/* The WebGL2 aurora canvas (HeroAurora, shader-lab): fills the
-   backdrop. It paints its own background (--hero-bg), so it covers
-   the static glow once its first frame lands. */
-.hero-aurora {
+/* Thin SVG wave across the lion area, behind the lion. Draws once on
+   mount (stroke-dashoffset, pathLength normalised to 100) in 900ms,
+   then stays static. Reduced-motion shows it fully drawn at once
+   (see the reduced-motion block). */
+.hero-wave {
   position: absolute;
-  inset: 0;
+  inset-inline: 0;
+  top: 50%;
   width: 100%;
-  height: 100%;
+  height: 120px;
+  z-index: 0;
   pointer-events: none;
+  transform: translateY(-50%);
+  overflow: visible;
 }
-:root[data-theme="light"] .hero-backdrop .aurora-glow {
-  background:
-    radial-gradient(60% 45% at 68% 26%, color-mix(in srgb, var(--color-primary) 13%, transparent), transparent 70%),
-    radial-gradient(55% 40% at 30% 72%, color-mix(in srgb, var(--color-live) 8%, transparent), transparent 70%);
+.hero-wave-path {
+  stroke: var(--color-primary);
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: hero-wave-draw 900ms ease-out forwards;
+}
+@keyframes hero-wave-draw {
+  to { stroke-dashoffset: 0; }
+}
+/* The lion-stack sits above the halo and wave (both z-index 0). */
+.hero-lion .lion-stack {
+  position: relative;
+  z-index: 1;
 }
 /* ---- (15) v9, WORK SCREENSHOT (owner order 2026-11-06). The featured
    work item (ghazalalidoost.art) shows a screenshot of the site's home
@@ -1196,32 +1122,11 @@ html, body {
    (16) Owner bug list, 2026-11-06 00:49, v11.
    ============================================================ */
 
-/* (3) v12 (2026-11-06 01:02, owner order): the foil is NOT silver,
-   the dark-mode silver override from v11 is REMOVED, so the foil is
-   back to the rainbow gradient in both themes. (The v11 silver build
-   was deployed, but the owner changed his mind before seeing it live;
-   v12 restores rainbow.) */
-
-/* (3b) No lion foil on mobile, the logo stays clean on small screens.
-   v15 (2026-11-06 06:43, owner order): the .hero-backdrop's radial
-   violet glow reads as a square-ish frame around the lion on mobile
-   (like the foil), hide it on mobile too. The R3F canvas still
-   supplies the live dot field, and the lion/text are in the HTML, so
-   the hero is never empty. Desktop keeps the backdrop glow.
-   v16 (2026-11-06 07:00) briefly brought the foil back on mobile as a
-   faint 0.2 shimmer, v17 REVERTS it (owner order 2026-11-06 07:12):
-   the mobile lion must have NO background and NO frame at all; the
-   subtle foil was a mistake. Both layers stay hidden on mobile. */
-@media (max-width: 767.98px) {
-  .foil {
-    display: none;
-  }
-  /* 2026-12-08 (hero 03 only): the mobile dot tile is gone and so
-     is the 2D dot-field canvas that replaced it, the lion's own
-     halftone dots are the dot layer now. The GLSL aurora (HeroAurora)
-     runs on mobile too, over the static fallback glow. The foil stays
-     hidden on mobile per the v17 owner order above. */
-}
+/* (3) Direction 1 (2026-12-09): the foil is gone entirely (desktop +
+   mobile) and so is the backdrop glow, so the mobile rules that hid
+   them are gone too. The lion's own halftone dots are the dot layer
+   now; the halo + wave behind the lion (see above) run on mobile too,
+   confined to the lion area. */
 
 /* (4) Hero stats labels («پروژه تحویل شده»…) and the name-story
    brandline («دادمور بازی با نام…») were barely visible in dark mode
@@ -3187,20 +3092,9 @@ html[lang="en"] .art-summary li::before {
    timing or geometry changes: colours and shadows only.
    ================================================================ */
 
-/* Hero backdrop: the base layers are drawn with the dark primitives
-   (var(--violet) at full neon saturation, and one dot layer in raw
-   --live #00e676), on white the green layer read as dust specks
-   scattered over the hero and the violet wash was candy-bright.
-   Light gets the same four-layer composition in the retuned violet,
-   with the fourth layer violet too (green stays a signal, never
-   decoration). The drift animation is unchanged. */
-:root[data-theme="light"] .hero-backdrop {
-  background-image:
-    radial-gradient(60% 50% at 50% 30%, color-mix(in srgb, var(--color-primary) 13%, transparent), transparent 70%),
-    radial-gradient(2px 2px at 20% 40%, color-mix(in srgb, var(--color-primary) 38%, transparent), transparent),
-    radial-gradient(2px 2px at 70% 25%, color-mix(in srgb, var(--color-primary) 30%, transparent), transparent),
-    radial-gradient(2px 2px at 85% 60%, color-mix(in srgb, var(--color-primary) 24%, transparent), transparent);
-}
+/* Direction 1 (2026-12-09): the .hero-backdrop element is gone
+   (Hero.tsx), so its light-mode background-image goes with it. No
+   fullscreen wash behind the hero in either theme any more. */
 
 /* Dot band: the live dot itself already uses the deep text green in
    light mode, but its halo was the dark neon rgba(0, 230, 118, 0.7),
@@ -3243,31 +3137,8 @@ html[lang="en"] .art-summary li::before {
    changes geometry or timing.
    ================================================================ */
 
-/* Foil on paper is a print sheen, not a hologram sticker: the full
-   rainbow gradient and the rainbow diffraction grating are replaced
-   by a quiet violet-to-green duotone wash at print strength, and the
-   specular glint is halved. The wash still follows the pointer via
-   background-position, so the material keeps its life. */
-:root[data-theme="light"] .foil {
-  opacity: 0.5;
-  background: linear-gradient(115deg,
-    rgba(79, 63, 163, 0.16) 0%, rgba(0, 138, 90, 0.05) 42%,
-    rgba(93, 77, 184, 0.10) 68%, rgba(79, 63, 163, 0.14) 100%);
-  background-size: 200% 200%;
-}
-:root[data-theme="light"] .foil::before {
-  background: none;
-  opacity: 0;
-}
-:root[data-theme="light"] .lion-stack:hover .foil::before {
-  opacity: 0;
-}
-:root[data-theme="light"] .foil::after {
-  opacity: 0.35;
-}
-:root[data-theme="light"] .lion-stack:hover .foil::after {
-  opacity: 0.5;
-}
+/* Direction 1 (2026-12-09): the foil is removed, so its light-mode
+   paper overrides go with it. */
 
 /* Work-card sheen: the same duotone wash instead of the rainbow. */
 :root[data-theme="light"] .work-item::before {
@@ -4575,9 +4446,11 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 
 /* ============================================================
    Hero 03 only (2026-12-08, owner order - after viewing the
-   preview on his iPhone he removed 01 and 07). 03 aurora: the
-   WebGL2 shader canvas (HeroAurora, shader-lab) in the backdrop
-   above. Removed the same day: 01 dot-field (the lion's assemble
+   preview on his iPhone he removed 01 and 07). Direction 1
+   (2026-12-09) then removed the 03 aurora itself (the WebGL2
+   shader canvas, HeroAurora, deleted; the backdrop is gone too),
+   leaving the confined halo + thin SVG wave behind the lion.
+   Removed 2026-12-08: 01 dot-field (the lion's assemble
    entrance + the ambient 2D dot-field canvas) and 07 liquid glass
    (the WebGL2 lens over the lion's face + the still that fed it).
    The lion is now the static halftone-dot logo - no entrance, no
@@ -4591,8 +4464,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
    in the hero, especially mobile). The lion and its breathing
    (lion-breathe / lion-eyes-glow, --duration-breath 3000ms) are
    NOT touched anywhere in this section. No element here carries a
-   `view-transition-name`, so the ink-bleed theme transition
-   snapshots the hero like any other element. Nothing here may set
+   `view-transition-name`, so the View Transition theme reveal
+   (Direction 1, 2026-12-09) treats the hero like any other element.
+   Nothing here may set
    `opacity` on .lion-dots, .lion-face or .lion-eyes (breathing
    owns those).
    ============================================================ */

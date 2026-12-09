@@ -1,15 +1,17 @@
-/* Hero, word-level typing tagline, breathing lion, aurora.
+/* Hero, word-level typing tagline, breathing lion, muted field + calm wave.
    Typing is WORD-level for Persian (never split a Persian word into
    characters, joining breaks). The h1 words reveal one by one with a
    caret; the glitch scheduler (lib/glitch) takes over after.
 
-   Hero 03 only (2026-12-08, owner order - after viewing the preview
-   on his iPhone he removed 01 and 07):
-     03 aurora - violet/green aurora ribbons + light streaks flowing
-        BEHIND the logo as a real WebGL2 GLSL shader (HeroAurora,
-        shader-lab proven: 7 fBm ribbon bands with bright cores,
-        3 razor streaks, 2 bokeh layers, pointer parallax by depth).
-   Removed the same day:
+   Hero Direction 1 (2026-12-09, owner choice: «میدان مات و موج آرام»):
+   the WebGL2 aurora is gone (HeroAurora deleted). Behind the lion only
+   a confined radial violet halo (8% dark / 6% light) and one thin SVG
+   wave, drawn once in 900ms then static - both confined to the lion
+   area, never under the headline or buttons. No fullscreen wash
+   behind the hero any more, no WebGL, no blur, no particles, no
+   mouse tracking. The foil is gone too (desktop + mobile): it washed
+   the lion out on desktop.
+   Removed earlier (2026-12-08, owner order):
      01 dot-field - the lion's assemble entrance (per-circle scatter,
         eyes igniting last at ~2.2s) and the ambient 2D dot-field
         canvas (HeroDotField). The lion is now the static halftone-dot
@@ -36,21 +38,20 @@
    mobile).
    The lion and its breathing are EXACTLY as before (HeroLion.tsx,
    v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms -
-   do NOT touch). The holographic foil stays. No element in the hero
-   carries a `view-transition-name`, and the aurora canvas re-reads
-   its theme colours on every data-theme change, so the hero survives
-   the ink-bleed theme transition intact. */
-import { Fragment, useEffect, useRef } from 'react'
+   do NOT touch). No element in the hero carries a `view-transition-name`,
+   and the theme change is now a circular View Transition reveal from
+   the toggle button (App.tsx), so the hero flips with the rest of
+   the page. */
+import { Fragment } from 'react'
 import { Link } from 'react-router-dom'
 import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
-import HeroAurora from './HeroAurora'
 
 /* `dark` is passed by the parent (Home) but not read here any more:
-   the aurora shader reads the theme from CSS variables, so the hero
-   no longer needs the prop - it stays in the type so the call site
-   (`<Hero … dark={dark} />`) keeps compiling. */
+   the hero has no shader or theme-dependent JS, the halo and wave
+   read their colours from CSS variables - it stays in the type so
+   the call site (`<Hero … dark={dark} />`) keeps compiling. */
 export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
   const words = hero.h1_text.split(/\s+/).filter(Boolean)
@@ -72,125 +73,12 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // 2026-11-28) so the full headline reads complete within ~0.8s.
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
-  const sectionRef = useRef<HTMLElement | null>(null)
-  /* Shared pointer for the aurora shader: one normalised -1..1 ref,
-     hero-relative (x: left -1 → right +1; y: bottom -1 → top +1, the
-     lab component's convention). The shader lerps it internally, so
-     raw writes are fine. */
-  const pointerRef = useRef<{ x: number; y: number } | null>({ x: 0, y: 0 })
-
-  // One rAF-throttled pointer writer (2026-12-09 hero perf fix): a
-  // single hero-relative pointermove feeds the aurora parallax
-  // (pointerRef) and the lion tilt + foil (--fx/--fy). Pointer events
-  // only record the latest position; every rect read and DOM write
-  // happens at most once per frame, so a blocked main thread can
-  // never queue dozens of stale writes behind a capture. Rects are
-  // cached and refreshed on resize/scroll (ResizeObserver + scroll /
-  // resize listeners mark them dirty), never read per event. The
-  // aurora parallax runs for any pointer type (the lab shader falls
-  // back to its own window listener only when no pointerRef is
-  // passed, and here one always is); the tilt stays fine-pointer
-  // only, like before.
-  //
-  // Holographic foil + 3D tilt on the lion (owner order 2026-11-06): the
-  // lion turns with the pointer, and the foil gradient (--fx/--fy)
-  // travels with the turn, so the material reads as holographic foil.
-  // v12 (owner order 2026-11-06 01:04: stronger + faster mouse response):
-  // tilt ±6deg -> ±10deg. v13: px/py are computed relative to the LION
-  // itself, not the whole hero, over the lion (near the hero's centre)
-  // the hero-relative px was small, so the tilt only ever reached ~2-3deg
-  // (v12 QA). Now hovering the lion spans the full ±10deg. The tilt is
-  // on .lion-stack so it never fights the GSAP scale on .hero-lion.
-  // No CSS transition on the transform, the tilt follows the pointer
-  // immediately (one rAF behind it now, not one event).
-  useEffect(() => {
-    const heroEl = sectionRef.current
-    if (!heroEl) return
-    const stack = document.querySelector('.lion-stack') as HTMLElement | null
-    const tiltEnabled =
-      window.matchMedia('(pointer: fine)').matches &&
-      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    let latest: PointerEvent | null = null
-    let raf = 0
-    let heroRect: DOMRect | null = null
-    let stackRect: DOMRect | null = null
-    let rectsDirty = true
-    const markDirty = () => {
-      rectsDirty = true
-    }
-    const ro = new ResizeObserver(markDirty)
-    ro.observe(heroEl)
-    if (stack) ro.observe(stack)
-    window.addEventListener('scroll', markDirty, { passive: true })
-    window.addEventListener('resize', markDirty)
-    const apply = () => {
-      raf = 0
-      const e = latest
-      if (!e) return
-      latest = null
-      if (rectsDirty) {
-        heroRect = heroEl.getBoundingClientRect()
-        stackRect = stack ? stack.getBoundingClientRect() : null
-        rectsDirty = false
-      }
-      const r = heroRect
-      if (r && r.width !== 0 && r.height !== 0) {
-        if (!pointerRef.current) pointerRef.current = { x: 0, y: 0 }
-        pointerRef.current.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1))
-        pointerRef.current.y = Math.max(-1, Math.min(1, 1 - ((e.clientY - r.top) / r.height) * 2))
-      }
-      if (tiltEnabled && stack && stackRect) {
-        const sr = stackRect
-        const px = Math.max(-0.5, Math.min(0.5, (e.clientX - sr.left) / sr.width - 0.5))
-        const py = Math.max(-0.5, Math.min(0.5, (e.clientY - sr.top) / sr.height - 0.5))
-        stack.style.transform = `perspective(700px) rotateX(${(-py * 10).toFixed(2)}deg) rotateY(${(px * 10).toFixed(2)}deg)`
-        stack.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
-        stack.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
-      }
-    }
-    const onMove = (e: PointerEvent) => {
-      latest = e
-      if (!raf) raf = requestAnimationFrame(apply)
-    }
-    const onLeave = () => {
-      if (raf) {
-        cancelAnimationFrame(raf)
-        raf = 0
-      }
-      latest = null
-      if (pointerRef.current) {
-        pointerRef.current.x = 0
-        pointerRef.current.y = 0
-      }
-      if (stack) stack.style.transform = ''
-    }
-    heroEl.addEventListener('pointermove', onMove)
-    heroEl.addEventListener('pointerleave', onLeave)
-    return () => {
-      if (raf) cancelAnimationFrame(raf)
-      ro.disconnect()
-      window.removeEventListener('scroll', markDirty)
-      window.removeEventListener('resize', markDirty)
-      heroEl.removeEventListener('pointermove', onMove)
-      heroEl.removeEventListener('pointerleave', onLeave)
-    }
-  }, [])
-
   const sub = hero.paragraphs[1] ?? ''
   const statsHtml = hero.paragraphs[2] ?? ''
   const brandHtml = hero.paragraphs[3] ?? ''
 
   return (
-    <section className="hero container" ref={sectionRef} data-hero>
-      {/* 03 aurora (far layer): the WebGL2 shader canvas (HeroAurora,
-          shader-lab) plus a static CSS fallback glow that paints on
-          the very first frame, so the hero is never empty while the
-          shader mounts, and is the whole aurora when WebGL2 is
-          unavailable (the lab component renders nothing then). */}
-      <div className="hero-backdrop" aria-hidden="true">
-        <span className="aurora-glow" />
-        <HeroAurora className="hero-aurora" pointerRef={pointerRef} />
-      </div>
+    <section className="hero container" data-hero>
       <div className="hero-scanline" aria-hidden="true" />
       <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
@@ -226,12 +114,21 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
         {brandHtml && <p className="hero-brandline" dangerouslySetInnerHTML={{ __html: brandHtml }} />}
       </div>
       <div className="hero-lion">
+        {/* Direction 1 (2026-12-09): confined radial halo + thin SVG wave,
+            both limited to the lion area (behind the lion-stack, z-index 0),
+            never under the headline or buttons. The wave path draws once in
+            900ms (stroke-dashoffset, pathLength normalised) then stays
+            static; reduced-motion shows it fully drawn at once (v5.css). */}
+        <span className="hero-halo" aria-hidden="true" />
+        <svg className="hero-wave" aria-hidden="true" viewBox="0 0 360 120" preserveAspectRatio="none">
+          <path
+            className="hero-wave-path"
+            d="M4 62 C 64 22, 124 102, 184 62 C 244 22, 304 102, 356 62"
+            pathLength={100}
+          />
+        </svg>
         <div className="lion-stack">
           <HeroLion density="d3" breathing label={lang === 'fa' ? 'شیر دادمور، ساخته از نقطه ها' : 'The dadmor lion, made of dots'} />
-          {/* Holographic foil layer: an iridescent gradient whose position
-              follows the lion's tilt (--fx/--fy), so the dots read as foil
-              when the lion turns. */}
-          <span className="foil" aria-hidden="true" />
         </div>
       </div>
     </section>
