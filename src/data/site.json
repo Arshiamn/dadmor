@@ -190,6 +190,13 @@
       "hero": false
     },
     {
+      "path": "en/work/coffee-shop/index.html",
+      "lang": "en",
+      "title": "Nakafi | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
       "path": "en/work/tehran-poster-biennale/index.html",
       "lang": "en",
       "title": "Tehran Poster Biennale | dadmor",
@@ -228,6 +235,97 @@
       "path": "en/work/language-institute/index.html",
       "lang": "en",
       "title": "Goyesh Language Institute | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/restaurant-cafe/index.html",
+      "lang": "en",
+      "title": "Sofreh | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/real-estate/index.html",
+      "lang": "en",
+      "title": "Ashiane | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/gym-fitness/index.html",
+      "lang": "en",
+      "title": "Tavan | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/boutique-jewelry/index.html",
+      "lang": "en",
+      "title": "Gohar | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/dental-clinic/index.html",
+      "lang": "en",
+      "title": "Labkhand | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/auto-parts/index.html",
+      "lang": "en",
+      "title": "Yadak | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/food-delivery-app/index.html",
+      "lang": "en",
+      "title": "Food delivery app | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/saas-dashboard/index.html",
+      "lang": "en",
+      "title": "SaaS dashboard | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/checkout-redesign/index.html",
+      "lang": "en",
+      "title": "Checkout redesign | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/restaurant-docs/index.html",
+      "lang": "en",
+      "title": "Sofreh restaurant business plan | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/real-estate-docs/index.html",
+      "lang": "en",
+      "title": "Ashiane real-estate agency business plan | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/gym-docs/index.html",
+      "lang": "en",
+      "title": "Tavan gym business plan | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/work/online-shop-docs/index.html",
+      "lang": "en",
+      "title": "Liana online shop business plan | dadmor",
       "blocks": 3,
       "hero": false
     },
@@ -386,6 +484,13 @@
       "hero": false
     },
     {
+      "path": "work/coffee-shop/index.html",
+      "lang": "fa",
+      "title": "ناکافی | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
       "path": "work/tehran-poster-biennale/index.html",
       "lang": "fa",
       "title": "دوسالانه‌ی پوستر تهران | dadmor",
@@ -424,6 +529,97 @@
       "path": "work/language-institute/index.html",
       "lang": "fa",
       "title": "آموزشگاه زبان گویش | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/restaurant-cafe/index.html",
+      "lang": "fa",
+      "title": "سفره | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/real-estate/index.html",
+      "lang": "fa",
+      "title": "آشیانه | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/gym-fitness/index.html",
+      "lang": "fa",
+      "title": "توان | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/boutique-jewelry/index.html",
+      "lang": "fa",
+      "title": "گوهر | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/dental-clinic/index.html",
+      "lang": "fa",
+      "title": "لبخند | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/auto-parts/index.html",
+      "lang": "fa",
+      "title": "یدک | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/food-delivery-app/index.html",
+      "lang": "fa",
+      "title": "اپ سفارش غذا | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/saas-dashboard/index.html",
+      "lang": "fa",
+      "title": "داشبورد ساس | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/checkout-redesign/index.html",
+      "lang": "fa",
+      "title": "بازطراحی تسویه | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/restaurant-docs/index.html",
+      "lang": "fa",
+      "title": "برنامه تجاری رستوران سفره | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/real-estate-docs/index.html",
+      "lang": "fa",
+      "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/gym-docs/index.html",
+      "lang": "fa",
+      "title": "برنامه تجاری باشگاه توان | dadmor",
+      "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "work/online-shop-docs/index.html",
+      "lang": "fa",
+      "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
       "blocks": 3,
       "hero": false
     },
