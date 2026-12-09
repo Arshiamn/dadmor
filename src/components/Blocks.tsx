@@ -16,7 +16,7 @@ function stripH3(html: string): string {
 }
 
 /* Title effect everywhere (owner order 2026-12-03): the glitch treatment
-   that the home services heading («شش خدمت، با Scope کتبی برای هر کدام»)
+   that the home services heading («هشت خدمت، با محدوده کار کتبی برای هر کدام»)
    carries belongs on EVERY title on the site. Heading blocks get the
    class in JSX; headings that live inside extracted raw/list/cards HTML
    (page-head h1s, work-item titles, process step h2s, service-row h3s)

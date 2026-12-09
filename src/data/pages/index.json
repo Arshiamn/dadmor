@@ -2,7 +2,7 @@
   "path": "index.html",
   "lang": "fa",
   "title": "طراحی سایت، ساخت محصول و امنیت | دادمور",
-  "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
+  "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با محدوده کار کتبی پیش از شروع و مستند تحویل بعد از پایان.",
   "canonical": "https://dadmor.com/",
   "hreflang": {
     "fa": "https://dadmor.com/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "طراحی سایت، ساخت محصول و امنیت | دادمور",
-    "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با Scope کتبی پیش از شروع و مستند تحویل بعد از پایان.",
+    "description": "طراحی و ساخت وب سایت، طراحی رابط کاربری، مدل کسب وکار، مستندسازی، تست نفوذ و تولید محتوا، با محدوده کار کتبی پیش از شروع و مستند تحویل بعد از پایان.",
     "url": "https://dadmor.com/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -64,19 +64,19 @@
   ],
   "hero": {
     "t": "hero",
-    "html": "<span class=\"hero-boot-sweep\" aria-hidden=\"true\"></span> <div class=\"hero-text\"> <h1><span class=\"w\">ساختاری</span> <span class=\"w\">که</span> <span class=\"w\">می ماند</span></h1> <p class=\"hero-sub\">برای بنیان گذارانی که می خواهند وب سایت، محصول، مدل کسب وکار، مستند، تست امنیتی یا سیستم محتوایی شان با Scope روشن ساخته شود، دقیق کار کند و بعد از تحویل هم قابل نگهداری بماند.</p> <div class=\"hero-ctas\"> <a class=\"btn btn-primary\" href=\"/tools/estimator/\">برآورد Scope بگیرید</a> <a class=\"btn btn-ghost\" href=\"/services/\">خدمت ها را ببینید</a> </div> <p class=\"hero-stats\"><span class=\"stat\"><strong>۲۰+</strong> پروژه تحویل شده</span><span class=\"stat\"><strong>۵+</strong> سال تجربه</span><span class=\"stat\"><strong>۸</strong> خدمت تخصصی</span></p> <p class=\"hero-brandline\">دادمور بازی با نام مرداد است؛ داد هم یعنی عدالت و هم یعنی هدیه.</p> </div> <div class=\"hero-lion\"> <span class=\"lion-stack\" aria-hidden=\"true\"> <svg class=\"hero-lion-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use data-lion-use=\"None\" href=\"/assets/img/hero-lion-d3.svg#lion-root\"></use></svg> <svg class=\"hero-eyes-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" data-lion-eyes=\"None\" href=\"/assets/img/hero-lion-d3.svg#eyes\"></use></svg> </span> </div>",
+    "html": "<span class=\"hero-boot-sweep\" aria-hidden=\"true\"></span> <div class=\"hero-text\"> <h1><span class=\"w\">ساختاری</span> <span class=\"w\">که</span> <span class=\"w\">می ماند</span></h1> <p class=\"hero-sub\">برای بنیان گذارانی که می خواهند وب سایت، محصول، مدل کسب وکار، مستند، تست امنیتی یا سیستم محتوایی شان با محدوده کار روشن ساخته شود، دقیق کار کند و بعد از تحویل هم قابل نگهداری بماند.</p> <div class=\"hero-ctas\"> <a class=\"btn btn-primary\" href=\"/tools/estimator/\">برآورد محدوده کار بگیرید</a> <a class=\"btn btn-ghost\" href=\"/services/\">خدمت ها را ببینید</a> </div> <p class=\"hero-stats\"><span class=\"stat\"><strong>۲۰+</strong> پروژه تحویل شده</span><span class=\"stat\"><strong>۵+</strong> سال تجربه</span><span class=\"stat\"><strong>۸</strong> خدمت تخصصی</span></p> <p class=\"hero-brandline\">دادمور بازی با نام مرداد است؛ داد هم یعنی عدالت و هم یعنی هدیه.</p> </div> <div class=\"hero-lion\"> <span class=\"lion-stack\" aria-hidden=\"true\"> <svg class=\"hero-lion-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use data-lion-use=\"None\" href=\"/assets/img/hero-lion-d3.svg#lion-root\"></use></svg> <svg class=\"hero-eyes-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" data-lion-eyes=\"None\" href=\"/assets/img/hero-lion-d3.svg#eyes\"></use></svg> </span> </div>",
     "eyebrow": "",
     "h1_html": "<span class=\"w\">ساختاری</span> <span class=\"w\">که</span> <span class=\"w\">می ماند</span>",
     "h1_text": "ساختاری که می ماند",
     "paragraphs": [
       "",
-      "برای بنیان گذارانی که می خواهند وب سایت، محصول، مدل کسب وکار، مستند، تست امنیتی یا سیستم محتوایی شان با Scope روشن ساخته شود، دقیق کار کند و بعد از تحویل هم قابل نگهداری بماند.",
+      "برای بنیان گذارانی که می خواهند وب سایت، محصول، مدل کسب وکار، مستند، تست امنیتی یا سیستم محتوایی شان با محدوده کار روشن ساخته شود، دقیق کار کند و بعد از تحویل هم قابل نگهداری بماند.",
       "<span class=\"stat\"><strong>۲۰+</strong> پروژه تحویل شده</span><span class=\"stat\"><strong>۵+</strong> سال تجربه</span><span class=\"stat\"><strong>۸</strong> خدمت تخصصی</span>",
       "دادمور بازی با نام مرداد است؛ داد هم یعنی عدالت و هم یعنی هدیه."
     ],
     "ctas": [
       {
-        "text": "برآورد Scope بگیرید",
+        "text": "برآورد محدوده کار بگیرید",
         "href": "/tools/estimator/",
         "class": "btn btn-primary"
       },
@@ -99,11 +99,11 @@
         {
           "t": "heading",
           "level": 2,
-          "html": "هشت خدمت، با Scope کتبی برای هر کدام"
+          "html": "هشت خدمت، با محدوده کار کتبی برای هر کدام"
         },
         {
           "t": "p",
-          "html": "هر پروژه با یک سند Scope شروع می شود: چه چیزی تحویل می شود، چه چیزی نه، و چه چیزی را باید شما فراهم کنید. اگر نمی دانید از کدام شروع کنید، <a href=\"/services/#finder\">یابنده خدمت</a> با شش سؤال پیشنهاد می دهد. از دل همین پروژه ها <a href=\"/articles/\">مقاله هایی درباره هزینه، Scope و فروش سایت</a> هم می نویسیم."
+          "html": "هر پروژه با یک سند محدوده کار شروع می شود: چه چیزی تحویل می شود، چه چیزی نه، و چه چیزی را باید شما فراهم کنید. اگر نمی دانید از کدام شروع کنید، <a href=\"/services/#finder\">یابنده خدمت</a> با شش سؤال پیشنهاد می دهد. از دل همین پروژه ها <a href=\"/articles/\">مقاله هایی درباره هزینه، محدوده کار و فروش سایت</a> هم می نویسیم."
         },
         {
           "t": "list",
@@ -113,10 +113,10 @@
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z\"/></svg></span><div class=\"service-row-main\"> <h3>طراحی رابط و تجربه کاربری</h3> <p>رابطی که از روی وظیفه کاربر و شواهد تصمیم گرفته شده، به صورت سیستمی که توسعه دهنده واقعاً بتواند بسازد.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر فقط چند تصویر برای ارائه به سرمایه گذار لازم دارید.</p> <a class=\"service-link\" href=\"/services/ui-ux-design/\">درباره طراحی رابط و تجربه کاربری</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 20v-6M12 20V6M18 20v-9\"/><path d=\"M3 20h18\"/></svg></span><div class=\"service-row-main\"> <h3>طراحی مدل کسب وکار</h3> <p>مدلی که می شود آزمایشش کرد: فرضیات، منطق درآمد و معیار ادامه یا توقف، نه فقط یک پیچ دک قانع کننده.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر پیش بینی مالی یا مشاوره سرمایه گذاری می خواهید.</p> <a class=\"service-link\" href=\"/services/business-model/\">درباره طراحی مدل کسب وکار</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 2.5h8L19 8v13.5H6V2.5z\"/><path d=\"M13.5 2.5V8H19\"/><path d=\"M9 12.5h6M9 16h6\"/></svg></span><div class=\"service-row-main\"> <h3>مستندسازی</h3> <p>مستندی که نگهدارنده بعدی بتواند با آن کار کند: مخاطب، قالب و قانون به روزرسانی مشخص.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر سندی می خواهید که فقط در پوشه بماند.</p> <a class=\"service-link\" href=\"/services/documentation/\">درباره مستندسازی</a>",
-            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2.5 19 5.5v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10v-6l7-3z\"/><path d=\"m8.8 11.8 2.3 2.3 4.2-4.4\"/></svg></span><div class=\"service-row-main\"> <h3>تست نفوذ</h3> <p>تست دستی با Scope امضاشده، گزارش امتیازدهی شده با CVSS و بازتست؛ اثبات اینکه چه چیزی تست شد و چه چیزی نشد.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر بدون مجوز کتبی مالک سیستم یا برای «تأیید امنیت کامل» می خواهید.</p> <a class=\"service-link\" href=\"/services/penetration-testing/\">درباره تست نفوذ</a>",
+            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2.5 19 5.5v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10v-6l7-3z\"/><path d=\"m8.8 11.8 2.3 2.3 4.2-4.4\"/></svg></span><div class=\"service-row-main\"> <h3>تست نفوذ</h3> <p>تست دستی با محدوده آزمون امضاشده، گزارش امتیازدهی شده با CVSS و بازتست؛ اثبات اینکه چه چیزی تست شد و چه چیزی نشد.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر بدون مجوز کتبی مالک سیستم یا برای «تأیید امنیت کامل» می خواهید.</p> <a class=\"service-link\" href=\"/services/penetration-testing/\">درباره تست نفوذ</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 11 18-6v12L3 11z\"/><path d=\"M7 15.5V19a1.5 1.5 0 0 0 3 0v-3\"/></svg></span><div class=\"service-row-main\"> <h3>بازاریابی و تولید محتوا</h3> <p>ویدیو، متن و سئو که از همان ساختار محصول ساخته شده اند، تا کار را توضیح دهند نه اینکه فقط تزئینش کنند.</p> </div> <p class=\"service-notfor\">مناسب نیست اگر قول رتبه مشخص در گوگل می خواهید.</p> <a class=\"service-link\" href=\"/services/marketing-content/\">درباره بازاریابی و تولید محتوا</a>",
-            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-primary)\"><path d=\"m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/></svg></span><div class=\"service-row-main\"> <h3>ساخت اپلیکیشن و نرم‌افزار</h3> <p>سفارش در پیام‌رسان، موجودی در اکسل و نوبت روی کاغذ؛ همین پراکندگی است که خطا می‌سازد. ما وب‌اپ و نرم‌افزاری می‌سازیم که روی گوشی مثل اپلیکیشن کار می‌کند و قیمت و خروجی‌اش پیش از شروع در Scope کتبی معلوم است.</p> <p class=\"service-notfor\">اگر کارتان با همان اکسل و یک فرم آماده درست انجام می‌شود و حجمش هم کم است؛ نرم‌افزار اختصاصی برای شما هزینه اضافه است.</p> </div> <a class=\"service-link\" href=\"/services/app-development/\">ساخت اپلیکیشن و نرم‌افزار</a>",
-            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-primary)\"><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2.1 2.1m9.8 9.8L19 19m0-14-2.1 2.1M7.1 16.9 5 19\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/></svg></span><div class=\"service-row-main\"> <h3>ایجنت هوشمند و هوشمندسازی کسب‌وکار</h3> <p>«قیمت چنده؟» روزی چند بار در دایرکت پرسیده می‌شود و هر جوابش وقت شما را می‌گیرد. ایجنت هوشمند همان سؤال‌های تکراری را روی کانال‌های خودتان جواب می‌دهد، سفارش را پیگیری می‌کند و رزرو را جلو می‌برد؛ و در Scope کتبی معلوم است چه کار می‌کند و چه کار نمی‌کند.</p> <p class=\"service-notfor\">اگر حجم پیام‌هایتان کم است و خودتان راحت جواب می‌دهید؛ ایجنت برای شما هزینه اضافه است.</p> </div> <a class=\"service-link\" href=\"/services/ai-agent/\">ایجنت هوشمند و هوشمندسازی کسب‌وکار</a>"
+            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-primary)\"><path d=\"m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/></svg></span><div class=\"service-row-main\"> <h3>ساخت اپلیکیشن و نرم‌افزار</h3> <p>سفارش در پیام‌رسان، موجودی در اکسل و نوبت روی کاغذ؛ همین پراکندگی است که خطا می‌سازد. ما وب اپ و نرم افزاری می سازیم که روی گوشی مثل اپلیکیشن کار می کند و قیمت و خروجی اش پیش از شروع در محدوده کار کتبی معلوم است.</p> <p class=\"service-notfor\">اگر کارتان با همان اکسل و یک فرم آماده درست انجام می‌شود و حجمش هم کم است؛ نرم‌افزار اختصاصی برای شما هزینه اضافه است.</p> </div> <a class=\"service-link\" href=\"/services/app-development/\">ساخت اپلیکیشن و نرم‌افزار</a>",
+            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-primary)\"><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2.1 2.1m9.8 9.8L19 19m0-14-2.1 2.1M7.1 16.9 5 19\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/></svg></span><div class=\"service-row-main\"> <h3>ایجنت هوشمند و هوشمندسازی کسب‌وکار</h3> <p>«قیمت چنده؟» روزی چند بار در دایرکت پرسیده می‌شود و هر جوابش وقت شما را می‌گیرد. ایجنت هوشمند همان سؤال های تکراری را روی کانال های خودتان جواب می دهد، سفارش را پیگیری می کند و رزرو را جلو می برد؛ و در محدوده کار کتبی معلوم است چه کار می کند و چه کار نمی کند.</p> <p class=\"service-notfor\">اگر حجم پیام‌هایتان کم است و خودتان راحت جواب می‌دهید؛ ایجنت برای شما هزینه اضافه است.</p> </div> <a class=\"service-link\" href=\"/services/ai-agent/\">ایجنت هوشمند و هوشمندسازی کسب‌وکار</a>"
           ]
         }
       ]
@@ -225,7 +225,7 @@
             {
               "title": "برآوردگر پروژه",
               "href": "/tools/estimator/",
-              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:#8C80FF\"><path d=\"M4.6 17.2a7.6 7.6 0 1 1 14.8 0\"/><path d=\"M3.6 17.2h16.8\"/><path d=\"M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2\"/><path d=\"m12 17.2 4-4.6\"/><circle cx=\"12\" cy=\"17.2\" r=\"1.2\"/><circle data-mark-accent cx=\"16\" cy=\"12.6\" r=\".95\"/></svg></span> <div><h3>برآوردگر پروژه</h3><p>چند سؤال درباره پروژه، و یک Brief Scope قابل چاپ با باند تلاش <span class=\"band-letters\"><span>S</span><span>،</span><span>M</span><span>یا</span><span>L</span></span> و دلیلش. قیمت و تاریخ تحویل نمی دهد.</p></div> <a class=\"btn btn-ghost\" href=\"/tools/estimator/\">برآوردگر پروژه را باز کنید</a> </div>"
+              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:#8C80FF\"><path d=\"M4.6 17.2a7.6 7.6 0 1 1 14.8 0\"/><path d=\"M3.6 17.2h16.8\"/><path d=\"M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2\"/><path d=\"m12 17.2 4-4.6\"/><circle cx=\"12\" cy=\"17.2\" r=\"1.2\"/><circle data-mark-accent cx=\"16\" cy=\"12.6\" r=\".95\"/></svg></span> <div><h3>برآوردگر پروژه</h3><p>چند سؤال درباره پروژه، و یک برگه نیازسنجی قابل چاپ با باند تلاش <span class=\"band-letters\"><span>S</span><span>،</span><span>M</span><span>یا</span><span>L</span></span> و دلیلش. قیمت و تاریخ تحویل نمی دهد.</p></div> <a class=\"btn btn-ghost\" href=\"/tools/estimator/\">برآوردگر پروژه را باز کنید</a> </div>"
             }
           ]
         },
@@ -265,22 +265,22 @@
             {
               "t": "faq-item",
               "q": "قیمت چطور مشخص می شود؟",
-              "a_html": "<h3>قیمت چطور مشخص می شود؟</h3><p>پیش از هر قیمت، یک گفت وگوی Scope داریم. بعد از آن، یک پیشنهاد کتبی با قیمت ثابت برای Scope مشخص می فرستیم.</p>"
+              "a_html": "<h3>قیمت چطور مشخص می شود؟</h3><p>پیش از هر قیمت، یک گفت وگو درباره محدوده کار داریم. بعد از آن، یک پیشنهاد کتبی با قیمت ثابت برای محدوده کار مشخص می فرستیم.</p>"
             },
             {
               "t": "faq-item",
               "q": "چقدر طول می کشد؟",
-              "a_html": "<h3>چقدر طول می کشد؟</h3><p>به Scope و آمادگی محتوا بستگی دارد. برنامه زمانی را در پیشنهاد کتبی می نویسیم و آن را برآورد می دانیم، نه تضمین.</p>"
+              "a_html": "<h3>چقدر طول می کشد؟</h3><p>به محدوده کار و آمادگی محتوا بستگی دارد. برنامه زمانی را در پیشنهاد کتبی می نویسیم و آن را برآورد می دانیم، نه تضمین.</p>"
             },
             {
               "t": "faq-item",
               "q": "اگر محتوای من آماده نباشد چه؟",
-              "a_html": "<h3>اگر محتوای من آماده نباشد چه؟</h3><p>مشکلی نیست، به شرط اینکه از اول بدانیم. آمادگی محتوا یکی از عوامل باند تلاش است و در Scope نوشته می شود.</p>"
+              "a_html": "<h3>اگر محتوای من آماده نباشد چه؟</h3><p>مشکلی نیست، به شرط اینکه از اول بدانیم. آمادگی محتوا یکی از عوامل باند تلاش است و در محدوده کار نوشته می شود.</p>"
             },
             {
               "t": "faq-item",
               "q": "بعد از تحویل چه اتفاقی می افتد؟",
-              "a_html": "<h3>بعد از تحویل چه اتفاقی می افتد؟</h3><p>یک جلسه تحویل داریم و مستند تحویل را می دهیم، تا شما یا تیم بعدی بتوانید کار را نگه دارید. قانون اصلاح یا بازتست هر خدمت در Scope همان خدمت نوشته شده است.</p>"
+              "a_html": "<h3>بعد از تحویل چه اتفاقی می افتد؟</h3><p>یک جلسه تحویل داریم و مستند تحویل را می دهیم، تا شما یا تیم بعدی بتوانید کار را نگه دارید. قانون اصلاح یا بازتست هر خدمت در محدوده کار همان خدمت نوشته شده است.</p>"
             },
             {
               "t": "faq-item",
@@ -316,7 +316,7 @@
         },
         {
           "t": "p",
-          "html": "بگویید چه چیزی لازم دارید و تا کی. پیش از هر پیشنهاد قیمت، یک گفت وگوی Scope داریم."
+          "html": "بگویید چه چیزی لازم دارید و تا کی. پیش از هر پیشنهاد قیمت، یک گفت وگو درباره محدوده کار داریم."
         },
         {
           "t": "p",
