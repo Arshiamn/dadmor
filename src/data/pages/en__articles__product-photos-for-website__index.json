@@ -1,0 +1,431 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Product photos for your website: how to take photos with your phone that customers trust</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Sales and shop management</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>Product photos for your website: how to take photos with your phone that customers trust</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">On Instagram, the customer asks you to send a real photo of it. On a website, there is no one there to answer. The product photo is that answer, and if it is blurry, dark or untidy, the customer leaves without asking anything.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-product-photos-for-website-card.webp\" alt=\"Article cover: a phone camera and studio light on a product\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What the customer is looking for in a product photo</a></li><li><a href=\"#sec-2\">Good light matters more than a good camera</a></li><li><a href=\"#sec-3\">A simple, consistent background for all products</a></li><li><a href=\"#sec-4\">How many photos of each product, and from which angles</a></li><li><a href=\"#sec-5\">Photo size and file size for a website</a></li><li><a href=\"#sec-6\">Mistakes that reduce customer trust</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer uses the product photo to decide whether this shop is real and well run or not. A clean, bright photo is possible with a phone too, as long as the light is right and the background is simple.</li><li>Each product needs at least three photos: a full view, the details, and the product's real size next to a familiar object or in a hand.</li><li>Large, heavy photos slow the website down. Resize the photo to the right size before uploading it, so it both looks clean and opens quickly.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Most shops that come from Instagram to a website have photos taken for stories and posts: they have a filter, they have text on them, or the product is lost in the middle of a busy scene. Those photos might work on Instagram, but on a product page on a website the customer is looking for something else.",
+     "t": "p"
+    },
+    {
+     "html": "The customer wants to see the product clearly, guess its colour and material, and be sure that what arrives is the same as what they see in the photo. This article explains how to get to that photo with the phone you already have.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What the customer is looking for in a product photo</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "There are three questions in the customer's mind: what exactly does this product look like, how big is it, and how good does its quality look. A good photo answers all three. A bad photo leaves all three unanswered, and the customer either comes back to direct messages for reassurance, or does not buy at all.",
+     "t": "p"
+    },
+    {
+     "html": "That is why a website product photo is different from an advertising photo. An advertising photo sells a feeling. A product page photo has to give information: the real colour, the details, the size, and everything the customer would check with their eyes and hands if they were buying in person.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Good light matters more than a good camera</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Your most important tool is a window, not an expensive camera. Place the product next to a window so daylight falls on it from the side, not directly from the front and not from behind the product. Direct sunlight creates harsh shadows and blown out colours. The soft light of a cloudy day or bright shade is the best light to start with.",
+     "t": "p"
+    },
+    {
+     "html": "Turn off your phone flash. The flash changes the product's colour and puts spots of light on shiny surfaces. If the room is dark, instead of using the flash, move the product closer to the light and put your phone on a stable surface so the photo does not blur.",
+     "t": "p"
+    },
+    {
+     "html": "Clean your phone lens with a soft cloth before taking photos. A large share of shops' dull photos comes only from a dirty lens.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">A simple, consistent background for all products</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Choose one fixed background and keep the same one for all products: a light wall, a plain piece of card or fabric with no pattern. When all the photos on the website are consistent, the shop looks tidy and professional, even if the photos were taken with a phone.",
+     "t": "p"
+    },
+    {
+     "html": "A busy background, such as a desk full of things or the shop floor, takes the customer's eye away from the product and gives a sense of untidiness. The product should be the only thing visible in the frame, except when you deliberately want to show its size with a familiar object.",
+     "t": "p"
+    },
+    {
+     "html": "Choose the background colour so that it does not blend with the product. A light product gets lost on a light background. Gentle contrast shows the product separately and clearly.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">The customer buys a product they can see clearly. A blurry photo means an unknown product.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How many photos of each product, and from which angles</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Prepare this set for each product:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "A full view of the product from the front, the photo that is seen first.",
+      "A photo of the details: texture, stitching, buttons, label, or any part that shows the quality.",
+      "A photo for size: the product in a hand, next to a familiar object, or on the body and in a real use setting.",
+      "If the product has several colours, a separate photo of each colour, not just the colour name in the text."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Do not change the colour of the photo with a filter. When the product arrives and its colour differs from the photo, the customer both returns it and does not buy from you again. If the light in the photo has shifted the colour a little, write honestly in the product description what the real colour is closer to.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Photo size and file size for a website</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A photo straight from a phone is usually very large and heavy. If you upload that same photo to the website, the product page opens slowly and the customer on a phone will not wait. Before uploading, shrink the photo to the size at which it is shown on the page and reduce its file size, without making it blurry.",
+     "t": "p"
+    },
+    {
+     "html": "Keep the frame of all photos in one category the same size. When photos have different sizes, the category page looks untidy and the products jump up and down. This small order creates the feeling that the shop is professional.",
+     "t": "p"
+    },
+    {
+     "html": "Give each photo a clear file name that includes the product name, not the camera's default name. This both makes organising your own files easier and helps the page be understood better.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Mistakes that reduce customer trust</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Check for these mistakes in your current photos: a photo taken of a screen, a photo with text and an old price on it, a photo of a product that is no longer in stock but is still on the website, and a ready made photo from the internet that is not your real product.",
+     "t": "p"
+    },
+    {
+     "html": "The ready made internet photo is the most dangerous of them. The customer receives a product that differs from the photo and counts this as deception, even if that was not your intention. A real photo of your own product, even a simpler one, always builds more trust than a pretty ready made photo.",
+     "t": "p"
+    },
+    {
+     "html": "Finally, whenever the product or its packaging changes, update the photo too. An old photo on the website means the customer buys something that no longer exists.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you are preparing product photos for your website and do not know what features the product page needs, first define your needs with dadmor's <a href=\"/en/tools/estimator/\">project estimator</a>. In our <a href=\"/en/services/website-building/\">website building</a> service, the number of photos, the frame size and the product page structure are fixed in a written Scope before work starts, so the photos you take are exactly what your website needs.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Do I definitely have to hire a professional photographer to start?</h3><p>No. For most small shops, a phone with daylight and a fixed background gives an acceptable photo. Once sales are steady and the main products are clear, professional photography for those best selling products is a more sensible investment.</p></div><div class=\"art-faq-item\"><h3>How many photos of each product should I put on the website?</h3><p>At least three photos: a full view, the details, and a size or real use photo. If the product comes in several colours, add a separate photo for each colour. More photos than that are useful when they answer a new question from the customer.</p></div><div class=\"art-faq-item\"><h3>Why do my website photos open slowly?</h3><p>Usually because the photo straight from the phone has been uploaded at full file size. Before uploading, shrink the photo to the display size on the page and reduce its file size. A light product page opens faster, especially for a customer on a phone.</p></div><div class=\"art-faq-item\"><h3>Can I use my Instagram photos on the website?</h3><p>If the photo is clean, with no text and no heavy filter, yes. Story photos with text and stickers are not suitable for a product page. Prepare a separate set for the website with a fixed frame and a consistent background.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/product-photos-for-website/",
+ "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/product-photos-for-website/",
+  "fa": "https://dadmor.com/articles/product-photos-for-website/",
+  "x-default": "https://dadmor.com/articles/product-photos-for-website/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
+   "headline": "Product photos for your website: how to take photos with your phone that customers trust",
+   "image": "https://dadmor.com/covers/cover-product-photos-for-website.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/product-photos-for-website/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. For most small shops, a phone with daylight and a fixed background gives an acceptable photo. Once sales are steady and the main products are clear, professional photography for those best selling products is a more sensible investment."
+     },
+     "name": "Do I definitely have to hire a professional photographer to start?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At least three photos: a full view, the details, and a size or real use photo. If the product comes in several colours, add a separate photo for each colour. More photos than that are useful when they answer a new question from the customer."
+     },
+     "name": "How many photos of each product should I put on the website?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because the photo straight from the phone has been uploaded at full file size. Before uploading, shrink the photo to the display size on the page and reduce its file size. A light product page opens faster, especially for a customer on a phone."
+     },
+     "name": "Why do my website photos open slowly?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the photo is clean, with no text and no heavy filter, yes. Story photos with text and stickers are not suitable for a product page. Prepare a separate set for the website with a fixed frame and a consistent background."
+     },
+     "name": "Can I use my Instagram photos on the website?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/product-photos-for-website/",
+     "name": "Product photos for your website: how to take photos with your phone that customers trust",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
+  "image": "https://dadmor.com/covers/cover-product-photos-for-website.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/product-photos-for-website/"
+ },
+ "path": "en/articles/product-photos-for-website/index.html",
+ "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor"
+}

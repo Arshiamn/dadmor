@@ -1,0 +1,439 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How is a booking site for a salon and clinic different from a shop</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Before ordering a site</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How is a booking site for a salon and clinic different from a shop?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">A customer calls at three in the afternoon and asks whether you have time tomorrow at ten. You answer the phone, leaf through the paper calendar, say wait, let me see, and the customer changes their mind right there and goes somewhere else. A booking site is built so that this conversation is not needed at all.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">A shop sells goods, a salon sells time</a></li><li><a href=\"#sec-2\">The heart of a booking site: the calendar and free time</a></li><li><a href=\"#sec-3\">What is needed on a booking site that is not needed in a shop</a></li><li><a href=\"#sec-4\">Payment on a booking site: deposit or full payment</a></li><li><a href=\"#sec-5\">Reminders and reducing lost appointments</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The main difference between a booking site and a shop is the product: in a shop the customer buys a product, on a booking site the customer buys a specific hour of your time, so the calendar and free time are the heart of the site, not the shopping cart.</li><li>A good booking site does three things without hassle: the customer chooses the service and the person, sees the free time and books right there, and both sides receive a confirmation and a reminder.</li><li>When ordering, write the list of services with the duration and price of each, each person's work calendar, the cancellation and deposit rules, and text message reminders in the Scope in writing. These are exactly the things that cause the most disagreement later.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The owner of a beauty salon told us a while ago that half her day is spent answering messages that all ask one question: do you have time? The customer asks in a direct message, she checks the calendar, she replies, the customer says okay, I will let you know, and nothing more is heard. Her time was spent, and the customer did not come either.",
+     "t": "p"
+    },
+    {
+     "html": "An online shop does not have this problem, because the customer sees the product, adds it to the cart, and pays, without anyone answering the phone. A salon and clinic site must be just as direct, with the difference that what the customer buys is an hour of your time, not a product on a shelf. This looks like a small difference, but it changes the whole structure of the site.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">A shop sells goods, a salon sells time</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "In a shop, the customer looks for a product: photo, price, stock, and a buy button. Stock is a number. If you have ten, ten people buy and that is the end of it. On a booking site, your stock is time, and time is more limited and more delicate than a product: a specific hour can be taken by only one person, that same hour has no room for two people, and if that hour stays empty, it does not come back.",
+     "t": "p"
+    },
+    {
+     "html": "That is why a site built for a shop does not work for a salon. In a shop, the product page is the most important page. On a booking site, the most important page is the calendar: the customer must see at a glance which day and what time is free, how long each service takes, and which person they are booking time with.",
+     "t": "p"
+    },
+    {
+     "html": "A common mistake is for a salon owner to buy a shop site and then take bookings with a contact form. A contact form means going back to that same phone conversation, only with more delay: the customer fills in the form, you reply tomorrow, and by then the customer has booked time somewhere else.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">The heart of a booking site: the calendar and free time</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The calendar of a booking site must do three simple things properly:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Show free time, not full time.</strong> The customer should not see times that have been taken and click on them. Only free days and times should be selectable.",
+      "<strong>Calculate the duration of each service.</strong> Hair colouring takes two hours and a haircut takes half an hour. If the site does not know this difference, two appointments overlap and you keep the next customer waiting in the middle of your work. The duration of each service must be defined in the system from the start.",
+      "<strong>Each person's calendar must be separate.</strong> If you have three hairdressers, each one's free time is different. The customer first chooses the person, then sees that same person's free times."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "One practical point: your working hours in the calendar must be your real hours, with days off and leave included. If you have not closed a day off on the site, the customer books for that same day and you have to call and apologize. That is the worst start for a new customer.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What is needed on a booking site that is not needed in a shop</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "There are several features that make no sense at all in a shop but are the main pillar on a booking site:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Choosing the service and the person, step by step.</strong> The customer first chooses the service, then the person, then the day and time. If this order is mixed up, the customer gets confused and gives up.",
+      "<strong>A list of services with duration and price.</strong> Each service must have its duration and price written next to it. Before booking, the customer must know how much of their time it takes and how much money they pay. If you hide the price until the end, they change their mind at the end.",
+      "<strong>Cancellation and rescheduling rules.</strong> The customer must know how many hours before they can change or cancel their appointment. Write this rule on the booking page itself, not somewhere nobody reads.",
+      "<strong>A customer record.</strong> Regular customers should not have to write their name and number from the start every time. If the site remembers their number, next time booking takes thirty seconds.",
+      "<strong>A management panel for you.</strong> You must be able to see from your phone what appointments you have today, move an appointment, or close a day. If for every small change you have to call the builder, the site is not yours, it is rented."
+     ],
+     "ordered": false,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">A salon customer is not looking for a product, they are looking for a free hour. If they do not see that hour at a glance, they will look for it somewhere else.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Payment on a booking site: deposit or full payment</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "In a shop, the customer pays the full amount at the time of purchase. On a booking site there are three common models, and the choice is yours:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Booking without payment.</strong> This is the simplest model and brings in more customers, but its risk is that some people book and do not come. For starting out and for regular customers, this model is usually enough.",
+      "<strong>Deposit.</strong> At the time of booking, the customer pays part of the amount and the rest when they come in. This model greatly reduces lost appointments, because the customer comes back for the money they have paid. A deposit is usually a specific percentage of the service price, and it must be written on the booking page itself whether it is refundable or not.",
+      "<strong>Full payment.</strong> For expensive services or in-demand times, like the days before a holiday, some salons take the full amount at that moment. This model only works when the customer trusts you and the cancellation rules are clear."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Whichever model you choose, the payment gateway and trust symbol are the same ones needed in a shop too, and we have written about them in detail in the article on payment gateways and trust symbols. The difference is that on a booking site, payment is tied to a specific appointment, not to a product, so the payment confirmation must also show the time and day of the appointment.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Reminders and reducing lost appointments</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A salon's biggest loss is an empty appointment: an hour that was booked, the customer did not come, and nobody else sat in their place either. Most of this is forgetfulness, not broken promises. The customer booked the appointment and forgot it. The solution is a reminder, not blame:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>A reminder one day before and a few hours before.</strong> A simple text message with the day, time, and address saves most forgotten appointments.",
+      "<strong>Easy cancellation from that same message.</strong> If the customer cannot come, they must be able to cancel their appointment with one message so that same hour becomes free for someone else. If cancelling is hard, the customer neither cancels nor comes.",
+      "<strong>A waiting list for full times.</strong> If a time is full, the customer should be able to put their name on a waiting list so that if someone cancels, you let them know. This means that same hour does not stay empty."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Text message reminders cost money and are usually charged based on the number of messages. When ordering the site, ask who bears this cost and how it is calculated, and write this in the Scope too.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A booking site is not a shop with a few extra buttons. It is a site whose product is your time. The calendar and free time are its heart, the list of services with the duration and price of each is its pillar, and reminders and easy cancellation are what reduce empty appointments. When ordering, write these things in the Scope in writing and specifically: the list of services, each person's work calendar, the payment model, and the cancellation rules. A site that has these things right frees your phone and seats the customer right where they are, in their place.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you have a salon or clinic and want your bookings to move from the phone and direct messages to the site, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your site's features so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building service</a>, we write the list of services, the work calendar, and the payment and cancellation model in the written Scope from the start. As always, the final numbers and list are set by the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How is a booking site different from a shop site?</h3><p>The product is different: a shop sells products and its stock is a number, a booking site sells time and its stock is the free hours in the calendar. That is why the heart of a booking site is the calendar, not the shopping cart, and it must calculate the duration of each service and each person's work calendar separately.</p></div><div class=\"art-faq-item\"><h3>Does the customer have to register to book or not?</h3><p>For the first booking, just a name and mobile number are enough. If registration is mandatory and long, many people give up halfway. For regular customers, keeping their information on the site means booking is much faster next time.</p></div><div class=\"art-faq-item\"><h3>What happens if two customers take the same hour at the same time?</h3><p>A good site does not let this happen: when one person chooses an hour, that hour is held for them for a few minutes so they can complete payment or confirmation, and it is not selectable for others. Write this rule in the Scope when ordering and ask the builder how it is implemented.</p></div><div class=\"art-faq-item\"><h3>Are text message reminders necessary, or does the customer remember on their own?</h3><p>Most lost appointments are forgetfulness, not broken promises. One text message one day before and one a few hours before saves most of these appointments and keeps that same hour for you. Ask about the text message cost when ordering and write it in the Scope.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
+ "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
+  "fa": "https://dadmor.com/articles/booking-site-salon-clinic/",
+  "x-default": "https://dadmor.com/articles/booking-site-salon-clinic/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
+   "headline": "How is a booking site for a salon and clinic different from a shop?",
+   "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The product is different: a shop sells products and its stock is a number, a booking site sells time and its stock is the free hours in the calendar. That is why the heart of a booking site is the calendar, not the shopping cart, and it must calculate the duration of each service and each person's work calendar separately."
+     },
+     "name": "How is a booking site different from a shop site?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For the first booking, just a name and mobile number are enough. If registration is mandatory and long, many people give up halfway. For regular customers, keeping their information on the site means booking is much faster next time."
+     },
+     "name": "Does the customer have to register to book or not?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A good site does not let this happen: when one person chooses an hour, that hour is held for them for a few minutes so they can complete payment or confirmation, and it is not selectable for others. Write this rule in the Scope when ordering and ask the builder how it is implemented."
+     },
+     "name": "What happens if two customers take the same hour at the same time?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most lost appointments are forgetfulness, not broken promises. One text message one day before and one a few hours before saves most of these appointments and keeps that same hour for you. Ask about the text message cost when ordering and write it in the Scope."
+     },
+     "name": "Are text message reminders necessary, or does the customer remember on their own?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
+     "name": "How is a booking site for a salon and clinic different from a shop?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
+  "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How is a booking site for a salon and clinic different from a shop? | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/booking-site-salon-clinic/"
+ },
+ "path": "en/articles/booking-site-salon-clinic/index.html",
+ "title": "How is a booking site for a salon and clinic different from a shop? | dadmor"
+}

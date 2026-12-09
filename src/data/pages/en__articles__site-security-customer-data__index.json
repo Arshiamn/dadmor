@@ -1,0 +1,449 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How does customer data stay safe on your website</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How does customer data stay safe on your website?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">A customer buying from you for the first time gives you more than money: they write their name, mobile number, home address and sometimes their card number on your website. They do it because they trust you. This article is about how to keep that trust.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Where customer data is kept on your website</a></li><li><a href=\"#sec-2\">Passwords and access: the first line of defence</a></li><li><a href=\"#sec-3\">The security certificate and a secure connection</a></li><li><a href=\"#sec-4\">Secure payment: the route your customer's money takes</a></li><li><a href=\"#sec-5\">Backups and staying up to date: when something goes wrong</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Customer data is kept in your website's database, and anyone who has access to the website admin panel also has access to that data, so keep access limited and clearly defined.</li><li>Most security problems come from weak passwords and forgotten access, not from complex attacks. Strong, unique passwords and removing access for people who no longer work with you make the biggest difference.</li><li>When your website is handed over, get the list of access, the security certificate, the payment method and the backup plan in writing, and write in the Scope who is responsible for the website's security maintenance.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Small shops often think security is only a concern for big websites: \"We do not have that many customers, who would attack us?\" The answer is that most attacks are not targeting you at all. Automated programs search the internet and visit any website whose door is open. A small website and a big one make no difference to them.",
+     "t": "p"
+    },
+    {
+     "html": "The good news is that most of what keeps customer data safe is not complicated. It needs neither technical knowledge nor a lot of money. Most of it comes down to a few simple decisions made when you order and receive your website, and after that you do not need to think about them again. This article covers those decisions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Where customer data is kept on your website</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "When a customer registers on your website or places an order, their data is stored in a database, meaning an organised store inside the same hosting your website sits on. This data usually includes their name, mobile number, email, address and order history. A customer's card number should never be stored on your website. Payment should go through a payment gateway and stay there.",
+     "t": "p"
+    },
+    {
+     "html": "Three simple questions will clear up a lot:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Who has access to the website admin panel?</strong> Anyone who logs into the panel can see the list of customers and orders. If the builder, a former colleague or someone who was given access once for a small task still has an admin user, your customer data is in extra hands.",
+      "<strong>Where is customer data copied to?</strong> Some shops download the customer list as an Excel file and keep it on a phone or laptop. Every copy is a new place for a leak. Reduce the copies and limit keeping them to one specific place.",
+      "<strong>What data is really necessary?</strong> If sending an order only needs a name, phone number and address, do not ask for a national ID number or extra details. Every piece of data you collect is a responsibility you take on. Collecting less is safer."
+     ],
+     "ordered": false,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Passwords and access: the first line of defence</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most unauthorised access to small websites happens through passwords. Not a complex hack, not a strange intrusion, just a simple password that was guessed or leaked somewhere. Take this part seriously:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>The admin panel password should be long and unique.</strong> Do not use the password you use for email or Instagram for the website panel. If one leaks, every door opens. Keep the password somewhere safe, not in a text file on your desktop.",
+      "<strong>Create a separate user for each person.</strong> If your colleague checks orders and you change prices, each of you should have your own user. A shared user means that when something changes, nobody knows who changed it, and when your colleague leaves, you cannot close only their access.",
+      "<strong>Close the access of people who have left.</strong> Whenever working with someone ends, delete their user that same day. Forgotten access is the most common way in, because nobody checks on it and its owner is no longer paying attention.",
+      "<strong>Turn on two-step login.</strong> That means logging into the panel needs a code sent to your phone as well as the password. It is one extra step when logging in, but it blocks most logins with a leaked password."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Ask the builder for these when the website is handed over: the main admin user in your own name, two-step login turned on, and a list of every user who has access to the website.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">The security certificate and a secure connection</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "When a customer types something on your website, that text travels a route from their phone to the website server. The security certificate locks that route so nobody in the middle can read it. Its sign is the small lock next to the website address in the browser, and an address that starts with https.",
+     "t": "p"
+    },
+    {
+     "html": "A few points to check:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>The lock should be on every page, not only the payment page.</strong> If the home page has a lock but the registration page does not, data leaks right there. Ask the builder to have the security certificate active across the whole website.",
+      "<strong>The security certificate has an expiry date.</strong> It usually needs renewing every few months, and most services do this automatically. If renewal is not automatic, note the date, because when it expires, the browser warns your customer and the customer runs away.",
+      "<strong>Do not send data without a reason.</strong> If you have a form on the website that sends customer data to email or SMS, know that every extra destination is a way for it to leak. Forms should only collect what is needed and only go where they need to go."
+     ],
+     "ordered": false,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">Your customer entrusts their data to you, not to your website. Anyone who has access to your panel also has access to their trust.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Secure payment: the route your customer's money takes</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The most important payment rule is this: your customer's card number and banking details should never reach your website. Payment should work like this: the customer clicks the payment button, goes to the payment gateway page, pays there and comes back. Your website only sees the result: paid or not paid.",
+     "t": "p"
+    },
+    {
+     "html": "That means two things to check:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>The payment gateway should be reputable and official.</strong> A gateway that has a trust symbol and a licence, with its name clear on the invoice and receipt. Unknown gateways or personal payment links break customer trust and make following up a dispute hard. In the article on payment gateways and the trust symbol, we have written about choosing a gateway in full.",
+      "<strong>Never ask a customer to write their card details in a website form or in direct messages.</strong> Not the card number, not the password, not the SMS code. No healthy shop asks for these. If someone asks for something like that in your name, the customer should be suspicious."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "One more point: keep the payment receipt for the customer, and make it visible in the panel too. When a customer says they have paid and the order was not registered, the receipt is the only thing that settles the dispute in a minute.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Backups and staying up to date: when something goes wrong</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Security is not only about preventing access. It is also about customer data not being lost if something goes wrong. Two simple things matter more than the rest here:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Regular backups.</strong> That means every so often, a complete copy of the website and database, including customer data and orders, is stored somewhere safe. If the website breaks or something is deleted, it comes back from the backup. In the article on website backups and recovery, we have written in detail what a good backup looks like and what you should receive at handover.",
+      "<strong>Keeping the website software up to date.</strong> The website system and its plugins are updated every so often, and many of those updates close security holes. If they have not been updated for months, those holes stay open. Ask who is responsible for updating the website and how often it happens, and write it in the support contract."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "One question that should be asked when ordering: if the website is hacked tomorrow, who restores it and how, and who pays for it? Know the answer to that question before the incident, not in the middle of it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Keeping customer data secure is less a technical job than a few simple habits and decisions: do not collect extra data, keep access limited and clearly defined, use strong and unique passwords, activate the security certificate on every page, run payment only through a reputable gateway and keep regular backups. None of these on its own removes every risk, but together they prevent most of the problems small websites actually face. When ordering and receiving your website, get this same list from the builder in writing. Your customer's trust is the most valuable thing you have on your website.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you want to know what shape your current website is in security-wise, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your website's features so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building service</a>, access, the security certificate and backups are defined from day one and written in a written Scope. As always, the final numbers and list are set by the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is my website a target for attacks too, even though I have a small shop?</h3><p>Yes, because most attacks are automated and do not look for specific websites. They visit any website whose door is open. A small website and a big one make no difference to them. A strong password, limited access and staying up to date prevent most of these attacks.</p></div><div class=\"art-faq-item\"><h3>What is two-step login, and is it really necessary?</h3><p>It means logging into the admin panel needs a code sent to your phone as well as your password. If your password leaks somewhere, nobody can get in without that code. It is one extra step when logging in, but for a website admin panel, it is worth it.</p></div><div class=\"art-faq-item\"><h3>What should I do if my colleague leaves the shop?</h3><p>Delete their user in the website panel that same day, and if you shared any passwords, change them. Forgotten access is the most common way in without permission, because nobody checks on it.</p></div><div class=\"art-faq-item\"><h3>A customer asked to send me their card details in direct messages. Should I accept?</h3><p>No. Card details should never be exchanged in direct messages, a website form or SMS. Payment should only happen through a reputable payment gateway. If the customer has a problem paying, send them the gateway payment link.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/site-security-customer-data/",
+ "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/site-security-customer-data/",
+  "fa": "https://dadmor.com/articles/site-security-customer-data/",
+  "x-default": "https://dadmor.com/articles/site-security-customer-data/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+   "headline": "How does customer data stay safe on your website?",
+   "image": "https://dadmor.com/covers/cover-site-security-customer-data.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/site-security-customer-data/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, because most attacks are automated and do not look for specific websites. They visit any website whose door is open. A small website and a big one make no difference to them. A strong password, limited access and staying up to date prevent most of these attacks."
+     },
+     "name": "Is my website a target for attacks too, even though I have a small shop?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means logging into the admin panel needs a code sent to your phone as well as your password. If your password leaks somewhere, nobody can get in without that code. It is one extra step when logging in, but for a website admin panel, it is worth it."
+     },
+     "name": "What is two-step login, and is it really necessary?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Delete their user in the website panel that same day, and if you shared any passwords, change them. Forgotten access is the most common way in without permission, because nobody checks on it."
+     },
+     "name": "What should I do if my colleague leaves the shop?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Card details should never be exchanged in direct messages, a website form or SMS. Payment should only happen through a reputable payment gateway. If the customer has a problem paying, send them the gateway payment link."
+     },
+     "name": "A customer asked to send me their card details in direct messages. Should I accept?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/site-security-customer-data/",
+     "name": "How does customer data stay safe on your website?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+  "image": "https://dadmor.com/covers/cover-site-security-customer-data.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/site-security-customer-data/"
+ },
+ "path": "en/articles/site-security-customer-data/index.html",
+ "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor"
+}

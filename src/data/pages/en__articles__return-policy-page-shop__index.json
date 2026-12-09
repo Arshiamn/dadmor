@@ -1,0 +1,436 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">How should I write the return policy for an online shop</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Sales and customer trust</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>How should I write the return policy for an online shop? A page that builds trust and prevents loss</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">Before paying, the customer silently asks themselves one question: \"If the product reaches me and it is not what I thought, then what?\" If they do not find the answer to that question on your website, very often they do not buy at all. The return policy page is the answer to that question.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a return policy is part of selling, not an extra cost</a></li><li><a href=\"#sec-2\">What you need to write clearly</a></li><li><a href=\"#sec-3\">Terms that are fair and do not burn your profit</a></li><li><a href=\"#sec-4\">Where on the website to show this page</a></li><li><a href=\"#sec-5\">Mistakes that create arguments and loss</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A customer who is confident about returns buys more easily: a clear return policy page reduces hesitation before payment.</li><li>Write the deadline, the condition of the product, the return delivery cost and the refund timing precisely and with numbers. General sentences such as \"contact us if you are not satisfied\" neither build trust nor prevent disputes.</li><li>Put the terms in front of the customer's eyes before the purchase, not after it. A term the customer has not seen is not a term in practice and only creates arguments.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Many small shops are afraid of writing a return policy. They think that if they leave the way back open, all customers will send the product back and they will lose money. In practice it is the opposite: a shop that says nothing about returns loses the cautious customer before the purchase, and the dissatisfied customer after the purchase too, with sharp messages and negative reviews.",
+     "t": "p"
+    },
+    {
+     "html": "A good return policy means a clear, short contract between you and the customer, before any money changes hands. This article explains how to write that contract.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a return policy is part of selling, not an extra cost</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "When buying in person, the customer sees the product, touches it, and if they do not like it, leaves it there and goes. In online buying, that confidence does not exist: the customer pays and waits. The return policy fills the empty place of that confidence.",
+     "t": "p"
+    },
+    {
+     "html": "The important point is that most customers do not return the product. What they want is to know that if a problem comes up, they are not left alone. That knowing alone makes the first purchase easier, and a customer who has bought once without trouble comes back for the second purchase too. So do not see the return page as a cost: it is part of the price of trust.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">What you need to write clearly</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The return policy page should give a precise answer to these questions, with numbers and defined deadlines:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>How long is the return deadline?</strong> From the day the product reaches the customer, how many days do they have to announce a return.",
+      "<strong>In what condition is the product accepted?</strong> Unused, with intact packaging and label, or any other condition that makes sense for your product.",
+      "<strong>Which products cannot be returned?</strong> If a product cannot be returned for hygiene reasons or because it is custom made, write that right at the start and clearly.",
+      "<strong>Who pays the return delivery cost?</strong> If the product is faulty or sent by mistake, it is usually the seller: if the customer has changed their mind, it can be them. Whichever you choose, write it.",
+      "<strong>When and how does the money come back?</strong> After the product arrives and is checked, within how many days and by what method the amount is refunded.",
+      "<strong>Where does the customer start?</strong> One defined route: a form inside the website, a phone number, or a message in a specific channel. The customer should not have to hunt for you to find the way back."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Wherever a number can be put, put a number. \"Your money will come back soon\" is worlds apart from \"within three working days after the product is checked\".",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Terms that are fair and do not burn your profit</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Being clear does not mean having no conditions. A few simple rules both keep fairness and prevent misuse:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "For a sound product where the customer has changed their mind, put the return delivery cost on them. This is a common, understandable condition and does not put a serious customer off buying.",
+      "Tie the return to announcing it within the defined deadline and to the product being sound, and check the product when you receive it: if the terms have not been met, answer with the same text of the page, not with a matter of taste argument.",
+      "For a faulty product, one damaged in delivery, or one sent by mistake, do not be strict. These are errors on the selling side, and putting them right quickly is cheaper than a negative review and losing the customer.",
+      "Offer an exchange alongside a return. Many customers want the right size or model instead of the money, and an exchange keeps both the sale and the customer."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Write these terms once, carefully, and then apply them the same way everywhere. Applying them by taste, even if it is in the customer's favour, damages everyone else's trust.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">The customer is not afraid of a clear term: they are afraid of ambiguity. A return page that has numbers and deadlines builds trust before the purchase and prevents arguments after it.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Where on the website to show this page</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A page that cannot be found does not exist. The return policy should be accessible in these places:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "A fixed link in the website footer, next to the delivery terms and contact us.",
+      "A short summary on each product page, near the buy button: for example the return deadline and a link to the full page.",
+      "At the payment and basket stage, before the customer pays.",
+      "Inside the shipped parcel, a small sheet or card with the way to start a return. If a dissatisfied customer finds the way quickly, they behave more calmly and more fairly."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "The aim is for the customer to get the answer to their question before buying, without searching. The more within reach that answer is, the greater its effect on sales.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Mistakes that create arguments and loss</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "items": [
+      "<strong>Writing general sentences with no numbers:</strong> \"Your satisfaction is our goal\" resolves no dispute. Define the deadline, the cost and the refund timing.",
+      "<strong>Hiding the terms:</strong> a term that is only stated after the purchase is, in the customer's mind, a scam, even if it is reasonable.",
+      "<strong>Promising more than you can do:</strong> if you really cannot take all products back unconditionally, do not write that. A small promise kept is much better than a big promise broken.",
+      "<strong>Answering a return request late:</strong> a customer who waits three days for an answer tells their story to everyone else. Set a defined response time for yourself for return requests and stick to it.",
+      "<strong>Having no record and follow up:</strong> record every return request with its date and status somewhere, so that no product gets lost and no money is refunded twice."
+     ],
+     "ordered": false,
+     "t": "list"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Write the return policy like a short, clear contract: the deadline, the condition of the product, the return delivery cost, the refund timing and the way to start a request. Set the terms so they are fair and workable, put them in front of the customer's eyes on the product page and at payment, and apply them the same way for everyone. This page both makes the first sale easier and, when a problem comes up, gives you a ready path instead of an argument.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If your shop does not yet have a website or its trust pages are incomplete, first define the features you need with dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> so your Brief and the approximate scope of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the delivery and return terms pages are part of the shop structure from the start, and their final text is fixed in the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>If I leave the return policy open, will all customers not send the product back?</h3><p>In practice, no. Most customers keep the product and only want to know that the way back exists. With a defined deadline, the product being sound, and the return delivery cost on the customer when they change their mind, misuse is prevented and the serious customer buys more easily too.</p></div><div class=\"art-faq-item\"><h3>How many days should I set as the return deadline?</h3><p>Set a number you can really apply and that suits your type of product: for most small shops, a short, clear period from the day the product is delivered is enough. More important than the number itself is that the same number is written identically on the product page, at payment and on the terms page, and that you stick to it.</p></div><div class=\"art-faq-item\"><h3>Should I pay the return delivery cost or should the customer?</h3><p>The fair rule is this: if the product is faulty, damaged or sent by mistake, the cost is the seller's: if the customer has changed their mind or chose the wrong size, it can be theirs. Whatever decision you make, write it clearly before the purchase so no argument comes up later.</p></div><div class=\"art-faq-item\"><h3>Do I have to take back custom made or hygiene products too?</h3><p>For these products you can limit or remove returns, as long as you have written it clearly before the purchase, on that product's page and on the terms page. A customer who knows from the start has no complaint later: the problem is when this limitation is only stated after the purchase.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/return-policy-page-shop/",
+ "description": "A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/return-policy-page-shop/",
+  "fa": "https://dadmor.com/articles/return-policy-page-shop/",
+  "x-default": "https://dadmor.com/articles/return-policy-page-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.",
+   "headline": "How should I write the return policy for an online shop? A page that builds trust and prevents loss",
+   "image": "https://dadmor.com/covers/cover-return-policy-page-shop.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/return-policy-page-shop/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In practice, no. Most customers keep the product and only want to know that the way back exists. With a defined deadline, the product being sound, and the return delivery cost on the customer when they change their mind, misuse is prevented and the serious customer buys more easily too."
+     },
+     "name": "If I leave the return policy open, will all customers not send the product back?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Set a number you can really apply and that suits your type of product: for most small shops, a short, clear period from the day the product is delivered is enough. More important than the number itself is that the same number is written identically on the product page, at payment and on the terms page, and that you stick to it."
+     },
+     "name": "How many days should I set as the return deadline?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The fair rule is this: if the product is faulty, damaged or sent by mistake, the cost is the seller's: if the customer has changed their mind or chose the wrong size, it can be theirs. Whatever decision you make, write it clearly before the purchase so no argument comes up later."
+     },
+     "name": "Should I pay the return delivery cost or should the customer?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For these products you can limit or remove returns, as long as you have written it clearly before the purchase, on that product's page and on the terms page. A customer who knows from the start has no complaint later: the problem is when this limitation is only stated after the purchase."
+     },
+     "name": "Do I have to take back custom made or hygiene products too?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/return-policy-page-shop/",
+     "name": "How should I write the return policy for an online shop? A page that builds trust and prevents loss",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.",
+  "image": "https://dadmor.com/covers/cover-return-policy-page-shop.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "How should I write the return policy for an online shop? | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/return-policy-page-shop/"
+ },
+ "path": "en/articles/return-policy-page-shop/index.html",
+ "title": "How should I write the return policy for an online shop? | dadmor"
+}

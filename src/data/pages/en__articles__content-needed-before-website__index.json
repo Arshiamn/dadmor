@@ -1,0 +1,429 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What text and photos should I prepare to order a website</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Before ordering a website</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>What text and photos should I prepare to order a website? A checklist before the project starts</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">Your website has been designed, the pages have been built, only the \"About us\" text space is empty and the product photos have still not arrived. The project has been stuck on these two things for three weeks. This happens to almost every shop that starts without a content checklist, and preventing it is simple.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-content-needed-before-website-card.webp\" alt=\"Article cover: a checklist and prepared photos before a project starts\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why website projects are delayed more by content than by design</a></li><li><a href=\"#sec-2\">The texts you need to prepare yourself</a></li><li><a href=\"#sec-3\">The photos and files needed from the start</a></li><li><a href=\"#sec-4\">Shop information without which the website is not complete</a></li><li><a href=\"#sec-5\">What is the builder's job, not yours</a></li><li><a href=\"#sec-6\">Conclusion and final checklist</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>No builder invents your website text and photos out of thin air: the story of the business, the prices and real product photos are only in your hands. If these are not ready, even the best design waits.</li><li>Before you start, prepare four categories: the main texts, product and shop photos, contact and sales information, and access details and documents.</li><li>Write in the project Scope who delivers each piece of content, by when, and in what format. That one table removes most mid project delays.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "When a shop owner orders a website, their mind is on the design, the colours and the homepage. That is natural. But what actually holds the project up in practice is usually not the design, it is the content. The shop introduction text has not been written, the product photos have not yet been taken with a phone, the price of half the products is not known, the delivery terms have not yet been decided.",
+     "t": "p"
+    },
+    {
+     "html": "The builder cannot guess these either. If they guess, you receive a website whose words are not your words, and the customer feels exactly that. So before the project starts, read this article like a shopping list and tick things off.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why website projects are delayed more by content than by design</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Designing and building a website is technical work with a defined timeframe. Content, by contrast, is tied to your decisions: which product at what price, how delivery works, on what terms returns are accepted, what your shop's story is. These decisions cannot be handed to the builder, and making them in the middle of the project is harder, because every late decision means changes to pages that have already been built.",
+     "t": "p"
+    },
+    {
+     "html": "There is another point too. The sample text and ready made photos the builder puts in to fill the page make the website look complete at first glance, but at handover it turns out half the website still has no real text. Then both handover is delayed and trust between the two sides drops. The solution is for it to be clear from day one when and how the content arrives.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">The texts you need to prepare yourself</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "You do not need to be a writer. You need to provide the right raw information: editing and tidying it is the job of the builder or a content writer. Prepare these texts:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>A short shop introduction:</strong> in three or four sentences, say what you sell, to whom, and why the customer should buy from you. Write the same thing you say to the customer in direct messages.",
+      "<strong>About us:</strong> when you started, what matters to you, what sets you apart from the rest. A real story, not clichéd sentences.",
+      "<strong>A description of each product or service:</strong> specifications, use, who it is suitable for, and what comes with it. If you have a caption for each product on Instagram, that is a good starting point.",
+      "<strong>Questions customers ask a lot:</strong> the same ones you answer every week in direct messages. These become the website's frequently asked questions section and reduce half the repeated messages.",
+      "<strong>Sales terms:</strong> how delivery works, order preparation time, return terms and payment methods. These are decisions about your business and must be clear before the sales pages are built."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "If writing is hard, record your voice and send it to the builder. Honest raw text is much better than empty text.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">The photos and files needed from the start</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "items": [
+      "<strong>A photo of each product:</strong> from several angles, with consistent light and a simple background. A real photo of your own product matters more than a ready made internet photo, because the customer buys what they see.",
+      "<strong>Photos of the shop and team:</strong> if you have a shop or workshop, a few real photos of your work environment build trust: the customer understands there is a real business behind the website.",
+      "<strong>Logo and visual identity:</strong> provide the original logo file, not a screenshot of it. If you have a defined brand colour, say so right at the start so the design revolves around it.",
+      "<strong>Licences and trust symbols:</strong> if you have a trust symbol or a particular licence, prepare its image and information so it sits in the right place on the website."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Deliver the photos in one tidy folder with each product's name, not scattered through a chat. This simple order removes hours of back and forth.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">It is not the design that stalls a website: it is the text and photos that were supposed to arrive \"later\". Turn that later into a date on paper before you start.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Shop information without which the website is not complete</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Some information is neither text nor photo, but without it the online shop does not get going:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "A complete list of products with the price, stock and category of each one.",
+      "Delivery methods and the cost of each method, and the cities you do or do not deliver to.",
+      "Phone number, address, working hours and the contact methods you actually answer.",
+      "The information needed for the payment gateway and trust symbol, if they are to be activated in this same project.",
+      "Access to the domain and hosting, if you have already bought them, or a clear decision about whose name they will be registered in."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "Put this list on one sheet before signing the contract. Any item you have not yet decided becomes clear right there, and you resolve it before the project starts, not in the middle of it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">What is the builder's job, not yours</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A fair division of work is this: information and decisions are yours, building and organising are the builder's. The builder should edit your raw texts and lay them out on the pages, optimise the photos for website speed, design the page structure so the customer reaches the purchase easily, and at handover, train you to use the admin panel so you can later change products and prices yourself.",
+     "t": "p"
+    },
+    {
+     "html": "What you should not ask the builder to do is invent your business information: a guessed price, specifications of a product they do not know, or return terms you do not accept. And what the builder should not ask you for is final edited text and professional atelier photos to start the work. Write the boundary between the two in the Scope, so that in the middle of the project neither side has hidden expectations of the other.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion and final checklist</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before ordering a website, prepare these: the shop introduction and story, product descriptions and prices, a real photo of each product, delivery and return terms, contact information and access details. Then put a simple table in the project Scope: each piece of content, who is responsible for it, its delivery date and its format. A project that starts with this checklist usually finishes at the time it was supposed to finish.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you do not yet know what pages and features your website needs, first define it with dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> so your Brief and the approximate scope of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the content checklist and its delivery table are in the written Scope from the start, so the project does not wait midway for text and photos.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>I do not know how to write text. Will the website not be built without my text?</h3><p>It will be built, as long as you provide the raw information. Send the shop's story, the product specifications and the answers to customer questions even as a voice message: tidying and editing them is the builder's side of the work. What no one can provide in your place is the information itself, not its wording.</p></div><div class=\"art-faq-item\"><h3>I do not have professional photos. Can we start with phone photos too?</h3><p>Yes, if they have good light and a simple background. A real, clear photo of your own product is more trustworthy for the customer than a ready made internet photo. Later, once sales are under way, you can replace the photos in batches with more professional ones, without the website being built from scratch.</p></div><div class=\"art-faq-item\"><h3>What happens if I add a new product in the middle of the project?</h3><p>A new product after handover is your own work through the admin panel, and you receive training for it at handover. But if the categories and number of products change in the middle of the build, the page structure has to change too. Fix the starting product list in the Scope and keep additions for after handover.</p></div><div class=\"art-faq-item\"><h3>When should I deliver the content so the project is not delayed?</h3><p>The best case is for the main texts and photos to be ready before design starts, so the pages are laid out around real content, not sample text. If that is not possible, set a delivery date for each part in the Scope and know that a delay in content means a delay in website handover, even if the technical build is finished.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/content-needed-before-website/",
+ "description": "Most website projects stall midway because the text and photos are not ready, not because of the code. This checklist explains exactly what to prepare before ordering a website, what the builder should provide, and how to fix content delivery in the Scope.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/content-needed-before-website/",
+  "fa": "https://dadmor.com/articles/content-needed-before-website/",
+  "x-default": "https://dadmor.com/articles/content-needed-before-website/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "Most website projects stall midway because the text and photos are not ready, not because of the code. This checklist explains exactly what to prepare before ordering a website, what the builder should provide, and how to fix content delivery in the Scope.",
+   "headline": "What text and photos should I prepare to order a website? A checklist before the project starts",
+   "image": "https://dadmor.com/covers/cover-content-needed-before-website.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/content-needed-before-website/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It will be built, as long as you provide the raw information. Send the shop's story, the product specifications and the answers to customer questions even as a voice message: tidying and editing them is the builder's side of the work. What no one can provide in your place is the information itself, not its wording."
+     },
+     "name": "I do not know how to write text. Will the website not be built without my text?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if they have good light and a simple background. A real, clear photo of your own product is more trustworthy for the customer than a ready made internet photo. Later, once sales are under way, you can replace the photos in batches with more professional ones, without the website being built from scratch."
+     },
+     "name": "I do not have professional photos. Can we start with phone photos too?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A new product after handover is your own work through the admin panel, and you receive training for it at handover. But if the categories and number of products change in the middle of the build, the page structure has to change too. Fix the starting product list in the Scope and keep additions for after handover."
+     },
+     "name": "What happens if I add a new product in the middle of the project?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The best case is for the main texts and photos to be ready before design starts, so the pages are laid out around real content, not sample text. If that is not possible, set a delivery date for each part in the Scope and know that a delay in content means a delay in website handover, even if the technical build is finished."
+     },
+     "name": "When should I deliver the content so the project is not delayed?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/content-needed-before-website/",
+     "name": "What text and photos should I prepare to order a website? A checklist before the project starts",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Most website projects stall midway because the text and photos are not ready, not because of the code. This checklist explains exactly what to prepare before ordering a website, what the builder should provide, and how to fix content delivery in the Scope.",
+  "image": "https://dadmor.com/covers/cover-content-needed-before-website.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "What text and photos should I prepare to order a website? A checklist before you start | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/content-needed-before-website/"
+ },
+ "path": "en/articles/content-needed-before-website/index.html",
+ "title": "What text and photos should I prepare to order a website? A checklist before you start | dadmor"
+}
