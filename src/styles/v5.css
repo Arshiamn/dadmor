@@ -4239,6 +4239,25 @@ html[lang|="en"] .contact-steps ol {
   -webkit-line-clamp: 4;
   line-clamp: 4;
 }
+/* Card wrapper: the card itself links to the detail page. A sample
+   with a live site gets a separate link below the card, never nested
+   inside the card anchor. */
+.wk-card-wrap { display: flex; flex-direction: column; }
+.wk-card-wrap--featured { grid-column: 1 / -1; }
+.wk-card-wrap > .wk-card { flex: 1; }
+.wk-card-live {
+  display: inline-block;
+  margin-top: var(--space-3);
+  font-size: var(--text-small);
+  font-weight: var(--weight-emphasis);
+  color: var(--color-primary-bright);
+  text-decoration: none;
+}
+.wk-card-live:hover { text-decoration: underline; }
+.wk-card-live:focus-visible {
+  outline: var(--focus-width) solid var(--color-ring);
+  outline-offset: var(--focus-offset);
+}
 
 /* ------------------------------------- samples sections in services
    One arrangement on all three service pages, the documentation page
