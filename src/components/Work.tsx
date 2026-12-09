@@ -19,7 +19,8 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
   const cover = s.images[0]
   const TitleTag = headingLevel === 2 ? 'h2' : 'h3'
   return (
-    <a className={`wk-card wk-card--${s.category}${s.featured ? ' wk-card-featured' : ''}`} href={workHref(lang, s.slug)}>
+    <div className={`wk-card-wrap${s.featured ? ' wk-card-wrap--featured' : ''}`}>
+      <a className={`wk-card wk-card--${s.category}${s.featured ? ' wk-card-featured' : ''}`} href={workHref(lang, s.slug)}>
       <span className="wk-card-media">
         {cover.webp ? (
           <picture>
@@ -43,21 +44,32 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
         <span className="wk-card-kind">{s.kind}</span>
         <span className="wk-card-desc">{s.desc}</span>
       </span>
-    </a>
+      </a>
+      {s.external && (
+        <a className="wk-card-live" href={s.external} target="_blank" rel="noopener">
+          {data.liveSite}
+        </a>
+      )}
+    </div>
   )
 }
 
 export function WorkIndex({ lang }: { lang: Lang }) {
   const data = WORK_INDEX[lang]
-  const [category, setCategory] = useState<WorkCategory | null>(null)
+  const [filter, setFilter] = useState<WorkCategory | 'shop' | null>(null)
 
   const categories = useMemo(
     () => [...new Set(data.samples.map((s) => s.category))] as WorkCategory[],
     [data],
   )
   const visible = useMemo(
-    () => (category ? data.samples.filter((s) => s.category === category) : data.samples),
-    [data, category],
+    () =>
+      filter === 'shop'
+        ? data.samples.filter((s) => s.shop)
+        : filter
+          ? data.samples.filter((s) => s.category === filter)
+          : data.samples,
+    [data, filter],
   )
 
   return (
@@ -66,8 +78,8 @@ export function WorkIndex({ lang }: { lang: Lang }) {
         <button
           type="button"
           className="art-pill"
-          aria-pressed={category === null}
-          onClick={() => setCategory(null)}
+          aria-pressed={filter === null}
+          onClick={() => setFilter(null)}
         >
           {data.all}
         </button>
@@ -76,12 +88,20 @@ export function WorkIndex({ lang }: { lang: Lang }) {
             key={c}
             type="button"
             className="art-pill"
-            aria-pressed={category === c}
-            onClick={() => setCategory(category === c ? null : c)}
+            aria-pressed={filter === c}
+            onClick={() => setFilter(filter === c ? null : c)}
           >
             {data.categories[c]}
           </button>
         ))}
+        <button
+          type="button"
+          className="art-pill"
+          aria-pressed={filter === 'shop'}
+          onClick={() => setFilter(filter === 'shop' ? null : 'shop')}
+        >
+          {data.shop}
+        </button>
       </div>
       <div className="wk-grid">
         {visible.map((s) => (
