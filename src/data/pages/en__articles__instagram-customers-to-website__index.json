@@ -1,0 +1,445 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Instagram customers to the website</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">After your site launches</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>How do I bring my Instagram customers to my website?</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">You open your page: thousands of followers, stories full of views, direct messages full of “price?” and “is it in stock?”. But at the end of the week, when you do the accounts, sales are not what they should be. The problem is not that you have no customers; the problem is that you keep the customer in a place where buying is hard. This article shows how to bring that same customer to your website, without making them feel sent somewhere far away.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-instagram-customers-to-website-card.webp\" alt=\"Article cover: a phone and a footprint path to a shop with shopping bags\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why selling in direct messages hits a ceiling</a></li><li><a href=\"#sec-2\">The website is easier for the customer too, not only for you</a></li><li><a href=\"#sec-3\">First: complete the buying path on the site</a></li><li><a href=\"#sec-4\">Second: put the site link in the right places</a></li><li><a href=\"#sec-5\">Third: give the customer a reason to tap the link</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Direct messages are good for talking and bad for selling; every order there needs several messages back and forth, and every extra message tires a customer out.</li><li>Moving customers to the site does not happen all at once; first the buying path on the site must be complete and smooth, then the link finds its right place in the bio and the stories.</li><li>A customer taps the link when there is a clear reason: up-to-date stock, a transparent price, safe payment and clear delivery. Say those reasons in posts and stories, not only in the bio.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Most shops that reach us share one story: their Instagram page is alive, but their sales are stuck in direct messages. Every order means several messages back and forth: “price?”, “is it in stock?”, “which colour?”, “card number?”, “send the receipt”. The shop owner answers late into the night, the customer gets tired halfway and leaves, and an order that could have finished in three minutes takes three days, or never finishes at all.",
+          "t": "p"
+        },
+        {
+          "html": "This article is not about leaving Instagram behind. Instagram is where the customer finds you and learns to trust you. The website's job is to take that same customer from finding to buying. The two are not rivals; they are two stages of one path.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why selling in direct messages hits a ceiling</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Direct messages were built for conversation, not for selling. Every seller has felt its three problems in their skin:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Every order eats your time.</strong> On the site, the customer picks the product, closes the cart and pays by themselves. In direct messages, you are the secretary, the cashier and the support of that same order, all at once.",
+            "<strong>The customer stalls halfway.</strong> Between “price?” and “I paid” there are hours of gap, and in that gap the customer forgets, changes their mind, or buys somewhere else. Every extra message is a chance to leave.",
+            "<strong>Nothing gets recorded.</strong> In direct messages you do not know which product was seen most, which customer came back, and where which order got stuck. Without those numbers, deciding for your shop is guessing."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "The ceiling of direct messages is where you cannot answer any more messages, not where the customers run out. The website removes that ceiling.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The website is easier for the customer too, not only for you</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Many sellers think the customer likes talking in direct messages and sees the website as cold and formal. The experience of shops that have walked this path says something else:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "On the site, the customer sees the price and stock that same moment; there is no need to ask and wait for an answer.",
+            "On the site, the customer pays with their own card through a payment gateway and gets an official receipt; not a card-to-card transfer and a photo of a slip.",
+            "On the site, the customer tracks their order: placed, shipped, delivered. In direct messages they have to ask every time, “where is my parcel?”"
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "The customer is not afraid of a website; they are afraid of an incomplete website. If your site is half-finished, they are right to stay in direct messages. So before inviting the customer, first get the house ready.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">First: complete the buying path on the site</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Before any story and any link, play the customer yourself: enter from the home page, find a product, add it to the cart, and take the payment to the end. If you get stuck somewhere, the customer gets stuck there too. The readiness checklist:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Price and stock must be up to date.</strong> Do not show an out-of-stock product with an active buy button; a customer who hits a wall once does not come back the next time.",
+            "<strong>Product photos and description must be complete.</strong> Whatever you send the customer in direct messages should be on the product page: a clear photo, sizes, material, return terms.",
+            "<strong>Payment and delivery must be clear.</strong> The payment gateway active, and the delivery cost known before payment. A surprise at the payment step means an abandoned cart.",
+            "<strong>The site must be comfortable on a phone.</strong> Most Instagram customers arrive by phone. If the buttons are small and the text is squeezed together, they turn back at the very start."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "If these four are not right, promoting the site on your page only sends the customer to a bad experience. Fix it first, then invite them.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Instagram is where the customer finds you; the website is where they buy. Use each one for the job it was built for.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Second: put the site link in the right places</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The Instagram customer has no patience for searching; the link must be where their eye lands first:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>The bio:</strong> the site link in the bio, with one clear sentence saying what waits for them on the site, for example “ordering and payment on the site, stock up to date”.",
+            "<strong>Story highlights:</strong> a highlight called “order from the site” that shows the buying steps with screenshots. A customer who sees the path once goes by themselves the next time.",
+            "<strong>The link in the product story:</strong> whenever you post a new product, put the direct link to that product in the story, not only the home page link. Every extra tap loses a few customers."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "A common mistake is putting the link in and doing nothing else. A link alone is not an invitation; the invitation happens when the customer knows what they gain by tapping it.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Third: give the customer a reason to tap the link</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The customer is used to asking in direct messages; changing a habit needs a reason. Say the reasons in posts and stories, not only in the bio:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Up-to-date stock is only on the site.</strong> When you say in a story “up-to-date stock and price are only on the site”, the customer learns to go to the site for a fast answer, not to direct messages.",
+            "<strong>A site-only discount or product.</strong> A small discount code that only works on the site, or a product only available on the site, gives the customer a real reason.",
+            "<strong>Safe payment and order tracking.</strong> Say in your posts that payment on the site goes through a gateway and the order can be tracked. For many customers, that one sentence is reason enough."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "One important note: do not close direct messages and answer “go to the site”. A customer with a question is still a customer. Answer their question and finish with “for ordering, the site link is in the bio; the price and stock there are up to date and payment is safe too”. Kindness to the customer and guiding them to the site do not contradict each other.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Selling in direct messages hits a ceiling, because every order eats your time and energy and the customer stalls between messages. The answer is not deleting Instagram; it is completing the buying path on the site and then inviting the customer onto that path. First get the site ready: up-to-date price and stock, clear payment and delivery, a good experience on the phone. Then put the link in the bio, the highlights and the product stories, and give the customer a reason: up-to-date stock, a site discount and safe payment. When a customer experiences one easy purchase on the site, next time they come by themselves.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you do not have a site yet, or your site has no complete buying path, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down what your site needs, so the Brief and the rough range of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the buying path is designed from the start for the phone customer, and as always a written Scope defines the exact list of work.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Do customers actually tap the site link?</h3><p>Yes, when they have a reason. A link alone, with no reason, gets few taps; but when you say in a story that up-to-date stock and price are only on the site, or you put a site-only discount, the customer has a real reason to tap. Shops' experience shows that repeating this for a few weeks changes the customer's habit.</p></div><div class=\"art-faq-item\"><h3>Should I close direct messages completely and send everyone to the site?</h3><p>No. Keep direct messages open for questions and advice; for ordering and payment, guide the customer to the site. A customer whose question goes unanswered does not buy at all; a customer who got their answer and has an easy buying path goes to the site by themselves.</p></div><div class=\"art-faq-item\"><h3>What if the customer does not buy on the site and comes back to direct messages?</h3><p>Help them, do not scold them. Place their order in direct messages, then kindly say that next time the site is faster. What matters is that buying on the site is comfortable enough that next time they choose it themselves; forcing it drives the customer away.</p></div><div class=\"art-faq-item\"><h3>How do I know customers really come from Instagram to the site?</h3><p>In the site's statistics tool, such as Google Analytics, you see how many people came from Instagram and how many of them bought. If you look at that number every week, you learn which post and story brought the customer to the site and which did not. Without those numbers, you are only guessing.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone: three years of content, thousands of customers and every open order, inside an account that is not in your hands. This article starts on that morning and answers one question: which part of your business stands on your own land?</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/instagram-customers-to-website/",
+  "description": "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website step by step, without losing followers, and why selling on the site is easier for both sides.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/instagram-customers-to-website/",
+    "fa": "https://dadmor.com/articles/instagram-customers-to-website/",
+    "x-default": "https://dadmor.com/articles/instagram-customers-to-website/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "description": "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website step by step, without losing followers, and why selling on the site is easier for both sides.",
+      "headline": "How do I bring my Instagram customers to my website?",
+      "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-customers-to-website/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when they have a reason. A link alone, with no reason, gets few taps; but when you say in a story that up-to-date stock and price are only on the site, or you put a site-only discount, the customer has a real reason to tap. Shops' experience shows that repeating this for a few weeks changes the customer's habit."
+          },
+          "name": "Do customers actually tap the site link?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Keep direct messages open for questions and advice; for ordering and payment, guide the customer to the site. A customer whose question goes unanswered does not buy at all; a customer who got their answer and has an easy buying path goes to the site by themselves."
+          },
+          "name": "Should I close direct messages completely and send everyone to the site?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Help them, do not scold them. Place their order in direct messages, then kindly say that next time the site is faster. What matters is that buying on the site is comfortable enough that next time they choose it themselves; forcing it drives the customer away."
+          },
+          "name": "What if the customer does not buy on the site and comes back to direct messages?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the site's statistics tool, such as Google Analytics, you see how many people came from Instagram and how many of them bought. If you look at that number every week, you learn which post and story brought the customer to the site and which did not. Without those numbers, you are only guessing."
+          },
+          "name": "How do I know customers really come from Instagram to the site?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/instagram-customers-to-website/",
+          "name": "How do I bring my Instagram customers to my website?",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website step by step, without losing followers, and why selling on the site is easier for both sides.",
+    "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "How do I bring my Instagram customers to my website? | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/instagram-customers-to-website/"
+  },
+  "path": "en/articles/instagram-customers-to-website/index.html",
+  "title": "How do I bring my Instagram customers to my website? | dadmor"
+}

@@ -771,6 +771,20 @@
       "hero": false
     },
     {
+      "path": "articles/how-to-know-site-hacked/index.html",
+      "lang": "fa",
+      "title": "از کجا بفهمم سایتم هک شده؟ نشانه‌ها و اولین کارها | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/instagram-customers-to-website/index.html",
+      "lang": "fa",
+      "title": "مشتری‌های اینستاگرامم را چطور به سایت بیاورم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "en/articles/customer-reviews-on-site/index.html",
       "lang": "en",
       "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor",
@@ -844,6 +858,20 @@
       "path": "en/articles/return-policy-page-shop/index.html",
       "lang": "en",
       "title": "How should I write the return policy for an online shop? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/how-to-know-site-hacked/index.html",
+      "lang": "en",
+      "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/instagram-customers-to-website/index.html",
+      "lang": "en",
+      "title": "How do I bring my Instagram customers to my website? | dadmor",
       "blocks": 16,
       "hero": false
     }

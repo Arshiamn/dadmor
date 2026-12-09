@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/how-to-know-site-hacked/",
+      cover: "/covers/cover-how-to-know-site-hacked-card.webp",
+      alt: "کاور مقاله: مغازه‌ای با در نیمه‌باز، قفل شکسته و رد پا",
+      category: "امنیت سایت",
+      title: "از کجا بفهمم سایتم هک شده؟ نشانه‌ها و اولین کارها",
+      excerpt: "سایتتان عجیب رفتار می‌کند؟ ترافیک بالا رفته ولی فروش نه، صفحات ناآشنا باز می‌شود یا گوگل هشدار می‌دهد؟ این مقاله نشانه‌های هک شدن سایت را می‌گوید و اولین کارهایی که همان روز باید انجام بدهید.",
+      date: "۱۸ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
+      href: "/articles/instagram-customers-to-website/",
+      cover: "/covers/cover-instagram-customers-to-website-card.webp",
+      alt: "کاور مقاله: گوشی و مسیر رد پا تا مغازه‌ای با کیسه‌های خرید",
+      category: "بعد از راه‌اندازی سایت",
+      title: "مشتری‌های اینستاگرامم را چطور به سایت بیاورم؟",
+      excerpt: "پیجتان پر از مشتری است ولی فروش هنوز در دایرکت می‌چرخد؟ این مقاله می‌گوید چطور مشتری اینستاگرام را قدم به قدم به سایت بیاورید، بدون این که فالوئرها را از دست بدهید، و چرا فروش در سایت برای هر دو طرف راحت‌تر است.",
+      date: "۱۸ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/website-design-timeline/",
       cover: "/covers/cover-website-design-timeline-card.webp",
       alt: "تصویر مقاله درباره مدت زمان طراحی سایت از Brief تا تحویل",
@@ -226,6 +246,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/how-to-know-site-hacked/",
+      cover: "/covers/cover-how-to-know-site-hacked-card.webp",
+      alt: "Article cover: a small shop with a half-open door, a broken padlock and footprints",
+      category: "Website security",
+      title: "How do I know if my site has been hacked? The signs and the first steps",
+      excerpt: "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+      date: "9 December 2026",
+      read: "8 min read",
+    },
+    {
+      href: "/en/articles/instagram-customers-to-website/",
+      cover: "/covers/cover-instagram-customers-to-website-card.webp",
+      alt: "Article cover: a phone and a footprint path to a shop with shopping bags",
+      category: "After your site launches",
+      title: "How do I bring my Instagram customers to my website?",
+      excerpt: "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website step by step, without losing followers, and why selling on the site is easier for both sides.",
+      date: "9 December 2026",
+      read: "8 min read",
+    },
     {
       href: "/en/articles/return-policy-page-shop/",
       cover: "/covers/cover-return-policy-page-shop-card.webp",
