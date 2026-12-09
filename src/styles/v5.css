@@ -2369,12 +2369,14 @@ html.has-custom-cursor summary {
   height: 26px;
   border: 1.5px solid var(--color-primary);
   opacity: 0;
-  /* The transform transition is what makes the ring trail: Cursor.tsx
-     writes the target position on every mousemove and the compositor
-     glides the ring toward it, immune to main-thread jank. Keep it
-     short (120ms) so the trail reads as polish, not lag. */
-  transition: transform 120ms cubic-bezier(0.2, 0.6, 0.3, 1),
-    width 180ms var(--ease-out), height 180ms var(--ease-out),
+  /* No transform transition any more (2026-12-09 hero perf fix): the
+     ring used to glide on a compositor transition, but every mousemove
+     restarted that transition, so on a busy main thread the ring
+     queued behind stale writes. Cursor.tsx now lerps the ring toward
+     the pointer in a single rAF loop and writes the transform itself;
+     a transition here would fight that lerp. Width/height/colour
+     transitions stay: they carry the hover states. */
+  transition: width 180ms var(--ease-out), height 180ms var(--ease-out),
     background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
 }
 .cursor-ring.cursor-ring-hot {
@@ -4595,35 +4597,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
    owns those).
    ============================================================ */
 
-/* ---- Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
-   no borders, no panels, no backgrounds behind text: plain mono
-   text floating on the hero, at low alpha, so nothing frames the
-   lion or the copy. Desktop only for the coords + hex stream. ---- */
-.hero-hud {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  font-family: var(--font-mono);
-}
-.hero-hud-coords {
-  position: absolute;
-  bottom: 8px;
-  inset-inline-end: 6px;
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  color: color-mix(in srgb, var(--color-primary-bright) 70%, transparent);
-}
-.hero-hud-hex {
-  position: absolute;
-  bottom: 8px;
-  inset-inline-start: 6px;
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  color: color-mix(in srgb, var(--color-muted-foreground) 75%, transparent);
-}
 /* Scanline: a single 1px violet line sweeping down the hero every
-   ~8s. Pure ambience, no box, no panel. */
+   ~8s. Pure ambience, no box, no panel. (The HUD coords + hex stream
+   that used to sit under it were removed 2026-12-09, owner order.) */
 .hero-scanline {
   position: absolute;
   inset-inline: 0;
@@ -4642,19 +4618,15 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   100% { transform: translateY(var(--hero-h, 520px)); opacity: 0; }
 }
 
-/* ---- Mobile: the HUD coords + hex stream go away, so the small
-   hero stays clean and the lion keeps NO frame. ---- */
+/* ---- Mobile: the scanline slows down, so the small hero stays
+   clean and the lion keeps NO frame. ---- */
 @media (max-width: 767.98px) {
-  .hero-hud-coords,
-  .hero-hud-hex {
-    display: none;
-  }
   .hero-scanline {
     animation-duration: 11s;
   }
 }
 
-/* ---- Reduced motion: the aurora + HUD motion off, static end
+/* ---- Reduced motion: the aurora + scanline motion off, static end
    states. (The JS gates already skip mounting the aurora canvas;
    this is the belt-and-braces half for anything that renders
    anyway.) ---- */

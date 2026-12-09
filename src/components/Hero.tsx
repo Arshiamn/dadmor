@@ -27,8 +27,10 @@
    nothing scales the eyes any more: they render at their natural
    SVG size (28.5 x 19.8 user units each) with the breathing glow
    only - exactly as in the v27 hero the owner was happy with.
-   Cyberpunk HUD: typographic/data overlays ONLY - a status line, a
-   live pointer-coordinate readout, a hex stream and a scanline.
+   The hero used to carry a cyberpunk HUD (a status line, a live
+   pointer-coordinate readout, a hex stream and a scanline). The
+   status line went first, then the owner ordered the coords + hex
+   stream removed too (2026-12-09): only the scanline remains.
    NO boxes, NO borders, NO panels around text or the lion (the
    owner explicitly hates framing/boxing in the hero, especially on
    mobile).
@@ -71,44 +73,25 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // Reduced-motion shows the title at once (the animation is disabled
   // in the reduced-motion block in v5.css).
   const sectionRef = useRef<HTMLElement | null>(null)
-  /* Live pointer-coordinate readout for the HUD (written straight
-     into the span's textContent, never React state). */
-  const coordsRef = useRef<HTMLSpanElement | null>(null)
   /* Shared pointer for the aurora shader: one normalised -1..1 ref,
      hero-relative (x: left -1 → right +1; y: bottom -1 → top +1, the
      lab component's convention). The shader lerps it internally, so
      raw writes are fine. */
   const pointerRef = useRef<{ x: number; y: number } | null>({ x: 0, y: 0 })
 
-  // Shared pointer writer: one hero-relative pointermove feeds the
-  // aurora parallax, the tilt and the HUD readout (each through its
-  // own effect below). Any pointer type: the lab shader falls back
-  // to its own window listener only when no pointerRef is passed,
-  // and here one always is.
-  useEffect(() => {
-    const heroEl = sectionRef.current
-    if (!heroEl) return
-    const onMove = (e: PointerEvent) => {
-      const r = heroEl.getBoundingClientRect()
-      if (r.width === 0 || r.height === 0) return
-      if (!pointerRef.current) pointerRef.current = { x: 0, y: 0 }
-      pointerRef.current.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1))
-      pointerRef.current.y = Math.max(-1, Math.min(1, 1 - ((e.clientY - r.top) / r.height) * 2))
-    }
-    const onLeave = () => {
-      if (pointerRef.current) {
-        pointerRef.current.x = 0
-        pointerRef.current.y = 0
-      }
-    }
-    heroEl.addEventListener('pointermove', onMove)
-    heroEl.addEventListener('pointerleave', onLeave)
-    return () => {
-      heroEl.removeEventListener('pointermove', onMove)
-      heroEl.removeEventListener('pointerleave', onLeave)
-    }
-  }, [])
-
+  // One rAF-throttled pointer writer (2026-12-09 hero perf fix): a
+  // single hero-relative pointermove feeds the aurora parallax
+  // (pointerRef) and the lion tilt + foil (--fx/--fy). Pointer events
+  // only record the latest position; every rect read and DOM write
+  // happens at most once per frame, so a blocked main thread can
+  // never queue dozens of stale writes behind a capture. Rects are
+  // cached and refreshed on resize/scroll (ResizeObserver + scroll /
+  // resize listeners mark them dirty), never read per event. The
+  // aurora parallax runs for any pointer type (the lab shader falls
+  // back to its own window listener only when no pointerRef is
+  // passed, and here one always is); the tilt stays fine-pointer
+  // only, like before.
+  //
   // Holographic foil + 3D tilt on the lion (owner order 2026-11-06): the
   // lion turns with the pointer, and the foil gradient (--fx/--fy)
   // travels with the turn, so the material reads as holographic foil.
@@ -116,58 +99,80 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
   // tilt ±6deg -> ±10deg. v13: px/py are computed relative to the LION
   // itself, not the whole hero, over the lion (near the hero's centre)
   // the hero-relative px was small, so the tilt only ever reached ~2-3deg
-  // (v12 QA). Now hovering the lion spans the full ±10deg. Fine pointer
-  // only; the tilt is on .lion-stack so it never fights the GSAP scale
-  // on .hero-lion. No CSS transition on the transform, the tilt follows
-  // the pointer immediately.
+  // (v12 QA). Now hovering the lion spans the full ±10deg. The tilt is
+  // on .lion-stack so it never fights the GSAP scale on .hero-lion.
+  // No CSS transition on the transform, the tilt follows the pointer
+  // immediately (one rAF behind it now, not one event).
   useEffect(() => {
-    if (window.matchMedia('(pointer: fine)').matches === false) return
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const heroEl = sectionRef.current
+    if (!heroEl) return
     const stack = document.querySelector('.lion-stack') as HTMLElement | null
-    const heroEl = document.querySelector('.hero') as HTMLElement | null
-    if (!stack || !heroEl) return
+    const tiltEnabled =
+      window.matchMedia('(pointer: fine)').matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    let latest: PointerEvent | null = null
+    let raf = 0
+    let heroRect: DOMRect | null = null
+    let stackRect: DOMRect | null = null
+    let rectsDirty = true
+    const markDirty = () => {
+      rectsDirty = true
+    }
+    const ro = new ResizeObserver(markDirty)
+    ro.observe(heroEl)
+    if (stack) ro.observe(stack)
+    window.addEventListener('scroll', markDirty, { passive: true })
+    window.addEventListener('resize', markDirty)
+    const apply = () => {
+      raf = 0
+      const e = latest
+      if (!e) return
+      latest = null
+      if (rectsDirty) {
+        heroRect = heroEl.getBoundingClientRect()
+        stackRect = stack ? stack.getBoundingClientRect() : null
+        rectsDirty = false
+      }
+      const r = heroRect
+      if (r && r.width !== 0 && r.height !== 0) {
+        if (!pointerRef.current) pointerRef.current = { x: 0, y: 0 }
+        pointerRef.current.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1))
+        pointerRef.current.y = Math.max(-1, Math.min(1, 1 - ((e.clientY - r.top) / r.height) * 2))
+      }
+      if (tiltEnabled && stack && stackRect) {
+        const sr = stackRect
+        const px = Math.max(-0.5, Math.min(0.5, (e.clientX - sr.left) / sr.width - 0.5))
+        const py = Math.max(-0.5, Math.min(0.5, (e.clientY - sr.top) / sr.height - 0.5))
+        stack.style.transform = `perspective(700px) rotateX(${(-py * 10).toFixed(2)}deg) rotateY(${(px * 10).toFixed(2)}deg)`
+        stack.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
+        stack.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
+      }
+    }
     const onMove = (e: PointerEvent) => {
-      const r = stack.getBoundingClientRect()
-      const px = Math.max(-0.5, Math.min(0.5, (e.clientX - r.left) / r.width - 0.5))
-      const py = Math.max(-0.5, Math.min(0.5, (e.clientY - r.top) / r.height - 0.5))
-      stack.style.transform = `perspective(700px) rotateX(${(-py * 10).toFixed(2)}deg) rotateY(${(px * 10).toFixed(2)}deg)`
-      stack.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
-      stack.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
+      latest = e
+      if (!raf) raf = requestAnimationFrame(apply)
     }
     const onLeave = () => {
-      stack.style.transform = ''
+      if (raf) {
+        cancelAnimationFrame(raf)
+        raf = 0
+      }
+      latest = null
+      if (pointerRef.current) {
+        pointerRef.current.x = 0
+        pointerRef.current.y = 0
+      }
+      if (stack) stack.style.transform = ''
     }
     heroEl.addEventListener('pointermove', onMove)
     heroEl.addEventListener('pointerleave', onLeave)
     return () => {
+      if (raf) cancelAnimationFrame(raf)
+      ro.disconnect()
+      window.removeEventListener('scroll', markDirty)
+      window.removeEventListener('resize', markDirty)
       heroEl.removeEventListener('pointermove', onMove)
       heroEl.removeEventListener('pointerleave', onLeave)
-    }
-  }, [])
-
-  // HUD pointer-coordinate readout: a rAF-throttled direct DOM write
-  // (no React state, no re-render per mouse move). Fine pointer only.
-  useEffect(() => {
-    if (window.matchMedia('(pointer: fine)').matches === false) return
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const heroEl = sectionRef.current
-    const span = coordsRef.current
-    if (!heroEl || !span) return
-    const rafBox = { current: 0 }
-    const onMove = (e: PointerEvent) => {
-      if (rafBox.current) return
-      rafBox.current = requestAnimationFrame(() => {
-        rafBox.current = 0
-        const r = heroEl.getBoundingClientRect()
-        const x = Math.round(e.clientX - r.left)
-        const y = Math.round(e.clientY - r.top)
-        span.textContent = `X ${String(x).padStart(4, '0')} · Y ${String(y).padStart(4, '0')}`
-      })
-    }
-    heroEl.addEventListener('pointermove', onMove)
-    return () => {
-      if (rafBox.current) cancelAnimationFrame(rafBox.current)
-      heroEl.removeEventListener('pointermove', onMove)
     }
   }, [])
 
@@ -185,16 +190,6 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
       <div className="hero-backdrop" aria-hidden="true">
         <span className="aurora-glow" />
         <HeroAurora className="hero-aurora" pointerRef={pointerRef} />
-      </div>
-      {/* Cyberpunk HUD, typographic/data overlays ONLY. No boxes,
-          no borders, no panels around text or the lion. */}
-      <div className="hero-hud" aria-hidden="true">
-        <span className="hero-hud-coords">
-          <span ref={coordsRef}>X 0000 · Y 0000</span>
-        </span>
-        <span className="hero-hud-hex">
-          8C80FF · 00FF41 · B7A6FF · 0B0A14 · 00E676 · 5F54E6
-        </span>
       </div>
       <div className="hero-scanline" aria-hidden="true" />
       <div className="hero-boot-sweep" aria-hidden="true" />

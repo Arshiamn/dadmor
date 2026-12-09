@@ -531,6 +531,23 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     setMenuOpen(false)
     closePanel()
   }
+  /* Theme flip (2026-12-09): App dispatches 'dadmor:close-transient-ui'
+     before the ink morph starts, so a snapshot can never replay an open
+     menu / mega panel / search overlay through the 1.4 s spread. The ref
+     always holds the latest closers, so the listener subscribes once. */
+  const closeTransientRef = useRef(() => {})
+  useEffect(() => {
+    closeTransientRef.current = () => {
+      setMenuOpen(false)
+      closePanel()
+      setSearchOpen(false)
+    }
+  })
+  useEffect(() => {
+    const onCloseTransient = () => closeTransientRef.current()
+    window.addEventListener('dadmor:close-transient-ui', onCloseTransient)
+    return () => window.removeEventListener('dadmor:close-transient-ui', onCloseTransient)
+  }, [])
   return (
     <>
     <header className="site-header">

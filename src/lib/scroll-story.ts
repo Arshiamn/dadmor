@@ -105,22 +105,72 @@ export function useScrollStory(dep: string) {
     // holographic foil (v5.css .work-item::before): --fx/--fy move the
     // foil gradient with the rotation, so the card reads as foil when
     // it turns.
+    // 2026-12-09 hero perf fix: one rAF-throttled write per card, rects
+    // cached and invalidated on scroll/resize (they are viewport-
+    // relative, so any scroll moves them). Pointer events only record
+    // the latest position; getBoundingClientRect is never read per event.
+    let tiltCleanup: (() => void) | null = null
     if (window.matchMedia('(pointer: fine)').matches) {
+      type TiltState = {
+        rect: DOMRect | null
+        dirty: boolean
+        raf: number
+        latest: MouseEvent | null
+      }
+      const states: TiltState[] = []
+      const invalidateTiltRects = () => {
+        for (const s of states) s.dirty = true
+      }
+      window.addEventListener('scroll', invalidateTiltRects, { passive: true })
+      window.addEventListener('resize', invalidateTiltRects)
       document.querySelectorAll('.work-item').forEach((card) => {
         const c = card as HTMLElement
         c.classList.add('tilt')
-        c.addEventListener('mousemove', (e: MouseEvent) => {
-          const r = c.getBoundingClientRect()
+        const state: TiltState = { rect: null, dirty: true, raf: 0, latest: null }
+        states.push(state)
+        const apply = () => {
+          state.raf = 0
+          const e = state.latest
+          if (!e) return
+          state.latest = null
+          if (!state.rect || state.dirty) {
+            state.rect = c.getBoundingClientRect()
+            state.dirty = false
+          }
+          const r = state.rect
           const px = (e.clientX - r.left) / r.width - 0.5
           const py = (e.clientY - r.top) / r.height - 0.5
           c.style.transform = `perspective(700px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 5).toFixed(2)}deg)`
           c.style.setProperty('--fx', `${((px + 0.5) * 100).toFixed(1)}%`)
           c.style.setProperty('--fy', `${((py + 0.5) * 100).toFixed(1)}%`)
-        })
-        c.addEventListener('mouseleave', () => {
+        }
+        const onMove = (e: MouseEvent) => {
+          state.latest = e
+          if (!state.raf) state.raf = requestAnimationFrame(apply)
+        }
+        const onEnter = () => {
+          state.rect = c.getBoundingClientRect()
+          state.dirty = false
+        }
+        const onLeave = () => {
+          if (state.raf) {
+            cancelAnimationFrame(state.raf)
+            state.raf = 0
+          }
+          state.latest = null
           c.style.transform = ''
-        })
+        }
+        c.addEventListener('mousemove', onMove)
+        c.addEventListener('mouseenter', onEnter)
+        c.addEventListener('mouseleave', onLeave)
       })
+      tiltCleanup = () => {
+        window.removeEventListener('scroll', invalidateTiltRects)
+        window.removeEventListener('resize', invalidateTiltRects)
+        for (const s of states) {
+          if (s.raf) cancelAnimationFrame(s.raf)
+        }
+      }
     }
 
     // Scroll fade-in (owner order 2026-11-05 22:32): every section, text
@@ -213,6 +263,7 @@ export function useScrollStory(dep: string) {
       motionCleanup?.()
       progressCleanup?.()
       revealCleanup?.()
+      tiltCleanup?.()
     }
     // Re-run per page: new sections need their own triggers.
     // eslint-disable-next-line react-hooks/exhaustive-deps
