@@ -3578,6 +3578,24 @@ html[lang="en"] .art-summary li::before {
 .dadmor-search-field button {
   border: none;
 }
+/* Light-mode visibility (2026-12-10, owner report: menu texts not
+   visible in light mode). The kit's input and layer chips carry no
+   text colour of their own, so they fall back to the UA form-control
+   colours (FieldText / ButtonText): white in dark mode, black in
+   light mode. The field itself is dadmor violet in BOTH themes, so
+   in light mode the typed query and the layer chips rendered black
+   on violet (2.9:1) while every other field text is the token
+   foreground. Pin the two elements that take UA colours to the
+   field's own foreground token: white on the light violet (7.2:1),
+   dark ink on the dark violet (6.2:1, also better than the white
+   3.2:1 they had there). Scoped to the input and the layer chips
+   only (button[data-glass-pick]): the icon-only buttons already
+   inherit the token colour, and the droplet buttons keep the UA
+   colour their white fallback disc needs. */
+.dadmor-search-field input,
+.dadmor-search-field button[data-glass-pick] {
+  color: var(--color-primary-foreground);
+}
 /* The kit's ghost completion (the best match silently completing
    what you type) assumes short, app-name labels. dadmor's labels are
    full sentences, so the ghost runs the field's whole width and
