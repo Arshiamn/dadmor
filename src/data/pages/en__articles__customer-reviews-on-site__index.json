@@ -1,0 +1,445 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Where and how should I show customer reviews on my site</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Sales and trust</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>Where and how should I show customer reviews on my site?</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">A customer comes to your site, sees the product, likes the price too, but does not buy. Not because the product is bad and not because the price is high, but because they are still not sure that there are real people and satisfied customers behind this site. At that very moment they look for a sign: the words of someone who bought before them.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"Article cover: gold stars and speech bubbles on a dark background\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a previous customer's words work better than your advertising</a></li><li><a href=\"#sec-2\">Where to collect real reviews</a></li><li><a href=\"#sec-3\">Where to place reviews on the site so they are seen</a></li><li><a href=\"#sec-4\">How to handle a negative review</a></li><li><a href=\"#sec-5\">Why fake reviews hurt a shop</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Before buying, a customer looks for proof, not a claim. A previous customer's review is that proof, and without it the customer has to trust only your word.</li><li>The best place for a review is next to the buying decision: under each product and close to the buy button, not only on a separate page that nobody opens.</li><li>A deleted negative review is worse than an answered negative review. A good reply to a complaint is itself an advertisement for trust.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Instagram shops have a winning card that websites usually do not have: comments and direct messages from satisfied customers, right in front of everyone. A customer enters the page and, before asking anything, sees that others have bought, have been satisfied, and have come back again. When that same shop launches a website, this winning card is often left behind. The site is polished and clean, but it is silent. Nobody speaks on it.",
+     "t": "p"
+    },
+    {
+     "html": "The question of this article is exactly this: how do you bring your customers' voices to your site, where do you place them, and how do you collect them, without lying or damaging trust?",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a previous customer's words work better than your advertising</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "As the shop owner, it is natural for you to praise your product, and the customer knows this. That is why your words, however true they are, are a \"claim\" for the customer. But the words of a previous customer, who paid money and received something, are a \"witness\". The new customer thinks to themselves: if they were satisfied, I will probably be satisfied too.",
+     "t": "p"
+    },
+    {
+     "html": "This effect is not just a guess. It is the fixed pattern of the shops we see. A product page with a few real reviews with names and details under it leads to a purchase more often than the same page without reviews. The reason is simple: a real review answers questions that advertising does not answer. How was the quality of the fabric? Was the size right? How did the packaging arrive? Did support reply? These are the customer's real questions, and only someone who has bought can answer them.",
+     "t": "p"
+    },
+    {
+     "html": "So a customer review is not a decoration. It is part of the sales process. If your site is silent, you are losing part of your sales.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Where to collect real reviews</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The first problem for most shops is that they have satisfied customers, but their reviews have not been recorded anywhere. Collecting reviews is not hard. It just has to be timely and easy.",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>After delivery, not on the day of purchase:</strong> The best time to ask for a review is one or two days after the product arrives, when the customer has seen it and used it. Send a short, specific message: Did the product arrive? Were you satisfied? If you agree, please send your review for the site. The shorter and more specific the request, the more replies you will get.",
+      "<strong>Use direct messages and chats:</strong> If a customer has given a good review on Instagram or WhatsApp, put that same text on the site with their own permission. Many customers are willing for their review to be published with their first name. Just be sure to get permission before publishing, and keep the consent message.",
+      "<strong>Make reviewing easy:</strong> A long form with ten questions encourages nobody. A star rating and a blank space for a few sentences is enough. If you want more detail, add two short questions: What did you like most, and what should we improve?",
+      "<strong>Encourage, do not buy:</strong> A small discount for leaving a review is fine, but do not tie the review to the discount in a way that only positive reviews come in. If the customer realizes their review was bought, their trust disappears, and if all the reviews are five stars and look alike, the new customer will become suspicious too."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "One important point: the reviews you collect must be traceable. Keep the name, purchase date, and product next to each review. If one day someone asks whether this review is real or not, you must be able to show that it came from a real purchase.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Where to place reviews on the site so they are seen</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A good review is of no use if it is somewhere nobody sees. Do not miss these three main places:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Under each product, close to the buy button:</strong> This is the most important place. When the customer is deciding, that is where they look for reviews. Put reviews of that same product there, not general reviews of the shop. A review about a coat is valuable for someone who is buying that same coat. A general review saying \"it is a good shop\" is worth less.",
+      "<strong>The homepage, in moderation:</strong> A few short, real reviews on the homepage build the first trust, especially for a customer who has come from Instagram and does not know you. But do not fill the homepage with reviews. Three or four good reviews are enough, and put the rest on the product page.",
+      "<strong>A separate page for reviews:</strong> A page where all the reviews are gathered is good for a customer who wants to read more. But this page is not the main place for reviews. Most customers never open it. So do not put reviews only there."
+     ],
+     "ordered": true,
+     "t": "list"
+    },
+    {
+     "html": "When displaying a review, observe three things: write the customer's first name and the product they bought, include the date of the review, and if the review has a photo of the product, show the photo too. A review without a name and date looks like advertising copy, and its effect is small.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">Trust is built with real reviews, not with the number of stars. A negative review that has been answered well builds more trust than a hundred flawless positive reviews.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to handle a negative review</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Sooner or later a negative review will come: the product arrived late, the size was not right, or the customer expected something else. The first reaction of many people is to delete that review. That is the worst thing to do, because if a new customer sees that all the reviews are five stars and flawless, they will doubt all of them. An answered negative review builds more trust than a hundred flawless positive reviews.",
+     "t": "p"
+    },
+    {
+     "html": "The right method has three steps:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "<strong>Reply quickly and apologize, even if it was not your fault:</strong> \"We are sorry you did not have a good experience\" is a good start. An angry customer is not looking for someone to blame. They are looking to be seen.",
+      "<strong>Give a specific solution:</strong> An exchange, a return, a reshipment, or a compensating discount. Whichever one is right, write that one. A vague reply like \"we will look into it\" does not build trust.",
+      "<strong>Close the problem right there:</strong> When it is resolved, write under that same review that it has been resolved. The next customer who reads that review sees two things: a real problem, and a shop that dealt with its problem. It is that second picture that brings them closer to buying."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "There is only one case where deleting a review is right: when the review is abusive, spam, or completely unrelated to the product. In all other cases, keep the negative review and reply to it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Why fake reviews hurt a shop</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The temptation of fake reviews is strong: put a few made up positive reviews so the site looks full and the customer trusts it. But this causes three harms, each of which on its own is enough reason not to do it.",
+     "t": "p"
+    },
+    {
+     "html": "First, customers recognize fake reviews. Reviews that all look alike, are all five stars, have no details, and have vague names and dates create suspicion instead of trust. A customer who becomes suspicious does not buy and does not come back.",
+     "t": "p"
+    },
+    {
+     "html": "Second, fake reviews leave you defenseless against a complaint. If a real customer becomes dissatisfied and finds out that the site's reviews are made up, their words on social media will have several times the effect, and making up for it is hard.",
+     "t": "p"
+    },
+    {
+     "html": "Third, fake reviews deprive you of learning. A real review, even a negative one, tells you what you need to fix: packaging, shipping time, size explanations. A made up review teaches you nothing and only puts a pretty number on the site.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Customer reviews are your shop's voice on the site. After the product is delivered, ask for the review briefly and specifically, publish it with the customer's permission, place it next to each product and close to the buy button, do not delete a negative review and answer it properly, and never create fake reviews. Your site is not meant to be only beautiful. It is meant to make the customer feel that before them there were people who bought and were satisfied.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you are still at the decision stage, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define your site's features so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building service</a>, we design the customer reviews section with the right structure from day one so real reviews are seen next to each product. As always, the final numbers and list are set by the written Scope.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I ask a customer for a review so they actually reply?</h3><p>One or two days after the product arrives, send a short message and ask only two things: were you satisfied, and if you agree, please send your review for the site. Do not send a long form. A star rating and a blank space for a few sentences is enough.</p></div><div class=\"art-faq-item\"><h3>A customer gave a good review in an Instagram direct message. Can I put it on the site?</h3><p>Yes, provided you get their own permission. Keep their consent message and publish the review with their first name and the product they bought. Without permission, do not put even a positive review on the site.</p></div><div class=\"art-faq-item\"><h3>Should I delete a negative review or keep it?</h3><p>Keep it and reply quickly and specifically. Delete only abusive, spam, or completely unrelated reviews. An answered negative review builds more trust than a page where all the reviews are five stars.</p></div><div class=\"art-faq-item\"><h3>Should I put reviews under each product or on a separate page?</h3><p>Both, but the main place is under each product. At the moment of the buying decision, that is where the customer looks for reviews. A separate reviews page is only for someone who wants to read more, and it does not replace reviews under the product.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/customer-reviews-on-site/",
+ "description": "Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/customer-reviews-on-site/",
+  "fa": "https://dadmor.com/articles/customer-reviews-on-site/",
+  "x-default": "https://dadmor.com/articles/customer-reviews-on-site/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.",
+   "headline": "Where and how should I show customer reviews on my site?",
+   "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/customer-reviews-on-site/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One or two days after the product arrives, send a short message and ask only two things: were you satisfied, and if you agree, please send your review for the site. Do not send a long form. A star rating and a blank space for a few sentences is enough."
+     },
+     "name": "How do I ask a customer for a review so they actually reply?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, provided you get their own permission. Keep their consent message and publish the review with their first name and the product they bought. Without permission, do not put even a positive review on the site."
+     },
+     "name": "A customer gave a good review in an Instagram direct message. Can I put it on the site?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Keep it and reply quickly and specifically. Delete only abusive, spam, or completely unrelated reviews. An answered negative review builds more trust than a page where all the reviews are five stars."
+     },
+     "name": "Should I delete a negative review or keep it?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both, but the main place is under each product. At the moment of the buying decision, that is where the customer looks for reviews. A separate reviews page is only for someone who wants to read more, and it does not replace reviews under the product."
+     },
+     "name": "Should I put reviews under each product or on a separate page?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/customer-reviews-on-site/",
+     "name": "Where and how should I show customer reviews on my site?",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.",
+  "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/customer-reviews-on-site/"
+ },
+ "path": "en/articles/customer-reviews-on-site/index.html",
+ "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor"
+}

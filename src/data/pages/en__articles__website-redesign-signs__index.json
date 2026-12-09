@@ -1,0 +1,436 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">When is a website redesign necessary</li></ol></nav>",
+   "t": "raw",
+   "tag": "nav"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Before ordering a website</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>When is a website redesign necessary? Signs your current website is reducing sales</h1>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\">Your website is up, it even gets visits sometimes, but orders still come through direct messages. The question is not whether your website has become old. The question is where in the buying journey you are losing the customer.</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>9 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-website-redesign-signs-card.webp\" alt=\"Article cover: an old browser window and a redesign brush\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a redesign means and how it differs from a repair</a></li><li><a href=\"#sec-2\">First sign: customers cannot buy comfortably on mobile</a></li><li><a href=\"#sec-3\">Second sign: finding the product and price is hard</a></li><li><a href=\"#sec-4\">Third sign: you cannot update the website yourself</a></li><li><a href=\"#sec-5\">What to keep before a redesign</a></li><li><a href=\"#sec-6\">Summary: how to tell the time for a redesign has come</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An old look on its own is not a reason for a redesign. The real reason is when the customer gets stuck in the buying journey or you cannot manage the website yourself.</li><li>Some problems are solved with one specific repair, and a full redesign is extra expense for them. First find the problem precisely, then choose the size of the work.</li><li>In a redesign, keep the domain, the good content and the addresses of important pages so previous customers and the links you have are not lost.</li></ol></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Most shop owners, when they think about a redesign, look at the appearance first: the colours have become old, the fonts are cluttered, competitors' websites are prettier. Appearance matters, but on its own it is not reason enough to spend.",
+     "t": "p"
+    },
+    {
+     "html": "Reason enough appears when the website is stuck in its main job: the customer comes in, does not find the product, does not see the price, abandons at the payment stage and goes back to direct messages. Or you have to wait for someone else for every small change, like changing a price.",
+     "t": "p"
+    },
+    {
+     "html": "This article helps you tell, before any order and with a few clear signs, whether your website's problem needs a repair or a redesign.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a redesign means and how it differs from a repair</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A repair means fixing one specific problem in the same current website: the speed of a page, a broken buy button, the contact form, or the layout of the product page. The website structure stays and only that point is corrected.",
+     "t": "p"
+    },
+    {
+     "html": "A redesign means the customer's journey and the layout of the pages are arranged from the start: the home page, the categories, the product page and the buying steps, based on how the customer buys today, not based on the taste of a few years ago.",
+     "t": "p"
+    },
+    {
+     "html": "The common mistake is rebuilding the whole website from scratch for a small problem. The opposite mistake exists too: months of small repairs on a website whose structure is broken, none of which moves sales. First it must become clear where the knot is.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">First sign: customers cannot buy comfortably on mobile</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most customers of Instagram shops enter the website on mobile. Open the website on your own phone and buy like a stranger customer: is the text readable? Can the buy button be seen without zooming? Can the address and payment form be filled in with one hand?",
+     "t": "p"
+    },
+    {
+     "html": "If you have to enlarge the page to read every part, if the buttons are stuck together and the wrong thing gets clicked by mistake, or if the product page on mobile is so long that the buy button gets lost, the customer will not wait. They go back to where it is more comfortable, meaning direct messages.",
+     "t": "p"
+    },
+    {
+     "html": "A mobile problem is sometimes solved by fixing a few pages. But if the whole website template was not built for mobile, piecemeal repairs usually get nowhere and a redesign makes more sense.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Second sign: finding the product and price is hard</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The customer does not read the website like a catalogue. They look for a few seconds and search for three things: the product they want, the price, and the way to buy. If the categories have vague names, the website search does not work, or the price only becomes clear after several clicks, the customer feels this shop was not built for buying.",
+     "t": "p"
+    },
+    {
+     "html": "You can see the signs of this problem in your own messages too. If people still ask every day in direct messages how much it costs, whether you have it in stock, and how to order, it means the website has not put the answers to these simple questions in front of the customer's eyes.",
+     "t": "p"
+    },
+    {
+     "html": "In a proper redesign, these questions are the starting point: categories in the customer's own language, a clear price on the product page, clear stock and a buy button where the next step is obvious at every stage.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<blockquote class=\"art-quote\">A good redesign does not start with colour and font. It starts where the customer abandons the buying journey.</blockquote>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Third sign: you cannot update the website yourself</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A website that depends on its builder for every small change gradually falls behind your shop. Prices have changed but the website still shows the old price. A new product has arrived but it is not on the website. The customer sees this difference and their trust drops.",
+     "t": "p"
+    },
+    {
+     "html": "Ask yourself: today, without anyone's help, can you add a product, change a price and put up an announcement banner? If the answer is no, the problem is not only appearance. The admin panel and the website structure do not fit your daily work.",
+     "t": "p"
+    },
+    {
+     "html": "There is a security point here too: if the main admin access to the website is not in your hands, before any redesign, first take full delivery of ownership and access. A redesign on a website whose deed is in someone else's hands does not solve the main problem.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to keep before a redesign</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "A redesign does not mean throwing everything away. These are your assets, and it must be written explicitly in the project Scope that they are preserved:",
+     "t": "p"
+    },
+    {
+     "items": [
+      "The domain and accounts in your own name.",
+      "The text and photos of products that are good and that the customer is familiar with.",
+      "The addresses of important pages, or at least a redirect path from the old address to the new one, so the links you have spread on Instagram and in messages do not break.",
+      "Previous orders and customer data, if they are registered on the current website.",
+      "Pages that get visits. Before deleting or moving any page, work out where the customer reaches it from."
+     ],
+     "ordered": false,
+     "t": "list"
+    },
+    {
+     "html": "A builder who starts without this list may deliver a prettier website but lose your previous customers along the way.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary: how to tell the time for a redesign has come</h2>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Do a simple test. On mobile, like a stranger customer, find a specific product, see its price and go forward to the payment stage. Note down wherever you get stuck. Then see whether you can change a price on the website yourself or not.",
+     "t": "p"
+    },
+    {
+     "html": "If the sticking points are a few specific, small places, try a repair first. If you get stuck at every step, or you have no access to managing the website at all, the problem is structural and a redesign with a written Scope is the better choice. What matters is making the decision based on the customer's journey, not only on how pretty it looks.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Where do you start?",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "html": "If you do not know whether your website needs a repair or a redesign, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to define the features you need so the size of the work becomes clear. In our <a href=\"/en/services/website-building/\">website building service</a>, before starting, the state of the current website and the things that must be preserved are fixed in a written Scope, and the final number is set there too.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "Project estimator"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "Website building service"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I tell whether my website needs a repair or a full redesign?</h3><p>Go through the buying journey on mobile and write down the sticking points. If one or two specific places are broken, a repair is enough. If finding the product, seeing the price and paying are hard in several different places, or you cannot update the website yourself, the problem is structural and a redesign makes more sense.</p></div><div class=\"art-faq-item\"><h3>In a redesign, what happens to the addresses of previous pages and the links I have spread?</h3><p>It must be written in the Scope from the start. Important addresses either stay as they are, or a redirect path to the new address is built for each one so a customer coming from an old link reaches the right page. Ask the builder for this list before the work starts.</p></div><div class=\"art-faq-item\"><h3>How long does a website redesign take?</h3><p>It depends on the size of the work: the number of pages, whether product text and photos are ready, and whether previous order data has to be transferred or not. The time and stages must be fixed before starting, in a written Scope with a delivery date for each stage, not in the middle of the work.</p></div><div class=\"art-faq-item\"><h3>If only my website's look has become old but it sells, should I redesign?</h3><p>Not necessarily. If the customer buys comfortably and you manage the website yourself, the appearance change can be done in a limited, staged way. A full redesign is worth it when the buying journey or managing the website is really stuck.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 2,
+     "t": "heading"
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/website-redesign-signs/",
+ "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/website-redesign-signs/",
+  "fa": "https://dadmor.com/articles/website-redesign-signs/",
+  "x-default": "https://dadmor.com/articles/website-redesign-signs/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2026-12-09",
+   "datePublished": "2026-12-09",
+   "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
+   "headline": "When is a website redesign necessary? Signs your current website is reducing sales",
+   "image": "https://dadmor.com/covers/cover-website-redesign-signs.png",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/website-redesign-signs/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Go through the buying journey on mobile and write down the sticking points. If one or two specific places are broken, a repair is enough. If finding the product, seeing the price and paying are hard in several different places, or you cannot update the website yourself, the problem is structural and a redesign makes more sense."
+     },
+     "name": "How do I tell whether my website needs a repair or a full redesign?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It must be written in the Scope from the start. Important addresses either stay as they are, or a redirect path to the new address is built for each one so a customer coming from an old link reaches the right page. Ask the builder for this list before the work starts."
+     },
+     "name": "In a redesign, what happens to the addresses of previous pages and the links I have spread?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the size of the work: the number of pages, whether product text and photos are ready, and whether previous order data has to be transferred or not. The time and stages must be fixed before starting, in a written Scope with a delivery date for each stage, not in the middle of the work."
+     },
+     "name": "How long does a website redesign take?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. If the customer buys comfortably and you manage the website yourself, the appearance change can be done in a limited, staged way. A full redesign is worth it when the buying journey or managing the website is really stuck."
+     },
+     "name": "If only my website's look has become old but it sells, should I redesign?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/website-redesign-signs/",
+     "name": "When is a website redesign necessary? Signs your current website is reducing sales",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
+  "image": "https://dadmor.com/covers/cover-website-redesign-signs.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/website-redesign-signs/"
+ },
+ "path": "en/articles/website-redesign-signs/index.html",
+ "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor"
+}
