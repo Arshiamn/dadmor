@@ -13,7 +13,8 @@
         "FAQ",
         "Bilingual Persian and English",
         "Site search",
-        "User login"
+        "User login",
+        "Shop / cart / catalogue"
       ],
       "integrations": true,
       "content": true,
@@ -300,9 +301,21 @@
     "printBtn": "Print",
     "sendBrief": "Send this brief from the contact page",
     "contactUrl": "/en/contact/",
-    "securityUrl": "/en/tools/security-check/"
+    "securityUrl": "/en/tools/security-check/",
+    "legendShop": "Shop details",
+    "shopProductsLabel": "Roughly how many products?",
+    "shopInventory": "Connection to stock or a CRM is needed",
+    "shopGatewayHint": "Choose the payment gateway under Integrations.",
+    "skipSecurity": "Skip this section",
+    "securitySkipped": "This section was skipped.",
+    "whatsappBtn": "Send via WhatsApp"
   },
-  "bandNote": "The band is a starting estimate; the scoping conversation may move it.",
+  "bandNote": "The S/M/L band is the rough size of the scope, not a price and not a duration; the scoping conversation may move it.",
   "roughNote": "A band is the rough size of the work, not a price and not a duration. A fixed price is set only after a scoping conversation, in a written proposal.",
-  "responseLine": "We reply within one working day."
+  "responseLine": "We reply within one working day.",
+  "shopProducts": [
+    "Up to 50 products",
+    "50 to 500 products",
+    "More than 500 products"
+  ]
 }
