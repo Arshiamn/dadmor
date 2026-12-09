@@ -9,6 +9,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { estimatorData, faDigits, type Lang } from '../../lib/tools'
 
+/* Dadmor WhatsApp for the send-brief link (public contact number). */
+const WHATSAPP_NUMBER = '989101865200'
+
 interface State {
   service: string | null
   type: string | null
@@ -25,6 +28,9 @@ interface State {
   timeline: string | null
   date: string
   security: string | null
+  /* Shop follow-ups (website-building only): product-count range + stock/CRM. */
+  shopProducts: string | null
+  shopInventory: boolean
 }
 
 const EMPTY: State = {
@@ -38,6 +44,8 @@ const EMPTY: State = {
   timeline: null,
   date: '',
   security: null,
+  shopProducts: null,
+  shopInventory: false,
 }
 
 function pointsForCount(n: number, pts: [number, number]): number {
@@ -70,6 +78,24 @@ export default function Estimator({ lang }: { lang: Lang }) {
 
   const svc = st.service ? E.services[st.service] : null
 
+  /* Shop follow-ups: the shop feature is found by label (like the pages
+     feature in featCount), so the index survives FA/EN and future appends. */
+  const shopIdx = svc
+    ? svc.features.findIndex(
+        (f) => f === 'فروشگاه / سبد خرید / کاتالوگ' || f === 'Shop / cart / catalogue',
+      )
+    : -1
+  const shopSelected = st.service === 'website-building' && shopIdx >= 0 && !!st.features[shopIdx]
+
+  /* One shared shop line for the on-screen brief, the copy-text brief and
+     the WhatsApp message. */
+  const shopLine = useMemo(() => {
+    if (!shopSelected) return ''
+    const prod =
+      st.shopProducts === null ? S.notAnswered : (E.shopProducts?.[+st.shopProducts] ?? S.notAnswered)
+    return `${S.legendShop}: ${prod}${st.shopInventory ? ` · ${S.shopInventory}` : ''}`
+  }, [shopSelected, st.shopProducts, st.shopInventory, S, E])
+
   /* The "pages" feature (website-building) counts once per page, not once:
      its index is 1 in both languages (verified FA/EN parity). */
   const featCount = useMemo(() => {
@@ -96,14 +122,12 @@ export default function Estimator({ lang }: { lang: Lang }) {
     return { featPts, integCount, integPts, contentPts, typePts, total, band }
   }, [svc, featCount, st.integrations, st.content, st.type])
 
+  /* Security is optional: a shop owner gets a band without filling it
+     first. The security fieldset offers an explicit skip; unanswered or
+     skipped security never blocks the result. */
   const allAnswered = useMemo(() => {
     if (!svc || !st.service) return false
-    return (
-      st.type !== null &&
-      (!svc.content || st.content !== null) &&
-      st.timeline !== null &&
-      (!svc.security || st.security !== null)
-    )
+    return st.type !== null && (!svc.content || st.content !== null) && st.timeline !== null
   }, [svc, st])
 
   // A fixed timeline is incomplete until its target date is supplied.
@@ -145,6 +169,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
     lines.push(`${S.title}: ${svcName}`)
     lines.push(`${S.service}: ${svcName}`)
     lines.push(`${S.scope}: ${briefFeatures.length ? briefFeatures.join(' · ') : S.notAnswered}`)
+    if (shopLine) lines.push(shopLine)
     if (st.service === 'penetration-testing') {
       lines.push(S.fixedScope)
     } else if (computed && inputsComplete) {
@@ -169,7 +194,22 @@ export default function Estimator({ lang }: { lang: Lang }) {
     lines.push(`${S.next}: ${S.nextText}`)
     lines.push(S.disclaimer)
     return lines.join('\n')
-  }, [st, svc, S, E, computed, featCount, risks, briefFeatures, inputsComplete, incompleteExplanation])
+  }, [st, svc, S, E, computed, featCount, risks, briefFeatures, shopLine, inputsComplete, incompleteExplanation])
+
+  /* Short WhatsApp brief: service, type, key answers, band, and the
+     «برگه نیازسنجی» title, not the full printable brief. */
+  const waText = useMemo(() => {
+    if (!st.service || !svc) return ''
+    const lines: string[] = []
+    lines.push(`${S.title} (dadmor)`)
+    lines.push(`${S.service}: ${st.service === 'not-sure' ? S.serviceTbd : svc.name}`)
+    if (st.type !== null) lines.push(`${S.type}: ${E.types[+st.type]}`)
+    if (briefFeatures.length) lines.push(`${S.scope}: ${briefFeatures.join(' · ')}`)
+    if (shopLine) lines.push(shopLine)
+    if (st.service === 'penetration-testing') lines.push(S.fixedScope)
+    else if (computed && inputsComplete) lines.push(`${S.band}: ${computed.band}`)
+    return lines.join('\n')
+  }, [st, svc, S, E, computed, inputsComplete, briefFeatures, shopLine])
 
   const setService = (s: string) => {
     setSt({ ...EMPTY, service: s })
@@ -238,7 +278,16 @@ export default function Estimator({ lang }: { lang: Lang }) {
                       name="feature"
                       value={String(fi)}
                       checked={!!st.features[fi]}
-                      onChange={(e) => setSt({ ...st, features: { ...st.features, [fi]: e.target.checked } })}
+                      onChange={(e) => {
+                        const checked = e.target.checked
+                        setSt({
+                          ...st,
+                          features: { ...st.features, [fi]: checked },
+                          ...(fi === shopIdx && !checked
+                            ? { shopProducts: null, shopInventory: false }
+                            : {}),
+                        })
+                      }}
                     />
                     <span>{f}</span>
                   </label>
@@ -282,6 +331,34 @@ export default function Estimator({ lang }: { lang: Lang }) {
               )}
             </>,
           )}
+          {shopSelected &&
+            fieldset(
+              S.legendShop,
+              <>
+                <p>{S.shopProductsLabel}</p>
+                {E.shopProducts?.map((p, i) => (
+                  <label key={i} className="radio">
+                    <input
+                      type="radio"
+                      name="shopProducts"
+                      value={String(i)}
+                      checked={st.shopProducts === String(i)}
+                      onChange={() => setSt({ ...st, shopProducts: String(i) })}
+                    />
+                    <span>{p}</span>
+                  </label>
+                ))}
+                <label className="check">
+                  <input
+                    type="checkbox"
+                    checked={st.shopInventory}
+                    onChange={(e) => setSt({ ...st, shopInventory: e.target.checked })}
+                  />
+                  <span>{S.shopInventory}</span>
+                </label>
+                <p className="tool-hint">{S.shopGatewayHint}</p>
+              </>,
+            )}
           {svc.integrations &&
             fieldset(
               S.legendIntegrations,
@@ -330,12 +407,24 @@ export default function Estimator({ lang }: { lang: Lang }) {
           {svc.security &&
             fieldset(
               S.legendSecurity,
-              E.security.map((t, i) => (
-                <label key={i} className="radio">
-                  <input type="radio" name="security" value={String(i)} checked={st.security === String(i)} onChange={() => setSt({ ...st, security: String(i) })} />
-                  <span>{t}</span>
-                </label>
-              )),
+              <>
+                {E.security.map((t, i) => (
+                  <label key={i} className="radio">
+                    <input type="radio" name="security" value={String(i)} checked={st.security === String(i)} onChange={() => setSt({ ...st, security: String(i) })} />
+                    <span>{t}</span>
+                  </label>
+                ))}
+                {st.security === null && (
+                  <button
+                    type="button"
+                    className="btn btn-ghost btn-small"
+                    onClick={() => setSt({ ...st, security: 'skipped' })}
+                  >
+                    {S.skipSecurity}
+                  </button>
+                )}
+                {st.security === 'skipped' && <p className="tool-hint">{S.securitySkipped}</p>}
+              </>,
             )}
         </>
       )}
@@ -373,6 +462,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               <p>
                 {S.scope}: {briefFeatures.length ? briefFeatures.join(' · ') : S.notAnswered}
               </p>
+              {shopLine && <p>{shopLine}</p>}
               {st.service === 'penetration-testing' ? (
                 <p>{S.fixedScope}</p>
               ) : computed && inputsComplete ? (
@@ -382,6 +472,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                       {S.band}: {computed.band}
                     </strong>
                   </p>
+                  {E.bandNote && <p className="tool-hint">{E.bandNote}</p>}
                   <p>
                     {S.why}: {S.features} {faDigits(featCount, lang)} ({faDigits(computed.featPts, lang)}), {S.integrations}{' '}
                     {faDigits(computed.integCount, lang)} ({faDigits(computed.integPts, lang)}), {S.content}{' '}
@@ -389,7 +480,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
                     {st.type === null ? S.notAnswered : E.types[+st.type]} ({faDigits(computed.typePts, lang)}). {S.total}:{' '}
                     {faDigits(computed.total, lang)}.
                   </p>
-                  {E.bandNote && <p className="tool-hint">{E.bandNote}</p>}
                 </>
               ) : computed ? <p className="tool-hint">{incompleteExplanation}</p> : null}
               {(E.deliverables[st.service] || []).length > 0 && (
@@ -435,6 +525,14 @@ export default function Estimator({ lang }: { lang: Lang }) {
               <Link className="btn btn-ghost btn-small" to={S.contactUrl}>
                 {S.sendBrief}
               </Link>
+              <a
+                className="btn btn-ghost btn-small"
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {S.whatsappBtn}
+              </a>
             </div>
             <p className="tool-hint" aria-live="polite">
               {copied ? S.copied : ''}

@@ -31,6 +31,8 @@ export interface EstimatorData {
   content: string[]
   types: string[]
   security: string[]
+  /* Shop follow-up options (website-building only): product-count ranges. */
+  shopProducts?: string[]
   deliverables: Record<string, string[]>
   inputs: Record<string, string>
   strings: Record<string, string>
