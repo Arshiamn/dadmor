@@ -174,8 +174,8 @@
 .estimator-page .estimator-step-heading-row h2 {
   grid-column: 1;
   margin: 0;
-  font-size: clamp(1.2rem, 1.7vw, 1.55rem);
-  line-height: 1.4;
+  font-size: var(--text-h3);
+  line-height: var(--leading-heading);
 }
 .estimator-page .estimator-step-count {
   grid-column: 2;
@@ -215,11 +215,9 @@
   min-width: 0;
   margin: 0;
   padding: var(--space-4);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card-lg);
-  background: linear-gradient(145deg,
-    color-mix(in srgb, var(--color-primary) 4%, var(--color-surface)),
-    var(--color-surface) 55%);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 .estimator-page .estimator-step--01,
 .estimator-page .estimator-step--02,
@@ -230,12 +228,6 @@
 .estimator-page .estimator-fields > .estimator-step--01,
 .estimator-page .estimator-fields > .estimator-step--02 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-.estimator-page .estimator-step--03 {
-  --check: 1.55em;
-  --gap: 0.28em;
-  --r: calc(var(--check) / 2 + var(--gap));
-  padding-block-start: var(--space-5);
 }
 .estimator-page .estimator-fields > .estimator-step--04,
 .estimator-page .estimator-fields > .estimator-step--06 {
@@ -261,9 +253,9 @@
   margin: 0 0 var(--space-2);
   padding: 0;
   color: var(--color-foreground);
-  font-size: 0.94rem;
+  font-size: var(--text-body);
   font-weight: var(--weight-emphasis);
-  line-height: 1.55;
+  line-height: var(--leading-body);
 }
 .estimator-page .estimator-step-number {
   display: inline-grid;
@@ -293,12 +285,12 @@
   min-height: var(--target-min);
   margin: 0;
   padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--color-border);
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--color-background) 24%, var(--color-surface));
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-button);
+  background: var(--color-surface);
   color: var(--color-foreground);
-  font-size: 0.86rem;
-  line-height: 1.55;
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
   overflow-wrap: anywhere;
   cursor: pointer;
   transition: border-color var(--duration-micro) var(--ease-out),
@@ -306,22 +298,21 @@
     box-shadow var(--duration-micro) var(--ease-out);
 }
 .estimator-page .estimator-option:hover {
-  border-color: var(--color-border-control);
+  border-color: var(--color-primary);
 }
 .estimator-page .estimator-option:focus-within {
   outline: var(--focus-width) solid var(--color-ring);
   outline-offset: var(--focus-offset);
 }
 .estimator-page .estimator-option:has(input:checked) {
-  border-color: color-mix(in srgb, var(--color-primary) 74%, var(--color-border));
-  background: color-mix(in srgb, var(--color-primary) 13%, var(--color-surface));
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-primary) 15%, transparent);
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
 }
 .estimator-page .estimator-option input[type="radio"],
 .estimator-page .estimator-option input[type="checkbox"] {
   flex: none;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   margin: 0;
   accent-color: var(--color-primary);
 }
@@ -344,9 +335,6 @@
 }
 .estimator-page .estimator-step--03 .check-group .check {
   min-width: 0;
-  min-height: 62px;
-  font-size: 0.84rem;
-  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 .estimator-page .estimator-step--03 > .count-field,
@@ -379,12 +367,9 @@
   top: calc(var(--nav-height) + var(--space-4));
   min-width: 0;
   padding: var(--space-4) var(--space-5) var(--space-5);
-  border: 1px solid var(--color-border-control);
-  border-radius: var(--radius-card-lg);
-  background: linear-gradient(160deg,
-    color-mix(in srgb, var(--color-primary) 8%, var(--color-surface)),
-    var(--color-surface) 45%);
-  box-shadow: var(--shadow-soft);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 .estimator-page .estimator-brief-meta {
   display: flex;
@@ -423,8 +408,8 @@
 }
 .estimator-page .estimator-brief-heading {
   margin: 0 0 var(--space-2);
-  font-size: clamp(1.35rem, 1.9vw, 1.7rem);
-  line-height: 1.4;
+  font-size: var(--text-h3);
+  line-height: var(--leading-heading);
 }
 .estimator-page .estimator-band-scale {
   display: grid;
@@ -510,20 +495,12 @@
   min-width: 0;
   min-height: var(--target-min);
   padding: var(--space-2);
-  font-size: 0.78rem;
-  line-height: 1.45;
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
   overflow-wrap: anywhere;
 }
 .estimator-page .result-actions > :last-child:nth-child(5) {
   grid-column: 1 / -1;
-}
-.estimator-page .result-actions .btn:nth-child(2) {
-  background: var(--color-primary);
-  border-color: var(--color-primary);
-  color: var(--color-primary-foreground);
-}
-.estimator-page .result-actions .btn:nth-child(2):hover {
-  color: var(--color-primary-foreground);
 }
 .estimator-page .estimator-brief-card > .tool-hint {
   margin-block: var(--space-2) 0;
@@ -753,6 +730,31 @@
   .estimator-page .result-actions {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* These inline controls do not live inside a shared .field wrapper; keep them
+   on the same Dadmor form baseline while preserving the compact page counter. */
+.estimator-page .count-field input,
+.estimator-page .other-field input {
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-button);
+  background: var(--color-surface);
+  color: var(--color-foreground);
+  font: inherit;
+}
+.estimator-page .count-field input[type="number"] {
+  width: 5em;
+}
+.estimator-page .count-field input[type="date"] {
+  width: auto;
+  min-width: 12rem;
+}
+.estimator-page .other-field input {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
 }
 
 @media print {

@@ -543,7 +543,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               >
                 {S.clearAll}
               </button>
-              <Link className="btn btn-ghost btn-small" to={S.contactUrl}>
+              <Link className="btn btn-primary btn-small" to={S.contactUrl}>
                 {S.sendBrief}
               </Link>
               <a
