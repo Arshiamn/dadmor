@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/abandoned-cart/",
+      cover: "/covers/cover-cart-card.webp",
+      alt: "کاور مقاله: در باز فروشگاه و سبد خرید با هدیه",
+      category: "فروش آنلاین",
+      title: "سبد خرید رهاشده را چطور برگردانم؟",
+      excerpt: "چرا مشتری سبد خرید را رها می کند و چطور برش گردانیم؟ یادآوری، تسویه ساده تر، اعتماد و خرید مهمان: راهکارهایی که واقعا سبد رهاشده را به فروش تبدیل می کنند.",
+      date: "۱۹ آذر ۱۴۰۵",
+      read: "۱۱ دقیقه خواندن",
+    },
+    {
       href: "/articles/how-to-know-site-hacked/",
       cover: "/covers/cover-how-to-know-site-hacked-card.webp",
       alt: "کاور مقاله: مغازه ای با در نیمه باز، قفل شکسته و رد پا",
@@ -376,6 +386,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/abandoned-cart/",
+      cover: "/covers/cover-cart-card.webp",
+      alt: "Article cover: an open shop door and a shopping cart with a gift",
+      category: "Selling online",
+      title: "How do I win back abandoned carts?",
+      excerpt: "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+      date: "10 December 2026",
+      read: "11 min read",
+    },
     {
       href: "/en/articles/how-to-know-site-hacked/",
       cover: "/covers/cover-how-to-know-site-hacked-card.webp",
