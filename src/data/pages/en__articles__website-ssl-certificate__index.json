@@ -1,0 +1,443 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">SSL certificate</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Website security</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>What is an SSL certificate, and why does the browser say your site is not secure?</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer clicks the link to your shop and, before seeing even one product, the browser shows them a warning page: this site is not secure. Most customers turn back right there. This article explains where that warning comes from and how it is removed from your site for good.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>10 December 2026</span><span aria-hidden=\"true\">·</span><span>۷ min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-website-ssl-certificate-card.webp\" alt=\"Article cover: a shop with a big padlock and a green shield\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What does SSL mean in plain language?</a></li><li><a href=\"#sec-2\">Why does the browser warn without it?</a></li><li><a href=\"#sec-3\">What the padlock next to the address guarantees, and what it does not</a></li><li><a href=\"#sec-4\">How is the certificate activated and renewed?</a></li><li><a href=\"#sec-5\">When you see the not secure warning, what should you check first?</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An SSL certificate encrypts the connection between the customer's browser and your site, so information is not read or tampered with on the way, and the site address starts with https.</li><li>Without a valid certificate, browsers show a not secure warning and most customers leave the site before buying.</li><li>Activating and renewing the certificate should be part of delivering the site from day one, and you should keep its expiry date in your calendar, like your domain and hosting.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "If you own a shop, you have probably received this message from a customer once: “Your site does not open, it says it is not secure.” The customer is not wrong. Their browser really is warning them, and the reason is almost always one thing: the site's SSL certificate either does not exist, has expired, or is not set up correctly.",
+          "t": "p"
+        },
+        {
+          "html": "The good news is that this is one of the cheapest and simplest site problems, as long as it was set up correctly from the start. First, let us understand what we are actually dealing with.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What does SSL mean in plain language?</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "When a customer fills in a form on your site, logs into their account or pays, their information travels from their browser to your site's server. If that journey is not encrypted, it is like the information being written on a postcard: on the way, anyone who gets access to it can read it.",
+          "t": "p"
+        },
+        {
+          "html": "An SSL certificate turns that postcard into a letter inside a sealed envelope. The information is encrypted before it is sent, and only your site can open it. Its visible signs are two things: the site address starts with https, not http, and a padlock is seen next to the address in the browser.",
+          "t": "p"
+        },
+        {
+          "html": "The certificate itself is a digital file issued by a trusted authority, saying that this domain really belongs to its owner and that the connection to it must be encrypted. It is like your site's identity document, with an expiry date.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why does the browser warn without it?</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Browsers changed their rule years ago: a site that moves customer information without encryption counts as unsafe. So if you have no certificate, or it has expired, the customer sees a full-page warning before entering the site and has to choose for themselves to continue despite the warning.",
+          "t": "p"
+        },
+        {
+          "html": "The reality of customer behaviour is simple: most people do not continue. Not because your site is really dangerous, but because the browser said it is dangerous and the customer has no reason to argue with the browser. For a shop whose money comes from online payment, this warning means closing the shop door on the customer, without you even knowing.",
+          "t": "p"
+        },
+        {
+          "html": "This is also why the payment gateway wants an https site before it will activate. Payment without an encrypted connection is not acceptable to the bank or the payment company.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What the padlock next to the address guarantees, and what it does not</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Here, let us clear up an important misunderstanding. The padlock next to the address says only one thing: the connection between the customer and the site is encrypted, and the domain is the same domain the certificate was issued for. That is all.",
+          "t": "p"
+        },
+        {
+          "html": "The padlock does not say:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "That the site itself is completely safe against intrusion. Site security has other layers too: updates, strong passwords, limited access and backups.",
+            "That the shop behind the site is trustworthy. A scam site can also have a certificate and show a padlock.",
+            "How customer information is kept after it reaches the server. That part depends on the settings and management of the site itself."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "So SSL is necessary, but it is not enough. See it like the lock on the shop door: without it the shop is open, but does having it alone mean everything is secure? No. That is why at dadmor we never promise complete security; security is a layered process, not a button.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">The padlock next to the address means the connection path is encrypted, not that everything behind that door is secure.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How is the certificate activated and renewed?</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Today, for most small shops, a free and automatic certificate is enough, and on most hosts it is activated with a few clicks from inside the hosting panel. Paid certificates mostly make sense for large companies and special organisational needs, not for an ordinary shop.",
+          "t": "p"
+        },
+        {
+          "html": "Check three things when the site is delivered:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Every page should open with https.</strong> Not only the home page. The product page, the cart and the customer panel should also have the padlock, and the old http address should redirect to https automatically.",
+            "<strong>Automatic renewal should be on.</strong> Certificates have expiry dates, and most of them last a few months. If automatic renewal is not set up, one morning your site wakes up with a not secure warning.",
+            "<strong>Write down the expiry date.</strong> Next to your domain and hosting dates, in your calendar. Automatic renewal sometimes stops working because hosting settings changed, and you should find out before the customer does."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "Write these three things in the project Scope and the delivery checklist, so they are part of the builder's work, not something you discover yourself later.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">When you see the not secure warning, what should you check first?</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "If a customer tells you, or you see the warning yourself, go in this order:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Check the certificate expiry date.</strong> The most common reason for the warning is the certificate running out and the renewal not happening.",
+            "<strong>See whether the warning is on every page or one specific page.</strong> Sometimes a photo or file on one page loads with an old http address, and that one item breaks the padlock on that page.",
+            "<strong>Review recent changes.</strong> Moving hosting, changing the domain or tampering with domain settings can break the certificate.",
+            "<strong>Ask the builder or hosting support in writing.</strong> Report the problem with a screenshot and the exact time, and ask them to state the cause and the solution in writing, so next time you know what had happened."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "While the warning is there, stop advertising and linking to the site. Sending a customer to a warning page both wastes advertising money and damages trust in your shop's name.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An SSL certificate encrypts the customer's connection to your site, makes the address https and removes the not secure warning from in front of the customer. Having one is a must for every shop and a prerequisite for the payment gateway, but on its own it does not create complete security. When the site is delivered, check that it is active on every page and that automatic renewal is on, put the expiry date in your calendar, and if you see a warning, check the expiry first. Lock your shop door, but remember the lock is only one of the layers of security.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are still at the decision stage, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down what your site needs, so your Brief and the rough range of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, activating the certificate, moving every page to https and automatic renewal are part of delivery and go into the written Scope. If your current site shows a warning or you are not sure about its security, dadmor's <a href=\"/en/services/penetration-testing/\">penetration testing and security review</a> establishes the real state of things.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/penetration-testing/",
+              "t": "cta",
+              "text": "Penetration testing and security review"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is the difference between a free and a paid SSL certificate?</h3><p>For encrypting the connection, both do the same job and the customer sees no difference. A paid certificate mostly gives organisational identity verification and special cover, which makes sense for large companies. For most small shops, a free certificate with automatic renewal is the right choice.</p></div><div class=\"art-faq-item\"><h3>My site has a padlock; does that mean it is completely secure?</h3><p>No. The padlock only says the connection is encrypted. The security of the site itself also depends on updates, passwords, access levels and backups. Nobody can promise complete security; risk can be reduced layer by layer, and you can be ready for incidents.</p></div><div class=\"art-faq-item\"><h3>Why do I only see the warning on some pages?</h3><p>Usually because on that page a photo, file or link loads with an old http address, and the browser counts the page as mixed. The builder should move all of the page's resources to https so the padlock is healthy on every page.</p></div><div class=\"art-faq-item\"><h3>Whose job is renewing the certificate?</h3><p>The site owner's, meaning yours, unless you have written something else in a support contract. Turn on automatic renewal and also keep the expiry date in your own calendar, so if the automatic renewal does not happen, you notice before the customer does.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/how-to-know-site-hacked/\"><span class=\"art-card-media\"><img src=\"/covers/cover-how-to-know-site-hacked-card.webp\" alt=\"Article cover: a small shop with a half-open door, a broken padlock and footprints\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How do I know if my site has been hacked? The signs and the first steps</h3><span class=\"art-card-excerpt\">Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"Article cover: a small shop with a striped awning and a large golden key\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">What are a domain and hosting? And why both must be in your name</h3><span class=\"art-card-excerpt\">Your builder stops answering the phone, and the domain turns out to be in their name. Learn domain and hosting through the shop analogy, why ownership of both must be in your name from day one, and which access to collect in full at handover.</span><span class=\"art-card-meta\"><span>3 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/website-ssl-certificate/",
+  "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/website-ssl-certificate/",
+    "fa": "https://dadmor.com/articles/website-ssl-certificate/",
+    "x-default": "https://dadmor.com/articles/website-ssl-certificate/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-10",
+      "datePublished": "2026-12-10",
+      "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
+      "headline": "What is an SSL certificate, and why does the browser say your site is not secure?",
+      "image": "https://dadmor.com/covers/cover-website-ssl-certificate.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-ssl-certificate/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For encrypting the connection, both do the same job and the customer sees no difference. A paid certificate mostly gives organisational identity verification and special cover, which makes sense for large companies. For most small shops, a free certificate with automatic renewal is the right choice."
+          },
+          "name": "What is the difference between a free and a paid SSL certificate?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The padlock only says the connection is encrypted. The security of the site itself also depends on updates, passwords, access levels and backups. Nobody can promise complete security; risk can be reduced layer by layer, and you can be ready for incidents."
+          },
+          "name": "My site has a padlock; does that mean it is completely secure?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because on that page a photo, file or link loads with an old http address, and the browser counts the page as mixed. The builder should move all of the page's resources to https so the padlock is healthy on every page."
+          },
+          "name": "Why do I only see the warning on some pages?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The site owner's, meaning yours, unless you have written something else in a support contract. Turn on automatic renewal and also keep the expiry date in your own calendar, so if the automatic renewal does not happen, you notice before the customer does."
+          },
+          "name": "Whose job is renewing the certificate?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/website-ssl-certificate/",
+          "name": "What is an SSL certificate, and why does the browser say your site is not secure?",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
+    "image": "https://dadmor.com/covers/cover-website-ssl-certificate.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "What is an SSL certificate, and why does the browser say your site is not secure? | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/website-ssl-certificate/"
+  },
+  "path": "en/articles/website-ssl-certificate/index.html",
+  "title": "What is an SSL certificate, and why does the browser say your site is not secure? | dadmor"
+}

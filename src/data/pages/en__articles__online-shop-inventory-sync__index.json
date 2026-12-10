@@ -1,0 +1,446 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Inventory management</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Sales and shop management</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Online shop inventory management: how do you stop selling items that are out of stock?</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer has placed the order, paid the money and is waiting for delivery. You search the stockroom and only then realise the last one of that item was sold yesterday in direct messages. Now you have to call, apologise and refund the money. This article is about making that call less often.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>10 December 2026</span><span aria-hidden=\"true\">·</span><span>۸ min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-online-shop-inventory-sync-card.webp\" alt=\"Article cover: a warehouse shelf with neat boxes and a shop phone\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Where the problem starts: three sales channels, one stockroom</a></li><li><a href=\"#sec-2\">Rule one: stock is recorded in only one place</a></li><li><a href=\"#sec-3\">Keep stock for every colour and size separately</a></li><li><a href=\"#sec-4\">Set a warning threshold, not zero</a></li><li><a href=\"#sec-5\">An unpaid order should not lock stock</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Most sales of out-of-stock items do not come from a messy stockroom; they come from the website, direct messages and in-person sales each keeping their own separate stock.</li><li>The solution is for stock to be recorded in only one main system, and for every sale, from any channel, to deduct from that same system at that same moment.</li><li>Set separate stock for every colour and size, a warning threshold before an item runs out, and a clear rule for unpaid orders.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "When you only sell on Instagram, stock is in your head or on a piece of paper next to your desk. The customer asks in direct messages, you look and you answer. But when a website is added, the customer buys without asking you, even at two in the morning. If the website stock does not match that piece of paper, the website sells an item you no longer have.",
+          "t": "p"
+        },
+        {
+          "html": "The good news is that solving this problem does not require a big stockroom. It requires running one simple rule from the start: stock should have only one source of truth.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Where the problem starts: three sales channels, one stockroom</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Most small shops sell from several places at the same time: the website, Instagram direct messages, the phone and sometimes a physical shop. But there is only one stockroom. If every channel keeps its own stock, sooner or later two channels will sell the last item to two customers.",
+          "t": "p"
+        },
+        {
+          "html": "Know the signs of this problem:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "After every sale in direct messages, you have to deduct the website stock by hand, and sometimes you forget.",
+            "The customer orders, and only after payment do you realise the item is out of stock.",
+            "An item is in the stockroom but the website shows it as out of stock, and you lose its sale."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "The third case is seen less often, but it costs just as much. Wrong stock both creates an unhappy customer and puts sales to sleep.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Rule one: stock is recorded in only one place</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "There should be only one main stock system. For most shops, that system is the website panel itself: every product and every variation of it has one stock number, and every paid order deducts from that number at that same moment.",
+          "t": "p"
+        },
+        {
+          "html": "Then the rule for selling in the other channels becomes this:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Sales in direct messages and by phone should also be recorded in that same system before they are final, so the stock goes down. Manual orders in the website panel exist for exactly this job.",
+            "If you sell in person, the till or the salesperson should also deduct from that same stock, not from a separate notebook.",
+            "Nobody should answer about stock from memory. The answer “we have it” should only be given when the system has said we have it."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "If your sales volume grows and you need separate stockkeeping, that is when inventory software and connecting it to the website comes in. But the basic rule does not change: one source of truth, and the other channels read from it and write to it. You should define this connection in the project Scope from the start, because adding it later to a site that was not built for it is not a simple job.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Keep stock for every colour and size separately</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A common mistake is putting one overall number on a product. For example, there are twenty of one model, but its popular size has run out and the other sizes remain. The website still shows it as in stock, and the customer orders that same sold-out size.",
+          "t": "p"
+        },
+        {
+          "html": "For every variation the customer chooses separately, set separate stock: every colour, every size, every volume. When a variation runs out, that option on the product page should become out of stock, not the whole product. This both prevents wrong orders and guides the customer to the variations that are available.",
+          "t": "p"
+        },
+        {
+          "html": "One practical note: if a variation will not be restocked, do not remove it from the page. Show it as out of stock so the customer understands it existed and has run out, and can ask you to let them know if it comes back.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Wrong stock does two kinds of damage: you sell an item you do not have, and you show an item you do have as out of stock.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Set a warning threshold, not zero</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "If you only find out when stock reaches zero, it is too late to restock. For every important item, set a warning number: when stock reaches that number, the panel or a message should tell you, so you can place the restock order.",
+          "t": "p"
+        },
+        {
+          "html": "Work the warning number out from the speed of sales. An item that sells several a day and takes a week to restock needs a higher warning. A slow-selling item needs a lower one. Review these numbers once a month, because sales speed changes with the season and with sales campaigns.",
+          "t": "p"
+        },
+        {
+          "html": "At the same time, only use a “only a few left” display on the product page when it is real. A made-up number may sell once, but it ruins the customer's trust for good.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">An unpaid order should not lock stock</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The customer puts the item in the cart, goes to the payment gateway and abandons the payment halfway. If stock was deducted from that moment, that item becomes out of stock for everyone else, even though no money was paid. During sales campaigns, this can put a best-selling item to sleep for no reason.",
+          "t": "p"
+        },
+        {
+          "html": "The right rule is this:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Stock should go down with a successful payment, not with being added to the cart.",
+            "If you give a short deadline for payment, the stock should be released automatically after that deadline ends.",
+            "Review unpaid orders every day; sometimes they are a sign of a broken payment gateway or of the customer getting confused at the payment step."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "Agree this rule with the builder before the site is built and write it in the Scope. Small details like this are the difference between an ordinary site and a site built for real selling.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Selling an out-of-stock item is usually not the stockroom's fault; it is the fault of several separate stock counts that do not talk to each other. Keep stock in one main system, record every sale from every channel there, set a separate number for every colour and size, get a warning before it reaches zero, and do not let an unpaid order lock an item. With these five rules, both the apology calls become fewer and the sales you have do not get lost.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are still at the decision stage, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down what your site needs, so your Brief and the rough range of the work become clear, and so it is clear where inventory management and connecting your sales channels sit in your project. In our <a href=\"/en/services/website-building/\">website building</a> service, the stock and order rules are fixed in a written Scope before work starts, so the site matches the way you really sell from day one.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I keep website and direct message stock as one?</h3><p>Keep stock only in the website panel, and record direct message sales as manual orders in that same panel so the stock number goes down at that same moment. If you sell a lot through direct messages, define an automatic connection or a quick recording method in the project Scope from the start.</p></div><div class=\"art-faq-item\"><h3>If an item runs out, should I delete its page or show it as out of stock?</h3><p>Show it as out of stock and keep the page. Customers who arrive from search or an old link see the page and can buy a similar product or ask you to let them know when it is restocked. Deleting the page loses both that customer and the history of that address.</p></div><div class=\"art-faq-item\"><h3>Should I show low stock on the product page?</h3><p>Only when the number is real. Showing low stock correctly helps the customer not put off their decision, but a made-up number ruins trust and the customer does not come back.</p></div><div class=\"art-faq-item\"><h3>Do I definitely need inventory software to manage stock?</h3><p>Not to start. The website panel, with separate stock for every variation and a low-stock warning, is enough for most small shops. When the number of items, the number of stockrooms or the speed of sales grows, consider inventory software and connecting it to the website as the next step.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/online-shop-inventory-sync/",
+  "description": "The customer has paid, but the item is out of stock. This article explains how to keep stock for your website, direct messages and in-person sales in one place, so you neither lose sales nor have to apologise and refund the money.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/online-shop-inventory-sync/",
+    "fa": "https://dadmor.com/articles/online-shop-inventory-sync/",
+    "x-default": "https://dadmor.com/articles/online-shop-inventory-sync/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-10",
+      "datePublished": "2026-12-10",
+      "description": "The customer has paid, but the item is out of stock. This article explains how to keep stock for your website, direct messages and in-person sales in one place, so you neither lose sales nor have to apologise and refund the money.",
+      "headline": "Online shop inventory management: how do you stop selling items that are out of stock?",
+      "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/online-shop-inventory-sync/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep stock only in the website panel, and record direct message sales as manual orders in that same panel so the stock number goes down at that same moment. If you sell a lot through direct messages, define an automatic connection or a quick recording method in the project Scope from the start."
+          },
+          "name": "How do I keep website and direct message stock as one?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show it as out of stock and keep the page. Customers who arrive from search or an old link see the page and can buy a similar product or ask you to let them know when it is restocked. Deleting the page loses both that customer and the history of that address."
+          },
+          "name": "If an item runs out, should I delete its page or show it as out of stock?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when the number is real. Showing low stock correctly helps the customer not put off their decision, but a made-up number ruins trust and the customer does not come back."
+          },
+          "name": "Should I show low stock on the product page?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not to start. The website panel, with separate stock for every variation and a low-stock warning, is enough for most small shops. When the number of items, the number of stockrooms or the speed of sales grows, consider inventory software and connecting it to the website as the next step."
+          },
+          "name": "Do I definitely need inventory software to manage stock?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/online-shop-inventory-sync/",
+          "name": "Online shop inventory management: how do you stop selling items that are out of stock?",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "The customer has paid, but the item is out of stock. This article explains how to keep stock for your website, direct messages and in-person sales in one place, so you neither lose sales nor have to apologise and refund the money.",
+    "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Online shop inventory management: how do you stop selling items that are out of stock? | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/online-shop-inventory-sync/"
+  },
+  "path": "en/articles/online-shop-inventory-sync/index.html",
+  "title": "Online shop inventory management: how do you stop selling items that are out of stock? | dadmor"
+}
