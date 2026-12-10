@@ -1,6 +1,6 @@
 /* Tool pages: the extracted blocks (page head, rules table) + the React tool
    in place of the v4 tool-layout group (which only held a noscript). */
-import type { PageData, Lang } from '../lib/site'
+import type { Block, PageData, Lang } from '../lib/site'
 import Blocks, { renderBlock } from '../components/Blocks'
 import Estimator from '../components/tools/Estimator'
 import SecurityCheck from '../components/tools/SecurityCheck'
@@ -8,8 +8,25 @@ import ServiceFinder from '../components/tools/ServiceFinder'
 
 export function EstimatorPage({ page }: { page: PageData }) {
   return (
-    <main>
+    <main className="estimator-page">
       {page.blocks.map((b, i) => {
+        if (b.t === 'group' && String(b.class || '').split(' ').includes('rule-table')) {
+          const rules = (b.blocks as Block[]) ?? []
+          const summary = String(rules[0]?.html ?? '').replace(/<[^>]+>/g, '').trim()
+          return (
+            <section key={i} className="container estimator-method">
+              <details className="estimator-method-details">
+                <summary>
+                  <span className="estimator-method-toggle" aria-hidden="true" />
+                  {summary}
+                </summary>
+                <div className="estimator-method-body">
+                  {rules.slice(1).map((rule, j) => renderBlock(rule, j, page.lang))}
+                </div>
+              </details>
+            </section>
+          )
+        }
         if (b.t === 'group' && String(b.class || '').includes('tool-layout')) {
           // Keep the group's own class (container tool-layout), dropping it
           // made the tool full-bleed and clipped at the right edge (QA FAIL).
