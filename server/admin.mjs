@@ -206,7 +206,9 @@ function notifyTelegram(sub) {
   const token = process.env.TG_BOT_TOKEN
   const chats = (process.env.TG_CHAT_IDS || '').split(',').map((item) => item.trim()).filter(Boolean)
   if (!token || chats.length === 0) return
-  const text = 'درخواست تماس جدید در دادمور\nنام: ' + sub.name + '\nایمیل: ' + sub.email + '\nخدمت: ' + sub.service + '\n\n' + sub.message
+  const contactLabel = sub.contactType === 'mobile' ? 'موبایل' : 'ایمیل'
+  const contactValue = sub.contact || sub.email || ''
+  const text = 'درخواست تماس جدید در دادمور\nنام: ' + sub.name + '\n' + contactLabel + ': ' + contactValue + '\nخدمت: ' + sub.service + '\n\n' + sub.message
   for (const chat of chats) {
     fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text }),
@@ -219,7 +221,7 @@ function inboxHtml(subs, csrf) {
   for (const sub of subs) counts[sub.status] = (counts[sub.status] || 0) + 1
   const cards = subs.map((sub) =>
     '<article class="card' + (sub.status === 'new' ? ' new' : '') + '">' +
-    '<div class="meta"><span class="name">' + escapeHtml(sub.name) + '</span><span>' + escapeHtml(sub.email) + '</span>' +
+    '<div class="meta"><span class="name">' + escapeHtml(sub.name) + '</span><span>' + escapeHtml(sub.contact || sub.email || '') + '</span>' +
     '<span>' + escapeHtml(sub.service) + '</span>' + (sub.channel ? '<span>پاسخ از راه: ' + escapeHtml(sub.channel) + '</span>' : '') +
     '<span>' + escapeHtml(faDate(sub.ts)) + '</span><span class="badge' + (sub.status === 'new' ? ' new' : '') + '">' + escapeHtml(STATUS[sub.status] || sub.status) + '</span></div>' +
     '<div class="msg">' + escapeHtml(sub.message) + '</div>' +
@@ -733,10 +735,15 @@ const server = http.createServer(async (req, res) => {
       if (fields['bot-field']) return sendJson(res, 200, { ok: true })
       const name = String(fields.name || '').trim()
       const email = String(fields.email || '').trim()
+      const contact = String(fields.contact || email).trim()
+      const isEmailContact = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)
+      const isMobileContact = /^\+?[\d\s().-]{7,20}$/.test(contact) && (contact.match(/\d/g)?.length || 0) >= 7
       const service = String(fields.service || '').trim()
       const message = String(fields.message || '').trim()
-      if (!name || !service || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return sendJson(res, 400, { ok: false, error: 'invalid' })
-      const sub = { id: crypto.randomUUID(), ts: new Date().toISOString(), name, email, service, message, channel: String(fields.channel || '').trim(), status: 'new' }
+      if (!name || !service || !message || (!isEmailContact && !isMobileContact)) return sendJson(res, 400, { ok: false, error: 'invalid' })
+      // Preserve the legacy email property for old clients and stored-record readers.
+      const contactType = isEmailContact ? 'email' : 'mobile'
+      const sub = { id: crypto.randomUUID(), ts: new Date().toISOString(), name, email: isEmailContact ? contact : '', contact, contactType, service, message, channel: String(fields.channel || '').trim(), status: 'new' }
       const list = loadSubs()
       list.unshift(sub)
       saveSubs(list)

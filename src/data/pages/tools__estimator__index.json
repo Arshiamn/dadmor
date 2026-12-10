@@ -51,25 +51,45 @@
     },
     {
       "t": "group",
-      "class": "page-head container",
+      "class": "page-head container estimator-page-head",
       "blocks": [
         {
           "t": "raw",
-          "html": "<h1>برآوردگر پروژه</h1>",
+          "html": "",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1 class=\"glitchable\">ایده‌تان را به یک Brief روشن تبدیل کنید</h1>",
           "class": "",
           "tag": "h1"
         },
         {
           "t": "p",
-          "html": "به چند سؤال جواب دهید تا یک برگه نیازسنجی بسازید: چه چیزی لازم دارید، باند تلاش کار و دلیلش، و آنچه از شما لازم است. فقط خدمت الزامی است."
+          "html": "با چند انتخاب کوتاه، نیازهای پروژه‌تان روشن می‌شود: چه چیزی لازم دارید، چه چیزی آماده است و باند تلاش چطور شکل می‌گیرد."
         },
         {
           "t": "p",
-          "html": "این یک برگه نیازسنجی است، نه قیمت و نه قول تحویل در تاریخ مشخص."
+          "html": "باند، اندازه تقریبی کار است، نه قیمت و نه تاریخ تحویل."
         },
         {
-          "t": "p",
-          "html": "پاسخ ها فقط در مرورگر شما می مانند و جایی فرستاده نمی شوند."
+          "t": "raw",
+          "html": "<div class=\"estimator-privacy\"><span class=\"estimator-privacy-check\" aria-hidden=\"true\">✓</span><p>حریم خصوصی از همین ابتدا: پاسخ‌ها فقط در مرورگر شما می‌مانند و جایی فرستاده نمی‌شوند.</p></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container estimator-step-heading",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<div class=\"estimator-step-heading-row\"><span class=\"estimator-step-count\" lang=\"en\" dir=\"ltr\">01 / 07</span><h2 class=\"glitchable\">پروژه را مرحله به مرحله تعریف کنید</h2><span class=\"estimator-step-live\">برگه نیازسنجی زنده</span></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     },

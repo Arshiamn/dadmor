@@ -3242,9 +3242,8 @@ html[lang="en"] .art-summary li::before {
 .nav-mega .mega-tool:hover { background: var(--color-primary-soft); }
 /* The homepage's own icon presentation: the marks sit BARE, no
    chip, no border, no background, in a 44px box with the 34px
-   mark, dadmor violet (primary-bright on dark, primary on light),
-   the accent dot in live green. Mirrors the homepage's
-   .service-list > .service-row > .row-icon and .tool-row .row-icon. */
+   mark. Service marks keep their individual homepage colours and
+   live-green accent dot; tool marks stay in the brand violet. */
 .nav-mega .row-icon {
   border: 0;
   border-radius: 0;
@@ -3262,6 +3261,18 @@ html[lang="en"] .art-summary li::before {
 }
 .nav-mega .row-icon [data-mark-accent] { fill: var(--color-live); stroke: none; }
 :root[data-theme="light"] .nav-mega .row-icon { color: var(--color-primary); }
+/* Keep the eight service icons in the menu in lockstep with the
+   coloured service marks elsewhere on the site. These selectors are
+   intentionally limited to service rows; the two tool icons below
+   retain the base brand-violet colour. */
+.nav-mega .mega-list > li:nth-child(1) .row-icon { color: #2979ff; }
+.nav-mega .mega-list > li:nth-child(2) .row-icon { color: #ff7eb6; }
+.nav-mega .mega-list > li:nth-child(3) .row-icon { color: #ffc94d; }
+.nav-mega .mega-list > li:nth-child(4) .row-icon { color: #6ec3ff; }
+.nav-mega .mega-list > li:nth-child(5) .row-icon { color: #00e676; }
+.nav-mega .mega-list > li:nth-child(6) .row-icon { color: #ff8a5c; }
+.nav-mega .mega-list > li:nth-child(7) .row-icon { color: #b7a6ff; }
+.nav-mega .mega-list > li:nth-child(8) .row-icon { color: #75d9c8; }
 .mega-row-main { display: block; min-width: 0; }
 .mega-row-title {
   display: block;

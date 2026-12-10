@@ -8,6 +8,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { estimatorData, faDigits, type Lang } from '../../lib/tools'
+import '../../styles/estimator.css'
 
 /* Dadmor WhatsApp for the send-brief link (public contact number). */
 const WHATSAPP_NUMBER = '989101865200'
@@ -226,25 +227,28 @@ export default function Estimator({ lang }: { lang: Lang }) {
     }
   }
 
-  const fieldset = (legend: string, children: React.ReactNode) => (
-    <fieldset>
-      <legend>{legend}</legend>
+  const fieldset = (legend: string, children: React.ReactNode, step?: number) => (
+    <fieldset className={`estimator-step${step ? ` estimator-step--${String(step).padStart(2, '0')}` : ' estimator-step--supplement'}`} data-step={step}>
+      <legend>
+        <span className="estimator-step-title">{legend}</span>
+        {step === 1 && <span className="estimator-required" aria-hidden="true">*</span>}
+      </legend>
       {children}
     </fieldset>
   )
 
   return (
-    <div className="tool-app">
+    <div className="tool-app estimator-app">
       {/* Aesthetic fix 2026-11-16: the fieldsets live in their own column
           (.tool-fields) so the brief (.tool-output) can sit beside them in
           the second .tool-layout column instead of everything stacking in
           one narrow column with the other half of the page left empty. */}
-      <div className="tool-fields">
+      <div className="tool-fields estimator-fields">
       {fieldset(
         S.title,
         <>
           {Object.keys(E.services).map((s) => (
-            <label key={s} className="radio">
+            <label key={s} className="radio estimator-option">
               <input type="radio" name="service" value={s} checked={st.service === s} onChange={() => setService(s)} />
               <span>{E.services[s].name}</span>
             </label>
@@ -255,17 +259,19 @@ export default function Estimator({ lang }: { lang: Lang }) {
             </p>
           )}
         </>,
+        1,
       )}
       {svc && st.service && (
         <>
           {fieldset(
             S.legendType,
             E.types.map((t, i) => (
-              <label key={i} className="radio">
+              <label key={i} className="radio estimator-option">
                 <input type="radio" name="type" value={String(i)} checked={st.type === String(i)} onChange={() => setSt({ ...st, type: String(i) })} />
                 <span>{t}</span>
               </label>
             )),
+            2,
           )}
           {fieldset(
             S.legendFeatures,
@@ -306,7 +312,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                   />
                 </label>
               )}
-              <label className="check">
+              <label className="check estimator-option estimator-other-toggle">
                 <input
                   type="checkbox"
                   checked={otherOpen}
@@ -331,6 +337,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                 </label>
               )}
             </>,
+            3,
           )}
           {shopSelected &&
             fieldset(
@@ -338,7 +345,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               <>
                 <p>{S.shopProductsLabel}</p>
                 {E.shopProducts?.map((p, i) => (
-                  <label key={i} className="radio">
+                  <label key={i} className="radio estimator-option">
                     <input
                       type="radio"
                       name="shopProducts"
@@ -349,7 +356,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                     <span>{p}</span>
                   </label>
                 ))}
-                <label className="check">
+                <label className="check estimator-option">
                   <input
                     type="checkbox"
                     checked={st.shopInventory}
@@ -364,8 +371,8 @@ export default function Estimator({ lang }: { lang: Lang }) {
             fieldset(
               S.legendIntegrations,
               E.integrations.map((t, ti) => (
-                <label key={ti} className="check">
-                  <input
+              <label key={ti} className="check estimator-option">
+                <input
                     type="checkbox"
                     name="integ"
                     value={String(ti)}
@@ -373,27 +380,29 @@ export default function Estimator({ lang }: { lang: Lang }) {
                     onChange={(e) => setSt({ ...st, integrations: { ...st.integrations, [ti]: e.target.checked } })}
                   />
                   <span>{t}</span>
-                </label>
-              )),
+              </label>
+            )),
+              4,
             )}
           {svc.content &&
             fieldset(
               S.legendContent,
               E.content.map((t, i) => (
-                <label key={i} className="radio">
+                <label key={i} className="radio estimator-option">
                   <input type="radio" name="content" value={String(i)} checked={st.content === String(i)} onChange={() => setSt({ ...st, content: String(i) })} />
                   <span>{t}</span>
                 </label>
               )),
+              5,
             )}
           {fieldset(
             S.legendTimeline,
             <>
-              <label className="radio">
+              <label className="radio estimator-option">
                 <input type="radio" name="timeline" value="flex" checked={st.timeline === 'flex'} onChange={() => setSt({ ...st, timeline: 'flex' })} />
                 <span>{S.flexible}</span>
               </label>
-              <label className="radio">
+              <label className="radio estimator-option">
                 <input type="radio" name="timeline" value="fixed" checked={st.timeline === 'fixed'} onChange={() => setSt({ ...st, timeline: 'fixed' })} />
                 <span>{S.fixedDate}</span>
               </label>
@@ -404,13 +413,14 @@ export default function Estimator({ lang }: { lang: Lang }) {
                 </label>
               )}
             </>,
+            6,
           )}
           {svc.security &&
             fieldset(
               S.legendSecurity,
               <>
                 {E.security.map((t, i) => (
-                  <label key={i} className="radio">
+                  <label key={i} className="radio estimator-option">
                     <input type="radio" name="security" value={String(i)} checked={st.security === String(i)} onChange={() => setSt({ ...st, security: String(i) })} />
                     <span>{t}</span>
                   </label>
@@ -426,32 +436,31 @@ export default function Estimator({ lang }: { lang: Lang }) {
                 )}
                 {st.security === 'skipped' && <p className="tool-hint">{S.securitySkipped}</p>}
               </>,
+              7,
             )}
         </>
       )}
       </div>
-      <div className="tool-output" aria-live="polite">
-        {!st.service && (
-          <>
-            <p className="brief-empty">{S.empty}</p>
-            <p className="dot-tag">
-              <span className="dot-ring dot-d0" aria-hidden="true" />
-              {S.d0}
-            </p>
-          </>
-        )}
+      <div className="tool-output estimator-brief-card" aria-live="polite">
+        <div className="estimator-brief-meta">
+          <span className="estimator-brief-index" dir="ltr">{lang === 'fa' ? 'برگه / ۰۱' : 'BRIEF / 01'}</span>
+          <span className="estimator-brief-state" data-state={!st.service ? 'empty' : inputsComplete ? 'ready' : 'working'}>
+            <span className="estimator-brief-dot" aria-hidden="true" />
+            {!st.service ? S.d0 : S.d1}
+          </span>
+        </div>
+        <h2 className="estimator-brief-heading glitchable">{S.title}</h2>
+        <p className="estimator-brief-note">
+          {st.service === 'penetration-testing' ? S.fixedScope : E.bandNote}
+        </p>
+        {!st.service && <p className="brief-empty">{S.empty}</p>}
         {/* The brief renders once a service is chosen. It used to be gated
             on `computed`, which is null for pen-test (no feat_pts), so
             pen-test showed NO brief and NO fixed-scope line at all (QA FAIL).
             The band section itself still needs computed (non-pen-test only). */}
         {st.service && svc && (
           <>
-            <p className="dot-tag">
-              <span className={`dot-ring ${inputsComplete ? 'dot-d2' : 'dot-d1'}`} aria-hidden="true" />
-              {inputsComplete ? S.d2 : S.d1}
-            </p>
             <div className="brief-output">
-              <h3 className="glitchable">{S.title}</h3>
               <p>
                 {S.service}: {st.service === 'not-sure' ? S.serviceTbd : svc.name}
               </p>
@@ -523,7 +532,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               >
                 {S.clearAll}
               </button>
-              <Link className="btn btn-ghost btn-small" to={S.contactUrl}>
+              <Link className="btn btn-primary btn-small" to={S.contactUrl}>
                 {S.sendBrief}
               </Link>
               <a

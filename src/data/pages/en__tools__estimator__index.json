@@ -51,25 +51,45 @@
     },
     {
       "t": "group",
-      "class": "page-head container",
+      "class": "page-head container estimator-page-head",
       "blocks": [
         {
           "t": "raw",
-          "html": "<h1>Project estimator</h1>",
+          "html": "",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1 class=\"glitchable\">Turn your idea into a clear Brief</h1>",
           "class": "",
           "tag": "h1"
         },
         {
           "t": "p",
-          "html": "Answer a few questions to build a scoped brief: what you need, the effort band and why, and what we need from you. Only the service is required."
+          "html": "A few short choices clarify what your project needs, what is already ready and how its effort band is shaped."
         },
         {
           "t": "p",
-          "html": "This is a scoped brief, not a quote and not a delivery-date promise."
+          "html": "The band is a rough size of the work, not a price or delivery date."
         },
         {
-          "t": "p",
-          "html": "Your answers stay in your browser and are not sent anywhere."
+          "t": "raw",
+          "html": "<div class=\"estimator-privacy\"><span class=\"estimator-privacy-check\" aria-hidden=\"true\">✓</span><p>Privacy from the start: your answers stay in your browser and are never sent anywhere.</p></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container estimator-step-heading",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<div class=\"estimator-step-heading-row\"><span class=\"estimator-step-count\" lang=\"en\" dir=\"ltr\">01 / 07</span><h2 class=\"glitchable\">Define the project, one step at a time</h2><span class=\"estimator-step-live\">Live Brief</span></div>",
+          "class": "",
+          "tag": "div"
         }
       ]
     },
