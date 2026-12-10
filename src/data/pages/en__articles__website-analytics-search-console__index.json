@@ -1,0 +1,444 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Analytics and Search Console</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">After your site launches</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">Your site is live, and orders do come in now and then, but if someone asks how many people visited last month and how many of them bought, you have no answer. Without those numbers, every decision about the site is a guess: should you advertise or not, which product should you put first, is the site even working at all? This article introduces the tools for seeing those numbers, from zero.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>10 December 2026</span><span aria-hidden=\"true\">·</span><span>۸ min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-website-analytics-search-console-card.webp\" alt=\"Article cover: a magnifying glass over a rising chart beside a shop\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Two free Google tools, two different questions</a></li><li><a href=\"#sec-2\">Google Analytics: what happens inside the site</a></li><li><a href=\"#sec-3\">Search Console: how Google sees your site</a></li><li><a href=\"#sec-4\">Ownership of the accounts must stay with you</a></li><li><a href=\"#sec-5\">Every week, look at only these three numbers</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Google Analytics tells you what the visitor did inside the site, and Search Console tells you how you appeared in Google search results. The two complete each other; they do not replace each other.</li><li>Both tools are free, and installing them is the site builder's job, but their accounts must be created with your own email so your business statistics stay with you.</li><li>You do not need to become a specialist. Once a week, look at three numbers: how many people came, where they came from, and how many bought or reached the cart.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Most shop owners, after taking delivery of their site, see only one thing: the orders that come in. If orders drop, they do not know where the problem is. Has traffic dropped? Is there traffic, but the customer gives up on the product page? Does the customer even come from Google, or from Instagram? Each of these has a different cure, and without numbers, every cure is a guess.",
+          "t": "p"
+        },
+        {
+          "html": "The good news is that seeing these numbers needs neither money nor technical knowledge. Google has two free tools built exactly for this, and most sites have either not installed them, or installed them with the account in the builder's hands, so the shop owner has never seen a single number. This article explains both with a shop example.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Two free Google tools, two different questions</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Imagine you have a physical shop. There are two things you would like to know: first, how many people walked past the shop and saw your sign; second, how many came in, what they picked up and looked at, and how many bought and left.",
+          "t": "p"
+        },
+        {
+          "html": "Search Console (Google Search Console) answers the first question: in Google search, for which words your site was shown, how many people saw it, and how many clicked on it. Google Analytics answers the second question: where the person who entered the site came from, which pages they saw, where they gave up, and whether they bought or not.",
+          "t": "p"
+        },
+        {
+          "html": "A common mistake is installing only one of the two. With Search Console alone, you do not learn why the customer does not buy inside the site. With Analytics alone, you do not learn for which word you appear in Google and where you are missing an opportunity. The two together build the complete picture.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Google Analytics: what happens inside the site</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Analytics is a small piece of code that the site builder puts on every page, and from that day it records visitor behaviour as statistics. It does not show anyone's name or personal details; it shows numbers and paths. The things that matter for a shop owner:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>How many people came, and from where:</strong> from Google, from Instagram, from a direct link, or from an ad. If most of your sales come from Instagram and Google has almost no share, that one number sets the direction of your next work.",
+            "<strong>Which pages get seen:</strong> sometimes a product you would never expect is the most visited page on the site, and that is the best place to introduce your other products.",
+            "<strong>Where the customer gives up:</strong> how many saw the product, how many added it to the cart, how many went to payment, and how many finished the purchase. If the main drop-off is on the payment page, the problem is not the product; it is that page."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "One important note: Analytics starts counting from the day it is installed and has no past. Every day its installation is postponed, that day's statistics are lost forever. That is why installing it must be part of the site handover day's work, not a job for later.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Search Console: how Google sees your site</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Search Console is Google's official panel for site owners. You register your site there and confirm its ownership, and from then on Google reports directly to you:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>For which words you have been seen:</strong> sometimes the customer finds you with a word you yourself never thought of. Those very words are the best guide for writing your next page and article.",
+            "<strong>How many times you were seen and how many clicks you got:</strong> if a page is seen a lot but gets no clicks, the problem is the title and description shown in Google results, not the page itself.",
+            "<strong>Technical errors:</strong> pages Google could not read, deleted pages that still have links, and mobile display problems are all reported in this same panel."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "Let us clear up one misunderstanding right here: Search Console does not guarantee any rank or position, and no tool gives such a guarantee either. Its job is reporting, not promising. Its value is that instead of guessing, you hear from Google itself what state your site is in in search.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Your site statistics are the memory of your business. If their account is in someone else's hands, when that person leaves, your shop's memory leaves too.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Ownership of the accounts must stay with you</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "This section is the same story as the domain and the hosting, this time for statistics. If Analytics and Search Console were created with the builder's email, the day you change builders, the history of your business statistics goes with them and you start from zero.",
+          "t": "p"
+        },
+        {
+          "html": "The rule is simple: the account for both tools should be created with your own work email, and the builder added to it as a user, not the owner. At site handover, check these:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "You log in to Analytics and Search Console with your own email and see your site.",
+            "In Search Console, your role is Owner, not just a user.",
+            "The sitemap file is registered in Search Console and no serious error is reported.",
+            "In Analytics, purchases and add-to-cart actions are recorded as events, so you can see the sales number and the cart drop-off."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "These same four items can be written in the project Scope as part of the handover, so their status is clear from the start.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Every week, look at only these three numbers</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "There is no need to wander through the panels every day; daily numbers for a small shop are more noise than information. Once a week, say on Saturday morning, answer these three questions:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>How many people came?</strong> Compare this week's visitor number with last week's. Small ups and downs are normal; a sudden, lasting drop means something has gone wrong somewhere and you should check Search Console for errors.",
+            "<strong>Where did they come from?</strong> The share of Google, Instagram and the rest. If you have put time and money into advertising or content, its effect should be visible right here; if it is not visible, question whether to continue it.",
+            "<strong>How many bought or reached the cart?</strong> The ratio of purchases to visits is the shop's most important number. High traffic and low purchases mean the problem is inside the site: the price, the photos, the product description, or a difficult payment. Low traffic and a good purchase ratio mean the site is doing its job and the problem is bringing people in."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "These three numbers turn most of a shop's monthly decisions from guesses into decisions. The rest of the reports are for when you have a specific question.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Analytics shows the inside of the site, Search Console shows how you appear in Google, and both are free. Installing them is handover day work, their accounts must be with your own email, and reading them once a week with three numbers is enough. A site whose statistics you cannot see is like a shop where you know neither how many people entered nor why they left. First look, then decide.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are just ordering your site, use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down the features, so the Brief becomes clear, and bring the installation of Analytics and Search Console under your own account into the written Scope. In our <a href=\"/en/services/website-building/\">website building</a> service, these two tools are installed and tested under your own email from handover day, so you see your shop's numbers from the very first week.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Do Analytics and Search Console cost money?</h3><p>No, both are official, free Google tools, and for small and medium shops the free version is enough. The only cost you may see is the fee for the initial installation and setup, which counts as part of the site handover work and is better written in the Scope from the start.</p></div><div class=\"art-faq-item\"><h3>My site has been live for months but these tools are not installed. Is it too late?</h3><p>No, but past statistics cannot be brought back; counting starts from the installation day. After registration, Search Console also shows some limited data from before, but Analytics only has from the installation day onward. Every day it is postponed is one more day of statistics lost. Install them this week.</p></div><div class=\"art-faq-item\"><h3>The builder says they will report the statistics themselves. Is that not enough?</h3><p>Getting reports is good, but it does not replace your own access. If the account is in the builder's hands, when you change builders you lose the statistics history, and you cannot check the report's accuracy yourself either. Let the account be with your email, the builder a user on it, and still get reports from them; all three together are doable.</p></div><div class=\"art-faq-item\"><h3>My visitor number is low. Does that mean the site is broken?</h3><p>Not necessarily. First see where the traffic comes from and what the purchase-to-visit ratio is. It is normal for a new shop to get little traffic from Google and for most of its customers to come from Instagram. What matters is seeing the week-by-week trend and knowing whether the problem is bringing people in or turning visits into purchases; the cures for the two are completely different.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-not-indexed-google/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-not-indexed-google-card.webp\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">Why is my site not showing on Google? From checking to requesting indexing</h3><span class=\"art-card-excerpt\">The site is up, you type its name into Google, and nothing comes up. This guide helps you use Google's own tools to find which stage the page is stuck at, and how to request indexing after fixing the problem.</span><span class=\"art-card-meta\"><span>6 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/website-analytics-search-console/",
+  "description": "You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google Analytics and Search Console differ, why their ownership must stay with you, and which three numbers to look at every week.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/website-analytics-search-console/",
+    "fa": "https://dadmor.com/articles/website-analytics-search-console/",
+    "x-default": "https://dadmor.com/articles/website-analytics-search-console/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-10",
+      "datePublished": "2026-12-10",
+      "description": "You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google Analytics and Search Console differ, why their ownership must stay with you, and which three numbers to look at every week.",
+      "headline": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
+      "image": "https://dadmor.com/covers/cover-website-analytics-search-console.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-analytics-search-console/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, both are official, free Google tools, and for small and medium shops the free version is enough. The only cost you may see is the fee for the initial installation and setup, which counts as part of the site handover work and is better written in the Scope from the start."
+          },
+          "name": "Do Analytics and Search Console cost money?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, but past statistics cannot be brought back; counting starts from the installation day. After registration, Search Console also shows some limited data from before, but Analytics only has from the installation day onward. Every day it is postponed is one more day of statistics lost. Install them this week."
+          },
+          "name": "My site has been live for months but these tools are not installed. Is it too late?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Getting reports is good, but it does not replace your own access. If the account is in the builder's hands, when you change builders you lose the statistics history, and you cannot check the report's accuracy yourself either. Let the account be with your email, the builder a user on it, and still get reports from them; all three together are doable."
+          },
+          "name": "The builder says they will report the statistics themselves. Is that not enough?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. First see where the traffic comes from and what the purchase-to-visit ratio is. It is normal for a new shop to get little traffic from Google and for most of its customers to come from Instagram. What matters is seeing the week-by-week trend and knowing whether the problem is bringing people in or turning visits into purchases; the cures for the two are completely different."
+          },
+          "name": "My visitor number is low. Does that mean the site is broken?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/website-analytics-search-console/",
+          "name": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google Analytics and Search Console differ, why their ownership must stay with you, and which three numbers to look at every week.",
+    "image": "https://dadmor.com/covers/cover-website-analytics-search-console.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/website-analytics-search-console/"
+  },
+  "path": "en/articles/website-analytics-search-console/index.html",
+  "title": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners | dadmor"
+}
