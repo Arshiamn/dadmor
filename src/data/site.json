@@ -638,6 +638,13 @@
       "hero": false
     },
     {
+      "path": "articles/web-design-contract/index.html",
+      "lang": "fa",
+      "title": "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/order-tracking-page/index.html",
       "lang": "fa",
       "title": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟ | dadmor",
@@ -816,6 +823,13 @@
       "path": "en/articles/abandoned-cart/index.html",
       "lang": "en",
       "title": "How do I win back abandoned carts?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/web-design-contract/index.html",
+      "lang": "en",
+      "title": "How do I read a web design contract before signing?",
       "blocks": 16,
       "hero": false
     },

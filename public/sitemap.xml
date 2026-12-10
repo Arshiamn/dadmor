@@ -928,4 +928,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/articles/order-tracking-page/" />
     <lastmod>2026-12-10</lastmod>
   </url>
+  <url>
+    <loc>https://dadmor.com/articles/abandoned-cart/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/articles/abandoned-cart/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/articles/abandoned-cart/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/articles/abandoned-cart/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/en/articles/abandoned-cart/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/articles/abandoned-cart/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/articles/abandoned-cart/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/articles/abandoned-cart/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/articles/web-design-contract/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/articles/web-design-contract/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/articles/web-design-contract/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/articles/web-design-contract/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://dadmor.com/en/articles/web-design-contract/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://dadmor.com/articles/web-design-contract/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dadmor.com/en/articles/web-design-contract/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dadmor.com/articles/web-design-contract/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>

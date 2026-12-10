@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/web-design-contract/",
+      cover: "/covers/cover-contract-card.webp",
+      alt: "کاور مقاله: قرارداد و قلم با ذره بین",
+      category: "قرارداد و همکاری",
+      title: "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟",
+      excerpt: "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟ محدوده کار، زمان بندی، پرداخت مرحله ای، مالکیت و پشتیبانی بعد از تحویل؛ راهنمای عمومی، نه مشاوره حقوقی.",
+      date: "۱۹ آذر ۱۴۰۵",
+      read: "۱۰ دقیقه خواندن",
+    },
+    {
       href: "/articles/order-tracking-page/",
       cover: "/covers/cover-order-tracking-page-card.webp",
       alt: "کاور مقاله: بسته پستی و مسیر نقطه چین تا خانه",
@@ -426,6 +436,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/web-design-contract/",
+      cover: "/covers/cover-contract-card.webp",
+      alt: "Article cover: a contract and pen with a magnifying glass",
+      category: "Contracts and working together",
+      title: "How do I read a web design contract before signing?",
+      excerpt: "How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery, a general guide, not legal advice.",
+      date: "10 December 2026",
+      read: "10 min read",
+    },
     {
       href: "/en/articles/order-tracking-page/",
       cover: "/covers/cover-order-tracking-page-card.webp",
