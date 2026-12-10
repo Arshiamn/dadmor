@@ -114,19 +114,12 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
         {brandHtml && <p className="hero-brandline" dangerouslySetInnerHTML={{ __html: brandHtml }} />}
       </div>
       <div className="hero-lion">
-        {/* Direction 1 (2026-12-09): confined radial halo + thin SVG wave,
-            both limited to the lion area (behind the lion-stack, z-index 0),
-            never under the headline or buttons. The wave path draws once in
-            900ms (stroke-dashoffset, pathLength normalised) then stays
-            static; reduced-motion shows it fully drawn at once (v5.css). */}
+        {/* Direction 1 (2026-12-09): confined radial halo, limited to
+            the lion area (behind the lion-stack, z-index 0), never under
+            the headline or buttons. The thin SVG wave was removed
+            2026-12-10: on a phone it crossed the lion's face at muzzle
+            height and read as a mustache. */}
         <span className="hero-halo" aria-hidden="true" />
-        <svg className="hero-wave" aria-hidden="true" viewBox="0 0 360 120" preserveAspectRatio="none">
-          <path
-            className="hero-wave-path"
-            d="M4 62 C 64 22, 124 102, 184 62 C 244 22, 304 102, 356 62"
-            pathLength={100}
-          />
-        </svg>
         <div className="lion-stack">
           <HeroLion density="d3" breathing label={lang === 'fa' ? 'شیر دادمور، ساخته از نقطه ها' : 'The dadmor lion, made of dots'} />
         </div>
