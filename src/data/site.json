@@ -638,6 +638,34 @@
       "hero": false
     },
     {
+      "path": "articles/order-tracking-page/index.html",
+      "lang": "fa",
+      "title": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/website-analytics-search-console/index.html",
+      "lang": "fa",
+      "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/website-ssl-certificate/index.html",
+      "lang": "fa",
+      "title": "گواهی SSL چیست و چرا مرورگر می‌گوید سایتتان امن نیست؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/online-shop-inventory-sync/index.html",
+      "lang": "fa",
+      "title": "مدیریت موجودی انبار فروشگاه اینترنتی: چطور جلوی فروش کالای تمام‌شده را بگیریم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/instagram-vs-website/index.html",
       "lang": "fa",
       "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت نیاز دارد | dadmor",
@@ -788,6 +816,34 @@
       "path": "en/articles/abandoned-cart/index.html",
       "lang": "en",
       "title": "How do I win back abandoned carts?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/order-tracking-page/index.html",
+      "lang": "en",
+      "title": "The order tracking page in an online shop: how can customers check their own order status?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/website-analytics-search-console/index.html",
+      "lang": "en",
+      "title": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/website-ssl-certificate/index.html",
+      "lang": "en",
+      "title": "What is an SSL certificate, and why does the browser say your site is not secure?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/online-shop-inventory-sync/index.html",
+      "lang": "en",
+      "title": "Online shop inventory management: how do you stop selling items that are out of stock?",
       "blocks": 16,
       "hero": false
     },
