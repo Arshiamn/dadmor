@@ -13,7 +13,7 @@
    build resolves '#page-impls' to impls-sync.ts (see vite.config.ts). */
 import type { ComponentType } from 'react'
 
-export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services'
+export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services' | 'contact'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type AnyComponent = ComponentType<any>
@@ -30,6 +30,8 @@ function load(kind: PageKind): Promise<AnyComponent> {
       let comp: AnyComponent
       if (kind === 'home') {
         comp = (await import('./Home')).default
+      } else if (kind === 'contact') {
+        comp = (await import('./ContactWorld')).default
       } else if (kind === 'estimator' || kind === 'security' || kind === 'services') {
         const m = await import('./ToolPage')
         comp = kind === 'estimator' ? m.EstimatorPage : kind === 'security' ? m.SecurityPage : m.ServicesPage

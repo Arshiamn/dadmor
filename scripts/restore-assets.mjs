@@ -7,11 +7,9 @@
  * restores to <path>). A fresh clone is fully self-contained: running
  * this script decodes each copy into place, with no network needed.
  *
- * Files that already exist and still match their repo copy are
- * skipped, so on a normal day this is a fast no-op. A file whose
- * content was replaced in the repo is refreshed in place, which is
- * how an existing checkout picks up a replaced image with nothing
- * more than git pull + npm run dev.
+ * Existing tracked files always win over a potentially older backup.
+ * Missing files and stale untracked restored assets are decoded from
+ * the bundled copies automatically.
  *
  * package.json wires this file as the `predev` hook, so it runs
  * automatically before Vite starts. It can also be run directly
@@ -19,6 +17,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
+import { execFileSync } from 'node:child_process'
 
 const root = process.cwd()
 const copiesDir = path.join(root, 'assets-b64')
@@ -100,8 +99,16 @@ function restoreFromRepoCopy(copyPath, dest) {
 /** Restore every repo copy that is missing or stale on disk. */
 export function ensureAssets() {
   const copies = listCopies()
+  let tracked = null
+  try {
+    tracked = new Set(execFileSync('git', ['ls-files', '-z'], { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean))
+  } catch {
+    // If Git is unavailable, never overwrite any existing file.
+  }
   const stale = copies.filter((copyPath) => {
     const rel = path.relative(copiesDir, copyPath).slice(0, -'.b64'.length)
+    const gitPath = rel.split(path.sep).join('/')
+    if (fs.existsSync(path.join(root, rel)) && (!tracked || tracked.has(gitPath))) return false
     return needsRestore(copyPath, path.join(root, rel))
   })
   if (stale.length === 0) {

@@ -277,23 +277,14 @@ html[lang="en"] .dot-tag, html[lang="en"] .hero-eyebrow { letter-spacing: 0.02em
   }
 }
 
-/* Theme change, Direction 1 (2026-12-09): a circular View Transition
-   reveal from the toggle button (App.tsx toggleTheme), replacing the
-   2026-12-08 ink-bleed port (html2canvas snapshots + WebGL2 shader,
-   src/lib/ink-bleed/, deleted with its .ink-canvas / html.ink-freeze /
-   .ink-toggle-ghost rules here). The reveal is a clip-path circle on
-   ::view-transition-new(root), applied by WAAPI at transition ready
-   time (600ms, ease-out), so nothing here sets it. html.theme-vt
-   scopes the old/new animation:none rules to this transition only,
-   so the FA<->EN cross-document transition above is untouched. The
-   wave is NOT deleted: it is preserved verbatim in
-   src/styles/wave-theme-transition.preserved.css. */
-html.theme-vt::view-transition-old(root),
-html.theme-vt::view-transition-new(root) {
-  animation: none;
-}
+/* Theme change, ink rebuild (2026-12-10): the visible effect is a 2D
+   canvas ink overlay (src/lib/ink-overlay.ts, started from App.tsx
+   toggleTheme), not a View Transition: the circular clip-path reveal
+   from Direction 1 (2026-12-09) is gone, and the html.theme-vt
+   animation:none rules went with it. The wave is NOT deleted: it is
+   preserved verbatim in src/styles/wave-theme-transition.preserved.css. */
 
-/* CSS fallback transition (no WebGL2, ?gl=0, snapshots not ready).
+/* CSS fallback transition (no 2D canvas for the ink overlay).
    Only applied for the duration of a flip so it never leaks into
    snapshots. Scroll-reveal elements are excluded (2026-12-09): the
    old `*` rule replaced EVERY transition with colour-only ones, so

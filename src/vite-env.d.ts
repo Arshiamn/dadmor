@@ -13,7 +13,7 @@ declare module 'virtual:dadmor-pages-manifest' {
    first render. */
 declare module '#page-impls' {
   import type { ComponentType } from 'react'
-  export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services'
+  export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services' | 'contact'
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   export function getCachedPageComponent(kind: PageKind): ComponentType<any> | null
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

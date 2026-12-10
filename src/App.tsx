@@ -17,6 +17,7 @@ import { getLenis } from './lib/lenis-ref'
 import { useWorkGalleries } from './lib/work-gallery'
 import { Header, Footer } from './components/Chrome'
 import Cursor from './components/Cursor'
+import { startInkTransition, type InkTransition } from './lib/ink-overlay'
 import { getCachedPageComponent, loadPageComponent, type PageKind } from './pages/registry'
 
 type Theme = 'dark' | 'light'
@@ -135,6 +136,7 @@ function Shell() {
   const isEstimator = route.endsWith('/tools/estimator/')
   const isSecurity = route.endsWith('/tools/security-check/')
   const isServices = route === '/services/' || route === '/en/services/'
+  const isContact = route === '/contact/' || route === '/en/contact/'
   const kind: PageKind = !meta
     ? 'notfound'
     : isHome
@@ -145,7 +147,9 @@ function Shell() {
           ? 'security'
           : isServices
             ? 'services'
-            : 'page'
+            : isContact
+              ? 'contact'
+              : 'page'
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [PageComp, setPageComp] = useState<ComponentType<any> | null>(() => getCachedPageComponent(kind))
   useEffect(() => {
@@ -212,20 +216,25 @@ function Shell() {
     scrollToTopImmediate()
   }, [loc.pathname, loc.hash, lang, meta])
 
-  // 2026-12-09 (Direction 1): the theme change is a circular View
-  // Transition reveal from the toggle button, replacing the ink-bleed
-  // port (2026-12-08). The ink module (src/lib/ink-bleed/, html2canvas
-  // snapshots + GSAP shader morph) is deleted: it replayed stale
-  // snapshots (a menu open at capture time replayed through the whole
-  // morph) and its captures froze the main thread on every scroll.
-  // A View Transition takes no snapshots at all, so neither failure
-  // mode exists any more. History: the owner first had a wave spreading
-  // from the toggle icon (v30/v32, 'the wave animation of the colour
-  // change MUST be there'); v31 removed it (instant swap) because the
-  // View Transition snapshot of the WebGL canvas froze the page and iOS
-  // Safari reloaded it. The WebGL aurora is gone now (Direction 1), so
-  // the snapshot is plain DOM again. The wave itself is NOT deleted: it
-  // is preserved verbatim in src/styles/wave-theme-transition.preserved.css.
+  // 2026-12-10 (ink rebuild): the theme change is an ink spread from
+  // the toggle button, rebuilt on a 2D canvas with no snapshot of the
+  // page and no WebGL2 (src/lib/ink-overlay.ts). The look is the
+  // 2026-12-08 ink-bleed port's (warped-fbm blob, lobes, tendrils,
+  // fibre edge, pigment rim), the mechanism is new: a fullscreen
+  // overlay of the new theme's background colour spreads for 400 ms,
+  // the live DOM flips theme exactly at the midpoint under the fully
+  // opaque overlay, and the overlay fades out over 400 ms. Total
+  // 800 ms, starting the instant the toggle is clicked. History: the
+  // old port morphed between two html2canvas snapshots in a WebGL2
+  // shader; its captures froze the main thread, replayed stale
+  // transient UI, left the page half-themed, and did nothing visible
+  // for ~0.9 s, so Direction 1 (2026-12-09) deleted it and put a
+  // circular View Transition reveal in its place. The circle is now
+  // replaced by the ink overlay, which is the only visible effect;
+  // there is no View Transition in the theme flip any more, so no
+  // snapshot is ever taken and iPhone Safari needs nothing special.
+  // The wave itself is NOT deleted: it is preserved verbatim in
+  // src/styles/wave-theme-transition.preserved.css.
   // v33: double-click race fix, the 1500/2000ms timers were never
   // stored or cleared, so toggling twice within ~2s let the FIRST
   // toggle's safety net fire after the second toggle and revert the
@@ -233,28 +242,27 @@ function Shell() {
   // latest toggle's safety net can run. The `next` theme is read from
   // the live DOM attribute (set synchronously by apply()), not from
   // React state, so rapid clicks can never compute a stale target.
-  // v34 (2026-12-04): second-click jump fix, kept for the View
-  // Transition. A click landing while a reveal is running must NOT
-  // start a second view transition: the browser tears the running
-  // transition down the instant the new one starts, flashes the bare
-  // intermediate theme until the new transition is ready, then
-  // restarts the reveal from zero, the visible "jump". Now a
-  // mid-reveal click only flips a pending flag; when the running
-  // reveal settles, one queued toggle runs with its own full reveal.
-  // settleVt also clears the timers, so a late safety net can never
-  // act after a normal settle.
+  // v34 (2026-12-04): second-click jump fix, kept for the ink
+  // overlay. A click landing while ink is spreading must NOT start a
+  // second overlay: the running spread would be torn down mid-flight
+  // and the theme would flash bare until the new spread is ready.
+  // Now a mid-spread click only flips a pending flag; when the
+  // running spread settles, one queued toggle runs with its own full
+  // ink spread. settleFlip also clears the timers, so a late safety
+  // net can never act after a normal settle.
   const themeTimers = useRef<ReturnType<typeof setTimeout>[]>([])
-  const themeVtInFlight = useRef(false)
+  const themeFlipInFlight = useRef(false)
   const themeFlipPending = useRef(false)
-  const themeVtGen = useRef(0)
+  const themeFlipGen = useRef(0)
+  const inkCtl = useRef<InkTransition | null>(null)
   const toggleTheme = () => {
-    if (themeVtInFlight.current) {
+    if (themeFlipInFlight.current) {
       themeFlipPending.current = !themeFlipPending.current
       return
     }
     // Close transient UI (mobile menu / mega panel / search) before the
     // flip (2026-12-09 hero bug fix). The header listens for this event;
-    // closing first keeps the menu from covering the reveal.
+    // closing first keeps the menu from covering the ink spread.
     window.dispatchEvent(new CustomEvent('dadmor:close-transient-ui'))
     const current: Theme =
       document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'
@@ -272,7 +280,7 @@ function Shell() {
       apply()
       return
     }
-    // Circular reveal origin: the toggle button itself (its centre, in
+    // Ink spread origin: the toggle button itself (its centre, in
     // viewport px), like the old wave that spread from the toggle icon.
     // Falls back to the viewport centre if the button is not found.
     const toggleBtn = document.querySelector('.theme-toggle')
@@ -287,13 +295,13 @@ function Shell() {
     // generation counter keeps a stale settle / safety net from acting
     // on a newer transition. Every timer below re-checks the generation
     // before acting.
-    const vtGen = ++themeVtGen.current
-    themeVtInFlight.current = true
-    const settleVt = () => {
-      if (themeVtGen.current !== vtGen) return
+    const flipGen = ++themeFlipGen.current
+    themeFlipInFlight.current = true
+    const settleFlip = () => {
+      if (themeFlipGen.current !== flipGen) return
       themeTimers.current.forEach(clearTimeout)
       themeTimers.current = []
-      themeVtInFlight.current = false
+      themeFlipInFlight.current = false
       if (themeFlipPending.current) {
         themeFlipPending.current = false
         toggleTheme()
@@ -305,88 +313,40 @@ function Shell() {
     themeTimers.current = []
     themeTimers.current.push(
       window.setTimeout(() => {
-        // 1500ms safety net: if the transition's finished promise
-        // somehow never resolves, release the guard here so the toggle
-        // can never get stuck. Bumping the generation invalidates a
-        // reveal that has not started yet.
-        if (themeVtGen.current !== vtGen) return
-        themeVtGen.current++
+        // 1500ms safety net: if the ink spread somehow never settles,
+        // release the guard here so the toggle can never get stuck.
+        // Bumping the generation invalidates a spread that has not
+        // settled yet.
+        if (themeFlipGen.current !== flipGen) return
+        themeFlipGen.current++
+        inkCtl.current?.cancel()
+        inkCtl.current = null
         if (document.documentElement.getAttribute('data-theme') !== next) apply()
-        document.documentElement.classList.remove('theme-vt', 'theme-fade')
-        themeVtInFlight.current = false
+        document.documentElement.classList.remove('theme-fade')
+        themeFlipInFlight.current = false
         if (themeFlipPending.current) {
           themeFlipPending.current = false
           toggleTheme()
         }
       }, 1500),
     )
-    const doc = document as Document & {
-      startViewTransition?: (update: () => void) => {
-        ready: Promise<void>
-        finished: Promise<void>
-        updateCallbackDone: Promise<void>
-      }
-    }
-    if (typeof doc.startViewTransition === 'function') {
-      const root = document.documentElement
-      // html.theme-vt scopes the old/new animation:none rules in
-      // legacy.css to this transition only, so the FA<->EN
-      // cross-document transition is untouched.
-      root.classList.add('theme-vt')
-      let transition: { ready: Promise<void>; finished: Promise<void> }
-      try {
-        transition = doc.startViewTransition(() => {
-          apply()
-        })
-      } catch {
-        // Never leave the in-flight guard stuck on the error path.
-        root.classList.remove('theme-vt')
-        themeTimers.current.forEach(clearTimeout)
-        themeTimers.current = []
-        themeVtGen.current++
-        themeVtInFlight.current = false
-        themeFlipPending.current = false
-        apply()
-        return
-      }
-      // Circular reveal on the new snapshot, expanding from the toggle
-      // button to cover the viewport (600ms, ease-out). The old
-      // snapshot holds still underneath (animation: none via
-      // html.theme-vt), so the new theme spreads as a growing circle.
-      transition.ready
-        .then(() => {
-          if (themeVtGen.current !== vtGen) return
-          const maxR = Math.hypot(
-            Math.max(origin.x, window.innerWidth - origin.x),
-            Math.max(origin.y, window.innerHeight - origin.y),
-          )
-          root.animate(
-            {
-              clipPath: [
-                `circle(0px at ${origin.x}px ${origin.y}px)`,
-                `circle(${Math.ceil(maxR)}px at ${origin.x}px ${origin.y}px)`,
-              ],
-            },
-            {
-              duration: 600,
-              easing: 'ease-out',
-              pseudoElement: '::view-transition-new(root)',
-            },
-          )
-        })
-        .catch(() => {})
-      transition.finished
-        .then(() => {
-          root.classList.remove('theme-vt')
-          settleVt()
-        })
-        .catch(() => {
-          root.classList.remove('theme-vt')
-          settleVt()
-        })
+    // Ink overlay: the only visible effect. The flip happens exactly
+    // at the midpoint of the 800ms animation, under the fully opaque
+    // overlay, and the overlay fades onto the flipped page.
+    const ink = startInkTransition({
+      origin,
+      to: next,
+      onFlip: apply,
+      onDone: () => {
+        inkCtl.current = null
+        settleFlip()
+      },
+    })
+    if (ink) {
+      inkCtl.current = ink
       return
     }
-    // No View Transition: the 0.45s CSS colour fade (html.theme-fade,
+    // No 2D canvas: the 0.45s CSS colour fade (html.theme-fade,
     // legacy.css). Reduced motion never reaches here (instant apply
     // above).
     const root = document.documentElement
@@ -394,7 +354,7 @@ function Shell() {
     apply()
     window.setTimeout(() => {
       root.classList.remove('theme-fade')
-      settleVt()
+      settleFlip()
     }, 480)
   }
 

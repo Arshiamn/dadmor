@@ -59,10 +59,11 @@
          and loads with defer. -->
     <script>
       (function () {
+        if (['localhost', '127.0.0.1', '::1'].includes(location.hostname)) return
         var loaded = false
         function loadTrackers() {
           if (loaded) return
-          loaded = true
+          loaded = true;
           (function(c,l,a,r,i,t,y){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -78,7 +79,6 @@
         else window.addEventListener('load', loadTrackers)
       })();
     </script>
-    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a727ec81fa34a42bfad7d82770f086e"}'></script><!-- End Cloudflare Web Analytics -->
   </head>
   <body>
     <div id="root"></div>

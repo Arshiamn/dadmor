@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">Dadmor contact world</title><desc id="desc">An atmospheric isometric island, traced by a luminous path toward a small beacon, with a small route-link marker as a guide.</desc>
+<defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#11101f"/><stop offset="1" stop-color="#090912"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#6552c8" stop-opacity=".26"/><stop offset="1" stop-color="#6552c8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="top" x2=".83" y2="1"><stop stop-color="#25213a"/><stop offset=".52" stop-color="#211d35"/><stop offset="1" stop-color="#171629"/></linearGradient>
+ <linearGradient id="cliff" x2="0" y2="1"><stop stop-color="#352d57"/><stop offset="1" stop-color="#171522"/></linearGradient>
+ <linearGradient id="path" x2=".95" y2=".25"><stop stop-color="#8774f1"/><stop offset=".55" stop-color="#b39cff"/><stop offset="1" stop-color="#00e676"/></linearGradient>
+ <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#b7a6ff" opacity=".22"/></pattern>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<ellipse cx="510" cy="324" rx="402" ry="290" fill="url(#aura)"/>
+<!-- faint orbital cartography -->
+<g fill="none" stroke="#8d80df" opacity=".17"><ellipse cx="493" cy="328" rx="418" ry="160" transform="rotate(-12 493 328)" stroke-dasharray="2 11"/><path d="M112 465Q300 399 442 424T837 338" stroke-dasharray="1 9"/><path d="M226 125l22-12m-8 22 12-22M790 478l22-12m-8 22 12-22"/></g>
+<!-- island shadow and stratified underside -->
+<path d="M111 340 464 143Q493 127 523 143L846 327Q871 342 847 360L510 554Q484 569 455 554L113 369Q91 357 111 340Z" fill="#04040a" opacity=".72" filter="url(#soft)"/>
+<path d="m102 323 361-202q30-17 60 0l347 195q26 15 0 31L511 550q-28 16-57 0L103 354q-29-16-1-31Z" fill="url(#cliff)" stroke="#6755aa" stroke-opacity=".48" stroke-width="1.5"/>
+<path d="m106 345 348 193q29 16 57 0l358-203" fill="none" stroke="#9a7bff" stroke-opacity=".42" stroke-width="2"/>
+<path d="m144 365 316 177m54-1 325-183" fill="none" stroke="#00e676" stroke-opacity=".2" stroke-width="1"/>
+<!-- raised island top -->
+<path d="m102 310 361-202q30-17 60 0l347 195q26 15 0 31L511 528q-28 16-57 0L103 341q-29-16-1-31Z" fill="url(#top)" stroke="#9787ed" stroke-opacity=".75" stroke-width="2"/>
+<path d="m115 312 350-195q27-15 54 0l332 186-340 192q-27 15-54 0Z" fill="url(#dots)" opacity=".52"/>
+<!-- terraces / contour seams -->
+<g fill="none" stroke="#9a8af0" stroke-opacity=".22" stroke-width="1"><path d="m151 312 315-176q26-15 50-1l292 164-305 172q-27 15-54 0Z"/><path d="m196 313 272-152q20-12 39-1l247 139-264 149q-22 12-44 0Z"/><path d="m254 314 214-120q15-9 29-1l187 105-207 117q-15 9-30 0Z"/></g>
+<!-- tiny clustered pines -->
+<g stroke-linejoin="round"><g fill="#174e43" stroke="#327862" stroke-width="1"><path d="m201 256 13-32 13 32h-8l11 19h-32l11-19Zm31 20 10-25 10 25h-7l9 15h-24l9-15Zm433-94 12-30 12 30h-8l10 17h-28l10-17Zm33 25 9-22 10 22h-6l8 13h-23l8-13Z"/></g><g fill="#00e676" opacity=".3"><circle cx="214" cy="226" r="2"/><circle cx="676" cy="173" r="2"/><circle cx="642" cy="202" r="1.5"/></g></g>
+<!-- route: subtle underglow, fine centerline -->
+<path d="M754 332C706 322 683 294 644 290S585 321 547 316 499 271 457 275 398 319 363 307 338 268 306 271" fill="none" stroke="#8c80ff" stroke-opacity=".12" stroke-width="20" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M754 332C706 322 683 294 644 290S585 321 547 316 499 271 457 275 398 319 363 307 338 268 306 271" fill="none" stroke="url(#path)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 0"/>
+<path d="M754 332C706 322 683 294 644 290S585 321 547 316 499 271 457 275 398 319 363 307 338 268 306 271" fill="none" stroke="#e3dcff" stroke-opacity=".5" stroke-width=".7" stroke-dasharray="2 8"/>
+<!-- route nodes -->
+<g fill="#17152a" stroke="#b9aaff" stroke-width="1.5"><circle cx="644" cy="290" r="7"/><circle cx="547" cy="316" r="6"/><circle cx="457" cy="275" r="7"/><circle cx="363" cy="307" r="6"/></g><g fill="#00e676"><circle cx="644" cy="290" r="2"/><circle cx="547" cy="316" r="1.8"/><circle cx="457" cy="275" r="2"/><circle cx="363" cy="307" r="1.8"/></g>
+<!-- mini observatory on upper shelf -->
+<g stroke-linejoin="round"><ellipse cx="727" cy="229" rx="28" ry="10" fill="#100f1d" stroke="#6b5fb2"/><path d="m708 227 1-16q1-12 18-12t18 12l1 16-19 10Z" fill="#30294c" stroke="#8c80ff"/><path d="M709 211q18 11 36 0" fill="none" stroke="#b9aaff" stroke-opacity=".55"/><path d="m727 198 0-14m-7 14 7-9 7 9" fill="none" stroke="#00e676" stroke-width="1.5"/><circle cx="727" cy="183" r="3" fill="#00e676" filter="url(#glow)"/></g>
+<!-- marker huts -->
+<g stroke-linejoin="round"><path d="m603 258 15-9 15 9v16h-30Z" fill="#25213d" stroke="#766ac3"/><path d="m599 259 19-12 19 12" fill="none" stroke="#b2a4ff" stroke-width="2"/><rect x="615" y="265" width="7" height="9" rx="1" fill="#00e676" opacity=".75"/><path d="m406 250 11-7 11 7v13h-22Z" fill="#27223d" stroke="#6e61bc"/><path d="m403 251 14-9 14 9" fill="none" stroke="#aaa0ee" stroke-width="1.5"/></g>
+<!-- signpost, blank plaques deliberately contain no text -->
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M338 295v-36" stroke="#a79aff" stroke-width="2"/><path d="m339 265 21-7v9l-21 7m-1-3-18-6v9l18 6" fill="#332c53" stroke="#9b8de8"/><circle cx="338" cy="258" r="3" fill="#00e676"/></g>
+<!-- destination beacon -->
+<ellipse cx="754" cy="332" rx="27" ry="13" fill="#00e676" opacity=".13" filter="url(#glow)"/><path d="m742 326 12-10 12 10v16h-24Z" fill="#24203b" stroke="#d1c8ff" stroke-width="1.2"/><path d="m739 327 15-13 15 13" fill="none" stroke="#00e676" stroke-width="2"/><rect x="750" y="333" width="8" height="9" rx="1" fill="#00e676"/><circle cx="754" cy="315" r="3" fill="#00e676" filter="url(#glow)"/>
+<!-- guide platform with a small route-link marker -->
+<ellipse cx="306" cy="334" rx="67" ry="21" fill="#0b0a14" stroke="#7f70d4" stroke-opacity=".7"/><ellipse cx="306" cy="331" rx="57" ry="14" fill="#27213f" stroke="#a297ec" stroke-opacity=".45"/>
+<g id="route-link-marker" transform="translate(306 331)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-8 8V4a4 4 0 0 1 4-4h8a4 4 0 0 0 4-4v-4" stroke="#b9aaff" stroke-width="2.2"/>
+ <circle cx="-8" cy="8" r="2.8" fill="#00e676"/>
+ <circle cx="8" cy="-8" r="2.8" fill="#00e676"/>
+ <circle cx="0" cy="0" r="1.7" fill="#8774f1"/>
+</g>
+<!-- small atmospheric specks -->
+<g fill="#c2b8ff"><circle cx="146" cy="186" r="1.4" opacity=".75"/><circle cx="802" cy="136" r="1" opacity=".7"/><circle cx="849" cy="252" r="1.5" opacity=".7"/><circle cx="195" cy="449" r="1" opacity=".6"/><circle cx="713" cy="431" r="1.2" opacity=".6"/></g>
+</svg>

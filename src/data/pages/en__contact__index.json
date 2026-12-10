@@ -149,5 +149,51 @@
         }
       ]
     }
-  ]
+  ],
+  "contactWorld": {
+    "eyebrow": "Contact neighborhood",
+    "status": "A reply within one business day",
+    "title": "Every idea starts a new journey.",
+    "intro": "Let’s begin right here. Tell us your idea or share your Brief, and we will find the way together.",
+    "start": "Start the journey",
+    "explore": "Scroll to explore",
+    "mapLabel": "Map of the Dadmor contact journey",
+    "waypoints": [
+      "The beginning",
+      "Message station",
+      "Ways to connect",
+      "What comes next"
+    ],
+    "stationLabel": "Message station",
+    "stationTitle": "This is where we begin.",
+    "stationIntro": "Tell us what you know about your idea. It is fine if you have not worked everything out yet.",
+    "channelsLabel": "Ways to connect",
+    "channelsTitle": "Choose your own way in.",
+    "channelsIntro": "Prefer a direct message? You can reach us through any of these channels.",
+    "channelNotes": [
+      "For your Brief and files",
+      "For a short question",
+      "For a conversation or scheduling",
+      "For our work and updates"
+    ],
+    "nextLabel": "The journey continues",
+    "nextTitle": "What happens after your message?",
+    "nextIntro": "From the first message to a clear project direction, we take each step together.",
+    "steps": [
+      {
+        "title": "A reply",
+        "text": "We reply to your message within one business day."
+      },
+      {
+        "title": "A Scope call",
+        "text": "We discuss your needs, deliverables and project Scope."
+      },
+      {
+        "title": "A written proposal",
+        "text": "We send a written proposal with the Scope, deliverables and a fixed price."
+      }
+    ],
+    "privacyReminder": "Please do not include passwords or login details in your message.",
+    "finish": "A conversation can be the start of something."
+  }
 }
