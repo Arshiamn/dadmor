@@ -849,7 +849,198 @@ button.btn[disabled] { opacity: 0.6; }
 /* Estimator/finder rendered widgets */
 .tool-form fieldset { border: none; padding: 0; margin: var(--space-5) 0; }
 .tool-form legend { font-weight: var(--weight-emphasis); margin-bottom: var(--space-2); }
-.check-group { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--space-1) var(--space-4); }
+.check-group { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: calc(var(--space-4) + var(--check) / 2); align-items: stretch; }
+
+/* v3: estimator feature options are selectable cards. A checked card shows
+   a circular check badge STRADDLING its inline-start top corner — HALF
+   OUTSIDE the frame, exactly like the video: the badge centre sits on the
+   corner point, and the border is a SMOOTH circular scoop hugging the badge.
+   v2 parked the badge fully inside the frame; the owner rejected that.
+   Geometry, all derived from badge size + gap so the notch scales:
+   --r  scoop radius = badge radius + gap: the border passes exactly --gap
+        from the badge surface; the plain corner radius is the same value.
+   The scoop is an EXPLICIT arc: points on the circle of radius --r around
+   the badge centre (the corner point), every 15°, so the curve is a true
+   circle. The video's 4-point diamond + round does NOT render as a smooth
+   arc in Chromium — verified at 4x zoom it comes out a wavy S-curve, and
+   the brief's --e variant renders a pigtail loop — so neither is used.
+   The other three corners are the same 15° arcs, so no `round` keyword is
+   needed at all. Tokens live on the fieldset so the grid gap and the
+   fieldset's top padding can use them too. The notch is Chromium 147+ only,
+   @supports-gated, never load-bearing. */
+fieldset:has(> .check-group) {
+  --check: 1.75em;
+  --gap: 0.25em;
+  --r: calc(var(--check) / 2 + var(--gap));
+  /* Room for the top row's half-out badges: they rise --check/2 above the
+     grid, so the fieldset needs that much extra top padding or they crowd
+     the legend. (Sideways they have the fieldset's 24px inline padding.) */
+  padding-block-start: calc(var(--space-4) + var(--check) / 2 + var(--space-2));
+}
+.check-group .check {
+  position: relative;
+  height: 100%;
+  min-height: 56px;
+  margin-block: 0;
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--r);
+  background: var(--color-surface);
+  padding: var(--space-3);
+  /* Text-safe zone: the label never starts before badge width + gap +
+     breathing room, on EVERY line and at any length, so no text can ever
+     reach the badge or the notch — checked or not, the padding is identical
+     so checking a card never reflows its text. */
+  padding-inline-start: calc(var(--space-3) + var(--check) + var(--gap) * 2);
+  cursor: pointer;
+}
+/* The native checkbox stays focusable for keyboard users but is drawn by
+   the badge instead; the label keeps the click target. */
+.check-group .check > input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.check-group .check .check-badge {
+  position: absolute;
+  /* Half outside the frame, like the video: the badge centre sits exactly
+     on the card's inline-start top corner, so half the disc is outside
+     the card and the border scoops around it. */
+  inset-block-start: calc(var(--check) / -2);
+  inset-inline-start: calc(var(--check) / -2);
+  width: var(--check);
+  height: var(--check);
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  /* Halo ring in the card surface colour: the badge reads as a separate
+     medallion and never merges with the border or the fieldset background
+     it now straddles. */
+  box-shadow: 0 0 0 2px var(--color-surface);
+  display: grid;
+  place-items: center;
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 150ms ease;
+  pointer-events: none;
+}
+.check-group .check:has(> input:checked) { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.check-group .check:has(> input:checked) .check-badge { opacity: 1; }
+.check-group .check:hover { border-color: var(--color-primary); }
+.check-group .check:focus-within {
+  outline: var(--focus-width) solid var(--color-ring);
+  outline-offset: var(--focus-offset);
+}
+@media (prefers-reduced-motion: reduce) {
+  .check-group .check .check-badge { transition: none; }
+}
+/* Chromium 147+ only: the border is a true circle of radius --r around the
+   badge centre (the corner point), built from explicit 15° arc points —
+   scoop first, then the same arcs on the other three corners. LTR cuts the
+   top-left corner; RTL mirrors it to the top-right corner. No `round`
+   keyword: the arcs ARE the shape. */
+@supports (border-shape: polygon(round 1px, 0 0)) {
+  .check-group .check:has(> input:checked) {
+    border-shape: polygon(
+      0 var(--r),
+      calc(var(--r) * cos(75deg)) calc(var(--r) * sin(75deg)),
+      calc(var(--r) * cos(60deg)) calc(var(--r) * sin(60deg)),
+      calc(var(--r) * cos(45deg)) calc(var(--r) * sin(45deg)),
+      calc(var(--r) * cos(30deg)) calc(var(--r) * sin(30deg)),
+      calc(var(--r) * cos(15deg)) calc(var(--r) * sin(15deg)),
+      var(--r) 0,
+      calc(100% - var(--r)) 0,
+      calc(100% - var(--r) + var(--r) * sin(15deg)) calc(var(--r) - var(--r) * cos(15deg)),
+      calc(100% - var(--r) + var(--r) * sin(30deg)) calc(var(--r) - var(--r) * cos(30deg)),
+      calc(100% - var(--r) + var(--r) * sin(45deg)) calc(var(--r) - var(--r) * cos(45deg)),
+      calc(100% - var(--r) + var(--r) * sin(60deg)) calc(var(--r) - var(--r) * cos(60deg)),
+      calc(100% - var(--r) + var(--r) * sin(75deg)) calc(var(--r) - var(--r) * cos(75deg)),
+      100% var(--r),
+      100% calc(100% - var(--r)),
+      calc(100% - var(--r) + var(--r) * cos(15deg)) calc(100% - var(--r) + var(--r) * sin(15deg)),
+      calc(100% - var(--r) + var(--r) * cos(30deg)) calc(100% - var(--r) + var(--r) * sin(30deg)),
+      calc(100% - var(--r) + var(--r) * cos(45deg)) calc(100% - var(--r) + var(--r) * sin(45deg)),
+      calc(100% - var(--r) + var(--r) * cos(60deg)) calc(100% - var(--r) + var(--r) * sin(60deg)),
+      calc(100% - var(--r) + var(--r) * cos(75deg)) calc(100% - var(--r) + var(--r) * sin(75deg)),
+      calc(100% - var(--r)) 100%,
+      var(--r) 100%,
+      calc(var(--r) - var(--r) * sin(15deg)) calc(100% - var(--r) + var(--r) * cos(15deg)),
+      calc(var(--r) - var(--r) * sin(30deg)) calc(100% - var(--r) + var(--r) * cos(30deg)),
+      calc(var(--r) - var(--r) * sin(45deg)) calc(100% - var(--r) + var(--r) * cos(45deg)),
+      calc(var(--r) - var(--r) * sin(60deg)) calc(100% - var(--r) + var(--r) * cos(60deg)),
+      calc(var(--r) - var(--r) * sin(75deg)) calc(100% - var(--r) + var(--r) * cos(75deg)),
+      0 calc(100% - var(--r)));
+  }
+  [dir="rtl"] .check-group .check:has(> input:checked) {
+    border-shape: polygon(
+      100% var(--r),
+      calc(100% - var(--r) * cos(75deg)) calc(var(--r) * sin(75deg)),
+      calc(100% - var(--r) * cos(60deg)) calc(var(--r) * sin(60deg)),
+      calc(100% - var(--r) * cos(45deg)) calc(var(--r) * sin(45deg)),
+      calc(100% - var(--r) * cos(30deg)) calc(var(--r) * sin(30deg)),
+      calc(100% - var(--r) * cos(15deg)) calc(var(--r) * sin(15deg)),
+      calc(100% - var(--r)) 0,
+      var(--r) 0,
+      calc(var(--r) - var(--r) * sin(15deg)) calc(var(--r) - var(--r) * cos(15deg)),
+      calc(var(--r) - var(--r) * sin(30deg)) calc(var(--r) - var(--r) * cos(30deg)),
+      calc(var(--r) - var(--r) * sin(45deg)) calc(var(--r) - var(--r) * cos(45deg)),
+      calc(var(--r) - var(--r) * sin(60deg)) calc(var(--r) - var(--r) * cos(60deg)),
+      calc(var(--r) - var(--r) * sin(75deg)) calc(var(--r) - var(--r) * cos(75deg)),
+      0 var(--r),
+      0 calc(100% - var(--r)),
+      calc(var(--r) - var(--r) * cos(15deg)) calc(100% - var(--r) + var(--r) * sin(15deg)),
+      calc(var(--r) - var(--r) * cos(30deg)) calc(100% - var(--r) + var(--r) * sin(30deg)),
+      calc(var(--r) - var(--r) * cos(45deg)) calc(100% - var(--r) + var(--r) * sin(45deg)),
+      calc(var(--r) - var(--r) * cos(60deg)) calc(100% - var(--r) + var(--r) * sin(60deg)),
+      calc(var(--r) - var(--r) * cos(75deg)) calc(100% - var(--r) + var(--r) * sin(75deg)),
+      var(--r) 100%,
+      calc(100% - var(--r)) 100%,
+      calc(100% - var(--r) + var(--r) * sin(15deg)) calc(100% - var(--r) + var(--r) * cos(15deg)),
+      calc(100% - var(--r) + var(--r) * sin(30deg)) calc(100% - var(--r) + var(--r) * cos(30deg)),
+      calc(100% - var(--r) + var(--r) * sin(45deg)) calc(100% - var(--r) + var(--r) * cos(45deg)),
+      calc(100% - var(--r) + var(--r) * sin(60deg)) calc(100% - var(--r) + var(--r) * cos(60deg)),
+      calc(100% - var(--r) + var(--r) * sin(75deg)) calc(100% - var(--r) + var(--r) * cos(75deg)),
+      100% calc(100% - var(--r)));
+  }
+}
+
+/* Rows under the feature grid (page count, "other" toggle, "other" text):
+   full-width card rows aligned with the grid, not stray inline controls.
+   Scoped by :has(> .check-group): only the estimator's features fieldset
+   contains a check-group, so this cannot leak to other tools. (Note: there
+   is no .tool-form ancestor in the estimator markup — the root is .tool-app —
+   so the ancestor must not be part of the selector.) */
+fieldset:has(> .check-group) > .count-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+  margin-inline-start: 0;
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+fieldset:has(> .check-group) > .check {
+  margin-block-start: var(--space-4);
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+fieldset:has(> .check-group) > .other-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-2);
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+fieldset:has(> .check-group) > .other-field input { flex: 1 1 auto; min-width: 0; }
 .tool-hint { font-size: var(--text-small); color: var(--color-muted-foreground); margin: var(--space-1) 0 0; }
 .brief-output { font-size: var(--text-small); }
 .brief-output h3 { margin: var(--space-4) 0 var(--space-1); font-size: var(--text-body); }
