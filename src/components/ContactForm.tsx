@@ -1,58 +1,121 @@
 /*
- * Bilingual contact form. Submits the existing URL-encoded fields to the
- * dadmor VPS (/api/contact).
- * Keep the legacy `email`, `service`, `message`, `channel`, and bot-field
- * keys: server/admin.mjs parses these names.
+ * Bilingual contact Brief form. Submits the existing URL-encoded fields to
+ * the dadmor VPS (/api/contact). Keep the legacy field names and order.
  */
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import type { Lang } from '../lib/site'
 import { CONTACT } from '../lib/site'
 
+type Choice = { value: string; label: string }
+
 const COPY = {
   fa: {
-    name: 'نام (الزامی)', contact: 'ایمیل یا شماره موبایل (حداقل یکی الزامی)',
-    contactHint: 'برای پاسخ، ایمیل یا شماره موبایل خود را وارد کنید.',
-    service: 'خدمت (الزامی)', servicePlaceholder: 'انتخاب کنید', message: 'پیام (الزامی)',
-    messageHint: 'چه چیزی لازم دارید، برای چه کسی، و تا کی. رمز عبور یا اطلاعات ورود ننویسید.',
-    privacy: 'اطلاعات این فرم فقط برای پاسخ به درخواست شما استفاده می شود. جزئیات در صفحه حریم خصوصی.',
-    privacyHref: '/privacy/', channelLegend: 'راه ترجیحی برای پاسخ (اختیاری)',
-    channels: [{ value: 'email', label: 'ایمیل' }, { value: 'whatsapp', label: 'واتس اپ' }, { value: 'telegram', label: 'تلگرام' }],
-    services: ['طراحی وب سایت', 'UI/UX', 'فروشگاه آنلاین', 'توسعه اپلیکیشن', 'ایجنت هوش مصنوعی', 'امنیت', 'نگهداری', 'هنوز مطمئن نیستم'],
-    submit: 'فرستادن پیام', sending: 'در حال فرستادن...', summary: 'لطفاً این موارد را اصلاح کنید:',
-    errName: 'لطفاً نام تان را بنویسید.', errContact: 'ایمیل معتبر یا شماره موبایل وارد کنید.',
-    errService: 'یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».', errMessage: 'لطفاً پیام تان را بنویسید.',
-    successH: 'درخواست تان رسید.', successP: 'در یک روز کاری پاسخ می دهیم.',
-    failH: 'ارسال انجام نشد. متن شما در فرم باقی مانده است؛ دوباره تلاش کنید یا از ایمیل یا واتس اپ استفاده کنید.',
+    name: 'دوست دارید چطور صداتون کنیم؟',
+    namePlaceholder: 'نام شما',
+    contact: 'برای پاسخ، ایمیل یا شماره موبایل‌تون چیه؟',
+    contactPlaceholder: 'name@example.com یا شماره موبایل',
+    contactHint: 'ایمیل یا شماره موبایل، هر کدام برایتان راحت‌تر است.',
+    service: 'برای چه خدمتی پیام می‌دید؟',
+    serviceHint: 'یکی را انتخاب کنید. جزئیات را با هم روشن می‌کنیم.',
+    message: 'دوست دارید درباره ایده‌تون چی بدونیم؟',
+    messagePlaceholder: 'هرچه می‌دانید بنویسید، حتی اگر هنوز همه چیز مشخص نیست.',
+    messageHint: 'چه چیزی لازم دارید، برای چه کسی و تا کی؟ لطفاً رمز یا اطلاعات ورود نفرستید.',
+    privacy: 'اطلاعات این فرم فقط برای پاسخ به درخواست شما استفاده می‌شود. جزئیات در صفحه حریم خصوصی.',
+    privacyHref: '/privacy/',
+    channelLegend: 'ترجیح می‌دید از کدام راه جواب بگیرید؟',
+    channels: [
+      { value: 'email', label: 'ایمیل' },
+      { value: 'whatsapp', label: 'واتس‌اپ' },
+      { value: 'telegram', label: 'تلگرام' },
+      { value: 'instagram', label: 'اینستاگرام' },
+    ] satisfies Choice[],
+    services: [
+      { value: 'ساخت وب‌سایت', label: 'ساخت وب‌سایت' },
+      { value: 'طراحی UI/UX', label: 'طراحی UI/UX' },
+      { value: 'طراحی مدل کسب‌وکار', label: 'مدل کسب‌وکار' },
+      { value: 'مستندسازی', label: 'مستندسازی' },
+      { value: 'تست نفوذ', label: 'تست نفوذ' },
+      { value: 'بازاریابی و تولید محتوا', label: 'بازاریابی و محتوا' },
+      { value: 'توسعه اپلیکیشن و نرم‌افزار', label: 'اپلیکیشن و نرم‌افزار' },
+      { value: 'ایجنت هوشمند و هوشمندسازی کسب‌وکار', label: 'ایجنت هوشمند' },
+      { value: 'هنوز مطمئن نیستم', label: 'هنوز مطمئن نیستم' },
+    ] satisfies Choice[],
+    submit: 'فرستادن پیام',
+    sending: 'در حال فرستادن…',
+    summary: 'لطفاً این موارد را اصلاح کنید:',
+    errName: 'لطفاً نام‌تان را بنویسید.',
+    errContact: 'ایمیل معتبر یا شماره موبایل وارد کنید.',
+    errService: 'یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».',
+    errMessage: 'لطفاً پیام‌تان را بنویسید.',
+    successH: 'درخواست‌تان رسید.',
+    successP: 'در یک روز کاری پاسخ می‌دهیم.',
+    failH: 'ارسال انجام نشد. متن شما در فرم باقی مانده است؛ دوباره تلاش کنید یا از ایمیل یا واتس‌اپ استفاده کنید.',
     again: 'فرستادن پیام دیگر',
   },
   en: {
-    name: 'Name (required)', contact: 'Email or mobile number (at least one required)',
-    contactHint: 'Enter an email address or mobile number so we can reply.',
-    service: 'Service (required)', servicePlaceholder: 'Choose a service', message: 'Message (required)',
-    messageHint: 'What you need, for whom, and by when. Do not include passwords or login details.',
+    name: 'What should we call you?',
+    namePlaceholder: 'Your name',
+    contact: 'Where can we reach you? Add an email or mobile number.',
+    contactPlaceholder: 'name@example.com or mobile number',
+    contactHint: 'Use whichever is easiest for you.',
+    service: 'What would you like help with?',
+    serviceHint: 'Choose one for now. We can work out the details together.',
+    message: 'What would you like us to know about your idea?',
+    messagePlaceholder: 'Share what you know, even if it is still taking shape.',
+    messageHint: 'What you need, for whom, and by when. Please do not include passwords or login details.',
     privacy: 'Information in this form is used only to respond to your request. See our privacy page for details.',
-    privacyHref: '/en/privacy/', channelLegend: 'Preferred reply channel (optional)',
-    channels: [{ value: 'email', label: 'Email' }, { value: 'whatsapp', label: 'WhatsApp' }, { value: 'telegram', label: 'Telegram' }],
-    services: ['Website design', 'UI/UX', 'Online shop', 'App development', 'AI agent', 'Security', 'Maintenance', 'Not sure yet'],
-    submit: 'Send message', sending: 'Sending...', summary: 'Please fix the following:',
-    errName: 'Please enter your name.', errContact: 'Enter a valid email address or mobile number.',
-    errService: 'Choose a service, or "Not sure yet".', errMessage: 'Please write your message.',
-    successH: 'Your request has arrived.', successP: 'We reply within one working day.',
+    privacyHref: '/en/privacy/',
+    channelLegend: 'Where would you prefer to hear back?',
+    channels: [
+      { value: 'email', label: 'Email' },
+      { value: 'whatsapp', label: 'WhatsApp' },
+      { value: 'telegram', label: 'Telegram' },
+      { value: 'instagram', label: 'Instagram' },
+    ] satisfies Choice[],
+    services: [
+      { value: 'Website building', label: 'Website building' },
+      { value: 'UI/UX design', label: 'UI/UX design' },
+      { value: 'Business model design', label: 'Business model' },
+      { value: 'Documentation', label: 'Documentation' },
+      { value: 'Penetration testing', label: 'Penetration testing' },
+      { value: 'Marketing and content', label: 'Marketing and content' },
+      { value: 'App and software development', label: 'App and software' },
+      { value: 'AI agents and business automation', label: 'AI agents' },
+      { value: 'Not sure yet', label: 'Not sure yet' },
+    ] satisfies Choice[],
+    submit: 'Send message',
+    sending: 'Sending…',
+    summary: 'Please fix the following:',
+    errName: 'Please enter your name.',
+    errContact: 'Enter a valid email address or mobile number.',
+    errService: 'Choose a service, or “Not sure yet”.',
+    errMessage: 'Please write your message.',
+    successH: 'Your request has arrived.',
+    successP: 'We reply within one working day.',
     failH: 'The message could not be sent. Your text is still in the form; try again or use email or WhatsApp.',
     again: 'Send another message',
   },
 } as const
 
 const isEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
-const normaliseDigits = (value: string) => value.replace(/[۰-۹٠-٩]/g, (digit) => String('۰۱۲۳۴۵۶۷۸۹'.includes(digit) ? '۰۱۲۳۴۵۶۷۸۹'.indexOf(digit) : '٠١٢٣٤٥٦٧٨٩'.indexOf(digit)))
+const normaliseDigits = (value: string) => value.replace(/[۰-۹٠-٩]/g, (digit) => {
+  const persian = '۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)
+  const arabic = '٠١٢٣٤٥٦٧٨٩'.indexOf(digit)
+  return String(persian >= 0 ? persian : arabic)
+})
 const isMobile = (value: string) => {
   const normalised = normaliseDigits(value.trim())
   return /^\+?[\d\s().-]{7,20}$/.test(normalised) && (normalised.match(/\d/g)?.length ?? 0) >= 7
 }
 
+function StepNumber({ children }: { children: string }) {
+  return <span className="brief-step-number" dir="ltr">{children}</span>
+}
+
 export default function ContactForm({ lang }: { lang: Lang }) {
   const T = COPY[lang]
+  const direction = lang === 'fa' ? 'rtl' : 'ltr'
   const [name, setName] = useState('')
   const [contact, setContact] = useState('')
   const [service, setService] = useState('')
@@ -87,8 +150,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
       const body = new URLSearchParams()
       body.set('form-name', 'contact')
       body.set('name', name.trim())
-      // Older VPS source requires a valid email. Forward the entered value in
-      // `contact` as well, but do not fabricate an email for phone-only users.
+      // Keep the legacy email field, but never invent an email for mobile-only submissions.
       body.set('email', isEmail(contact) ? contact.trim() : '')
       body.set('contact', isEmail(contact) ? contact.trim() : normaliseDigits(contact.trim()))
       body.set('service', service)
@@ -124,45 +186,63 @@ export default function ContactForm({ lang }: { lang: Lang }) {
   )
 
   return (
-    <form name="contact" method="POST" action="/contact/" data-netlify="true" netlify-honeypot="bot-field" noValidate onSubmit={submit}>
+    <form name="contact" method="POST" action="/contact/" data-netlify="true" netlify-honeypot="bot-field" noValidate onSubmit={submit} dir={direction}>
       <input type="hidden" name="form-name" value="contact" />
-      <p hidden aria-hidden="true"><label>{lang === 'fa' ? 'برای ربات ها:' : 'For bots:'}<input name="bot-field" tabIndex={-1} autoComplete="off" /></label></p>
+      <p hidden aria-hidden="true"><label>{lang === 'fa' ? 'برای ربات‌ها:' : 'For bots:'}<input name="bot-field" tabIndex={-1} autoComplete="off" /></label></p>
       {errors.length > 0 && <div className="form-errors" role="alert" id="cf-errors" tabIndex={-1} ref={summaryRef}>
         <p>{T.summary}</p><ul>{errors.map((error) => <li key={error}>{error}</li>)}</ul>
       </div>}
       {failed && <div className="form-errors" role="alert">
         <p>{T.failH}</p><p>{lang === 'fa' ? 'ایمیل: ' : 'Email: '}<a href={`mailto:${CONTACT.email}`} dir="ltr">{CONTACT.email}</a>{' · WhatsApp: '}<a href={CONTACT.whatsapp} rel="noreferrer">{CONTACT.whatsappLabel}</a></p>
       </div>}
-      <div className="field">
-        <label htmlFor="cf-name">{T.name}</label>
-        <input id="cf-name" name="name" type="text" autoComplete="name" required aria-invalid={badName || undefined} aria-describedby={badName ? 'cf-errors' : undefined} value={name} onChange={(e) => setName(e.target.value)} />
+
+      <div className="field brief-step">
+        <label className="brief-prompt" htmlFor="cf-name"><StepNumber>01</StepNumber><span>{T.name}</span></label>
+        <input className="brief-line-input" id="cf-name" name="name" type="text" autoComplete="name" required aria-invalid={badName || undefined} aria-describedby={badName ? 'cf-errors' : undefined} placeholder={T.namePlaceholder} value={name} onChange={(e) => setName(e.target.value)} />
       </div>
-      <div className="field">
-        <label htmlFor="cf-contact">{T.contact}</label>
-        <input id="cf-contact" name="contact" type="text" autoComplete="email" inputMode="email" dir="ltr" required aria-invalid={badContact || undefined} aria-describedby={badContact ? 'cf-errors' : 'cf-contact-hint'} value={contact} onChange={(e) => setContact(e.target.value)} />
+
+      <div className="field brief-step">
+        <label className="brief-prompt" htmlFor="cf-contact"><StepNumber>02</StepNumber><span>{T.contact}</span></label>
+        <input className="brief-line-input" id="cf-contact" name="contact" type="text" autoComplete="email" inputMode="email" dir="ltr" required aria-invalid={badContact || undefined} aria-describedby={badContact ? 'cf-errors' : 'cf-contact-hint'} placeholder={T.contactPlaceholder} value={contact} onChange={(e) => setContact(e.target.value)} />
         <p className="field-hint" id="cf-contact-hint">{T.contactHint}</p>
       </div>
-      <div className="field">
-        <label htmlFor="cf-service">{T.service}</label>
-        <select id="cf-service" name="service" required aria-invalid={badService || undefined} aria-describedby={badService ? 'cf-errors' : undefined} value={service} onChange={(e) => setService(e.target.value)}>
-          <option value="" disabled>{T.servicePlaceholder}</option>
-          {T.services.map((option) => <option key={option} value={option}>{option}</option>)}
-        </select>
-      </div>
-      <div className="field">
-        <label htmlFor="cf-message">{T.message}</label>
-        <textarea id="cf-message" name="message" rows={6} required aria-invalid={badMessage || undefined} aria-describedby={badMessage ? 'cf-errors' : undefined} value={message} onChange={(e) => setMessage(e.target.value)} />
-        <p className="field-hint">{T.messageHint}</p>
-      </div>
-      <fieldset className="field">
-        <legend>{T.channelLegend}</legend>
-        {T.channels.map((option) => <label key={option.value} className="radio">
-          <input type="radio" name="channel" value={option.value} checked={channel === option.value} onChange={() => setChannel(option.value)} />
-          <span>{option.label}</span>
-        </label>)}
+
+      <fieldset className="field brief-step" aria-describedby={badService ? 'cf-errors' : 'cf-service-hint'}>
+        <legend className="brief-prompt"><StepNumber>03</StepNumber><span>{T.service}</span></legend>
+        <p className="field-hint service-hint" id="cf-service-hint">{T.serviceHint}</p>
+        <div className="service-options">
+          {T.services.map((option, index) => (
+            <label key={option.value} className={`service-chip ${index % 2 === 0 ? 'tone-violet' : 'tone-green'} ${service === option.value ? 'is-selected' : ''}`}>
+              <input type="radio" name="service" value={option.value} required={index === 0} checked={service === option.value} aria-invalid={badService || undefined} onChange={() => setService(option.value)} />
+              <span className="chip-mark" aria-hidden="true" />
+              <span>{option.label}</span>
+            </label>
+          ))}
+        </div>
       </fieldset>
-      <button className="btn btn-primary" type="submit" disabled={sending}>{sending ? T.sending : T.submit}</button>
-      <p className="field-hint"><Link to={T.privacyHref}>{T.privacy}</Link></p>
+
+      <div className="field brief-step">
+        <label className="brief-prompt" htmlFor="cf-message"><StepNumber>04</StepNumber><span>{T.message}</span></label>
+        <textarea className="brief-line-input brief-message-input" id="cf-message" name="message" rows={4} required aria-invalid={badMessage || undefined} aria-describedby={badMessage ? 'cf-errors' : 'cf-message-hint'} placeholder={T.messagePlaceholder} value={message} onChange={(e) => setMessage(e.target.value)} />
+        <p className="field-hint" id="cf-message-hint">{T.messageHint}</p>
+      </div>
+
+      <fieldset className="field brief-step reply-step">
+        <legend className="brief-prompt"><StepNumber>05</StepNumber><span>{T.channelLegend}</span></legend>
+        <div className="reply-options">
+          {T.channels.map((option, index) => (
+            <label key={option.value} className={`reply-pill ${index % 2 === 0 ? 'tone-violet' : 'tone-green'} ${channel === option.value ? 'is-selected' : ''}`}>
+              <input type="radio" name="channel" value={option.value} checked={channel === option.value} onChange={() => setChannel(option.value)} />
+              <span>{option.label}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      <button className="btn btn-primary brief-submit" type="submit" disabled={sending}>
+        <span>{sending ? T.sending : T.submit}</span><span aria-hidden="true">↗</span>
+      </button>
+      <p className="field-hint brief-privacy"><span aria-hidden="true">✳</span><Link to={T.privacyHref}>{T.privacy}</Link></p>
     </form>
   )
 }
