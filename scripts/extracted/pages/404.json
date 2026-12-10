@@ -25,11 +25,11 @@
     },
     {
      "t": "p",
-     "html": "نشانی‌ای که باز کردید اینجا صفحه‌ای ندارد. شاید جابه‌جا شده یا نشانی کامل نیست."
+     "html": "نشانی ای که باز کردید اینجا صفحه ای ندارد. شاید جابه جا شده یا نشانی کامل نیست."
     },
     {
      "t": "p",
-     "html": "<a class=\"btn btn-primary\" href=\"/\">صفحه اصلی</a><a class=\"btn btn-ghost\" href=\"/services/\">خدمت‌ها</a><a class=\"btn btn-ghost\" href=\"/contact/\">تماس</a>"
+     "html": "<a class=\"btn btn-primary\" href=\"/\">صفحه اصلی</a><a class=\"btn btn-ghost\" href=\"/services/\">خدمت ها</a><a class=\"btn btn-ghost\" href=\"/contact/\">تماس</a>"
     }
    ]
   },

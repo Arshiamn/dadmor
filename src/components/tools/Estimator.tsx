@@ -133,7 +133,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
   // A fixed timeline is incomplete until its target date is supplied.
   const inputsComplete = allAnswered && (st.timeline !== 'fixed' || !!st.date)
   const incompleteExplanation = lang === 'fa'
-    ? 'برآورد و بررسی ریسک کامل نیست؛ برای جمع‌بندی، پاسخ‌های زمان‌بندی و سایر ورودی‌های اصلی را کامل کنید.'
+    ? 'برآورد و بررسی ریسک کامل نیست؛ برای جمع بندی، پاسخ های زمان بندی و سایر ورودی های اصلی را کامل کنید.'
     : 'Estimate and risk review are incomplete; complete the key inputs, including the target date for a fixed timeline.'
 
   const risks = useMemo(() => {

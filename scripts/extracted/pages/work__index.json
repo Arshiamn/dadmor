@@ -1,8 +1,8 @@
 {
  "path": "work/index.html",
  "lang": "fa",
- "title": "نمونه‌کار: کارهایی که می‌توانید ببینید | dadmor",
- "description": "فقط کاری را نشان می‌دهیم که لینکش باز می‌شود و نقش ما در آن روشن است. جای خالی‌ها تا رسیدن اجازه انتشار خالی می‌ماند.",
+ "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
+ "description": "فقط کاری را نشان می دهیم که لینکش باز می شود و نقش ما در آن روشن است. جای خالی ها تا رسیدن اجازه انتشار خالی می ماند.",
  "canonical": "https://dadmor.netlify.app/work/",
  "hreflang": {
   "fa": "https://dadmor.netlify.app/work/",
@@ -12,8 +12,8 @@
  "og": {
   "site_name": "dadmor",
   "type": "website",
-  "title": "نمونه‌کار: کارهایی که می‌توانید ببینید | dadmor",
-  "description": "فقط کاری را نشان می‌دهیم که لینکش باز می‌شود و نقش ما در آن روشن است. جای خالی‌ها تا رسیدن اجازه انتشار خالی می‌ماند.",
+  "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
+  "description": "فقط کاری را نشان می دهیم که لینکش باز می شود و نقش ما در آن روشن است. جای خالی ها تا رسیدن اجازه انتشار خالی می ماند.",
   "url": "https://dadmor.netlify.app/work/",
   "image": "https://dadmor.netlify.app/og.png",
   "image:width": "1200",
@@ -26,7 +26,7 @@
  "blocks": [
   {
    "t": "raw",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li aria-current=\"page\">نمونه‌کار</li></ol></nav>",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li aria-current=\"page\">نمونه کار</li></ol></nav>",
    "class": "breadcrumb container",
    "tag": "nav"
   },
@@ -36,13 +36,13 @@
    "blocks": [
     {
      "t": "raw",
-     "html": "<h1>کارهایی که می‌توانید ببینید</h1>",
+     "html": "<h1>کارهایی که می توانید ببینید</h1>",
      "class": "",
      "tag": "h1"
     },
     {
      "t": "p",
-     "html": "برای هر نمونه می‌نویسیم چه کاری را ما انجام دادیم و چه کاری را نه. مشتری، نظر مشتری یا آماری را که وجود ندارد نشان نمی‌دهیم."
+     "html": "برای هر نمونه می نویسیم چه کاری را ما انجام دادیم و چه کاری را نه. مشتری، نظر مشتری یا آماری را که وجود ندارد نشان نمی دهیم."
     }
    ]
   },
@@ -52,35 +52,35 @@
    "blocks": [
     {
      "t": "p",
-     "html": "نشانه نقطه‌ای کنار هر مورد وضعیت آن را نشان می‌دهد و همیشه برچسب متنی دارد: «بررسی و تحویل‌شده» برای کار منتشرشده، «ایده» برای جای خالی."
+     "html": "نشانه نقطه ای کنار هر مورد وضعیت آن را نشان می دهد و همیشه برچسب متنی دارد: «بررسی و تحویل شده» برای کار منتشرشده، «ایده» برای جای خالی."
     },
     {
      "t": "raw",
-     "html": "<article class=\"work-item work-item-featured\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل‌شده</span> <h3><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">کار مشتری · وب‌سایت نمونه‌کار غزل علی‌دوست</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"https://ghazalalidoost.art\" rel=\"noopener\">دیدن ghazalalidoost.art (پنجره جدید)</a> </article>",
+     "html": "<article class=\"work-item work-item-featured\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d3\" aria-hidden=\"true\"></span>بررسی و تحویل شده</span> <h3><a href=\"https://ghazalalidoost.art\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">کار مشتری · وب سایت نمونه کار غزل علی دوست</p> <p class=\"work-label\">نقش ما: طراحی و ساخت</p> <a class=\"service-link\" href=\"https://ghazalalidoost.art\" rel=\"noopener\">دیدن ghazalalidoost.art (پنجره جدید)</a> </article>",
      "class": "work-item work-item-featured",
      "tag": "article"
     },
     {
      "t": "raw",
-     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه‌کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می‌شود.</p> </article>",
+     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
      "class": "work-item work-placeholder",
      "tag": "article"
     },
     {
      "t": "raw",
-     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه‌کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می‌شود.</p> </article>",
+     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
      "class": "work-item work-placeholder",
      "tag": "article"
     },
     {
      "t": "raw",
-     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه‌کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می‌شود.</p> </article>",
+     "html": "<article class=\"work-item work-placeholder\"> <span class=\"dot-tag\"><span class=\"dot-ring dot-d0\" aria-hidden=\"true\"></span>ایده</span> <h3>نمونه کار بیشتر</h3> <p class=\"work-label\">اینجا اضافه می شود.</p> </article>",
      "class": "work-item work-placeholder",
      "tag": "article"
     },
     {
      "t": "p",
-     "html": "بعضی کارها، مثل تست نفوذ و مستند داخلی، به‌طور پیش‌فرض محرمانه‌اند. آن‌ها را فقط به‌صورت سانسورشده و با اجازه کتبی مالک منتشر می‌کنیم."
+     "html": "بعضی کارها، مثل تست نفوذ و مستند داخلی، به طور پیش فرض محرمانه اند. آن ها را فقط به صورت سانسورشده و با اجازه کتبی مالک منتشر می کنیم."
     }
    ]
   },
@@ -91,7 +91,7 @@
     {
      "t": "heading",
      "level": 2,
-     "html": "کار شما می‌تواند مورد بعدی باشد"
+     "html": "کار شما می تواند مورد بعدی باشد"
     },
     {
      "t": "p",

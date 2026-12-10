@@ -32,11 +32,11 @@
           "More customers or content"
         ],
         [
-          "ساخت اپلیکیشن و نرم‌افزار",
+          "ساخت اپلیکیشن و نرم افزار",
           "App and software development"
         ],
         [
-          "ایجنت هوشمند و هوشمندسازی کسب‌وکار",
+          "ایجنت هوشمند و هوشمندسازی کسب وکار",
           "AI agents and business automation"
         ]
       ],
@@ -187,8 +187,8 @@
     "documentation": "مستندسازی",
     "penetration-testing": "تست نفوذ",
     "marketing-content": "بازاریابی و تولید محتوا",
-    "app-development": "ساخت اپلیکیشن و نرم‌افزار",
-    "ai-agent": "ایجنت هوشمند و هوشمندسازی کسب‌وکار"
+    "app-development": "ساخت اپلیکیشن و نرم افزار",
+    "ai-agent": "ایجنت هوشمند و هوشمندسازی کسب وکار"
   },
   "urls": {
     "website-building": "/services/website-building/",

@@ -1,8 +1,8 @@
 {
   "path": "work/tehran-poster-biennale/index.html",
   "lang": "fa",
-  "title": "دوسالانه‌ی پوستر تهران | dadmor",
-  "description": "هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و…",
+  "title": "دوسالانه ی پوستر تهران | dadmor",
+  "description": "هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و…",
   "canonical": "https://dadmor.com/work/tehran-poster-biennale/",
   "hreflang": {
     "fa": "https://dadmor.com/work/tehran-poster-biennale/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "دوسالانه‌ی پوستر تهران | dadmor",
-    "description": "هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و…",
+    "title": "دوسالانه ی پوستر تهران | dadmor",
+    "description": "هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و…",
     "url": "https://dadmor.com/work/tehran-poster-biennale/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -25,8 +25,8 @@
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
-      "name": "دوسالانه‌ی پوستر تهران",
-      "description": "هویت بصری و وب‌سایت هشتمین دوره‌ی بین‌المللی دوسالانه‌ی پوستر تهران: صفحه‌ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه‌ی ده روز رویداد در قالب جدول پوستر و…",
+      "name": "دوسالانه ی پوستر تهران",
+      "description": "هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و…",
       "url": "https://dadmor.com/work/tehran-poster-biennale/",
       "inLanguage": "fa-IR",
       "author": {
@@ -55,7 +55,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "دوسالانه‌ی پوستر تهران",
+          "name": "دوسالانه ی پوستر تهران",
           "item": "https://dadmor.com/work/tehran-poster-biennale/"
         }
       ]
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "t": "raw",
-      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">دوسالانه‌ی پوستر تهران</li></ol></nav>",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/work/\">نمونه کار</a></li><li aria-current=\"page\">دوسالانه ی پوستر تهران</li></ol></nav>",
       "class": "breadcrumb container",
       "tag": "nav"
     },
