@@ -289,6 +289,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                         })
                       }}
                     />
+                    <span className="check-badge" aria-hidden="true">✓</span>
                     <span>{f}</span>
                   </label>
                 ))}
