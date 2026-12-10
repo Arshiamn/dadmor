@@ -4,7 +4,7 @@
 
 dadmor is a small technical studio for websites, products and security, co-owned by Roxana Negaresh and Arshia Amani. Every project starts with a written Scope and ends with handover documentation.
 
-دادمور یک استودیوی کوچک و فنی برای طراحی سایت، ساخت محصول و امنیت است. هر پروژه با Scope مکتوب شروع می‌شود و با مستند تحویل تمام می‌شود.
+دادمور یک استودیوی کوچک و فنی برای طراحی سایت، ساخت محصول و امنیت است. هر پروژه با Scope مکتوب شروع می شود و با مستند تحویل تمام می شود.
 
 ## Services
 

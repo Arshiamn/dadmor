@@ -28,7 +28,7 @@ const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const ID_RE = /^[a-z0-9-]{1,80}$/i
 
 const STATUS = { new: 'جدید', seen: 'دیده شده', replied: 'پاسخ داده شده' }
-const STATUS_TEXT = { draft: 'پیش‌نویس', published: 'منتشرشده', deleted: 'حذف‌شده' }
+const STATUS_TEXT = { draft: 'پیش نویس', published: 'منتشرشده', deleted: 'حذف شده' }
 const HTML_TAGS = new Set([
   'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'strong', 'b', 'em', 'i', 'u',
   'blockquote', 'a', 'br', 'hr', 'div', 'span', 'code', 'pre', 'table', 'thead', 'tbody', 'tr', 'th', 'td',
@@ -120,7 +120,7 @@ function page(title, inner, withScript = false) {
 }
 function loginPage(error = '') {
   return page('ورود به پنل دادمور',
-    '<main class="wrap login"><div class="brand-mark">دادمور</div><h1>پنل مدیریت دادمور</h1><p class="sub">درخواست‌های تماس و مقاله‌ها</p>' +
+    '<main class="wrap login"><div class="brand-mark">دادمور</div><h1>پنل مدیریت دادمور</h1><p class="sub">درخواست های تماس و مقاله ها</p>' +
     (error ? '<div class="err">' + escapeHtml(error) + '</div>' : '') +
     '<form method="POST" action="/admin/login"><label for="u">نام کاربری</label>' +
     '<input id="u" name="user" autocomplete="username" required>' +
@@ -228,26 +228,26 @@ function inboxHtml(subs, csrf) {
     Object.keys(STATUS).map((key) => '<button name="status" value="' + key + '"' + (sub.status === key ? ' class="on"' : '') + '>' + STATUS[key] + '</button>').join('') +
     '<button name="status" value="delete" class="danger">حذف</button></form></article>'
   ).join('')
-  return '<div class="top"><div><h2>درخواست‌های تماس</h2><p class="sub">مجموع ' + subs.length + ' درخواست، ' + counts.new + ' جدید، ' + counts.seen + ' دیده‌شده، ' + counts.replied + ' پاسخ‌داده‌شده</p></div></div>' +
+  return '<div class="top"><div><h2>درخواست های تماس</h2><p class="sub">مجموع ' + subs.length + ' درخواست، ' + counts.new + ' جدید، ' + counts.seen + ' دیده شده، ' + counts.replied + ' پاسخ داده شده</p></div></div>' +
     (subs.length ? cards : '<p class="empty">هنوز درخواستی ثبت نشده است.</p>')
 }
 function adminPage(subs, session) {
   return page('پنل مدیریت دادمور',
-    '<main class="wrap admin-wrap"><header class="admin-header"><div><p class="eyebrow">DADMOR / ADMIN</p><h1>پنل مدیریت دادمور</h1><p class="sub">پیام‌های تماس و مدیریت مقاله‌ها</p></div>' +
+    '<main class="wrap admin-wrap"><header class="admin-header"><div><p class="eyebrow">DADMOR / ADMIN</p><h1>پنل مدیریت دادمور</h1><p class="sub">پیام های تماس و مدیریت مقاله ها</p></div>' +
     '<form method="POST" action="/admin/logout"><input type="hidden" name="csrf" value="' + escapeHtml(session.csrf) + '"><button type="submit" class="quiet">خروج</button></form></header>' +
-    '<nav class="admin-tabs" aria-label="بخش‌های پنل"><button type="button" class="tab active" data-tab="contacts">درخواست‌های تماس</button><button type="button" class="tab" data-tab="articles">مقاله‌ها</button></nav>' +
+    '<nav class="admin-tabs" aria-label="بخش های پنل"><button type="button" class="tab active" data-tab="contacts">درخواست های تماس</button><button type="button" class="tab" data-tab="articles">مقاله ها</button></nav>' +
     '<section id="contacts-panel" class="tab-panel">' + inboxHtml(subs, session.csrf) + '</section>' +
-    '<section id="articles-panel" class="tab-panel" hidden><div class="article-toolbar"><div><h2>مقاله‌ها</h2><p class="sub">پیش‌نویس‌ها و مقاله‌های منتشرشده</p></div><button id="new-article" type="button" class="primary">مقالهٔ تازه</button></div>' +
-    '<div class="article-filters"><input id="article-search" type="search" placeholder="جستجو در عنوان یا اسلاگ…" aria-label="جستجوی مقاله‌ها"><select id="article-status" aria-label="وضعیت مقاله"><option value="all">همهٔ وضعیت‌ها</option><option value="draft">پیش‌نویس</option><option value="published">منتشرشده</option></select></div>' +
+    '<section id="articles-panel" class="tab-panel" hidden><div class="article-toolbar"><div><h2>مقاله ها</h2><p class="sub">پیش نویس ها و مقاله های منتشرشده</p></div><button id="new-article" type="button" class="primary">مقالهٔ تازه</button></div>' +
+    '<div class="article-filters"><input id="article-search" type="search" placeholder="جستجو در عنوان یا اسلاگ…" aria-label="جستجوی مقاله ها"><select id="article-status" aria-label="وضعیت مقاله"><option value="all">همهٔ وضعیت ها</option><option value="draft">پیش نویس</option><option value="published">منتشرشده</option></select></div>' +
     '<div id="article-list" class="article-list"><p class="empty">در حال بارگذاری…</p></div>' +
     '<form id="article-editor" class="article-editor" hidden><div class="editor-top"><div><p class="eyebrow">ویرایش مقاله</p><h2 id="editor-heading">مقالهٔ تازه</h2></div><button id="close-editor" type="button" class="quiet">بازگشت به فهرست</button></div>' +
     '<input id="article-id" type="hidden"><div class="form-grid"><label>اسلاگ (لاتین)<input id="article-slug" required pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="sample-article" autocomplete="off"></label><label>تاریخ انتشار<input id="article-date" type="date" required></label>' +
-    '<label>دستهٔ فارسی<input id="category-fa"></label><label>دستهٔ انگلیسی<input id="category-en" dir="ltr"></label><label>برچسب‌های فارسی، با ویرگول جدا کنید<input id="tags-fa" placeholder="فروش آنلاین، سئو"></label><label>برچسب‌های انگلیسی، با ویرگول جدا کنید<input id="tags-en" placeholder="e-commerce, SEO" dir="ltr"></label></div>' +
+    '<label>دستهٔ فارسی<input id="category-fa"></label><label>دستهٔ انگلیسی<input id="category-en" dir="ltr"></label><label>برچسب های فارسی، با ویرگول جدا کنید<input id="tags-fa" placeholder="فروش آنلاین، سئو"></label><label>برچسب های انگلیسی، با ویرگول جدا کنید<input id="tags-en" placeholder="e-commerce, SEO" dir="ltr"></label></div>' +
     '<div class="language-tabs"><button type="button" class="lang-tab active" data-lang="fa">فارسی</button><button type="button" class="lang-tab" data-lang="en">English</button></div>' +
-    '<section class="language-editor active" data-language="fa" dir="rtl"><label>عنوان مقاله<input id="title-fa"></label><label>توضیح متا<input id="meta-fa" maxlength="300"><small>حدود ۱۲۰ تا ۱۶۰ نویسه مناسب است.</small></label><label>متن کامل</label><div class="editor-toolbar" role="toolbar" aria-label="ابزارهای ویرایش"><button type="button" data-command="bold"><strong>ضخیم</strong></button><button type="button" data-command="italic"><em>خمیده</em></button><button type="button" data-command="formatBlock" data-value="H2">عنوان بخش</button><button type="button" data-command="insertUnorderedList">فهرست</button><button type="button" data-command="formatBlock" data-value="BLOCKQUOTE">نقل‌قول</button></div><div id="body-fa" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="متن مقاله را اینجا بنویسید…"></div></section>' +
+    '<section class="language-editor active" data-language="fa" dir="rtl"><label>عنوان مقاله<input id="title-fa"></label><label>توضیح متا<input id="meta-fa" maxlength="300"><small>حدود ۱۲۰ تا ۱۶۰ نویسه مناسب است.</small></label><label>متن کامل</label><div class="editor-toolbar" role="toolbar" aria-label="ابزارهای ویرایش"><button type="button" data-command="bold"><strong>ضخیم</strong></button><button type="button" data-command="italic"><em>خمیده</em></button><button type="button" data-command="formatBlock" data-value="H2">عنوان بخش</button><button type="button" data-command="insertUnorderedList">فهرست</button><button type="button" data-command="formatBlock" data-value="BLOCKQUOTE">نقل قول</button></div><div id="body-fa" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="متن مقاله را اینجا بنویسید…"></div></section>' +
     '<section class="language-editor" data-language="en" dir="ltr"><label>Article title<input id="title-en" dir="ltr"></label><label>Meta description<input id="meta-en" maxlength="300" dir="ltr"><small>About 120–160 characters works well.</small></label><label>Full article text</label><div class="editor-toolbar" role="toolbar" aria-label="Formatting tools"><button type="button" data-command="bold"><strong>Bold</strong></button><button type="button" data-command="italic"><em>Italic</em></button><button type="button" data-command="formatBlock" data-value="H2">Section heading</button><button type="button" data-command="insertUnorderedList">List</button><button type="button" data-command="formatBlock" data-value="BLOCKQUOTE">Quote</button></div><div id="body-en" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Write the article here…"></div></section>' +
-    '<div class="cover-section"><div><h3>کاور مقاله</h3><p class="sub">عکس در مرورگر به JPEG کم‌حجم تبدیل می‌شود.</p></div><input id="cover-file" type="file" accept="image/jpeg,image/png,image/webp"><input id="cover-path" type="hidden"><input id="cover-name" type="hidden"><div class="cover-preview-wrap"><img id="cover-preview" alt="پیش‌نمایش کاور" hidden><span id="cover-empty">هنوز کاوری انتخاب نشده</span></div><div class="form-grid"><label>متن جایگزین فارسی<input id="cover-alt-fa"></label><label>English alt text<input id="cover-alt-en" dir="ltr"></label></div></div>' +
-    '<div class="editor-actions"><span id="editor-status" class="editor-status" aria-live="polite"></span><button id="save-draft" type="button" class="quiet">ذخیرهٔ پیش‌نویس</button><button id="return-draft" type="button" class="quiet" hidden>برگرداندن به پیش‌نویس</button><button id="publish-article" type="button" class="primary">انتشار</button><button id="delete-article" type="button" class="danger" hidden>حذف مقاله</button></div></form></section>' +
+    '<div class="cover-section"><div><h3>کاور مقاله</h3><p class="sub">عکس در مرورگر به JPEG کم حجم تبدیل می شود.</p></div><input id="cover-file" type="file" accept="image/jpeg,image/png,image/webp"><input id="cover-path" type="hidden"><input id="cover-name" type="hidden"><div class="cover-preview-wrap"><img id="cover-preview" alt="پیش نمایش کاور" hidden><span id="cover-empty">هنوز کاوری انتخاب نشده</span></div><div class="form-grid"><label>متن جایگزین فارسی<input id="cover-alt-fa"></label><label>English alt text<input id="cover-alt-en" dir="ltr"></label></div></div>' +
+    '<div class="editor-actions"><span id="editor-status" class="editor-status" aria-live="polite"></span><button id="save-draft" type="button" class="quiet">ذخیرهٔ پیش نویس</button><button id="return-draft" type="button" class="quiet" hidden>برگرداندن به پیش نویس</button><button id="publish-article" type="button" class="primary">انتشار</button><button id="delete-article" type="button" class="danger" hidden>حذف مقاله</button></div></form></section>' +
     '<div id="admin-notice" class="notice" aria-live="polite" hidden></div></main>', true)
 }
 
@@ -655,7 +655,7 @@ function startBuildJob(recordId, previousStoredRecord, hadStoredRecord) {
       }
       job.state = 'error'
       job.finishedAt = new Date().toISOString()
-      job.message = rollbackOk ? 'ساخت یا انتشار انجام نشد؛ تغییر ذخیره‌شده برگردانده شد.' : 'ساخت یا انتشار ناموفق بود و بازگردانی داده نیاز به بررسی مدیر دارد.'
+      job.message = rollbackOk ? 'ساخت یا انتشار انجام نشد؛ تغییر ذخیره شده برگردانده شد.' : 'ساخت یا انتشار ناموفق بود و بازگردانی داده نیاز به بررسی مدیر دارد.'
       job.error = String(error.message || error).slice(-6000)
       console.error('Admin article build failed:', job.error)
     } finally {
@@ -703,7 +703,7 @@ async function deleteArticle(id) {
 async function storeCover(body) {
   const dataUrl = String(body.image || '')
   const match = dataUrl.match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/)
-  if (!match) throw Object.assign(new Error('کاور باید از نوع JPEG فشرده‌شده باشد.'), { status: 400 })
+  if (!match) throw Object.assign(new Error('کاور باید از نوع JPEG فشرده شده باشد.'), { status: 400 })
   const bytes = Buffer.from(match[1], 'base64')
   if (bytes.length < 4 || bytes.length > MAX_UPLOAD_BYTES || bytes.toString('base64') !== match[1] || bytes[0] !== 0xff || bytes[1] !== 0xd8 || bytes[2] !== 0xff) {
     throw Object.assign(new Error('فایل کاور معتبر نیست یا حجم آن زیاد است.'), { status: 400 })
@@ -720,7 +720,7 @@ function checkSessionOr401(req, res) {
   return session
 }
 function checkApiCsrf(req, res, session, body) {
-  if (!sameOrigin(req) || !requireCsrf(req, session, body)) { sendJson(res, 403, { ok: false, error: 'درخواست معتبر نیست؛ صفحه را تازه‌سازی کنید.' }); return false }
+  if (!sameOrigin(req) || !requireCsrf(req, session, body)) { sendJson(res, 403, { ok: false, error: 'درخواست معتبر نیست؛ صفحه را تازه سازی کنید.' }); return false }
   return true
 }
 
@@ -755,7 +755,7 @@ const server = http.createServer(async (req, res) => {
     }
     if (url.pathname === '/admin/login' && req.method === 'POST') {
       if (!sameOrigin(req)) return send(res, 403, loginPage('درخواست معتبر نیست.'), 'text/html; charset=utf-8')
-      if (loginLocked(ip)) return send(res, 429, loginPage('تلاش‌های ناموفق زیاد بوده است. ده دقیقه دیگر دوباره تلاش کنید.'), 'text/html; charset=utf-8')
+      if (loginLocked(ip)) return send(res, 429, loginPage('تلاش های ناموفق زیاد بوده است. ده دقیقه دیگر دوباره تلاش کنید.'), 'text/html; charset=utf-8')
       const fields = await readFields(req, 64 * 1024)
       if (checkPassword(String(fields.user || ''), String(fields.pass || ''))) {
         loginFails.delete(ip)

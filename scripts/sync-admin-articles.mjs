@@ -61,7 +61,7 @@ function buildPage(article, lang) {
   const faRoute = `${ORIGIN}/articles/${slug}/`
   const enRoute = `${ORIGIN}/en/articles/${slug}/`
   const homeLabel = lang === 'fa' ? 'خانه' : 'Home'
-  const articlesLabel = lang === 'fa' ? 'مقاله‌ها' : 'Articles'
+  const articlesLabel = lang === 'fa' ? 'مقاله ها' : 'Articles'
   const bodyHtml = String(content.bodyHtml ?? '')
   const wordCount = bodyHtml.replace(/<[^>]*>/g, ' ').trim().split(/\s+/u).filter(Boolean).length
   const read = readTime(bodyHtml, lang)
