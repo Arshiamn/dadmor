@@ -532,8 +532,8 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
     closePanel()
   }
   /* Theme flip (2026-12-09): App dispatches 'dadmor:close-transient-ui'
-     before the ink morph starts, so a snapshot can never replay an open
-     menu / mega panel / search overlay through the 1.4 s spread. The ref
+     before the ink spread starts, so an open menu / mega panel /
+     search overlay can never sit on top of the transition. The ref
      always holds the latest closers, so the listener subscribes once. */
   const closeTransientRef = useRef(() => {})
   useEffect(() => {
