@@ -631,6 +631,13 @@
       "hero": false
     },
     {
+      "path": "articles/abandoned-cart/index.html",
+      "lang": "fa",
+      "title": "سبد خرید رهاشده را چطور برگردانم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/instagram-vs-website/index.html",
       "lang": "fa",
       "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت نیاز دارد | dadmor",
@@ -775,6 +782,13 @@
       "lang": "en",
       "title": "Articles | dadmor",
       "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/articles/abandoned-cart/index.html",
+      "lang": "en",
+      "title": "How do I win back abandoned carts?",
+      "blocks": 16,
       "hero": false
     },
     {
