@@ -151,36 +151,32 @@
     }
   ],
   "contactWorld": {
-    "eyebrow": "Arrival shore",
+    "eyebrow": "Contact neighborhood",
     "status": "A reply within one business day",
     "title": "Every idea starts a new journey.",
     "intro": "Let’s begin right here. Tell us your idea or share your Brief, and we will find the way together.",
     "start": "Start the journey",
     "explore": "Scroll to explore",
-    "mapLabel": "Map of the Dadmor contact island route",
+    "mapLabel": "Map of the Dadmor contact journey",
     "waypoints": [
-      "Arrival shore",
-      "Post office",
-      "Service market",
-      "Harbor",
-      "Lighthouse"
+      "The beginning",
+      "Message station",
+      "Ways to connect",
+      "What comes next"
     ],
-    "stationLabel": "Message neighborhood",
+    "stationLabel": "Message station",
     "stationTitle": "This is where we begin.",
     "stationIntro": "Tell us what you know about your idea. It is fine if you have not worked everything out yet.",
-    "marketLabel": "Service market",
-    "marketTitle": "Choose a stall to start.",
-    "marketIntro": "Choose a service, then share what you know about the work. If you are not sure yet, just say so.",
-    "channelsLabel": "Harbor / ways to connect",
+    "channelsLabel": "Ways to connect",
     "channelsTitle": "Choose your own way in.",
-    "channelsIntro": "Prefer a direct message? Pick a boat or choose how you would like us to reply at the dock.",
+    "channelsIntro": "Prefer a direct message? You can reach us through any of these channels.",
     "channelNotes": [
       "For your Brief and files",
       "For a short question",
       "For a conversation or scheduling",
       "For our work and updates"
     ],
-    "nextLabel": "Lighthouse lookout",
+    "nextLabel": "The journey continues",
     "nextTitle": "What happens after your message?",
     "nextIntro": "From the first message to a clear project direction, we take each step together.",
     "steps": [
