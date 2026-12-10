@@ -415,18 +415,12 @@ h2 {
   .glitchable.glitching,
   .marquee-dot::after,
   .hero-text > *,
-  .hero-lion,
-  .hero-wave-path {
+  .hero-lion {
     animation: none !important;
   }
   .lion-breathing .lion-eyes {
     opacity: 1;
     filter: none;
-  }
-  /* Direction 1 (2026-12-09): the wave shows fully drawn at once,
-     the lion stays static at full opacity (breathing off above). */
-  .hero-wave-path {
-    stroke-dashoffset: 0;
   }
 }
 
@@ -912,34 +906,7 @@ html, body {
 :root[data-theme="light"] .hero-halo {
   background: radial-gradient(ellipse 60% 50% at 50% 50%, color-mix(in srgb, var(--color-primary) 6%, transparent), transparent 70%);
 }
-/* Thin SVG wave across the lion area, behind the lion. Draws once on
-   mount (stroke-dashoffset, pathLength normalised to 100) in 900ms,
-   then stays static. Reduced-motion shows it fully drawn at once
-   (see the reduced-motion block). */
-.hero-wave {
-  position: absolute;
-  inset-inline: 0;
-  top: 50%;
-  width: 100%;
-  height: 120px;
-  z-index: 0;
-  pointer-events: none;
-  transform: translateY(-50%);
-  overflow: visible;
-}
-.hero-wave-path {
-  stroke: var(--color-primary);
-  stroke-width: 2;
-  fill: none;
-  stroke-linecap: round;
-  stroke-dasharray: 100;
-  stroke-dashoffset: 100;
-  animation: hero-wave-draw 900ms ease-out forwards;
-}
-@keyframes hero-wave-draw {
-  to { stroke-dashoffset: 0; }
-}
-/* The lion-stack sits above the halo and wave (both z-index 0). */
+/* The lion-stack sits above the halo (z-index 0). */
 .hero-lion .lion-stack {
   position: relative;
   z-index: 1;
