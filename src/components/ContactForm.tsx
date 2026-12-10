@@ -1,15 +1,44 @@
 /*
  * Bilingual contact Brief form. Submits the existing URL-encoded fields to
- * the dadmor VPS (/api/contact). Keep the legacy field names and order.
+ * the Dadmor VPS (/api/contact). Keep the legacy field names and order.
  */
-import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type FormHTMLAttributes, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import type { Lang } from '../lib/site'
 import { CONTACT } from '../lib/site'
 
 type Choice = { value: string; label: string }
 
-const COPY = {
+type Copy = {
+  name: string
+  namePlaceholder: string
+  contact: string
+  contactPlaceholder: string
+  contactHint: string
+  service: string
+  serviceHint: string
+  message: string
+  messagePlaceholder: string
+  messageHint: string
+  privacy: string
+  privacyHref: string
+  channelLegend: string
+  channels: readonly Choice[]
+  services: readonly Choice[]
+  submit: string
+  sending: string
+  summary: string
+  errName: string
+  errContact: string
+  errService: string
+  errMessage: string
+  successH: string
+  successP: string
+  failH: string
+  again: string
+}
+
+const COPY: Record<Lang, Copy> = {
   fa: {
     name: 'دوست دارید چطور صداتون کنیم؟',
     namePlaceholder: 'نام شما',
@@ -29,7 +58,7 @@ const COPY = {
       { value: 'whatsapp', label: 'واتس‌اپ' },
       { value: 'telegram', label: 'تلگرام' },
       { value: 'instagram', label: 'اینستاگرام' },
-    ] satisfies Choice[],
+    ],
     services: [
       { value: 'ساخت وب‌سایت', label: 'ساخت وب‌سایت' },
       { value: 'طراحی UI/UX', label: 'طراحی UI/UX' },
@@ -40,7 +69,7 @@ const COPY = {
       { value: 'توسعه اپلیکیشن و نرم‌افزار', label: 'اپلیکیشن و نرم‌افزار' },
       { value: 'ایجنت هوشمند و هوشمندسازی کسب‌وکار', label: 'ایجنت هوشمند' },
       { value: 'هنوز مطمئن نیستم', label: 'هنوز مطمئن نیستم' },
-    ] satisfies Choice[],
+    ],
     submit: 'فرستادن پیام',
     sending: 'در حال فرستادن…',
     summary: 'لطفاً این موارد را اصلاح کنید:',
@@ -72,7 +101,7 @@ const COPY = {
       { value: 'whatsapp', label: 'WhatsApp' },
       { value: 'telegram', label: 'Telegram' },
       { value: 'instagram', label: 'Instagram' },
-    ] satisfies Choice[],
+    ],
     services: [
       { value: 'Website building', label: 'Website building' },
       { value: 'UI/UX design', label: 'UI/UX design' },
@@ -83,7 +112,7 @@ const COPY = {
       { value: 'App and software development', label: 'App and software' },
       { value: 'AI agents and business automation', label: 'AI agents' },
       { value: 'Not sure yet', label: 'Not sure yet' },
-    ] satisfies Choice[],
+    ],
     submit: 'Send message',
     sending: 'Sending…',
     summary: 'Please fix the following:',
@@ -96,7 +125,7 @@ const COPY = {
     failH: 'The message could not be sent. Your text is still in the form; try again or use email or WhatsApp.',
     again: 'Send another message',
   },
-} as const
+}
 
 const isEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
 const normaliseDigits = (value: string) => value.replace(/[۰-۹٠-٩]/g, (digit) => {
@@ -113,7 +142,19 @@ function StepNumber({ children }: { children: string }) {
   return <span className="brief-step-number" dir="ltr">{children}</span>
 }
 
-export default function ContactForm({ lang }: { lang: Lang }) {
+export type ContactFormRegions = {
+  formProps: FormHTMLAttributes<HTMLFormElement> & { 'data-netlify': string; 'netlify-honeypot': string }
+  messageFields: ReactNode
+  marketFields: ReactNode
+  harborFields: ReactNode
+}
+
+type ContactFormProps = {
+  lang: Lang
+  children?: (regions: ContactFormRegions) => ReactNode
+}
+
+export default function ContactForm({ lang, children }: ContactFormProps) {
   const T = COPY[lang]
   const direction = lang === 'fa' ? 'rtl' : 'ltr'
   const [name, setName] = useState('')
@@ -175,18 +216,29 @@ export default function ContactForm({ lang }: { lang: Lang }) {
     }
   }
 
-  if (done) return (
+  const formProps: ContactFormRegions['formProps'] = {
+    name: 'contact',
+    method: 'POST',
+    action: '/contact/',
+    'data-netlify': 'true',
+    'netlify-honeypot': 'bot-field',
+    noValidate: true,
+    onSubmit: submit,
+    dir: direction,
+    className: 'island-contact-form',
+  }
+
+  const messageFields: ReactNode = done ? (
     <div className="form-success" role="status">
+      <span className="success-postmark" aria-hidden="true">✓</span>
       <h3 className="glitchable">{T.successH}</h3>
       <p>{T.successP}</p>
-      <button type="button" className="btn btn-ghost btn-small" onClick={() => {
-        setDone(false); setName(''); setContact(''); setService(''); setMessage(''); setChannel(''); setErrors([])
+      <button type="button" className="send-again" onClick={() => {
+        setDone(false); setName(''); setContact(''); setService(''); setMessage(''); setChannel(''); setErrors([]); setFailed(false)
       }}>{T.again}</button>
     </div>
-  )
-
-  return (
-    <form name="contact" method="POST" action="/contact/" data-netlify="true" netlify-honeypot="bot-field" noValidate onSubmit={submit} dir={direction}>
+  ) : (
+    <>
       <input type="hidden" name="form-name" value="contact" />
       <p hidden aria-hidden="true"><label>{lang === 'fa' ? 'برای ربات‌ها:' : 'For bots:'}<input name="bot-field" tabIndex={-1} autoComplete="off" /></label></p>
       {errors.length > 0 && <div className="form-errors" role="alert" id="cf-errors" tabIndex={-1} ref={summaryRef}>
@@ -196,53 +248,69 @@ export default function ContactForm({ lang }: { lang: Lang }) {
         <p>{T.failH}</p><p>{lang === 'fa' ? 'ایمیل: ' : 'Email: '}<a href={`mailto:${CONTACT.email}`} dir="ltr">{CONTACT.email}</a>{' · WhatsApp: '}<a href={CONTACT.whatsapp} rel="noreferrer">{CONTACT.whatsappLabel}</a></p>
       </div>}
 
-      <div className="field brief-step">
+      <div className="field brief-step paper-field">
         <label className="brief-prompt" htmlFor="cf-name"><StepNumber>01</StepNumber><span>{T.name}</span></label>
         <input className="brief-line-input" id="cf-name" name="name" type="text" autoComplete="name" required aria-invalid={badName || undefined} aria-describedby={badName ? 'cf-errors' : undefined} placeholder={T.namePlaceholder} value={name} onChange={(e) => setName(e.target.value)} />
       </div>
 
-      <div className="field brief-step">
+      <div className="field brief-step paper-field">
         <label className="brief-prompt" htmlFor="cf-contact"><StepNumber>02</StepNumber><span>{T.contact}</span></label>
-        <input className="brief-line-input" id="cf-contact" name="contact" type="text" autoComplete="email" inputMode="email" dir="ltr" required aria-invalid={badContact || undefined} aria-describedby={badContact ? 'cf-errors' : 'cf-contact-hint'} placeholder={T.contactPlaceholder} value={contact} onChange={(e) => setContact(e.target.value)} />
+        <input className="brief-line-input" id="cf-contact" name="contact" type="text" autoComplete="email" inputMode="text" dir="ltr" required aria-invalid={badContact || undefined} aria-describedby={badContact ? 'cf-errors' : 'cf-contact-hint'} placeholder={T.contactPlaceholder} value={contact} onChange={(e) => setContact(e.target.value)} />
         <p className="field-hint" id="cf-contact-hint">{T.contactHint}</p>
       </div>
+    </>
+  )
 
-      <fieldset className="field brief-step" aria-describedby={badService ? 'cf-errors' : 'cf-service-hint'}>
+  const marketFields: ReactNode = done ? null : (
+    <>
+      <fieldset className="field brief-step market-services" aria-describedby={badService ? 'cf-errors' : 'cf-service-hint'}>
         <legend className="brief-prompt"><StepNumber>03</StepNumber><span>{T.service}</span></legend>
         <p className="field-hint service-hint" id="cf-service-hint">{T.serviceHint}</p>
         <div className="service-options">
           {T.services.map((option, index) => (
             <label key={option.value} className={`service-chip ${index % 2 === 0 ? 'tone-violet' : 'tone-green'} ${service === option.value ? 'is-selected' : ''}`}>
               <input type="radio" name="service" value={option.value} required={index === 0} checked={service === option.value} aria-invalid={badService || undefined} onChange={() => setService(option.value)} />
+              <span className="stall-canopy" aria-hidden="true" />
               <span className="chip-mark" aria-hidden="true" />
-              <span>{option.label}</span>
+              <span className="stall-name">{option.label}</span>
+              <span className="stall-counter" aria-hidden="true">0{index + 1}</span>
             </label>
           ))}
         </div>
       </fieldset>
 
-      <div className="field brief-step">
+      <div className="field brief-step market-letter-slot">
         <label className="brief-prompt" htmlFor="cf-message"><StepNumber>04</StepNumber><span>{T.message}</span></label>
-        <textarea className="brief-line-input brief-message-input" id="cf-message" name="message" rows={4} required aria-invalid={badMessage || undefined} aria-describedby={badMessage ? 'cf-errors' : 'cf-message-hint'} placeholder={T.messagePlaceholder} value={message} onChange={(e) => setMessage(e.target.value)} />
-        <p className="field-hint" id="cf-message-hint">{T.messageHint}</p>
+        <div className="letter-slip">
+          <span className="letter-slip-label">LETTER / NOTE</span>
+          <textarea className="brief-line-input brief-message-input" id="cf-message" name="message" rows={4} required aria-invalid={badMessage || undefined} aria-describedby={badMessage ? 'cf-errors' : 'cf-message-hint'} placeholder={T.messagePlaceholder} value={message} onChange={(e) => setMessage(e.target.value)} />
+          <p className="field-hint" id="cf-message-hint">{T.messageHint}</p>
+        </div>
       </div>
+    </>
+  )
 
+  const harborFields: ReactNode = done ? null : (
+    <>
       <fieldset className="field brief-step reply-step">
         <legend className="brief-prompt"><StepNumber>05</StepNumber><span>{T.channelLegend}</span></legend>
         <div className="reply-options">
           {T.channels.map((option, index) => (
             <label key={option.value} className={`reply-pill ${index % 2 === 0 ? 'tone-violet' : 'tone-green'} ${channel === option.value ? 'is-selected' : ''}`}>
               <input type="radio" name="channel" value={option.value} checked={channel === option.value} onChange={() => setChannel(option.value)} />
+              <span className="reply-sign-arrow" aria-hidden="true">↗</span>
               <span>{option.label}</span>
             </label>
           ))}
         </div>
       </fieldset>
-
       <button className="btn btn-primary brief-submit" type="submit" disabled={sending}>
         <span>{sending ? T.sending : T.submit}</span><span aria-hidden="true">↗</span>
       </button>
       <p className="field-hint brief-privacy"><span aria-hidden="true">✳</span><Link to={T.privacyHref}>{T.privacy}</Link></p>
-    </form>
+    </>
   )
+
+  const regions = { formProps, messageFields, marketFields, harborFields }
+  return children ? children(regions) : <form {...formProps}>{messageFields}{marketFields}{harborFields}</form>
 }
