@@ -16,7 +16,7 @@
 import { useEffect } from 'react'
 
 const LABELS = {
-  fa: { gallery: 'گالری عکس‌های نمونه کار', prev: 'عکس قبلی', next: 'عکس بعدی', slide: 'عکس' },
+  fa: { gallery: 'گالری عکس های نمونه کار', prev: 'عکس قبلی', next: 'عکس بعدی', slide: 'عکس' },
   en: { gallery: "Work sample photo gallery", prev: 'Previous photo', next: 'Next photo', slide: 'Photo' },
 } as const
 

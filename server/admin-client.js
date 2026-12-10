@@ -6,7 +6,7 @@
   const articleList = $('article-list')
   const editor = $('article-editor')
   const notice = $('admin-notice')
-  const statusLabels = { draft: 'پیش‌نویس', published: 'منتشرشده' }
+  const statusLabels = { draft: 'پیش نویس', published: 'منتشرشده' }
   let csrf = ''
   let articles = []
   let currentId = ''
@@ -42,7 +42,7 @@
     }
     if (response.status === 401) {
       window.location.reload()
-      throw new Error('نشست ورود منقضی شده است؛ صفحه دوباره بارگذاری می‌شود.')
+      throw new Error('نشست ورود منقضی شده است؛ صفحه دوباره بارگذاری می شود.')
     }
     if (!response.ok) throw new Error(data.error || 'درخواست انجام نشد؛ دوباره تلاش کنید.')
     return data
@@ -76,7 +76,7 @@
     })
     articleList.replaceChildren()
     if (!shown.length) {
-      addText(articleList, 'p', articles.length ? 'مقاله‌ای با این جستجو یا فیلتر پیدا نشد.' : 'هنوز مقاله‌ای ثبت نشده است.', 'empty')
+      addText(articleList, 'p', articles.length ? 'مقاله ای با این جستجو یا فیلتر پیدا نشد.' : 'هنوز مقاله ای ثبت نشده است.', 'empty')
       return
     }
     for (const article of shown) {
@@ -122,7 +122,7 @@
     image.onerror = () => {
       image.hidden = true
       empty.hidden = false
-      empty.textContent = 'پیش‌نمایش کاور در دسترس نیست؛ برای انتشار دوباره آن را بارگذاری کنید.'
+      empty.textContent = 'پیش نمایش کاور در دسترس نیست؛ برای انتشار دوباره آن را بارگذاری کنید.'
     }
     image.onload = () => { empty.textContent = 'هنوز کاوری انتخاب نشده' }
   }
@@ -185,7 +185,7 @@
     $('editor-heading').textContent = article.fa?.title || article.en?.title || 'ویرایش مقاله'
     $('return-draft').hidden = article.status !== 'published'
     $('delete-article').hidden = false
-    $('editor-status').textContent = article.status === 'published' ? 'وضعیت فعلی: منتشرشده' : 'وضعیت فعلی: پیش‌نویس'
+    $('editor-status').textContent = article.status === 'published' ? 'وضعیت فعلی: منتشرشده' : 'وضعیت فعلی: پیش نویس'
     displayCover(coverPath, coverFile)
   }
 
@@ -238,7 +238,7 @@
         if (result.job?.state === 'done') return result.job
         if (result.job?.state === 'error') throw new Error(result.job.message || result.job.error || 'ساخت و انتشار ناموفق بود.')
       }
-      throw new Error('ساخت بیش از پنج دقیقه طول کشید؛ وضعیت را از فهرست تازه‌سازی‌شده بررسی کنید.')
+      throw new Error('ساخت بیش از پنج دقیقه طول کشید؛ وضعیت را از فهرست تازه سازی شده بررسی کنید.')
     } finally {
       setBusy(false)
     }
@@ -257,14 +257,14 @@
       $('article-id').value = currentId
       if (result.job?.id) {
         const job = await waitForJob(result.job.id)
-        showNotice(job.message || 'مقاله با موفقیت به‌روزرسانی شد.')
+        showNotice(job.message || 'مقاله با موفقیت به روزرسانی شد.')
       } else {
-        showNotice(status === 'published' ? 'مقاله منتشر شد.' : 'پیش‌نویس ذخیره شد.')
+        showNotice(status === 'published' ? 'مقاله منتشر شد.' : 'پیش نویس ذخیره شد.')
       }
       await loadArticles()
       fillEditor({ ...payload, id: currentId })
       $('return-draft').hidden = status !== 'published'
-      $('editor-status').textContent = status === 'published' ? 'وضعیت فعلی: منتشرشده' : 'وضعیت فعلی: پیش‌نویس'
+      $('editor-status').textContent = status === 'published' ? 'وضعیت فعلی: منتشرشده' : 'وضعیت فعلی: پیش نویس'
     } catch (error) {
       showNotice(error.message, 'error')
     } finally {
@@ -274,7 +274,7 @@
 
   async function deleteCurrentArticle() {
     if (!currentId) return
-    if (!window.confirm('این مقاله حذف شود؟ مسیرهای فارسی و انگلیسی آن نیز از سایت و sitemap برداشته می‌شوند.')) return
+    if (!window.confirm('این مقاله حذف شود؟ مسیرهای فارسی و انگلیسی آن نیز از سایت و sitemap برداشته می شوند.')) return
     setBusy(true)
     try {
       const result = await api(`/admin/api/articles/${encodeURIComponent(currentId)}`, { method: 'DELETE' })
@@ -309,14 +309,14 @@
     let blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.84))
     if (!blob) throw new Error('تبدیل تصویر به JPEG انجام نشد.')
     if (blob.size > 5 * 1024 * 1024) blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.7))
-    if (!blob || blob.size > 5 * 1024 * 1024) throw new Error('حجم عکس بعد از فشرده‌سازی هنوز بیشتر از ۵ مگابایت است.')
+    if (!blob || blob.size > 5 * 1024 * 1024) throw new Error('حجم عکس بعد از فشرده سازی هنوز بیشتر از ۵ مگابایت است.')
     return blob
   }
 
   async function uploadCover(file) {
     if (!file) return
     if (!file.type.startsWith('image/')) {
-      showNotice('فایل انتخاب‌شده تصویر نیست.', 'error')
+      showNotice('فایل انتخاب شده تصویر نیست.', 'error')
       return
     }
     $('cover-file').disabled = true

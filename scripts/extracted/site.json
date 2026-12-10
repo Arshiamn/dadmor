@@ -17,7 +17,7 @@
   {
    "path": "contact/index.html",
    "lang": "fa",
-   "title": "تماس: پروژه‌تان را در چند خط بنویسید | dadmor",
+   "title": "تماس: پروژه تان را در چند خط بنویسید | dadmor",
    "blocks": 3,
    "hero": false
   },
@@ -136,21 +136,21 @@
   {
    "path": "faq/index.html",
    "lang": "fa",
-   "title": "پرسش‌های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
+   "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
    "blocks": 4,
    "hero": false
   },
   {
    "path": "index.html",
    "lang": "fa",
-   "title": "dadmor | استودیوی کوچک و فنی برای وب‌سایت، محصول و امنیت",
+   "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
    "blocks": 12,
    "hero": true
   },
   {
    "path": "privacy/index.html",
    "lang": "fa",
-   "title": "حریم خصوصی: چه چیزی جمع می‌شود و چه چیزی نه | dadmor",
+   "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
    "blocks": 7,
    "hero": false
   },
@@ -164,7 +164,7 @@
   {
    "path": "services/business-model/index.html",
    "lang": "fa",
-   "title": "طراحی و آزمایش مدل کسب‌وکار | dadmor",
+   "title": "طراحی و آزمایش مدل کسب وکار | dadmor",
    "blocks": 13,
    "hero": false
   },
@@ -178,7 +178,7 @@
   {
    "path": "services/index.html",
    "lang": "fa",
-   "title": "خدمت‌ها | dadmor",
+   "title": "خدمت ها | dadmor",
    "blocks": 4,
    "hero": false
   },
@@ -206,7 +206,7 @@
   {
    "path": "services/website-building/index.html",
    "lang": "fa",
-   "title": "ساخت وب‌سایت با Scope و مستند تحویل | dadmor",
+   "title": "ساخت وب سایت با Scope و مستند تحویل | dadmor",
    "blocks": 13,
    "hero": false
   },
@@ -227,7 +227,7 @@
   {
    "path": "work/index.html",
    "lang": "fa",
-   "title": "نمونه‌کار: کارهایی که می‌توانید ببینید | dadmor",
+   "title": "نمونه کار: کارهایی که می توانید ببینید | dadmor",
    "blocks": 4,
    "hero": false
   }
@@ -238,8 +238,8 @@
    "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">A structure that lasts.</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">Services</h2> <ul><li><a href=\"/en/services/website-building/\">Website building</a></li><li><a href=\"/en/services/ui-ux-design/\">UI/UX design</a></li><li><a href=\"/en/services/business-model/\">Business model design</a></li><li><a href=\"/en/services/documentation/\">Documentation</a></li><li><a href=\"/en/services/penetration-testing/\">Penetration testing</a></li><li><a href=\"/en/services/marketing-content/\">Marketing and content</a></li></ul> </div> <div> <h2 class=\"footer-h\">Tools</h2> <ul> <li><a href=\"/en/tools/estimator/\">Project estimator</a></li> <li><a href=\"/en/tools/security-check/\">Security self-check</a></li> </ul> </div> <div> <h2 class=\"footer-h\">Studio</h2> <ul> <li><a href=\"/en/process/\">Process</a></li> <li><a href=\"/en/work/\">Work</a></li> <li><a href=\"/en/about/\">About</a></li> <li><a href=\"/en/faq/\">FAQ</a></li> <li><a href=\"/en/contact/\">Contact</a></li> <li><a href=\"mailto:hello@dadmor.com\" dir=\"ltr\">hello@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">By default this site collects no data about you and uses no cookies or trackers. <a href=\"/en/privacy/\">Privacy</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
   },
   "fa": {
-   "header_html": "<nav class=\"nav container\" aria-label=\"منوی اصلی\"> <a class=\"brand\" href=\"/\" aria-label=\"dadmor، صفحه اصلی\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/services/\">خدمت‌ها</a></li><li><a href=\"/process/\">فرایند کار</a></li><li><a href=\"/work/\">نمونه‌کار</a></li><li><a href=\"/about/\">درباره ما</a></li><li><a href=\"/faq/\">پرسش‌ها</a></li><li><a href=\"/contact/\">تماس</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/tools/estimator/\">برآوردگر پروژه</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"زبان\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\" aria-current=\"true\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"تغییر به حالت تاریک\" data-to-dark-label=\"تغییر به حالت تاریک\" data-to-light-label=\"تغییر به حالت روشن\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"باز کردن منو\" data-close-label=\"بستن منو\"><span data-menu-label=\"None\">باز کردن منو</span></button> </div> </nav>",
-   "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">ساختاری که می‌ماند</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">خدمت‌ها</h2> <ul><li><a href=\"/services/website-building/\">ساخت وب‌سایت</a></li><li><a href=\"/services/ui-ux-design/\">طراحی رابط و تجربه کاربری</a></li><li><a href=\"/services/business-model/\">طراحی مدل کسب‌وکار</a></li><li><a href=\"/services/documentation/\">مستندسازی</a></li><li><a href=\"/services/penetration-testing/\">تست نفوذ</a></li><li><a href=\"/services/marketing-content/\">بازاریابی و تولید محتوا</a></li></ul> </div> <div> <h2 class=\"footer-h\">ابزارها</h2> <ul> <li><a href=\"/tools/estimator/\">برآوردگر پروژه</a></li> <li><a href=\"/tools/security-check/\">خودارزیابی امنیت</a></li> </ul> </div> <div> <h2 class=\"footer-h\">استودیو</h2> <ul> <li><a href=\"/process/\">فرایند کار</a></li> <li><a href=\"/work/\">نمونه‌کار</a></li> <li><a href=\"/about/\">درباره ما</a></li> <li><a href=\"/faq/\">پرسش‌ها</a></li> <li><a href=\"/contact/\">تماس</a></li> <li><a href=\"mailto:hello@dadmor.com\" dir=\"ltr\">hello@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">این سایت به‌طور پیش‌فرض هیچ داده‌ای از شما جمع نمی‌کند و کوکی یا ردیاب ندارد. <a href=\"/privacy/\">حریم خصوصی</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
+   "header_html": "<nav class=\"nav container\" aria-label=\"منوی اصلی\"> <a class=\"brand\" href=\"/\" aria-label=\"dadmor، صفحه اصلی\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/process/\">فرایند کار</a></li><li><a href=\"/work/\">نمونه کار</a></li><li><a href=\"/about/\">درباره ما</a></li><li><a href=\"/faq/\">پرسش ها</a></li><li><a href=\"/contact/\">تماس</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/tools/estimator/\">برآوردگر پروژه</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"زبان\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\" aria-current=\"true\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"تغییر به حالت تاریک\" data-to-dark-label=\"تغییر به حالت تاریک\" data-to-light-label=\"تغییر به حالت روشن\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"باز کردن منو\" data-close-label=\"بستن منو\"><span data-menu-label=\"None\">باز کردن منو</span></button> </div> </nav>",
+   "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">ساختاری که می ماند</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">خدمت ها</h2> <ul><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li><a href=\"/services/ui-ux-design/\">طراحی رابط و تجربه کاربری</a></li><li><a href=\"/services/business-model/\">طراحی مدل کسب وکار</a></li><li><a href=\"/services/documentation/\">مستندسازی</a></li><li><a href=\"/services/penetration-testing/\">تست نفوذ</a></li><li><a href=\"/services/marketing-content/\">بازاریابی و تولید محتوا</a></li></ul> </div> <div> <h2 class=\"footer-h\">ابزارها</h2> <ul> <li><a href=\"/tools/estimator/\">برآوردگر پروژه</a></li> <li><a href=\"/tools/security-check/\">خودارزیابی امنیت</a></li> </ul> </div> <div> <h2 class=\"footer-h\">استودیو</h2> <ul> <li><a href=\"/process/\">فرایند کار</a></li> <li><a href=\"/work/\">نمونه کار</a></li> <li><a href=\"/about/\">درباره ما</a></li> <li><a href=\"/faq/\">پرسش ها</a></li> <li><a href=\"/contact/\">تماس</a></li> <li><a href=\"mailto:hello@dadmor.com\" dir=\"ltr\">hello@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">این سایت به طور پیش فرض هیچ داده ای از شما جمع نمی کند و کوکی یا ردیاب ندارد. <a href=\"/privacy/\">حریم خصوصی</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
   }
  }
 }

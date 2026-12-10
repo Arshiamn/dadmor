@@ -51,7 +51,7 @@ const LAYER_ICONS: Record<string, ReactNode> = {
 }
 
 const COPY: Record<Lang, { label: string; placeholder: string; empty: string }> = {
-  fa: { label: 'جستجو در سایت', placeholder: 'جستجو در دادمور…', empty: 'نتیجه‌ای پیدا نشد' },
+  fa: { label: 'جستجو در سایت', placeholder: 'جستجو در دادمور…', empty: 'نتیجه ای پیدا نشد' },
   en: { label: 'Search the site', placeholder: 'Search dadmor…', empty: 'No results found' },
 }
 
