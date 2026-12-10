@@ -8,8 +8,9 @@ import type { ComponentType } from 'react'
 import Home from './Home'
 import Page, { NotFound } from './Page'
 import { EstimatorPage, SecurityPage, ServicesPage } from './ToolPage'
+import ContactWorld from './ContactWorld'
 
-export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services'
+export type PageKind = 'home' | 'page' | 'notfound' | 'estimator' | 'security' | 'services' | 'contact'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type AnyComponent = ComponentType<any>
@@ -21,6 +22,7 @@ const COMPONENTS: Record<PageKind, AnyComponent> = {
   estimator: EstimatorPage,
   security: SecurityPage,
   services: ServicesPage,
+  contact: ContactWorld,
 }
 
 export function getCachedPageComponent(kind: PageKind): AnyComponent | null {

@@ -56,6 +56,7 @@ function kindForRoute(): PageKind {
   if (route.endsWith('/tools/estimator/')) return 'estimator'
   if (route.endsWith('/tools/security-check/')) return 'security'
   if (route === '/services/' || route === '/en/services/') return 'services'
+  if (route === '/contact/' || route === '/en/contact/') return 'contact'
   return 'page'
 }
 

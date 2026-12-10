@@ -136,6 +136,7 @@ function Shell() {
   const isEstimator = route.endsWith('/tools/estimator/')
   const isSecurity = route.endsWith('/tools/security-check/')
   const isServices = route === '/services/' || route === '/en/services/'
+  const isContact = route === '/contact/' || route === '/en/contact/'
   const kind: PageKind = !meta
     ? 'notfound'
     : isHome
@@ -146,7 +147,9 @@ function Shell() {
           ? 'security'
           : isServices
             ? 'services'
-            : 'page'
+            : isContact
+              ? 'contact'
+              : 'page'
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [PageComp, setPageComp] = useState<ComponentType<any> | null>(() => getCachedPageComponent(kind))
   useEffect(() => {
