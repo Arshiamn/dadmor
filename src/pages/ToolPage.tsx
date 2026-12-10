@@ -17,7 +17,6 @@ export function EstimatorPage({ page }: { page: PageData }) {
             <section key={i} className="container estimator-method">
               <details className="estimator-method-details">
                 <summary>
-                  <span className="estimator-method-toggle" aria-hidden="true" />
                   {summary}
                 </summary>
                 <div className="estimator-method-body">

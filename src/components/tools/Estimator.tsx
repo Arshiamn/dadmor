@@ -230,7 +230,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
   const fieldset = (legend: string, children: React.ReactNode, step?: number) => (
     <fieldset className={`estimator-step${step ? ` estimator-step--${String(step).padStart(2, '0')}` : ' estimator-step--supplement'}`} data-step={step}>
       <legend>
-        {step && <span className="estimator-step-number" aria-hidden="true" dir="ltr">{faDigits(String(step).padStart(2, '0'), lang)}</span>}
         <span className="estimator-step-title">{legend}</span>
         {step === 1 && <span className="estimator-required" aria-hidden="true">*</span>}
       </legend>
@@ -451,16 +450,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
           </span>
         </div>
         <h2 className="estimator-brief-heading glitchable">{S.title}</h2>
-        {st.service !== 'penetration-testing' && (
-          <div className="estimator-band-scale" aria-label={S.band}>
-            <span className="estimator-band-label">{S.band}</span>
-            <div className="estimator-band-items" aria-hidden="true">
-              {(['S', 'M', 'L'] as const).map((band) => (
-                <span key={band} className={`estimator-band-item${computed?.band === band && inputsComplete ? ' is-active' : ''}`}>{band}</span>
-              ))}
-            </div>
-          </div>
-        )}
         <p className="estimator-brief-note">
           {st.service === 'penetration-testing' ? S.fixedScope : E.bandNote}
         </p>

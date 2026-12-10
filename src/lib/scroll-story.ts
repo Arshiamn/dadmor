@@ -186,7 +186,7 @@ export function useScrollStory(dep: string) {
         document.querySelectorAll(
           'main p, main li, main .service-row, main .tool-row, main .work-item, main .find-card, main table, main form, main .tool-app, main .faq-item, main blockquote, main .contact-side, main .home-faq-grid > *'
         )
-      ).filter((el) => !el.closest('.hero')) as HTMLElement[]
+      ).filter((el) => !el.closest('.hero') && !el.closest('.contact-world')) as HTMLElement[]
       const seen = new Set(els)
       const io = new IntersectionObserver(
         (entries) => {

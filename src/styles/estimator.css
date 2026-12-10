@@ -1,739 +1,233 @@
-/* Project estimator only: NEON FIELD composition from the approved mockup.
-   The security self-check keeps its existing page and shared tool styles. */
-
-.estimator-page {
-  background-image: radial-gradient(circle, color-mix(in srgb, var(--color-primary) 6%, transparent) 0.8px, transparent 0.95px);
-  background-size: 32px 32px;
-}
-.estimator-page .container {
-  max-width: 1240px;
-}
-
-.estimator-page .breadcrumb.container {
-  padding-block: var(--space-3) var(--space-2);
-}
-
-.estimator-page .page-head.estimator-page-head {
-  display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(220px, 0.55fr);
-  grid-template-rows: auto auto auto auto;
-  align-items: center;
-  column-gap: var(--space-6);
-  row-gap: var(--space-2);
-  padding-block: var(--space-4) var(--space-5);
-}
-.estimator-page .estimator-page-head > div:first-child {
-  grid-column: 2;
-  grid-row: 1 / span 3;
-  justify-self: center;
-  margin: 0;
-}
-.estimator-page .estimator-page-head > div:nth-child(2) {
-  grid-column: 1;
-  grid-row: 1;
-  align-self: end;
-}
-.estimator-page .estimator-page-head h1 {
-  max-width: none;
-  margin: 0;
-  font-size: clamp(2rem, 2.7vw, 2.6rem);
-  line-height: 1.3;
-  letter-spacing: -0.025em;
-}
-.estimator-page .estimator-page-head > p:nth-of-type(1) {
-  grid-column: 1;
-  grid-row: 2;
-  max-width: 64ch;
+/* Estimator presentation follows the shared Dadmor page and tool styles. */
+.estimator-page .estimator-page-head > p:first-of-type {
+  max-width: var(--measure);
   margin: 0;
   color: var(--color-foreground);
-  font-size: var(--text-small);
-  line-height: 1.8;
-}
-.estimator-page .estimator-page-head > p:nth-of-type(2) {
-  grid-column: 1;
-  grid-row: 3;
-  max-width: 62ch;
-  margin: 0;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  line-height: 1.7;
-}
-.estimator-page .estimator-page-head > div:last-child {
-  grid-column: 1 / -1;
-  grid-row: 4;
-  min-width: 0;
-  margin-block-start: var(--space-3);
+  font-size: var(--text-lead);
+  line-height: var(--leading-body);
 }
 
-.estimator-page .estimator-orbit-mark {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: clamp(170px, 19vw, 238px);
-  height: clamp(140px, 16vw, 198px);
-  isolation: isolate;
-}
-.estimator-page .estimator-orbit-svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-.estimator-page .orbit-dash {
-  stroke: color-mix(in srgb, var(--color-border-control) 72%, transparent);
-  stroke-width: 1;
-  stroke-dasharray: 1.5 6;
-}
-.estimator-page .orbit-line {
-  stroke: color-mix(in srgb, var(--color-primary) 48%, transparent);
-  stroke-width: 1;
-}
-.estimator-page .orbit-line-soft {
-  stroke-dasharray: 2 6;
-  opacity: 0.82;
-}
-.estimator-page .orbit-live {
-  fill: var(--color-live-graphics, var(--color-live));
-  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-live) 72%, transparent));
-}
-.estimator-page .estimator-orbit-core {
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 66px;
-  height: 66px;
-  border: 1px solid color-mix(in srgb, var(--color-primary) 52%, var(--color-border));
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--color-surface) 88%, transparent);
-  color: var(--color-primary-bright);
-  font-family: var(--font-mono);
-  font-size: var(--text-small);
-  letter-spacing: 0.04em;
-  box-shadow: 0 0 28px color-mix(in srgb, var(--color-primary) 12%, transparent);
-}
-.estimator-page .estimator-orbit-caption {
-  position: absolute;
-  inset-block-end: 0;
+.estimator-page .estimator-page-head > p:nth-of-type(2) {
+  max-width: var(--measure);
+  margin-block: var(--space-2) 0;
   color: var(--color-muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.12em;
-  white-space: nowrap;
+  font-size: var(--text-small);
 }
 
 .estimator-page .estimator-privacy {
-  display: grid;
-  grid-template-columns: 28px minmax(0, 1fr) auto;
-  align-items: center;
+  display: flex;
+  align-items: flex-start;
   gap: var(--space-3);
+  max-width: var(--measure);
   min-width: 0;
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid color-mix(in srgb, var(--color-primary) 36%, var(--color-border));
-  border-radius: var(--radius-card);
-  background: linear-gradient(100deg,
-    color-mix(in srgb, var(--color-primary) 8%, var(--color-surface)),
-    color-mix(in srgb, var(--color-surface) 94%, transparent));
-}
-.estimator-page .estimator-privacy-check {
-  display: grid;
-  place-items: center;
-  width: 27px;
-  height: 27px;
-  border: 1px solid color-mix(in srgb, var(--color-live) 45%, var(--color-border));
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--color-live) 10%, var(--color-surface));
-  color: var(--color-live);
-  font-weight: 700;
-  line-height: 1;
-}
-.estimator-page .estimator-privacy p {
-  min-width: 0;
-  margin: 0;
-  font-size: var(--text-small);
-  line-height: 1.65;
-}
-.estimator-page .estimator-privacy-code {
-  color: var(--color-muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-align: end;
-}
-
-.estimator-page .estimator-step-heading.container {
-  padding-block: var(--space-3) var(--space-2);
-  border-block-start: 1px solid var(--color-border);
-}
-.estimator-page .estimator-step-heading-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  align-items: center;
-  column-gap: var(--space-3);
-}
-.estimator-page .estimator-step-heading-row h2 {
-  grid-column: 1;
-  margin: 0;
-  font-size: var(--text-h3);
-  line-height: var(--leading-heading);
-}
-.estimator-page .estimator-step-count {
-  grid-column: 2;
-  color: var(--color-primary-bright);
-  font-family: var(--font-mono);
-  font-size: var(--text-caption);
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-}
-.estimator-page .estimator-step-live {
-  grid-column: 3;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  white-space: nowrap;
-}
-
-.estimator-page .tool-layout.container {
-  padding-block: var(--space-2) var(--space-7);
-}
-.estimator-page .tool-app.estimator-app {
-  grid-template-columns: minmax(0, 2.1fr) minmax(280px, 0.9fr);
-  gap: var(--space-5);
-  align-items: start;
-}
-.estimator-page .estimator-fields {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-content: start;
-  gap: var(--space-3);
-  min-width: 0;
-}
-.estimator-page .estimator-fields > .estimator-step {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-content: start;
-  gap: var(--space-2);
-  min-width: 0;
-  margin: 0;
+  margin-block-start: var(--space-4);
   padding: var(--space-4);
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-card);
   background: var(--color-surface);
 }
-.estimator-page .estimator-step--01,
-.estimator-page .estimator-step--02,
-.estimator-page .estimator-step--03,
-.estimator-page .estimator-step--supplement {
-  grid-column: 1 / -1;
+
+.estimator-page .estimator-privacy-check {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--target-min);
+  height: var(--target-min);
+  border: var(--border-width) solid var(--color-border-control);
+  border-radius: var(--radius-button);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-weight: var(--weight-heading);
+  line-height: 1;
 }
-.estimator-page .estimator-fields > .estimator-step--01,
-.estimator-page .estimator-fields > .estimator-step--02 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+.estimator-page .estimator-privacy p {
+  min-width: 0;
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: var(--text-small);
 }
-.estimator-page .estimator-fields > .estimator-step--04,
-.estimator-page .estimator-fields > .estimator-step--06 {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+.estimator-page .estimator-step-heading.container {
+  padding-block: var(--space-4) var(--space-2);
+  border-block-start: var(--border-width) solid var(--color-border);
 }
-.estimator-page .estimator-fields > .estimator-step--05,
-.estimator-page .estimator-fields > .estimator-step--07 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+.estimator-page .estimator-step-heading-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
 }
-.estimator-page .estimator-step--01 > legend,
-.estimator-page .estimator-step--02 > legend,
-.estimator-page .estimator-step--04 > legend,
-.estimator-page .estimator-step--05 > legend,
-.estimator-page .estimator-step--06 > legend,
-.estimator-page .estimator-step--07 > legend {
-  grid-column: 1 / -1;
+
+.estimator-page .estimator-step-heading-row h2 {
+  flex: 1 1 20rem;
+  margin: 0;
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
 }
+
+.estimator-page .estimator-step-count,
+.estimator-page .estimator-step-live {
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .tool-layout.container {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.estimator-page .estimator-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-4);
+}
+
+.estimator-page .estimator-fields > .estimator-step {
+  min-width: 0;
+  margin: 0;
+}
+
 .estimator-page .estimator-step legend {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: var(--space-2);
   width: 100%;
-  margin: 0 0 var(--space-2);
-  padding: 0;
+  margin-block-end: var(--space-2);
+  padding-inline: var(--space-2);
   color: var(--color-foreground);
   font-size: var(--text-body);
   font-weight: var(--weight-emphasis);
   line-height: var(--leading-body);
 }
-.estimator-page .estimator-step-number {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 29px;
-  height: 29px;
-  border: 1px solid color-mix(in srgb, var(--color-primary) 45%, var(--color-border));
-  border-radius: 9px;
-  background: var(--color-primary-soft);
-  color: var(--color-primary-bright);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
+
+.estimator-page .estimator-step-title {
+  min-width: 0;
 }
+
 .estimator-page .estimator-required {
-  color: var(--color-primary-bright);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
+  color: var(--color-primary);
 }
+
 .estimator-page .estimator-option {
   display: flex;
   align-items: center;
   gap: var(--space-2);
   min-width: 0;
   min-height: var(--target-min);
-  margin: 0;
-  padding: var(--space-2) var(--space-3);
-  border: var(--border-width) solid var(--color-border-control);
-  border-radius: var(--radius-button);
-  background: var(--color-surface);
+  margin-block: var(--space-1);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   color: var(--color-foreground);
   font-size: var(--text-body);
   line-height: var(--leading-body);
   overflow-wrap: anywhere;
   cursor: pointer;
-  transition: border-color var(--duration-micro) var(--ease-out),
-    background-color var(--duration-micro) var(--ease-out),
-    box-shadow var(--duration-micro) var(--ease-out);
 }
+
 .estimator-page .estimator-option:hover {
-  border-color: var(--color-primary);
+  color: var(--color-primary-bright);
 }
+
 .estimator-page .estimator-option:focus-within {
   outline: var(--focus-width) solid var(--color-ring);
   outline-offset: var(--focus-offset);
 }
+
 .estimator-page .estimator-option:has(input:checked) {
-  border-color: var(--color-primary);
-  background: var(--color-primary-soft);
+  color: var(--color-foreground);
 }
+
 .estimator-page .estimator-option input[type="radio"],
 .estimator-page .estimator-option input[type="checkbox"] {
+  position: static;
   flex: none;
-  width: 20px;
-  height: 20px;
+  width: var(--space-5);
+  height: var(--space-5);
   margin: 0;
+  opacity: 1;
   accent-color: var(--color-primary);
+  pointer-events: auto;
 }
-.estimator-page .estimator-step--01 > .estimator-option,
-.estimator-page .estimator-step--02 > .estimator-option {
-  min-height: 48px;
-}
-.estimator-page .estimator-step--01 > .tool-hint,
-.estimator-page .estimator-step--07 > .tool-hint,
-.estimator-page .estimator-step--07 > .btn,
-.estimator-page .estimator-step--supplement > .tool-hint,
-.estimator-page .estimator-step--supplement > p:first-of-type {
-  grid-column: 1 / -1;
-}
+
 .estimator-page .estimator-step--03 .check-group {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1);
   min-width: 0;
 }
+
 .estimator-page .estimator-step--03 .check-group .check {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.estimator-page .estimator-step--03 > .count-field,
-.estimator-page .estimator-step--03 > .estimator-other-toggle,
-.estimator-page .estimator-step--03 > .other-field {
-  grid-column: 1 / -1;
-}
-.estimator-page .estimator-step--supplement > .estimator-option {
-  min-width: 0;
-}
-.estimator-page .estimator-step--supplement > p {
-  margin: 0;
-  font-size: var(--text-small);
-}
-.estimator-page .estimator-step--supplement .tool-hint {
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-}
-.estimator-page .estimator-step--06 > .count-field {
-  grid-column: 1 / -1;
-  justify-self: start;
-  margin-inline-start: 0;
-}
-.estimator-page .estimator-step--07 > .btn {
-  justify-self: start;
-}
-
-.estimator-page .estimator-brief-card {
-  position: sticky;
-  top: calc(var(--nav-height) + var(--space-4));
-  min-width: 0;
-  padding: var(--space-4) var(--space-5) var(--space-5);
-  border: var(--border-width) solid var(--color-border);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
-}
-.estimator-page .estimator-brief-meta {
+  position: static;
   display: flex;
-  justify-content: space-between;
   align-items: center;
   gap: var(--space-2);
-  margin-block-end: var(--space-3);
-}
-.estimator-page .estimator-brief-index {
-  color: var(--color-muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-  white-space: nowrap;
-}
-.estimator-page .estimator-brief-state {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  line-height: 1.45;
-  text-align: end;
-}
-.estimator-page .estimator-brief-dot {
-  flex: none;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--color-primary-bright);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--color-primary) 50%, transparent);
-}
-.estimator-page .estimator-brief-state[data-state="ready"] .estimator-brief-dot {
-  background: var(--color-live-graphics, var(--color-live));
-  box-shadow: 0 0 10px color-mix(in srgb, var(--color-live) 56%, transparent);
-}
-.estimator-page .estimator-brief-heading {
-  margin: 0 0 var(--space-2);
-  font-size: var(--text-h3);
-  line-height: var(--leading-heading);
-}
-.estimator-page .estimator-band-scale {
-  display: grid;
-  gap: var(--space-2);
-  margin-block: var(--space-4);
-  padding: var(--space-3);
-  border: 1px solid color-mix(in srgb, var(--color-primary) 24%, var(--color-border));
-  border-radius: var(--radius-card);
-  background: color-mix(in srgb, var(--color-primary) 7%, var(--color-surface));
-}
-.estimator-page .estimator-band-label {
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-}
-.estimator-page .estimator-band-items {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-2);
-}
-.estimator-page .estimator-band-item {
-  display: grid;
-  place-items: center;
-  min-height: 36px;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  color: var(--color-muted-foreground);
-  font-family: var(--font-mono);
-  font-size: var(--text-small);
-}
-.estimator-page .estimator-band-item.is-active {
-  border-color: var(--color-primary);
-  background: color-mix(in srgb, var(--color-primary) 18%, var(--color-surface));
-  color: var(--color-primary-bright);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--color-primary) 12%, transparent);
-}
-.estimator-page .estimator-brief-note {
-  margin: 0;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  line-height: 1.75;
-}
-.estimator-page .brief-empty {
-  margin: var(--space-4) 0 0;
-  padding-block-start: var(--space-3);
-  border-block-start: 1px solid var(--color-border);
-  color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  line-height: 1.75;
-}
-.estimator-page .brief-output {
-  margin-block-start: var(--space-4);
-  padding-block-start: var(--space-2);
-  border-block-start: 1px solid var(--color-border);
-  font-size: var(--text-small);
-  line-height: 1.7;
-}
-.estimator-page .brief-output h3 {
-  margin: var(--space-4) 0 var(--space-1);
-  color: var(--color-primary-bright);
-  font-size: var(--text-body);
-}
-.estimator-page .brief-output p {
-  margin: var(--space-2) 0;
-  line-height: 1.7;
-}
-.estimator-page .brief-output ul {
-  margin: var(--space-2) 0 var(--space-4);
-  padding-inline-start: 1.2em;
-}
-.estimator-page .brief-output li + li {
-  margin-block-start: var(--space-1);
-}
-.estimator-page .result-actions {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-2);
-  margin-block-start: var(--space-4);
-  padding-block-start: var(--space-4);
-  border-block-start: 1px solid var(--color-border);
-}
-.estimator-page .result-actions .btn {
-  width: 100%;
-  min-width: 0;
+  height: auto;
   min-height: var(--target-min);
-  padding: var(--space-2);
-  font-size: var(--text-small);
-  line-height: var(--leading-body);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-foreground);
   overflow-wrap: anywhere;
 }
-.estimator-page .result-actions > :last-child:nth-child(5) {
-  grid-column: 1 / -1;
-}
-.estimator-page .estimator-brief-card > .tool-hint {
-  margin-block: var(--space-2) 0;
-  color: var(--color-live);
-  font-size: var(--text-caption);
+
+.estimator-page .estimator-step--03 .check-group .check:has(> input:checked) {
+  border: 0;
+  background: transparent;
+  color: var(--color-foreground);
 }
 
-.estimator-page .estimator-method {
-  padding-block: 0 var(--space-6);
+.estimator-page .estimator-step--03 .check-group .check > input[type="checkbox"] {
+  position: static;
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  opacity: 1;
+  pointer-events: auto;
 }
-.estimator-page .estimator-method-details {
-  border-block: 1px solid var(--color-border);
-}
-.estimator-page .estimator-method-details > summary {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: 48px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  cursor: pointer;
-  list-style: none;
-}
-.estimator-page .estimator-method-details > summary::-webkit-details-marker {
+
+.estimator-page .estimator-step--03 .check-group .check .check-badge {
   display: none;
 }
-.estimator-page .estimator-method-toggle {
-  position: relative;
-  flex: none;
-  width: 18px;
-  height: 18px;
-  border: 1px solid var(--color-border-control);
-  border-radius: 50%;
-}
-.estimator-page .estimator-method-toggle::before,
-.estimator-page .estimator-method-toggle::after {
-  content: "";
-  position: absolute;
-  inset: 50% auto auto 50%;
-  width: 8px;
-  height: 1px;
-  background: var(--color-primary-bright);
-  transform: translate(-50%, -50%);
-  transition: transform var(--duration-micro) var(--ease-out), opacity var(--duration-micro) var(--ease-out);
-}
-.estimator-page .estimator-method-toggle::after {
-  transform: translate(-50%, -50%) rotate(90deg);
-}
-.estimator-page .estimator-method-details[open] .estimator-method-toggle::after {
-  opacity: 0;
-}
-.estimator-page .estimator-method-body {
-  padding-block: var(--space-3) var(--space-5);
-}
-.estimator-page .estimator-method-body .table-wrap {
-  max-width: 100%;
-  margin-block: var(--space-3);
-  overflow-x: auto;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-  background: color-mix(in srgb, var(--color-surface) 92%, transparent);
-}
-.estimator-page .estimator-method-body > .table-wrap table {
-  width: 100%;
-  table-layout: fixed;
-}
-.estimator-page .estimator-method-body > .table-wrap:first-of-type table {
-  min-width: 640px;
-}
-.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) table {
-  min-width: 800px;
-}
-.estimator-page .estimator-method-body > .table-wrap:first-of-type th:first-child,
-.estimator-page .estimator-method-body > .table-wrap:first-of-type td:first-child {
-  width: 22%;
-}
-.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) th:first-child,
-.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) td:first-child {
-  width: 12%;
-}
-.estimator-page .estimator-method-body th,
-.estimator-page .estimator-method-body td {
-  padding: var(--space-3) var(--space-4);
-  line-height: 1.55;
-}
-.estimator-page .estimator-method-body thead th {
-  background: color-mix(in srgb, var(--color-primary) 10%, var(--color-surface));
-  color: var(--color-primary-bright);
-}
-.estimator-page .estimator-method-body tbody tr:nth-child(even) {
-  background: color-mix(in srgb, var(--color-primary) 4%, var(--color-surface));
+
+.estimator-page .estimator-fields > fieldset:has(> .check-group) {
+  padding-block-start: var(--space-4);
 }
 
-@media (max-width: 1023.98px) {
-  .estimator-page .tool-app.estimator-app {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-4);
-  }
-  .estimator-page .estimator-fields {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .estimator-page .estimator-brief-card {
-    position: static;
-  }
+.estimator-page .estimator-fields > fieldset > .check.estimator-option {
+  margin-block-start: var(--space-1);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 
-@media (max-width: 767.98px) {
-  .estimator-page .page-head.estimator-page-head {
-    grid-template-columns: minmax(0, 1fr) minmax(88px, 0.42fr);
-    column-gap: var(--space-3);
-    row-gap: var(--space-2);
-    padding-block: var(--space-3) var(--space-4);
-  }
-  .estimator-page .estimator-page-head > div:first-child {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: center;
-  }
-  .estimator-page .estimator-page-head > div:nth-child(2) {
-    grid-column: 1;
-    grid-row: 1;
-    align-self: center;
-  }
-  .estimator-page .estimator-page-head h1 {
-    font-size: clamp(1.65rem, 6.5vw, 2.2rem);
-    line-height: 1.35;
-  }
-  .estimator-page .estimator-orbit-mark {
-    width: clamp(88px, 25vw, 132px);
-    height: clamp(82px, 23vw, 122px);
-  }
-  .estimator-page .estimator-orbit-core {
-    width: 43px;
-    height: 43px;
-    font-size: 0.68rem;
-  }
-  .estimator-page .estimator-orbit-caption {
-    font-size: 0.43rem;
-    letter-spacing: 0.06em;
-  }
-  .estimator-page .estimator-page-head > p:nth-of-type(1) {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    font-size: 0.9rem;
-  }
-  .estimator-page .estimator-page-head > p:nth-of-type(2) {
-    grid-column: 1 / -1;
-    grid-row: 3;
-  }
-  .estimator-page .estimator-page-head > div:last-child {
-    grid-column: 1 / -1;
-    grid-row: 4;
-    margin-block-start: var(--space-2);
-  }
-  .estimator-page .estimator-privacy {
-    grid-template-columns: 26px minmax(0, 1fr);
-    gap: var(--space-2);
-    padding: var(--space-3);
-  }
-  .estimator-page .estimator-privacy-code {
-    grid-column: 2;
-    text-align: start;
-    font-size: 0.55rem;
-  }
-  .estimator-page .estimator-step-heading-row {
-    grid-template-columns: minmax(0, 1fr) auto;
-    row-gap: var(--space-1);
-  }
-  .estimator-page .estimator-step-heading-row h2 {
-    grid-column: 1;
-    grid-row: 1;
-    font-size: 1.15rem;
-  }
-  .estimator-page .estimator-step-count {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  .estimator-page .estimator-step-live {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    justify-self: start;
-  }
-  .estimator-page .estimator-fields {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .estimator-page .estimator-fields > .estimator-step--01,
-  .estimator-page .estimator-fields > .estimator-step--02 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .estimator-page .estimator-fields > .estimator-step--04,
-  .estimator-page .estimator-fields > .estimator-step--06 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .estimator-page .estimator-fields > .estimator-step--05,
-  .estimator-page .estimator-fields > .estimator-step--07 {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .estimator-page .estimator-step--03 .check-group {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.estimator-page .estimator-step--supplement > p {
+  margin-block: 0 var(--space-2);
+  font-size: var(--text-small);
 }
 
-@media (max-width: 379.98px) {
-  .estimator-page .estimator-page-head {
-    grid-template-columns: minmax(0, 1fr) 84px;
-  }
-  .estimator-page .estimator-orbit-mark {
-    width: 84px;
-    height: 78px;
-  }
-  .estimator-page .estimator-orbit-core {
-    width: 36px;
-    height: 36px;
-    font-size: 0.58rem;
-  }
-  .estimator-page .estimator-orbit-caption {
-    font-size: 0.38rem;
-  }
-  .estimator-page .estimator-fields > .estimator-step--01,
-  .estimator-page .estimator-fields > .estimator-step--02,
-  .estimator-page .estimator-step--03 .check-group {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .estimator-page .estimator-brief-card {
-    padding: var(--space-4);
-  }
-  .estimator-page .result-actions {
-    grid-template-columns: minmax(0, 1fr);
-  }
+.estimator-page .estimator-step--supplement .tool-hint {
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
 }
 
-/* These inline controls do not live inside a shared .field wrapper; keep them
-   on the same Dadmor form baseline while preserving the compact page counter. */
+.estimator-page .count-field {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-small);
+}
+
 .estimator-page .count-field input,
 .estimator-page .other-field input {
   min-height: var(--target-min);
@@ -744,17 +238,222 @@
   color: var(--color-foreground);
   font: inherit;
 }
+
 .estimator-page .count-field input[type="number"] {
   width: 5em;
 }
+
 .estimator-page .count-field input[type="date"] {
   width: auto;
   min-width: 12rem;
 }
+
+.estimator-page .other-field {
+  display: grid;
+  grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-2);
+}
+
 .estimator-page .other-field input {
   width: 100%;
   min-width: 0;
   margin: 0;
+}
+
+.estimator-page .estimator-brief-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-block-end: var(--space-3);
+}
+
+.estimator-page .estimator-brief-index {
+  color: var(--color-muted-foreground);
+  font-size: var(--text-caption);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .estimator-brief-state {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .estimator-brief-dot {
+  flex: none;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.estimator-page .estimator-brief-state[data-state="ready"] .estimator-brief-dot {
+  background: var(--color-live-graphics, var(--color-live));
+}
+
+.estimator-page .estimator-brief-heading {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+}
+
+.estimator-page .estimator-brief-note {
+  margin: 0;
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .brief-empty {
+  margin-block: var(--space-4) 0;
+  padding-block-start: var(--space-3);
+  border-block-start: var(--border-width) solid var(--color-border);
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .brief-output {
+  margin-block-start: var(--space-4);
+  padding-block-start: var(--space-3);
+  border-block-start: var(--border-width) solid var(--color-border);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .brief-output h3 {
+  margin: var(--space-4) 0 var(--space-1);
+  color: var(--color-foreground);
+  font-size: var(--text-body);
+}
+
+.estimator-page .brief-output p {
+  margin-block: var(--space-2);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .brief-output ul {
+  margin-block: var(--space-2) var(--space-4);
+  padding-inline-start: 1.2em;
+}
+
+.estimator-page .brief-output li + li {
+  margin-block-start: var(--space-1);
+}
+
+.estimator-page .estimator-brief-card > .tool-hint {
+  margin-block: var(--space-2) 0;
+  color: var(--color-live);
+  font-size: var(--text-small);
+}
+
+.estimator-page .estimator-method {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.estimator-page .estimator-method-details {
+  border-block: var(--border-width) solid var(--color-border);
+}
+
+.estimator-page .estimator-method-details > summary {
+  min-height: var(--target-min);
+  padding-block: var(--space-2);
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+  cursor: pointer;
+}
+
+.estimator-page .estimator-method-body {
+  padding-block: var(--space-3) var(--space-5);
+}
+
+.estimator-page .estimator-method-body .table-wrap {
+  max-width: 100%;
+  margin-block: var(--space-3);
+  overflow-x: auto;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.estimator-page .estimator-method-body > .table-wrap table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.estimator-page .estimator-method-body > .table-wrap:first-of-type table {
+  min-width: 40rem;
+}
+
+.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) table {
+  min-width: 50rem;
+}
+
+.estimator-page .estimator-method-body > .table-wrap:first-of-type th:first-child,
+.estimator-page .estimator-method-body > .table-wrap:first-of-type td:first-child {
+  width: 22%;
+}
+
+.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) th:first-child,
+.estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) td:first-child {
+  width: 12%;
+}
+
+.estimator-page .estimator-method-body th,
+.estimator-page .estimator-method-body td {
+  padding: var(--space-3) var(--space-4);
+  line-height: var(--leading-body);
+}
+
+.estimator-page .estimator-method-body thead th {
+  background: var(--color-primary-soft);
+  color: var(--color-foreground);
+}
+
+.estimator-page .estimator-method-body tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--color-primary) 4%, var(--color-surface));
+}
+
+@media (max-width: 1023.98px) {
+  .estimator-page .estimator-brief-card {
+    position: static;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .estimator-page .estimator-step-heading-row {
+    align-items: flex-start;
+  }
+
+  .estimator-page .estimator-step-heading-row h2 {
+    flex-basis: 100%;
+  }
+
+  .estimator-page .estimator-privacy {
+    gap: var(--space-2);
+    padding: var(--space-3);
+  }
+
+  .estimator-page .estimator-other-field,
+  .estimator-page .other-field {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .estimator-page .estimator-method-body > .table-wrap:first-of-type table {
+    min-width: 40rem;
+  }
+
+  .estimator-page .estimator-method-body > .table-wrap:nth-of-type(2) table {
+    min-width: 50rem;
+  }
 }
 
 @media print {
@@ -763,19 +462,21 @@
   .estimator-page .estimator-method,
   .estimator-page .estimator-fields,
   .estimator-page .estimator-brief-meta,
-  .estimator-page .estimator-band-scale,
   .estimator-page .estimator-brief-note,
   .estimator-page .result-actions,
   .estimator-page .estimator-brief-card > .tool-hint {
     display: none !important;
   }
+
   .estimator-page .tool-layout.container {
     display: block;
     padding: 0;
   }
+
   .estimator-page .tool-app.estimator-app {
     display: block;
   }
+
   .estimator-page .estimator-brief-card {
     position: static;
     padding: 0;
@@ -785,11 +486,13 @@
     box-shadow: none;
     color: #000;
   }
+
   .estimator-page .estimator-brief-heading,
   .estimator-page .brief-output,
   .estimator-page .brief-output * {
     color: #000 !important;
   }
+
   .estimator-page .brief-output {
     border: 0;
     padding: 0;
