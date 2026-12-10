@@ -1,0 +1,440 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Order tracking page</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Online shop</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>The order tracking page in an online shop: how can customers check their own order status?</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer has paid, and now they message every day: “Has my order been shipped?” You, in the middle of other work, have to find their order, ask the warehouse, and reply. This back and forth both takes your time and worries the customer that their money may be gone. The order tracking page exists so the customer can see the answer to their question themselves, at any hour of the day or night, on the site.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>10 December 2026</span><span aria-hidden=\"true\">·</span><span>۷ min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-order-tracking-page-card.webp\" alt=\"Article cover: a parcel and a dashed route to a house\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why the customer gets worried after paying</a></li><li><a href=\"#sec-2\">What the order tracking page should show</a></li><li><a href=\"#sec-3\">How SMS, the postal tracking code and the tracking page work together</a></li><li><a href=\"#sec-4\">Define order statuses simply and honestly</a></li><li><a href=\"#sec-5\">How to ask for this feature when ordering your site</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Most messages after a purchase ask one question: where is my order? The order tracking page answers that question without your involvement.</li><li>A good page shows three things: which stage the order is at now, when it was handed to the post and what its tracking code is, and how to contact you if there is a problem.</li><li>Order tracking is not just a page; it is the statuses you change in the panel and the SMS that goes to the customer at each stage. All three pieces must be written in the project Scope.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "In in-person selling, the customer takes the goods that same moment and the story ends. In online selling, there are a few days between payment and the goods arriving, and in that gap the customer has nothing in hand but a payment receipt. That gap is where the worry lives. If the customer does not know which stage their order is at, their only option is messaging you, and if the reply is late, their worry turns into distrust, even if their order is on its way on time.",
+          "t": "p"
+        },
+        {
+          "html": "Shops that have a tracking page have lifted this pressure off their direct messages and phone. The customer has the tracking link, looks themselves, and only messages when there really is a problem. This article explains what such a page should have and how it should work so it truly reduces messages, instead of being just a decorative page.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why the customer gets worried after paying</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The online customer does not see three things: your warehouse, the moment of packing, and the handover to the post. For them, after payment there is silence. The longer that silence lasts, the more their mind builds the worst case: maybe my order is lost, maybe the shop will not answer, maybe my money will not come back.",
+          "t": "p"
+        },
+        {
+          "html": "The important point is that most of this worry is solved with information, not with more speed. A customer who sees their order is “packed and will be handed to the post tomorrow” sits calmly, even if the goods take three days to arrive. A customer who has no news fills those same three days with messages and calls. The tracking page, in fact, fills the silence between payment and delivery.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What the order tracking page should show</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The customer enters the tracking page with their order number and mobile number, with no need to create an account and password. A page that does its job properly has these:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>The current stage of the order, in plain language:</strong> placed, being prepared, shipped, delivered. The customer should understand at a glance where their order is on the road.",
+            "<strong>The date of each stage:</strong> when it was placed, when it was shipped. A date turns the customer's guess into reality.",
+            "<strong>The postal tracking code and a direct link to postal tracking:</strong> once the parcel is handed to the post, the tracking code should be on that same page so the customer sees the rest of the road in the postal system and does not ask you again.",
+            "<strong>An order summary:</strong> which items, to which address, and with what delivery cost. Seeing their own address reassures the customer that the order was placed correctly.",
+            "<strong>A clear way to get in touch about a problem:</strong> if something is wrong, there should be a contact or message button on that same page. The tracking page must not be a dead end."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "What is not needed: a live map and a moment-by-moment display of the courier's route. For most shops, the stage and the tracking code are enough, and the cost of building and maintaining a live map does not match its benefit.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How SMS, the postal tracking code and the tracking page work together</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "These three pieces each do one job and do not replace each other:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>The SMS brings the news:</strong> at the moment the order is placed and the moment it is shipped, a short SMS goes to the customer saying the order was placed or shipped, and the tracking page link is inside that same SMS. The customer does not need to memorise anything or hunt for a link.",
+            "<strong>The tracking page shows the status:</strong> whenever the customer wants, with that same link they see the full status.",
+            "<strong>The postal tracking code shows the rest of the road:</strong> after handover to the post, the parcel's route is in the post's hands and its tracking is done with the tracking code, not with your guessing."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "If there is only SMS and no tracking page, the customer messages you again for every next question. If there is a page but no SMS, the customer does not even know such a page exists. It is the combination of all three that reduces the repeated messages.",
+          "t": "p"
+        },
+        {
+          "html": "One practical note: write the SMS texts short and specific: the order number, the new stage, and the tracking link. Do not send advertising SMS among the order SMS messages; the customer must trust these messages and open them.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">The customer forgives a delay, not being left without news. A good tracking page fills the silence between payment and delivery.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Define order statuses simply and honestly</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The tracking page is only worth as much as the truth of its statuses. If an order stays “being prepared” for three days but was actually shipped on the first day, the customer loses trust in the page and goes back to messaging. A few simple rules:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Statuses should be few and clear:</strong> four or five stages are enough. Many vague stages like “under review” with no explanation only create fresh questions.",
+            "<strong>Changing the status should be part of the daily work:</strong> every time a parcel is handed to the post, the status and tracking code should be recorded in the panel at that same moment. If this job slips to the end of the week, the tracking page is effectively lying.",
+            "<strong>Say the delay right there:</strong> if preparation takes long, a short note on the page or one honest SMS prevents most worried calls. The customer forgives a delay, not being left without news.",
+            "<strong>Make the approximate delivery time clear from the start:</strong> on the product and payment pages, write how many working days shipping takes, so the customer has the right expectation from day one and checks tracking for reassurance, not out of worry."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to ask for this feature when ordering your site</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "“It should have order tracking” is a general sentence, and every builder understands it differently. In the project Scope, write its pieces separately:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "A tracking page with order number and mobile, with no need for the customer to register.",
+            "The order statuses, what each status means, and who changes it in the panel.",
+            "Automatic SMS at order placement and shipping, together with the tracking link. Whose the SMS cost and SMS panel are should be made clear right there.",
+            "Recording the postal tracking code in the panel and showing it on the tracking page.",
+            "A handover test: one test order goes from placement to shipping, and the SMS and tracking page are seen at every stage."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "These same five lines are the difference between a page that truly reduces your messages and a page whose name is only in the feature list. If your shop is already active and does not have this feature, adding it is usually possible without rebuilding the whole site; first put your current order statuses on paper, then go to the builder.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "After paying, the customer wants only one thing: to know where their order is. The SMS brings the news, the tracking page shows the status, and the postal tracking code shows the rest of the road. Keep the statuses simple and honest, and make changing them part of the daily work. The result is fewer repeated messages, a calmer customer, and an easier next purchase, because the shop that stays answerable after payment is the same shop the customer comes back to.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are at the stage of ordering your shop, use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down the features, so the Brief becomes clear, and bring order tracking, with the same five pieces we described, into the written Scope. In our <a href=\"/en/services/website-building/\">website building</a> service, the tracking page, the order SMS messages and recording the tracking code are part of the shop's tested handover, so from day one the customer sees their own order status themselves.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>For order tracking, does the customer have to create an account on the site?</h3><p>No, and it is better if they do not. The order number and mobile number are enough to see the status. Forcing account and password creation is itself a fresh obstacle and sends the customer back to messaging. A user account is good for the next purchase and seeing order history, but tracking should not be tied to it.</p></div><div class=\"art-faq-item\"><h3>Do order SMS messages cost money? Whose cost is it?</h3><p>Yes, SMS is sent through an SMS panel and every message has a cost; that cost is usually the shop owner's, like the cost of delivering the goods. The important point is that it is made clear in the Scope from the start whose name the SMS panel is in and who tops it up, so in the middle of selling the messages do not stop because the balance ran out.</p></div><div class=\"art-faq-item\"><h3>What happens if I enter the postal tracking code late?</h3><p>On the tracking page the customer sees the order has shipped but there is no code, and right there they get worried and message you. Recording the tracking code must happen at the very moment the parcel is handed to the post. If the number of orders is high, turn this into a fixed daily habit, for example immediately after handing over the parcels.</p></div><div class=\"art-faq-item\"><h3>My shop is small and I have few orders. Is it still needed?</h3><p>If you have a few orders a day and the “where is my order” messages take your time, yes. The main cost of this feature is building it initially, and after that every order gets its answer without your involvement. If you have just started and orders are a handful, you can begin with placement and shipping SMS and add the full tracking page in the next stage; just write in the Scope which stage this feature comes in.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-shipping-setup/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"Article cover: a parcel box and a delivery route on a map\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Online shop</span><h3 class=\"art-card-title\">How do I set shipping cost and methods in an online shop so customers do not abandon at payment?</h3><span class=\"art-card-excerpt\">Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and customer trust</span><h3 class=\"art-card-title\">How should I write the return policy for an online shop? A page that builds trust and prevents loss</h3><span class=\"art-card-excerpt\">A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/order-tracking-page/",
+  "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/order-tracking-page/",
+    "fa": "https://dadmor.com/articles/order-tracking-page/",
+    "x-default": "https://dadmor.com/articles/order-tracking-page/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-10",
+      "datePublished": "2026-12-10",
+      "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
+      "headline": "The order tracking page in an online shop: how can customers check their own order status?",
+      "image": "https://dadmor.com/covers/cover-order-tracking-page.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/order-tracking-page/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and it is better if they do not. The order number and mobile number are enough to see the status. Forcing account and password creation is itself a fresh obstacle and sends the customer back to messaging. A user account is good for the next purchase and seeing order history, but tracking should not be tied to it."
+          },
+          "name": "For order tracking, does the customer have to create an account on the site?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, SMS is sent through an SMS panel and every message has a cost; that cost is usually the shop owner's, like the cost of delivering the goods. The important point is that it is made clear in the Scope from the start whose name the SMS panel is in and who tops it up, so in the middle of selling the messages do not stop because the balance ran out."
+          },
+          "name": "Do order SMS messages cost money? Whose cost is it?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the tracking page the customer sees the order has shipped but there is no code, and right there they get worried and message you. Recording the tracking code must happen at the very moment the parcel is handed to the post. If the number of orders is high, turn this into a fixed daily habit, for example immediately after handing over the parcels."
+          },
+          "name": "What happens if I enter the postal tracking code late?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you have a few orders a day and the “where is my order” messages take your time, yes. The main cost of this feature is building it initially, and after that every order gets its answer without your involvement. If you have just started and orders are a handful, you can begin with placement and shipping SMS and add the full tracking page in the next stage; just write in the Scope which stage this feature comes in."
+          },
+          "name": "My shop is small and I have few orders. Is it still needed?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/order-tracking-page/",
+          "name": "The order tracking page in an online shop: how can customers check their own order status?",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
+    "image": "https://dadmor.com/covers/cover-order-tracking-page.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "The order tracking page in an online shop: how can customers check their own order status? | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/order-tracking-page/"
+  },
+  "path": "en/articles/order-tracking-page/index.html",
+  "title": "The order tracking page in an online shop: how can customers check their own order status? | dadmor"
+}
