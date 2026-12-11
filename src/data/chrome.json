@@ -39,19 +39,15 @@
         ]
       },
       {
-        "heading": "Studio",
+        "heading": "Company",
         "links": [
           {
-            "text": "Process",
-            "href": "/en/process/"
+            "text": "About",
+            "href": "/en/about/"
           },
           {
             "text": "Work",
             "href": "/en/work/"
-          },
-          {
-            "text": "About",
-            "href": "/en/about/"
           },
           {
             "text": "Articles",
@@ -64,10 +60,6 @@
           {
             "text": "Contact",
             "href": "/en/contact/"
-          },
-          {
-            "text": "Privacy",
-            "href": "/en/privacy/"
           }
         ]
       },
@@ -141,19 +133,15 @@
         ]
       },
       {
-        "heading": "استودیو",
+        "heading": "دادمور",
         "links": [
           {
-            "text": "فرایند کار",
-            "href": "/process/"
+            "text": "درباره ما",
+            "href": "/about/"
           },
           {
             "text": "نمونه کار",
             "href": "/work/"
-          },
-          {
-            "text": "درباره ما",
-            "href": "/about/"
           },
           {
             "text": "مقالات",
@@ -166,10 +154,6 @@
           {
             "text": "تماس",
             "href": "/contact/"
-          },
-          {
-            "text": "حریم خصوصی",
-            "href": "/privacy/"
           }
         ]
       },
