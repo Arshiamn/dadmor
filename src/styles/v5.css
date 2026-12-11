@@ -1347,171 +1347,6 @@ html, body {
   font-size: var(--text-small);
 }
 
-/* Footer, shares the header's container and surface language. The
-   brand block (logo lockup + slogan) was removed on the owner's order
-   2026-12-04; the link columns and the contact column now fill the
-   bar and the note row below is unchanged. */
-.site-footer {
-  margin-block-start: var(--space-6);
-  border-top: 1px solid var(--glass-border);
-  padding-block: 32px 16px;
-  background: var(--glass-bg);
-}
-.site-footer > .container {
-  display: grid;
-  grid-template-columns: minmax(0, 3.35fr) minmax(195px, 1.1fr);
-  column-gap: clamp(24px, 3vw, 40px);
-  row-gap: 24px;
-  align-items: start;
-}
-.footer-cols {
-  grid-column: 1;
-  grid-row: 1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(14px, 1.8vw, 24px);
-  margin: 0;
-}
-.footer-h {
-  margin: 0 0 10px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-small);
-  font-weight: 700;
-}
-.footer-cols ul { margin: 0; padding: 0; }
-.footer-cols li { margin-block: 4px; }
-.footer-cols a {
-  color: var(--color-foreground);
-  font-size: var(--text-small);
-  line-height: 1.55;
-  text-decoration: none;
-  text-underline-offset: 3px;
-}
-.footer-cols a:hover {
-  color: var(--color-primary-bright);
-  text-shadow: none;
-  text-decoration: underline;
-}
-.footer-contact {
-  grid-column: 2;
-  grid-row: 1;
-  min-width: 0;
-}
-.footer-contact .channel-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 8px 12px;
-}
-/* These are contact links, not action buttons: remove the site-wide pill
-   treatment here while leaving the reusable pills untouched elsewhere. */
-.footer-contact .channel-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  min-height: 30px;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-  background: transparent;
-  box-shadow: none;
-  color: var(--color-foreground);
-  font-family: var(--font-sans);
-  font-size: var(--text-small);
-  line-height: 1.55;
-  text-decoration: none;
-  white-space: normal;
-  transform: none;
-}
-.footer-contact .channel-pill + .channel-pill { border: 0; }
-.footer-contact .channel-pill svg {
-  width: 17px;
-  height: 17px;
-  flex: none;
-  color: var(--color-muted-foreground);
-}
-.footer-contact .channel-pill:hover {
-  color: var(--color-primary-bright);
-  background: transparent;
-  box-shadow: none;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  transform: none;
-}
-.footer-contact .channel-pill[aria-label]:hover { text-decoration: none; }
-:root[data-theme="light"] .footer-contact .channel-pill:hover { color: var(--color-primary); }
-.footer-note {
-  grid-column: 1 / -1;
-  grid-row: 2;
-  margin: 0;
-  border-block-start: 1px solid var(--glass-border);
-  padding-block-start: 9px;
-  color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  line-height: 1.5;
-  text-align: left;
-  direction: ltr;
-}
-@media (max-width: 959.98px) {
-  .site-footer > .container {
-    grid-template-columns: minmax(0, 1fr);
-    column-gap: 24px;
-    row-gap: 20px;
-  }
-  .footer-cols { grid-column: 1; grid-row: 1; }
-  .footer-contact {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    display: grid;
-    grid-template-columns: minmax(155px, 0.8fr) minmax(0, 2.2fr);
-    column-gap: 24px;
-    align-items: center;
-    border-block-start: 1px solid var(--glass-border);
-    padding-block-start: 12px;
-  }
-  .footer-contact .footer-h { margin: 0; }
-  .footer-contact .channel-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 6px 18px;
-  }
-  .footer-note { grid-column: 1 / -1; grid-row: 3; }
-}
-@media (max-width: 767.98px) {
-  .site-footer { padding-block: 24px 14px; }
-  .site-footer > .container {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 16px;
-  }
-  .footer-cols,
-  .footer-contact,
-  .footer-note {
-    grid-column: 1;
-    grid-row: auto;
-  }
-  .footer-cols {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 20px;
-  }
-  .footer-cols > :last-child { grid-column: 1 / -1; }
-  .footer-cols > :last-child ul {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 16px;
-  }
-  .footer-contact {
-    display: block;
-    border-block-start: 1px solid var(--glass-border);
-    padding-block-start: 10px;
-  }
-  .footer-contact .footer-h { margin-block-end: 7px; }
-  .footer-contact .channel-row { gap: 6px 14px; }
-}
-
-
 /* Distinctive service marks replace the old numbered ordinals. */
 .service-list > .service-row > .row-icon {
   display: flex;
@@ -2188,11 +2023,6 @@ pre { overflow: auto; }
   color: var(--color-primary);
   font: inherit;
   cursor: pointer;
-}
-.footer-cols a {
-  display: inline-block;
-  padding-block: 4px;
-  margin-block: -4px;
 }
 .work-item-text h2 a {
   white-space: nowrap;
@@ -3084,12 +2914,6 @@ html[lang="en"] .art-summary li::before {
 }
 :root[data-theme="light"] .theme-toggle:hover svg {
   filter: drop-shadow(0 0 5px rgba(91, 69, 201, 0.45));
-}
-
-/* Footer: a soft violet-tinted closing band, so the page ends on a
-   deliberate surface instead of trailing off into the paper. */
-:root[data-theme="light"] .site-footer {
-  background: #ece5f0;
 }
 
 /* ================================================================
@@ -4422,7 +4246,7 @@ html[lang|="en"] .contact-steps ol {
 
 /* Service index: a smaller, anchored introduction and distinct rows. */
 main:not(:has(.hero)):has(> .home-services) > .page-head {
-  padding-block: var(--space-5) var(--space-3);
+  padding-block: var(--space-4) var(--space-3);
 }
 main:not(:has(.hero)):has(> .home-services) > .page-head h1 {
   font-size: clamp(2.25rem, 4.5vw, 3.5rem);
@@ -4522,5 +4346,152 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 @media (prefers-reduced-motion: reduce) {
   .hero-scanline {
     animation: none !important;
+  }
+}
+
+
+/* Normal site footer (owner order 2026-12-11): same colors, fonts,
+   sizes and spacing as the header and the rest of the site, in a
+   narrower 860px shell centered with equal margins. No logo,
+   no brand element, no violet surface. */
+.site-footer {
+  margin-block-start: var(--space-7);
+  border-top: var(--border-width) solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--color-foreground);
+}
+.footer-shell {
+  max-width: 860px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: var(--space-7) var(--space-5);
+}
+.footer-link-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-5) var(--space-6);
+}
+.footer-link-group {
+  min-width: 0;
+}
+.footer-group-title {
+  margin: 0 0 var(--space-3);
+  color: var(--color-foreground);
+  font-size: var(--text-small);
+  font-weight: var(--weight-heading);
+  line-height: var(--leading-heading);
+}
+.footer-link-group ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.footer-link-group li {
+  margin: 0;
+}
+.footer-link-group a {
+  color: var(--color-muted-foreground);
+  font-size: var(--text-body);
+  font-weight: var(--weight-body);
+  line-height: var(--leading-body);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+.footer-link-group a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+.footer-divider {
+  height: 4px;
+  margin-block: var(--space-6) var(--space-4);
+  background-image: radial-gradient(circle, var(--color-dot) 1px, transparent 1.4px);
+  background-position: center;
+  background-size: 9px 4px;
+  background-repeat: repeat-x;
+  opacity: 0.55;
+}
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+}
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+.footer-legal a,
+.footer-copyright {
+  color: var(--color-muted-foreground);
+  text-decoration: none;
+}
+.footer-legal a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-copyright {
+  unicode-bidi: isolate;
+}
+.footer-socials {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-1);
+}
+.footer-social-link {
+  display: inline-flex;
+  width: var(--target-min);
+  min-height: var(--target-min);
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-button);
+  color: var(--color-muted-foreground);
+  text-decoration: none;
+  transition: color var(--duration-micro) var(--ease-out);
+}
+.footer-social-icon {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.footer-social-icon svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+.footer-social-link:hover {
+  color: var(--color-primary);
+}
+@media (max-width: 699.98px) {
+  .site-footer {
+    margin-block-start: var(--space-6);
+  }
+  .footer-shell {
+    padding-block: var(--space-6) var(--space-4);
+  }
+  .footer-link-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5) var(--space-4);
+  }
+  .footer-divider {
+    margin-block: var(--space-5) var(--space-3);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-social-link {
+    transition: none;
   }
 }
