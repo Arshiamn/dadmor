@@ -3088,7 +3088,7 @@ html[lang="en"] .art-summary li::before {
 /* Keep the eight service icons in the menu in lockstep with the
    coloured service marks elsewhere on the site. These selectors are
    intentionally limited to service rows; the two tool icons below
-   retain the base brand-violet colour. */
+   carry their own colours. */
 .nav-mega .mega-list > li:nth-child(1) .row-icon { color: #2979ff; }
 .nav-mega .mega-list > li:nth-child(2) .row-icon { color: #ff7eb6; }
 .nav-mega .mega-list > li:nth-child(3) .row-icon { color: #ffc94d; }
@@ -3097,6 +3097,10 @@ html[lang="en"] .art-summary li::before {
 .nav-mega .mega-list > li:nth-child(6) .row-icon { color: #ff8a5c; }
 .nav-mega .mega-list > li:nth-child(7) .row-icon { color: #b7a6ff; }
 .nav-mega .mega-list > li:nth-child(8) .row-icon { color: #75d9c8; }
+/* Free-tool marks coloured too (owner order 2026-12-11): estimator in
+   dadmor violet, security self-check in dadmor green, still bare. */
+.nav-mega .mega-foot > .mega-tool:nth-child(1) .row-icon { color: #8c80ff; }
+.nav-mega .mega-foot > .mega-tool:nth-child(2) .row-icon { color: #00e676; }
 .mega-row-main { display: block; min-width: 0; }
 .mega-row-title {
   display: block;

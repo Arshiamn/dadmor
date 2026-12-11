@@ -39,12 +39,15 @@ const SERVICE_ICON_MARKS = [
   '<path d=\"M7.5 3.5h6l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5H7.5A1.5 1.5 0 0 1 6 19V5a1.5 1.5 0 0 1 1.5-1.5z\"/><path d=\"M13.5 3.5v5h5\"/><path d=\"M9 12.2h5.2M9 15.2h4\"/><path d=\"M9 17.6l1.6 1.6 2.8-2.9\"/><circle data-mark-accent cx=\"16.3\" cy=\"12.2\" r=\"0.85\"/>',
   '<path d=\"M12 3.2l6.8 2.7v5.3c0 4.6-2.8 7.9-6.8 9.6-4-1.7-6.8-5-6.8-9.6V5.9z\"/><path d=\"M9.3 11V9.4a2.7 2.7 0 0 1 5.4 0V11\"/><rect x=\"8\" y=\"11\" width=\"8\" height=\"5.8\" rx=\"1.2\"/><circle data-mark-accent cx=\"12\" cy=\"13.9\" r=\"0.95\"/>',
   '<path d=\"M5.5 5.5h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-5.6l-3.4 3.4v-3.4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z\"/><path d=\"M9.3 8l4.2 2.5-4.2 2.5z\"/><path d=\"M19.1 7.6l1.7-1.7M19.9 10.5h2.3M19.1 13.4l1.7 1.7\"/><circle data-mark-accent cx=\"6.3\" cy=\"8.1\" r=\"0.75\"/>',
+  '<path d=\"m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/>',
+  '<circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2.1 2.1m9.8 9.8L19 19m0-14-2.1 2.1M7.1 16.9 5 19\"/><circle data-mark-accent cx=\"12\" cy=\"12\" r=\"1\"/>',
 ]
 
-/* Per-service icon colours (owner-approved, 2026-12-04): each homepage
-   service mark renders in its own colour; the small accent dot stays
-   live green on all six (CSS: [data-mark-accent]). */
-const SERVICE_ICON_COLORS = ['#2979FF', '#FF7EB6', '#FFC94D', '#6EC3FF', '#00E676', '#FF8A5C']
+/* Per-service icon colours (owner-approved, 2026-12-04; app and agent
+   added 2026-12-11 in the same colours the navbar already uses): each
+   homepage service mark renders in its own colour; the small accent
+   dot stays live green on all eight (CSS: [data-mark-accent]). */
+const SERVICE_ICON_COLORS = ['#2979FF', '#FF7EB6', '#FFC94D', '#6EC3FF', '#00E676', '#FF8A5C', '#B7A6FF', '#75D9C8']
 
 function withServiceIcon(html: string, index: number): string {
   const mark = SERVICE_ICON_MARKS[index]
