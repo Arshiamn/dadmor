@@ -1,0 +1,444 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Google Maps listing</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Growth and sales</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">A customer looks for a hair salon, a repair service or a shop in their own neighbourhood, and the first thing they open is the map. If you are not there, you simply do not exist for that customer, even if your Instagram page has thousands of followers.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>11 December 2026</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why the map matters more than Instagram for a local business</a></li><li><a href=\"#sec-2\">Which maps to list your business on</a></li><li><a href=\"#sec-3\">The details customers check before they call</a></li><li><a href=\"#sec-4\">Photos and customer reviews on the map</a></li><li><a href=\"#sec-5\">The role of your website alongside the map</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A nearby customer searches with intent to buy: \"near me\" means I want it today. The map is where that customer decides who to call.</li><li>List your business on Google Maps and at least one Iranian map, and keep your details identical everywhere: name, address, phone number and opening hours.</li><li>An incomplete profile is worse than none at all. Wrong opening hours and an unanswered phone send the customer straight to the competitor next door.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Many business owners spend hours on Instagram, yet their shop's name is either missing from the map or listed with the wrong phone number and opening hours. A local customer behaves differently: they are not looking for entertainment, they are looking for the nearest option they can trust. They open the map, see a few options, check the photos and reviews, and call one of them. The whole decision takes a few minutes.",
+          "t": "p"
+        },
+        {
+          "html": "The good news is that listing and completing a map profile is one of the cheapest marketing jobs there is: you do it properly once, and it brings in nearby customers for months. This article explains where to list your business and what to complete.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why the map matters more than Instagram for a local business</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Instagram is good for visibility and building a brand, but a map customer is not the same as an Instagram customer:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "An Instagram customer is browsing; they might not buy today, they might never become a customer at all. A map customer is looking for a service or a product right now and comparing the nearest options.",
+            "On the map, your competitors appear right next to you. If your profile is complete and a competitor's is empty, the choice is easy for the customer.",
+            "For businesses like salons, clinics, repair shops, cafes and local stores, a large share of new customers comes from this nearby search, not from followers."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "This does not mean abandoning Instagram. It means taking the map just as seriously, especially since most competitors still have not completed their profiles.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Which maps to list your business on</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Your customers are not all on one map, so you should not be either:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Google Maps:</strong> the most widely used map for searching for a business. Listing your business on it is free and done through your own Google account. Ownership of the profile should stay in your hands, not with whoever listed it for you.",
+            "<strong>Iranian maps:</strong> a large share of customers use local maps for directions inside the city. List your business on those too, so when a customer gets directions, they see your name.",
+            "<strong>Trusted local directories:</strong> if your trade has a well-known reference, be there too, but complete the two above first."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "The golden rule: your name, address and phone number should be exactly the same everywhere. A small difference, like two different phone numbers on two maps, confuses the customer and reduces trust.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The details customers check before they call</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Customers look at these before calling. If any of them is missing or wrong, it is one more reason to move on to the next option:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Real opening hours:</strong> including holidays and special hours. A customer who arrives at a closed door does not come back.",
+            "<strong>A phone number that gets answered:</strong> the number on the map should be the same number you answer during opening hours.",
+            "<strong>The right category:</strong> list your business in the category customers search with, not the category you happen to like.",
+            "<strong>An exact address and pin on the map:</strong> place the pin in the right spot, and if the shop entrance is off a side alley, say so in the description.",
+            "<strong>Services and base prices:</strong> if you offer a specific service, name it so the customer knows you have what they are looking for. Only list a price when it is genuinely fixed."
+          ],
+          "ordered": true,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Your map profile is your second shop window. Wrong opening hours on the map are like a \"closed\" sign on the door of an open shop.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Photos and customer reviews on the map</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "After the basic details, two things shape the customer's decision: photos and reviews.",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Use real photos:</strong> the front of the shop from the street, the inside space, samples of your work or products. A real phone photo is better than a stock image from the internet; the customer wants to know what they will see when they arrive.",
+            "<strong>Ask for reviews, do not buy them:</strong> ask a happy customer that same day to leave a review on the map. Real, recent reviews are worth more than dozens of old ones that all sound the same.",
+            "<strong>Reply to reviews:</strong> especially negative ones. The next customer reads your calm, respectful reply too, and that reply is your advertising.",
+            "<strong>Keep the details alive:</strong> if your opening hours or number change, fix them on every map that same day. An abandoned profile gradually drops out of the customer's sight."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "Let us be honest about the order of listings on the map too: a complete profile, photos and recent reviews improve your chance of being seen, but nobody can promise you will always be first on the list. If anyone makes that promise, ask for it in writing.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">The role of your website alongside the map</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The map brings the customer to your door, but it does not do everything. A customer who found your name on the map usually takes one more look before coming: your website.",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Put a link to your website on your map profile, so customers can see your services, samples of your work and your terms in full.",
+            "On the website, write your address and opening hours exactly as they appear on the map, and put the map on your contact page so the customer can get directions with one click.",
+            "If you take bookings or sell online, the map customer should reach that on the website: a booking or buy button, with no extra searching.",
+            "Keep your name and phone number identical on the website, the map and Instagram. That simple consistency builds customer trust and helps you get found."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "In plain words: the map finds the nearby customer, the website convinces them. Either one without the other is incomplete.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A nearby customer decides today, and they make that decision on the map. List your business on Google Maps and Iranian maps, keep ownership of the profile in your own hands, keep your details complete and identical, collect real photos and recent reviews, and connect your website to the map. The job takes less than a week, but it brings in months of customers who were looking for you and could not find you.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If your website does not yet have a complete contact page and services, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your website's features, so the Brief and a rough range for the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, a contact page with a map, details that match your map profiles, and a clear path to booking or buying are all written into a written Scope.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does it cost anything to list a business on Google Maps?</h3><p>The listing itself is free and done through your own Google account. The important point is ownership: list the profile under your own account so you never need anyone else to change your opening hours or photos later. If someone lists it for you, get owner access from the very start.</p></div><div class=\"art-faq-item\"><h3>My business has no shop and I work online, is the map any use to me?</h3><p>If you have no walk-in customers and no defined service area, the map is not your priority and your website and Instagram matter more. But if you serve a specific city or neighbourhood, even without a shop, a map profile with a service area can bring in nearby customers.</p></div><div class=\"art-faq-item\"><h3>What should I do about a negative review on the map?</h3><p>Removing it is usually not in your hands, and trying to remove a genuine review gets nowhere. The best move is a calm, short, respectful reply: an apology for the bad experience and an invitation to call so you can make it right. The next customer reads that reply and judges you by it.</p></div><div class=\"art-faq-item\"><h3>Why does a competitor show above me even though my profile is complete?</h3><p>The order of listings depends on many things: the customer's distance from you, how complete your profile is, the number and freshness of your reviews, and how well your details match the customer's search. A complete profile and recent reviews improve your chances, but nobody can promise a fixed place on the map.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/customer-reviews-on-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"Article cover: gold stars and speech bubbles on a dark background\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and trust</span><h3 class=\"art-card-title\">Where and how should I show customer reviews on my site?</h3><span class=\"art-card-excerpt\">Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/google-maps-business-listing/",
+  "description": "A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps and Iranian maps, which details build trust, and what role your website plays in all of this.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/google-maps-business-listing/",
+    "fa": "https://dadmor.com/articles/google-maps-business-listing/",
+    "x-default": "https://dadmor.com/articles/google-maps-business-listing/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-11",
+      "datePublished": "2026-12-11",
+      "description": "A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps and Iranian maps, which details build trust, and what role your website plays in all of this.",
+      "headline": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
+      "image": "https://dadmor.com/covers/cover-google-maps-business-listing.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/google-maps-business-listing/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The listing itself is free and done through your own Google account. The important point is ownership: list the profile under your own account so you never need anyone else to change your opening hours or photos later. If someone lists it for you, get owner access from the very start."
+          },
+          "name": "Does it cost anything to list a business on Google Maps?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you have no walk-in customers and no defined service area, the map is not your priority and your website and Instagram matter more. But if you serve a specific city or neighbourhood, even without a shop, a map profile with a service area can bring in nearby customers."
+          },
+          "name": "My business has no shop and I work online, is the map any use to me?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Removing it is usually not in your hands, and trying to remove a genuine review gets nowhere. The best move is a calm, short, respectful reply: an apology for the bad experience and an invitation to call so you can make it right. The next customer reads that reply and judges you by it."
+          },
+          "name": "What should I do about a negative review on the map?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The order of listings depends on many things: the customer's distance from you, how complete your profile is, the number and freshness of your reviews, and how well your details match the customer's search. A complete profile and recent reviews improve your chances, but nobody can promise a fixed place on the map."
+          },
+          "name": "Why does a competitor show above me even though my profile is complete?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/google-maps-business-listing/",
+          "name": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps and Iranian maps, which details build trust, and what role your website plays in all of this.",
+    "image": "https://dadmor.com/covers/cover-google-maps-business-listing.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/google-maps-business-listing/"
+  },
+  "path": "en/articles/google-maps-business-listing/index.html",
+  "title": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers | dadmor"
+}

@@ -1,0 +1,452 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Moving from a shop builder</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Before ordering a website</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">A shop builder was a good place to start, but now every new feature you want either does not exist or costs extra every month. Moving to your own website is doable: what loses customers is not the move itself, it is moving without a list.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>11 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-migrate-shop-builder-to-own-site-card.webp\" alt=\"Article cover: a small shop and a bigger shop with a dashed path\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">How to tell the time to move has come</a></li><li><a href=\"#sec-2\">Before anything else: list your shop's assets</a></li><li><a href=\"#sec-3\">How to keep your old addresses working</a></li><li><a href=\"#sec-4\">What happens to your domain, payment gateway and trust badge during the move</a></li><li><a href=\"#sec-5\">Moving day and the first week after it</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good move starts with a list: products, customers, orders, the address of every page, and access details. Anything not on the list will surprise you on moving day.</li><li>If the domain is yours, customers type the same address as always and land in the new shop. The addresses of important pages also need to point to their new pages, so old links do not end at a dead end.</li><li>Do not switch the old site off on the same day. Test the new site fully first, then move, and keep an eye on both for a few weeks.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Most shops that come to us about moving share the same story: they started with a shop builder, sales picked up, and now they have hit a ceiling. The templates all look alike, a feature they need does not exist, or the monthly cost keeps climbing with every new add-on. Their fear is the same too: \"If I move, will I lose my customers?\"",
+          "t": "p"
+        },
+        {
+          "html": "The honest answer is: if you move without a plan, yes, you might. If you move with a list and in the right order, customers will not even notice the move, they will just see a better shop. This article is that right order.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">How to tell the time to move has come</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Moving costs money and effort, so first make sure it is really necessary. These signs mean the shop builder is holding back your growth:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "A feature you need for selling does not exist and there is no way around it, for example a specific delivery method, installment sales, or a connection to your inventory.",
+            "The monthly cost, once add-ons and subscriptions are added up, has risen so much that it no longer counts as cheap.",
+            "Your shop's speed and look are not in your hands, and every change you ask for gets the answer \"that is not in our template\".",
+            "You cannot export your customer and order data in full, so you are effectively locked inside that platform."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "If none of this applies and your shop works well, put the move off. Your own website is worth it when it solves a real problem, not because the name sounds nicer.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Before anything else: list your shop's assets</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Before you talk to any builder, put this list on paper. This same list later becomes the backbone of the project Scope:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Products:</strong> the name, price, photo, description and stock level of every product. Check whether the shop builder offers a spreadsheet export or whether everything has to be moved by hand. The number of products decides how long the move takes.",
+            "<strong>Customers and orders:</strong> a customer's purchase history matters for support and repeat sales. Ask which part of it can be transferred and which part stays only in the old platform.",
+            "<strong>Pages and texts:</strong> your about page, returns policy, frequently asked questions, and every article you have published.",
+            "<strong>The address of every page:</strong> a complete list of your shop's current links, especially the product pages you have shared on Instagram, Torob, or messaging apps.",
+            "<strong>Access details:</strong> domain, business email, payment gateway, trust badge and analytics accounts. Who holds each one?"
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "An important point: if your shop sits on the shop builder's subdomain and you do not have your own domain, get your own domain first and keep both side by side for a while, so customers get used to the new address. Moving at the same time as changing your address is the hardest kind of move.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How to keep your old addresses working</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Customers arrive from old links: from a story three months ago, from search results, from a text message you sent. If that link lands on a \"not found\" page, the customer turns back and may never return.",
+          "t": "p"
+        },
+        {
+          "html": "The fix is a simple technical step called a redirect: for each old address, we specify which new page it should go to. The customer clicks the old link and automatically reaches the same product in the new shop. This needs the address list from the previous section: the more complete the list, the fewer lost links.",
+          "t": "p"
+        },
+        {
+          "html": "Follow two rules:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Do not send a best-selling product page to the homepage, send it to the same product on the new site. The customer came looking for that exact item.",
+            "After the move, test a few old links yourself on your phone, especially the ones you shared on Instagram and in text messages."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "Let us be honest about visibility in search too: after any move, you may see some fluctuation for a while. Correct redirects and keeping the same domain reduce that fluctuation, but nobody can promise that your pages will hold exactly the same place in search results. If anyone makes that promise, ask for it in writing.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Customers are not afraid of the move itself; they are afraid of a broken link, a failed payment, and a shop that has suddenly vanished. All three can be prevented with a list and testing in advance.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What happens to your domain, payment gateway and trust badge during the move</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "These three are where moves usually get stuck:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Domain:</strong> if it is in your name and your account, only its destination changes and customers type the same address. If it is in the builder's name or inside the shop builder's account, transfer ownership to yourself first, then move.",
+            "<strong>Payment gateway:</strong> the gateway is tied to the domain, not to the site's template. If the domain stays the same, the same gateway usually works on the new site too, but coordinate with the payment company before moving day so you are not caught off guard mid-sale.",
+            "<strong>Trust badge:</strong> the badge is also tied to the domain and your business details. If the domain does not change, your job is simpler; if it does change, set time aside in advance to update the badge."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "The general rule: the more stable your domain and business details stay, the calmer the move. Changing the domain, the gateway and the template at the same time stacks three risks on top of each other.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Moving day and the first week after it</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The right order on moving day is this:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Build the new site in full on a temporary address and test it: a test order, a test payment, the confirmation text or email, and the order tracking page.",
+            "Choose a quiet sales hour for the move, not the middle of a sales festival.",
+            "Connect the domain to the new site and activate the redirects for the old addresses.",
+            "Follow the first few real orders closely yourself that same day, to make sure everything is in place.",
+            "Keep the old site for a few weeks and check it every day; sometimes an order or a message is left there that needs moving by hand. When you are sure nothing is left behind, that is when you cancel its subscription."
+          ],
+          "ordered": true,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Moving from a shop builder to your own website is a project, not a button. First make sure you have really hit the ceiling, then list your assets and addresses, keep the domain in your own hands, set a new destination for every old link, and keep the old site for as long as it is needed. In that order, customers type the same address as always and see a better shop, and you move from renting features by the month to owning your shop.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you have hit the shop builder's ceiling, first use dadmor's <a href=\"/en/tools/estimator/\">project estimator</a> to pin down the features you need in the new shop, so the Brief and a rough range for the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the transfer list, the redirects for old addresses, and testing orders and payments before the move are all written into a written Scope, so moving day holds no surprises.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Will my existing products and orders be transferred?</h3><p>It depends on the export your current shop builder offers. Most of them export products, but order and customer history does not always come out in full. Before signing any contract, get this specified in writing: what gets transferred, what gets entered by hand, and what stays in the old platform.</p></div><div class=\"art-faq-item\"><h3>What should I do if my domain is on the shop builder's subdomain?</h3><p>First get your own domain and connect it to your current shop. Sell through that domain for a few weeks and announce it everywhere, so customers get used to the new address. Then move. Changing your address and your shop at the same time loses customers.</p></div><div class=\"art-faq-item\"><h3>Will I lose my payment gateway and trust badge?</h3><p>If the domain stays the same, both usually stay in place and are simply activated on the new site. Even so, coordinate with the payment company before the move and run a test payment. If the domain changes, plan ahead to update both.</p></div><div class=\"art-faq-item\"><h3>How long does it take, and will my sales stop during that time?</h3><p>The time depends on the number of products and the features you want. The new shop is built and tested alongside the old one, and the final switch happens in a quiet sales hour, so sales are not meant to stop. The exact timeline is set by the written Scope, not by a guess over the phone.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
+  "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
+    "fa": "https://dadmor.com/articles/migrate-shop-builder-to-own-site/",
+    "x-default": "https://dadmor.com/articles/migrate-shop-builder-to-own-site/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-11",
+      "datePublished": "2026-12-11",
+      "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
+      "headline": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+      "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the export your current shop builder offers. Most of them export products, but order and customer history does not always come out in full. Before signing any contract, get this specified in writing: what gets transferred, what gets entered by hand, and what stays in the old platform."
+          },
+          "name": "Will my existing products and orders be transferred?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First get your own domain and connect it to your current shop. Sell through that domain for a few weeks and announce it everywhere, so customers get used to the new address. Then move. Changing your address and your shop at the same time loses customers."
+          },
+          "name": "What should I do if my domain is on the shop builder's subdomain?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the domain stays the same, both usually stay in place and are simply activated on the new site. Even so, coordinate with the payment company before the move and run a test payment. If the domain changes, plan ahead to update both."
+          },
+          "name": "Will I lose my payment gateway and trust badge?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The time depends on the number of products and the features you want. The new shop is built and tested alongside the old one, and the final switch happens in a quiet sales hour, so sales are not meant to stop. The exact timeline is set by the written Scope, not by a guess over the phone."
+          },
+          "name": "How long does it take, and will my sales stop during that time?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
+          "name": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
+    "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/"
+  },
+  "path": "en/articles/migrate-shop-builder-to-own-site/index.html",
+  "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers | dadmor"
+}
