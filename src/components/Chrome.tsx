@@ -738,18 +738,26 @@ export function Footer({ lang }: { lang: Lang }) {
   const privacyHref = lang === 'fa' ? '/privacy/' : '/en/privacy/'
   const hasPrivacy = Boolean(metaForRoute(privacyHref))
   const [servicesColumn, companyColumn, toolsColumn] = chrome.columns
-  const services = servicesColumn?.links ?? []
-  const processLink = {
-    text: lang === 'fa' ? 'فرایند کار' : 'Process',
-    href: lang === 'fa' ? '/process/' : '/en/process/',
-  }
+  const companyLinks = companyColumn?.links ?? []
+  const companyLink = (suffix: string) => companyLinks.find((link) => link.href.endsWith(suffix))!
+  const processLink = NAV[lang].find((link) => link.href.endsWith('/process/'))!
+  const servicesHref = lang === 'fa' ? '/services/' : '/en/services/'
   const footerColumns = [
-    { heading: servicesColumn?.heading ?? '', links: services.slice(0, 5) },
     {
-      heading: lang === 'fa' ? 'خدمت ها و ابزارها' : 'More services & tools',
-      links: [...services.slice(5), ...(toolsColumn?.links ?? [])],
+      heading: lang === 'fa' ? 'دادمور' : 'dadmor',
+      links: [companyLink('/about/'), companyLink('/work/'), companyLink('/articles/')],
     },
-    { heading: companyColumn?.heading ?? '', links: [...(companyColumn?.links ?? []), processLink] },
+    {
+      heading: servicesColumn?.heading ?? (lang === 'fa' ? 'خدمت ها' : 'Services'),
+      links: [
+        { text: lang === 'fa' ? 'خدمت ها' : 'Services', href: servicesHref },
+        ...(toolsColumn?.links ?? []),
+      ],
+    },
+    {
+      heading: lang === 'fa' ? 'راهنما' : 'Help',
+      links: [processLink, companyLink('/faq/'), companyLink('/contact/')],
+    },
   ]
   const links = [
     {
