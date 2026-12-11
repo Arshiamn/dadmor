@@ -1,0 +1,420 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Essential shop pages</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Before ordering a website</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">Midway through the project you remember you also wanted an order tracking page, and the builder says it was not in the contract. Most website project disputes start with exactly these forgotten pages. This checklist is here so that before you sign, every page is on paper.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>11 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-essential-pages-online-shop-card.webp\" alt=\"Article cover: website page sheets beside a shopping cart\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The pages customers need in order to buy</a></li><li><a href=\"#sec-2\">The pages that build trust</a></li><li><a href=\"#sec-3\">The pages needed after the purchase</a></li><li><a href=\"#sec-4\">The pages you do not need at the start</a></li><li><a href=\"#sec-5\">How to put this checklist into your Scope</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A complete shop has three groups of pages: buying pages, trust pages, and after-purchase pages. All three groups are needed from day one.</li><li>Terms, returns, and contact pages are not decoration: customers look for them before paying, and missing them costs sales.</li><li>Every page you want should be in the written Scope before work starts, with its name and purpose, so there is neither a dispute nor a surprise extra cost midway through the project.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "When you say \"I want a shop website,\" you have one thing in mind and the builder has another. You see the page where the customer buys; the builder sees a list of pages to build. If those two pictures do not become one on paper before work starts, a dispute midway through the project is certain.",
+          "t": "p"
+        },
+        {
+          "html": "This article is a list of the pages of a typical online shop, with what each one does. As you read, mark next to each page: I need it, I will need it later, I do not need it. That marked-up list is the best possible start for your project Brief.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The pages customers need in order to buy</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "These are the skeleton of the shop, and without them there are no sales:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Homepage:</strong> The shop window. Within a few seconds, the customer should understand what you sell and where to start.",
+            "<strong>Category page:</strong> The list of products in each group, with sorting and simple filters such as price and availability.",
+            "<strong>Product page:</strong> Where the buying decision happens: photos, price, stock, description, and the add to cart button.",
+            "<strong>Cart:</strong> The customer sees their choices, changes quantities, and understands the total before paying.",
+            "<strong>Checkout and payment page:</strong> Collecting the address and delivery method and connecting to the payment gateway. Every extra step on this page loses customers.",
+            "<strong>Search results:</strong> If you have many products, the customer should be able to search for a product by name and reach it."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The pages that build trust</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Before handing over money, the customer looks for a sign that this shop is real and that if something goes wrong, someone will answer:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>About us:</strong> Who you are, how long you have been working, and why they should buy from you. Short and real, not ready-made advertising copy.",
+            "<strong>Contact us:</strong> Address, phone number, response hours, and ways to message you. A customer who cannot find a way to contact you does not buy.",
+            "<strong>Terms and conditions:</strong> The conditions of buying, delivery, and payment, in simple and clear language.",
+            "<strong>Returns policy:</strong> The customer reads before buying what happens if the product has a problem. A clear returns page prevents most after-sales disputes.",
+            "<strong>FAQ:</strong> Answers to repeated questions such as delivery times and payment methods, so the customer decides faster and your repeated messages drop."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The pages needed after the purchase</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A sale does not end with payment. After buying, the customer comes back to the site too, and if they find no answer there, they turn to messages and phone calls:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Order tracking:</strong> With their order number, the customer sees the status of their purchase themselves: registered, shipped, or delivered.",
+            "<strong>Customer account:</strong> Order history, saved addresses, and the status of each purchase in one place.",
+            "<strong>Thank-you page after payment:</strong> A clear confirmation that the order was registered, what the order number is, and what happens next. Without this page, the customer does not know where their money went."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">A website project dispute usually starts with a page one side assumed would definitely be there and the other side had never even heard of.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The pages you do not need at the start</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Not every page is needed from day one, and some can be added later, once sales take shape: a blog and articles, a promotions and discount code page, a customer club and points, and product comparison. These are good, but if your budget and time are limited, complete the sales skeleton first and move these to the next phase. The important point is that this decision is on paper too: what is in phase one, and what comes later.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to put this checklist into your Scope</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The Scope is the document that fixes the exact list of work before it starts. For pages, include these three points in it:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "The name of each page and its purpose in one sentence. For example, \"Order tracking page: the customer sees the status with their order number and mobile number.\"",
+            "For each page, specify who prepares its text and photos: you or the builder. Most project delays come from exactly this.",
+            "Write down the later-phase pages by name too, so it is clear they are not part of this contract and will be done later by separate agreement."
+          ],
+          "ordered": true,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An online shop is not just a product page and a payment gateway. Buying pages, trust pages, and after-purchase pages build sales together. Before ordering, mark up this checklist, separate the phase one pages from the later ones, and put everything into a written Scope. A project that is clear on paper from the start has no surprises along the way.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "With the dadmor <a href=\"/en/tools/estimator/\">project estimator</a>, choose your shop's features and pages so your Brief and the approximate scope of work become clear. Then, in our <a href=\"/en/services/website-building/\">website building</a> service, the final list of pages and what each one does is fixed in a written Scope, and the project moves forward with exactly that list.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How many pages does a shop need at a minimum to start?</h3><p>There is no fixed number, but the minimum skeleton is this: homepage, category, product, cart, checkout, contact, terms, and returns. If one of these is missing, either sales are incomplete or customer trust is. The rest can be added in a later phase, as long as that is clear from the start.</p></div><div class=\"art-faq-item\"><h3>Do I have to write the terms and returns pages myself?</h3><p>The text of these pages has to match the real conditions of your business, so you set the substance and the builder places it on the site. If you do not know what to write, ask the builder for their list of questions so you can decide the answer to each item yourself.</p></div><div class=\"art-faq-item\"><h3>Does a shop need a blog?</h3><p>Not to start selling. A blog is good for being found in search and bringing in new customers over time, but after the sales skeleton is complete. If you want it from the start, put it in the Scope so its structure is set up correctly from the beginning.</p></div><div class=\"art-faq-item\"><h3>What happens if I want a new page midway through the project?</h3><p>If the page is not in the Scope, it counts as extra work, and its time and cost are agreed separately. That is why you should complete the checklist before signing and write possible future pages by name in the later phase, so no dispute comes up later.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/essential-pages-online-shop/",
+  "description": "Before ordering a shop website, know which pages you actually need: from the homepage and categories to the cart, terms, and order tracking. This checklist helps you close your project Scope completely and avoid surprises midway.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/essential-pages-online-shop/",
+    "fa": "https://dadmor.com/articles/essential-pages-online-shop/",
+    "x-default": "https://dadmor.com/articles/essential-pages-online-shop/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-11",
+      "datePublished": "2026-12-11",
+      "description": "Before ordering a shop website, know which pages you actually need: from the homepage and categories to the cart, terms, and order tracking. This checklist helps you close your project Scope completely and avoid surprises midway.",
+      "headline": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
+      "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/essential-pages-online-shop/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no fixed number, but the minimum skeleton is this: homepage, category, product, cart, checkout, contact, terms, and returns. If one of these is missing, either sales are incomplete or customer trust is. The rest can be added in a later phase, as long as that is clear from the start."
+          },
+          "name": "How many pages does a shop need at a minimum to start?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The text of these pages has to match the real conditions of your business, so you set the substance and the builder places it on the site. If you do not know what to write, ask the builder for their list of questions so you can decide the answer to each item yourself."
+          },
+          "name": "Do I have to write the terms and returns pages myself?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not to start selling. A blog is good for being found in search and bringing in new customers over time, but after the sales skeleton is complete. If you want it from the start, put it in the Scope so its structure is set up correctly from the beginning."
+          },
+          "name": "Does a shop need a blog?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the page is not in the Scope, it counts as extra work, and its time and cost are agreed separately. That is why you should complete the checklist before signing and write possible future pages by name in the later phase, so no dispute comes up later."
+          },
+          "name": "What happens if I want a new page midway through the project?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/essential-pages-online-shop/",
+          "name": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Before ordering a shop website, know which pages you actually need: from the homepage and categories to the cart, terms, and order tracking. This checklist helps you close your project Scope completely and avoid surprises midway.",
+    "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/essential-pages-online-shop/"
+  },
+  "path": "en/articles/essential-pages-online-shop/index.html",
+  "title": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website | dadmor"
+}
