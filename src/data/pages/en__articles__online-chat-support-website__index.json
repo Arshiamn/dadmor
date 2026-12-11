@@ -1,0 +1,427 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online chat</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Sales and support</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer taps the chat button, writes their question, and gets no answer. In that moment, your site becomes less trustworthy than a shop with no chat at all. Online chat is a good tool, provided someone is really behind it.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>11 December 2026</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-online-chat-support-website-card.webp\" alt=\"Article cover: a chat bubble above a small shop\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What problem online chat solves that DMs and phone calls do not</a></li><li><a href=\"#sec-2\">Which shops it pays off for, and which it does not</a></li><li><a href=\"#sec-3\">The real cost of online chat: people and hours, not just the tool</a></li><li><a href=\"#sec-4\">How to set it up so it does not drive customers away</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Online chat creates sales when the customer, in the middle of a buying decision, has a short question and gets an answer in that same moment. If the answer arrives hours later, that purchase is lost.</li><li>The main cost of online chat is not the tool; it is the person who actually sits at it during the announced hours. Without that person, do not add the chat button at all.</li><li>If you have no one to answer, there are more honest alternatives: a complete FAQ page, a contact form with a clear response time, and a phone number in the right place.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Many shop owners want online chat because &quot;the big sites have it&quot;. But a big site has a support team answering in shifts; a small shop is usually one person who packs orders, answers DMs, and picks up the phone. The same chat button means two completely different things on these two sites.",
+          "t": "p"
+        },
+        {
+          "html": "This article helps you decide, before ordering your website, whether online chat is a sales tool for your shop or an unkept promise on the page.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What problem online chat solves that DMs and phone calls do not</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Inside the site, in the middle of reading a product page, the customer has a small question: does this model come in a larger size? How long does shipping to other cities take? How does its warranty work? For such a small question, few people call or leave the site to message on Instagram. They either get the answer right there, or they close the page.",
+          "t": "p"
+        },
+        {
+          "html": "Online chat is exactly for this moment: a short question, a short answer, and the purchase continues. Its value is in speed, not in the tool itself. A chat whose answer arrives tomorrow is effectively a contact form with a louder button and higher expectations.",
+          "t": "p"
+        },
+        {
+          "html": "A second point: chat conversations are a mine of information. Questions that keep repeating show where your product page or shipping terms page is incomplete. A shop that reads these questions once a month and completes its pages gradually gets both fewer questions and more sales.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Which shops it pays off for, and which it does not</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Online chat pays off most for these shops:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "You sell an expensive or complex product, and the customer needs reassurance before buying.",
+            "You get many repeated questions in DMs and by phone whose answers are short.",
+            "At certain hours of the day there really is someone to answer, even if it is you receiving notifications on your phone."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "And for these, it usually does not pay off:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "You have just started and site traffic is still low. First bring in customers, then buy tools to answer them.",
+            "Nobody can sit at answering during the day. An unanswered chat is worse than no chat, because you made a promise and did not keep it.",
+            "Your product is simple and cheap, and all its questions fit on one FAQ page."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The real cost of online chat: people and hours, not just the tool</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A chat tool usually starts free or has a monthly subscription, and installing it technically on the site is a short job. The real cost is elsewhere: the answering hours.",
+          "t": "p"
+        },
+        {
+          "html": "Before launching, clear up these three items for yourself:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Answering hours.</strong> For example, 9 in the morning to 9 at night. Outside these hours, the chat button must honestly say we are not here now and to leave a message, not keep the customer waiting.",
+            "<strong>Who answers.</strong> Their name and responsibility must be clear. &quot;Whoever gets to it&quot; means nobody.",
+            "<strong>An acceptable answer speed.</strong> If answers are going to take several hours, it is not called online chat; it is a contact form and must be introduced as one."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "If these three items have no clear answers, postpone launching chat. That postponement is not a loss; it prevents a bad experience for your site&#x27;s first customers.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to set it up so it does not drive customers away</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A few simple rules that make the difference between a useful chat and an annoying one:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>The chat window should not open by itself.</strong> An automatic &quot;Hello, can I help?&quot; message jumping in front of the customer&#x27;s eyes in the middle of reading a product page annoys more than it sells. A button in the corner of the page is enough; if the customer wants it, they tap it themselves.",
+            "<strong>On mobile, it must not take the buy button&#x27;s place.</strong> Most customers come by phone. The chat button must not land on top of the add-to-cart button or the price.",
+            "<strong>Have ready answers for repeated questions.</strong> Shipping cost and time, return terms, and payment methods are fixed questions. A correct ready-made text both raises answer speed and keeps your tone consistent.",
+            "<strong>The conversation should connect to orders.</strong> If a customer asks about a specific order, support must be able to find that order. A chat separate from the orders panel leaves half the questions unanswered."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Online chat is a promise of speed. If you cannot stand by your promise, do not add its button; its absence is more honest.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "In the written project Scope, specify &quot;online chat&quot; like this, so no dispute comes later:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "The chat tool must be named, and its account created in your own name and email, not the website builder&#x27;s. The conversation history is your asset.",
+            "Answering hours and the out-of-hours message text must be set up on the site from the start.",
+            "The button&#x27;s place on mobile and desktop, and that the chat window does not open automatically.",
+            "A short answering training and setting up ready answers must be part of delivery, or it must be written explicitly that it is on you.",
+            "If you do not want chat now but might later, write in the Scope how adding it later will be done and at what cost, so your path stays open."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "And if your decision is &quot;not yet&quot;, put the alternatives on the site at the same time: an FAQ page that really answers customer questions, a contact form with an announced response time, and a phone number and messenger address in a visible place. A customer who sees a clear way to contact you trusts you even without chat.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Online chat is neither a sign of professionalism nor a must for every shop. It is a tool for answering the customer&#x27;s short question at the moment of decision, and it only works when a person and set hours stand behind it. If you have that person, launch it with the simple rules in this article and use its questions to complete your site&#x27;s pages. If you do not, honestly go for the alternatives and postpone chat until you have the person to answer it.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are still at the decision stage, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to define your site&#x27;s features, so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, every feature, including online chat with its answering hours and exact behavior, is fixed in the written Scope before work starts, and if you do not need it yet, we say that honestly too. As always, that Scope sets the final number and list.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is it enough if I answer the online chat myself by phone?</h3><p>For the start, yes, provided the notifications really reach you and you answer during the announced hours. Most small shops start exactly like this. When conversation volume rises or your answering hours get longer, that is when a separate person or shift scheduling comes in.</p></div><div class=\"art-faq-item\"><h3>If nobody is there at night, should I turn the chat button off?</h3><p>Keep the button but change its behavior: outside answering hours, it should show a clear message that we are not here now, state the working hours, and offer leaving a message and a phone number. A customer who knows the answer comes tomorrow morning usually leaves their message; a customer kept waiting without news does not come back.</p></div><div class=\"art-faq-item\"><h3>Does online chat affect site speed?</h3><p>Chat tools usually add a script to the page, and if installed badly they can make page loading heavy, especially on mobile. At launch, ask the builder to check site speed before and after installing chat and show you the result. If a particular tool slows the site down, choose a different tool.</p></div><div class=\"art-faq-item\"><h3>Instead of online chat, should I add a WhatsApp or Telegram button?</h3><p>For many small shops, yes, this is the more practical choice; the customer knows the messenger, and you answer in the same place. Follow two points: the messenger number and account must be for work and separate from personal, and write the answering hours next to that button. Whatever contact route you choose, its promise of speed must be real.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/online-chat-support-website/",
+  "description": "An online chat button on your site, if nobody answers, is worse than not having one. This article explains which shops online chat pays off for, what hours and people it needs, and what to fix in the Scope when ordering your site.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/online-chat-support-website/",
+    "fa": "https://dadmor.com/articles/online-chat-support-website/",
+    "x-default": "https://dadmor.com/articles/online-chat-support-website/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-11",
+      "datePublished": "2026-12-11",
+      "description": "An online chat button on your site, if nobody answers, is worse than not having one. This article explains which shops online chat pays off for, what hours and people it needs, and what to fix in the Scope when ordering your site.",
+      "headline": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?",
+      "image": "https://dadmor.com/covers/cover-online-chat-support-website.png",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/online-chat-support-website/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the start, yes, provided the notifications really reach you and you answer during the announced hours. Most small shops start exactly like this. When conversation volume rises or your answering hours get longer, that is when a separate person or shift scheduling comes in."
+          },
+          "name": "Is it enough if I answer the online chat myself by phone?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the button but change its behavior: outside answering hours, it should show a clear message that we are not here now, state the working hours, and offer leaving a message and a phone number. A customer who knows the answer comes tomorrow morning usually leaves their message; a customer kept waiting without news does not come back."
+          },
+          "name": "If nobody is there at night, should I turn the chat button off?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chat tools usually add a script to the page, and if installed badly they can make page loading heavy, especially on mobile. At launch, ask the builder to check site speed before and after installing chat and show you the result. If a particular tool slows the site down, choose a different tool."
+          },
+          "name": "Does online chat affect site speed?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For many small shops, yes, this is the more practical choice; the customer knows the messenger, and you answer in the same place. Follow two points: the messenger number and account must be for work and separate from personal, and write the answering hours next to that button. Whatever contact route you choose, its promise of speed must be real."
+          },
+          "name": "Instead of online chat, should I add a WhatsApp or Telegram button?"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "An online chat button on your site, if nobody answers, is worse than not having one. This article explains which shops online chat pays off for, what hours and people it needs, and what to fix in the Scope when ordering your site.",
+    "image": "https://dadmor.com/covers/cover-online-chat-support-website.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away? | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/online-chat-support-website/"
+  },
+  "path": "en/articles/online-chat-support-website/index.html",
+  "title": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away? | dadmor"
+}

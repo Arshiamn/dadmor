@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/online-chat-support-website/",
+      cover: "/covers/cover-online-chat-support-website-card.webp",
+      alt: "کاور مقاله: حباب گفت‌وگو بالای مغازه",
+      category: "فروش و پشتیبانی",
+      title: "چت آنلاین در سایت فروشگاه: لازم است یا مشتری را فراری می‌دهد؟",
+      excerpt: "دکمه چت آنلاین روی سایت، اگر کسی جواب ندهد، از نبودنش بدتر است. این مقاله می‌گوید چت آنلاین برای چه فروشگاه‌هایی می‌ارزد، چه ساعت و نیرویی می‌خواهد و موقع سفارش سایت چه چیزهایی را باید در Scope ثابت کنید.",
+      date: "۲۰ آذر ۱۴۰۵",
+      read: "۷ دقیقه خواندن",
+    },
+    {
+      href: "/articles/installment-sales-online-shop/",
+      cover: "/covers/cover-installment-sales-online-shop-card.webp",
+      alt: "کاور مقاله: سبد خرید کنار تقویم قسط‌ها و سکه",
+      category: "فروش و پرداخت",
+      title: "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟",
+      excerpt: "مشتری محصول را می‌خواهد ولی پولش را یکجا ندارد. این مقاله می‌گوید فروش اقساطی در سایت چطور کار می‌کند، چه پیش‌نیازهایی دارد، هزینه‌اش از کجا می‌آید و موقع سفارش سایت چه چیزهایی را باید در Scope ثابت کنید.",
+      date: "۲۰ آذر ۱۴۰۵",
+      read: "۸ دقیقه خواندن",
+    },
+    {
       href: "/articles/essential-pages-online-shop/",
       cover: "/covers/cover-essential-pages-online-shop-card.webp",
       alt: "کاور مقاله: برگه‌های صفحه سایت کنار سبد خرید",
@@ -476,6 +496,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/online-chat-support-website/",
+      cover: "/covers/cover-online-chat-support-website-card.webp",
+      alt: "Article cover: a chat bubble above a small shop",
+      category: "Sales and support",
+      title: "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?",
+      excerpt: "An online chat button on your site, if nobody answers, is worse than not having one. This article explains which shops online chat pays off for, what hours and people it needs, and what to fix in the Scope when ordering your site.",
+      date: "11 December 2026",
+      read: "7 min read",
+    },
+    {
+      href: "/en/articles/installment-sales-online-shop/",
+      cover: "/covers/cover-installment-sales-online-shop-card.webp",
+      alt: "Article cover: a shopping cart beside an installment calendar and coins",
+      category: "Sales and payments",
+      title: "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
+      excerpt: "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+      date: "11 December 2026",
+      read: "8 min read",
+    },
     {
       href: "/en/articles/essential-pages-online-shop/",
       cover: "/covers/cover-essential-pages-online-shop-card.webp",
