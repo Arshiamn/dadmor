@@ -774,7 +774,7 @@ export function Footer({ lang }: { lang: Lang }) {
     },
     {
       key: 'whatsapp',
-      label: lang === 'fa' ? 'واتس‌اپ' : 'WhatsApp',
+      label: lang === 'fa' ? 'واتس اپ' : 'WhatsApp',
       href: CONTACT.whatsapp,
       icon: <WhatsAppIcon />,
     },
@@ -816,7 +816,7 @@ export function Footer({ lang }: { lang: Lang }) {
               © dadmor {COPYRIGHT_YEAR}
             </span>
           </div>
-          <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه‌های ارتباطی' : 'Social channels'}>
+          <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه های ارتباطی' : 'Social channels'}>
             {links.map((link) => (
               <a
                 className="footer-social-link"
