@@ -4350,44 +4350,41 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 
 
-/* Slim site footer (owner order 2026-12-11): a thin band, not a thick
-   block. Header colors, no logo, tight spacing. The 680px content
-   block is centered in the page with equal margins both sides; text
-   inside stays start-aligned. */
+/* Normal site footer (owner order 2026-12-11): same colors, fonts,
+   sizes and spacing as the header and the rest of the site, in a
+   narrower 860px shell centered with equal margins. No logo,
+   no brand element, no violet surface. */
 .site-footer {
-  margin-block-start: var(--space-6);
-  padding: 0;
+  margin-block-start: var(--space-7);
   border-top: var(--border-width) solid var(--glass-border);
   background: var(--glass-bg);
   color: var(--color-foreground);
 }
 .footer-shell {
-  width: min(680px, calc(100% - (var(--gutter) * 2)));
+  max-width: 860px;
   margin-inline: auto;
-  padding-block: var(--space-4) var(--space-3);
-  text-align: start;
+  padding-inline: var(--gutter);
+  padding-block: var(--space-7) var(--space-5);
 }
 .footer-link-columns {
   display: grid;
-  grid-template-columns: repeat(3, auto);
-  justify-content: space-between;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
-  gap: var(--space-4) var(--space-7);
+  gap: var(--space-5) var(--space-6);
 }
 .footer-link-group {
   min-width: 0;
 }
 .footer-group-title {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--space-3);
   color: var(--color-foreground);
   font-size: var(--text-small);
   font-weight: var(--weight-heading);
-  line-height: 1.4;
+  line-height: var(--leading-heading);
 }
 .footer-link-group ul {
   display: grid;
-  gap: 2px;
-  line-height: 1.6;
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -4397,9 +4394,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-link-group a {
   color: var(--color-muted-foreground);
-  font-size: var(--text-small);
+  font-size: var(--text-body);
   font-weight: var(--weight-body);
-  line-height: 1.6;
+  line-height: var(--leading-body);
   text-decoration: none;
   text-underline-offset: 3px;
 }
@@ -4409,7 +4406,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-divider {
   height: 4px;
-  margin-block: var(--space-3) var(--space-1);
+  margin-block: var(--space-6) var(--space-4);
   background-image: radial-gradient(circle, var(--color-dot) 1px, transparent 1.4px);
   background-position: center;
   background-size: 9px 4px;
@@ -4421,16 +4418,16 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-2) var(--space-4);
+  gap: var(--space-3) var(--space-5);
 }
 .footer-legal {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-1) var(--space-3);
+  gap: var(--space-2) var(--space-4);
   color: var(--color-muted-foreground);
-  font-size: var(--text-caption);
-  line-height: 1.6;
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
 }
 .footer-legal a,
 .footer-copyright {
@@ -4449,12 +4446,12 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   display: flex;
   flex: none;
   align-items: center;
-  gap: 2px;
+  gap: var(--space-1);
 }
 .footer-social-link {
   display: inline-flex;
-  width: 32px;
-  min-height: 32px;
+  width: var(--target-min);
+  min-height: var(--target-min);
   flex: none;
   align-items: center;
   justify-content: center;
@@ -4465,37 +4462,32 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-social-icon {
   display: inline-flex;
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   align-items: center;
   justify-content: center;
 }
 .footer-social-icon svg {
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
 }
 .footer-social-link:hover {
   color: var(--color-primary);
 }
 @media (max-width: 699.98px) {
   .site-footer {
-    margin-block-start: var(--space-5);
+    margin-block-start: var(--space-6);
   }
   .footer-shell {
-    margin-inline: var(--gutter);
-    padding-block: var(--space-4) var(--space-3);
+    padding-block: var(--space-6) var(--space-4);
   }
   .footer-link-columns {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    justify-content: stretch;
-    gap: var(--space-3) var(--space-3);
-  }
-  .footer-link-group a {
-    font-size: var(--text-caption);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5) var(--space-4);
   }
   .footer-divider {
-    margin-block: var(--space-3) var(--space-2);
+    margin-block: var(--space-5) var(--space-3);
   }
 }
 @media (prefers-reduced-motion: reduce) {
