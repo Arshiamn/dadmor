@@ -4408,8 +4408,8 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-brand-icon {
   display: block;
-  width: 44px;
-  height: 50px;
+  width: 52px;
+  height: 59px;
   flex: none;
 }
 .footer-brand-icon svg {
@@ -4633,8 +4633,8 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
     margin: 0;
   }
   .footer-brand-icon {
-    width: 40px;
-    height: 46px;
+    width: 46px;
+    height: 52px;
   }
   .footer-brand-visual {
     justify-self: start;
@@ -4684,19 +4684,13 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
     gap: 4px;
   }
   .footer-social-link {
-    width: 36px;
-    min-height: 36px;
+    width: 34px;
+    min-height: 34px;
   }
   .footer-social-icon,
   .footer-social-icon svg {
     width: 20px;
     height: 20px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .footer-link-group a,
-  .footer-social-link {
-    transition: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {

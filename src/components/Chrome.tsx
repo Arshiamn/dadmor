@@ -750,7 +750,7 @@ export function Footer({ lang }: { lang: Lang }) {
     {
       heading: servicesColumn?.heading ?? (lang === 'fa' ? 'خدمت ها' : 'Services'),
       links: [
-        { text: lang === 'fa' ? 'خدمت ها' : 'Services', href: servicesHref },
+        { text: lang === 'fa' ? 'همه خدمت ها' : 'All services', href: servicesHref },
         ...(toolsColumn?.links ?? []),
       ],
     },
