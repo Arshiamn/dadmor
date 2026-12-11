@@ -789,14 +789,6 @@ export function Footer({ lang }: { lang: Lang }) {
     <footer className="site-footer">
       <div className="footer-shell" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
         <div className="footer-top">
-          <Link
-            className="footer-brand"
-            to={lang === 'fa' ? '/' : '/en/'}
-            aria-label={lang === 'fa' ? 'دادمور، صفحه اصلی' : 'dadmor, home'}
-          >
-            <LionIcon className="footer-brand-icon" />
-            <LionWordmark className="footer-brand-wordmark" />
-          </Link>
           <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
             {footerColumns.map((col, index) => (
               <section className={`footer-link-group footer-link-group-${index + 1}`} key={col.heading}>
@@ -811,12 +803,6 @@ export function Footer({ lang }: { lang: Lang }) {
               </section>
             ))}
           </nav>
-          <div className="footer-brand-visual" aria-hidden="true">
-            <LionIcon className="footer-brand-visual-lion" />
-            <span className="footer-brand-visual-wordmark">
-              {lang === 'fa' ? 'دادمور' : 'dadmor'}
-            </span>
-          </div>
         </div>
 
         <div className="footer-divider" aria-hidden="true" />
