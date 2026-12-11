@@ -7,6 +7,8 @@ import { Link, useLocation } from 'react-router-dom'
 import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, metaForRoute, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
 
+const COPYRIGHT_YEAR = new Date().getFullYear()
+
 /* The <plucked-underline> custom element (microinteractions.dev
    plucked underline, ported 2026-12-04): wraps each centre nav link
    below and wires its string. Registered client-side only, by the
@@ -735,104 +737,104 @@ export function Footer({ lang }: { lang: Lang }) {
   const chrome = CHROME[lang]
   const privacyHref = lang === 'fa' ? '/privacy/' : '/en/privacy/'
   const hasPrivacy = Boolean(metaForRoute(privacyHref))
+  const [servicesColumn, companyColumn, toolsColumn] = chrome.columns
+  const services = servicesColumn?.links ?? []
+  const processLink = {
+    text: lang === 'fa' ? 'فرایند کار' : 'Process',
+    href: lang === 'fa' ? '/process/' : '/en/process/',
+  }
+  const footerColumns = [
+    { heading: servicesColumn?.heading ?? '', links: services.slice(0, 5) },
+    {
+      heading: lang === 'fa' ? 'خدمت ها و ابزارها' : 'More services & tools',
+      links: [...services.slice(5), ...(toolsColumn?.links ?? [])],
+    },
+    { heading: companyColumn?.heading ?? '', links: [...(companyColumn?.links ?? []), processLink] },
+  ]
   const links = [
     {
       key: 'instagram',
       label: lang === 'fa' ? 'اینستاگرام' : 'Instagram',
-      value: CONTACT.instagramHandle,
       href: CONTACT.instagram,
       icon: <InstagramIcon />,
     },
     {
       key: 'telegram',
       label: lang === 'fa' ? 'تلگرام' : 'Telegram',
-      value: CONTACT.telegramHandle,
       href: CONTACT.telegram,
       icon: <TelegramIcon />,
     },
     {
       key: 'whatsapp',
       label: lang === 'fa' ? 'واتس‌اپ' : 'WhatsApp',
-      value: CONTACT.whatsappLabel,
       href: CONTACT.whatsapp,
       icon: <WhatsAppIcon />,
     },
     {
       key: 'email',
       label: lang === 'fa' ? 'ایمیل' : 'Email',
-      value: CONTACT.email,
       href: `mailto:${CONTACT.email}`,
       icon: <EmailIcon />,
     },
   ]
   return (
     <footer className="site-footer">
-      <div className="container">
-        <div className="footer-card" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
-          <div className="footer-top">
-            <div className="footer-navigation">
-              <Link
-                className="footer-brand"
-                to={lang === 'fa' ? '/' : '/en/'}
-                aria-label={lang === 'fa' ? 'دادمور، صفحه اصلی' : 'dadmor, home'}
+      <div className="footer-shell" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+        <div className="footer-top">
+          <Link
+            className="footer-brand"
+            to={lang === 'fa' ? '/' : '/en/'}
+            aria-label={lang === 'fa' ? 'دادمور، صفحه اصلی' : 'dadmor, home'}
+          >
+            <LionIcon className="footer-brand-icon" />
+            <LionWordmark className="footer-brand-wordmark" />
+          </Link>
+          <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
+            {footerColumns.map((col, index) => (
+              <section className={`footer-link-group footer-link-group-${index + 1}`} key={col.heading}>
+                <h2 className="footer-group-title">{col.heading}</h2>
+                <ul>
+                  {col.links.map((link) => (
+                    <li key={link.href}>
+                      <Link to={link.href}>{link.text}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </nav>
+          <div className="footer-brand-visual" aria-hidden="true">
+            <LionIcon className="footer-brand-visual-lion" />
+            <span className="footer-brand-visual-wordmark">
+              {lang === 'fa' ? 'دادمور' : 'dadmor'}
+            </span>
+          </div>
+        </div>
+
+        <div className="footer-divider" aria-hidden="true" />
+
+        <div className="footer-bottom">
+          <div className="footer-legal">
+            {hasPrivacy && (
+              <Link to={privacyHref}>{lang === 'fa' ? 'حریم خصوصی' : 'Privacy Policy'}</Link>
+            )}
+            <span className="footer-copyright" dir="ltr">
+              © dadmor {COPYRIGHT_YEAR}
+            </span>
+          </div>
+          <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه‌های ارتباطی' : 'Social channels'}>
+            {links.map((link) => (
+              <a
+                className="footer-social-link"
+                key={link.key}
+                href={link.href}
+                aria-label={link.label}
+                {...(link.key === 'email' ? {} : { target: '_blank', rel: 'noreferrer noopener' })}
               >
-                <LionIcon className="footer-brand-icon" />
-                <LionWordmark className="footer-brand-wordmark" />
-              </Link>
-              <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
-                {chrome.columns.map((col) => (
-                  <section className="footer-link-group" key={col.heading}>
-                    <h2 className="footer-group-title">{col.heading}</h2>
-                    <ul>
-                      {col.links.map((link) => (
-                        <li key={link.href}>
-                          <Link to={link.href}>{link.text}</Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </section>
-                ))}
-              </nav>
-            </div>
-            <div className="footer-cta">
-              <span className="footer-cta-label">
-                {lang === 'fa' ? 'پروژهای در ذهن داری؟' : 'GOT A PROJECT IN MIND?'}
-              </span>
-              <Link className="footer-cta-link" to={lang === 'fa' ? '/contact/' : '/en/contact/'}>
-                {lang === 'fa' ? 'حرف بزنیم' : "Let's talk"}
-              </Link>
-            </div>
-          </div>
-
-          <div className="footer-divider" aria-hidden="true" />
-
-          <div className="footer-bottom">
-            <div className="footer-legal">
-              {hasPrivacy && (
-                <Link to={privacyHref}>{lang === 'fa' ? 'حریم خصوصی' : 'Privacy'}</Link>
-              )}
-              <span className="footer-copyright" dir="ltr">
-                © dadmor {new Date().getFullYear()}
-              </span>
-            </div>
-            <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه‌های ارتباطی' : 'Social channels'}>
-              {links.map((link) => (
-                <a
-                  className="footer-social-link"
-                  key={link.key}
-                  href={link.href}
-                  aria-label={`${link.label} ${link.value}`}
-                  {...(link.key === 'email' ? {} : { target: '_blank', rel: 'noreferrer noopener' })}
-                >
-                  <span className="footer-social-icon">{link.icon}</span>
-                  <span className="footer-social-copy">
-                    <span className="footer-social-label">{link.label}</span>
-                    <span className="footer-social-value" dir="ltr">{link.value}</span>
-                  </span>
-                </a>
-              ))}
-            </nav>
-          </div>
+                <span className="footer-social-icon">{link.icon}</span>
+              </a>
+            ))}
+          </nav>
         </div>
       </div>
     </footer>
