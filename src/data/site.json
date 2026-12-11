@@ -645,6 +645,20 @@
       "hero": false
     },
     {
+      "path": "articles/online-chat-support-website/index.html",
+      "lang": "fa",
+      "title": "چت آنلاین در سایت فروشگاه: لازم است یا مشتری را فراری می‌دهد؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/installment-sales-online-shop/index.html",
+      "lang": "fa",
+      "title": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/essential-pages-online-shop/index.html",
       "lang": "fa",
       "title": "فروشگاه اینترنتی چه صفحه‌هایی لازم دارد؟ چک‌لیست قبل از سفارش سایت | dadmor",
@@ -858,6 +872,20 @@
       "path": "en/articles/web-design-contract/index.html",
       "lang": "en",
       "title": "How do I read a web design contract before signing?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/online-chat-support-website/index.html",
+      "lang": "en",
+      "title": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/installment-sales-online-shop/index.html",
+      "lang": "en",
+      "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
       "blocks": 16,
       "hero": false
     },

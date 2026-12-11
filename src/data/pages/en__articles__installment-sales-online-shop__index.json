@@ -1,0 +1,417 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Installment sales</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Sales and payments</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer liked the product, saw the price, and abandoned the cart. Not because the product is bad, but because they do not have the full amount today. Installment sales were built for exactly this moment, but connecting them to your site is not just one button.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>11 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-installment-sales-online-shop-card.webp\" alt=\"Article cover: a shopping cart beside an installment calendar and coins\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What installment sales on a website mean, and who pays you</a></li><li><a href=\"#sec-2\">Which shops benefit from installment payments, and which do not</a></li><li><a href=\"#sec-3\">Prerequisites: what must be ready before any integration</a></li><li><a href=\"#sec-4\">Where the cost of installment sales comes from, and how it affects your price</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>With installment sales, the customer pays the installments to the credit provider, and you usually receive the sale amount from that company, not installment by installment from the customer. The settlement details are set by that company&#x27;s contract.</li><li>Installment payments pay off when your product price is high enough that paying in full is hard for the customer. For cheap goods, the complexity costs more than it earns.</li><li>The technical integration is only half the work. Return terms, settlement, fees, and how the installment amount is shown on the product page must be clear on paper before the project starts.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "On Instagram, almost every seller has heard the question &quot;Do you sell in installments?&quot; The traditional answer was cheques, promissory notes, and personal trust, a method that does not work for selling to strangers on the internet. Credit and installment payment companies filled this gap: the customer gets credit, buys in installments, and the seller never chases installment collection.",
+          "t": "p"
+        },
+        {
+          "html": "But between &quot;I want to sell in installments&quot; and &quot;the customer actually buys in installments on the site&quot; there are a few steps that, if not seen from the start, show up in the middle of the project or worse, after the first order. This article lays out those steps in order.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What installment sales on a website mean, and who pays you</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The general model in most installment payment services is this: at checkout, instead of paying in full, the customer chooses the installment option and goes to the credit provider&#x27;s page. That company checks the customer&#x27;s credit and settles the installments with them. You, as the seller, receive the sale amount under your settlement contract with that company, and the risk of late or missed installments sits, in principle, with that company, not with you.",
+          "t": "p"
+        },
+        {
+          "html": "Clear up two points right at the start, because every company&#x27;s model differs:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "When and how you are settled: when the money lands in your account, and whether part of it is held back.",
+            "What happens with a returned order: if the customer returns the goods, how the money flows back through the chain, and with what deductions."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "Read these not from advertising, but from the contract text of that company. The site you build must work exactly according to that contract, not according to a general idea of installment sales.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Which shops benefit from installment payments, and which do not</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Installment payment is a tool for selling expensive goods. If your average cart is such that the customer has to think before paying in full, the installment option can bring that hesitant customer to a purchase. Home appliances, digital goods, furniture, and expensive services are the clear examples.",
+          "t": "p"
+        },
+        {
+          "html": "Conversely, if your product is cheap and bought every day, the customer will not set up installments for it. In that case, adding the installment option only clutters checkout, and the contract and maintenance costs stay on your hands.",
+          "t": "p"
+        },
+        {
+          "html": "A simple test before deciding: in the past month, how many customers asked about installments in DMs or by phone? If the answer is &quot;almost nobody&quot;, you have a different problem first, and installment payments are not its cure. If the question keeps repeating, the demand is there, and the site should answer it.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Prerequisites: what must be ready before any integration</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Installment payment integration does not sit on just any site. Before going to a website builder, check these:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>An active payment gateway and trust symbol.</strong> Most credit companies want a registered shop with a gateway and trust symbol before signing a contract. If you do not have these two, fix them first; our article on payment gateways and the trust symbol explains the order.",
+            "<strong>Exact prices and stock on the site.</strong> The installment amount is calculated from the final cart price. If the site price does not match your real price, the installment comes out wrong too, and the customer loses trust right there.",
+            "<strong>Written return terms.</strong> In an installment purchase, a return also pulls in the credit company. Your returns page must be ready and clear before the first installment order.",
+            "<strong>A contract with the provider.</strong> The technical integration cannot happen without a contract and official access from that company. Count the contracting time as part of the project time, not as something that &quot;gets done later&quot;."
+          ],
+          "ordered": true,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Where the cost of installment sales comes from, and how it affects your price</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Installment sales are not free, and their cost has to show up somewhere. In different models, this cost is either a fee deducted from your settlement amount, or an amount added to the customer&#x27;s installments, or a mix of both. Which model applies to your shop is set by the contract.",
+          "t": "p"
+        },
+        {
+          "html": "Ask yourself three questions before signing:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Does your product margin absorb the possible fee, or does selling in installments effectively eat your profit?",
+            "If the cost sits on the customer, is the final installment total shown transparently on the product page? A customer surprised at the last step abandons the purchase and does not come back.",
+            "Will you sell everything in installments, or only above a certain amount? Set the cart ceiling and floor from the start, so both your profit is protected and the customer is not confused."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "An important point: do not quietly raise the product price to cover the fee. The customer compares your price with the market, and if you are more expensive, they buy neither in cash nor in installments.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "&quot;It should also have installment payments&quot; is a sentence, not a project specification. In the written project Scope, fix these items line by line:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "The name of the installment company or companies you want, and whether contracting with them is on you or the builder guides you.",
+            "Showing the installment amount on the product page and in the cart, not only at the final checkout step.",
+            "How the site behaves in special cases: a failed installment payment, a returned item, a cancelled order, and an order that is part cash and part installments, if you want such a model.",
+            "A real test before delivery: one complete test order from choosing the product to the order appearing in the panel, with both cash and installment methods.",
+            "Whether, if the installment company later changes its terms or technical interface, updating the integration is part of support or costs extra."
+          ],
+          "ordered": false,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">Installment sales are not just a payment method; they are a financial contract, and your site must behave exactly according to that contract.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "If your customers ask about installments and your product price makes paying in full hard, installment sales can bring back lost sales. The right order of work is this: first measure the demand, then prepare the gateway, trust symbol, and return terms, read the credit company&#x27;s contract with open eyes, and finally hand the technical integration to the builder with clear specifications in the Scope. The installment payment button is the last step, not the first.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you are still at the decision stage, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to define your site&#x27;s features, including payment methods, so your Brief and the approximate range of the work become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, every payment method you want, with its exact behavior in special cases, is fixed in the written Scope before work starts. As always, that Scope sets the final number and list.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>In installment sales, if the customer does not pay the installments, who loses?</h3><p>In the common model, the installment contract is between the customer and the credit provider, and collecting installments is that company&#x27;s job, not the seller&#x27;s. But the details differ in every contract; for example, in certain conditions part of the amount may be clawed back from your settlement. Before signing, read the clauses on non-payment and returns carefully and take those as the standard, not the words of that service&#x27;s salesperson.</p></div><div class=\"art-faq-item\"><h3>To connect installment payments, do I have to have a custom website?</h3><p>Not necessarily. Some website builders and shop builders have ready integrations with some installment services. The main question is whether the service you want is supported on that platform, and how much control you have over showing the installment amount and the return terms. If you have a specific service in mind, check this one item before choosing the platform, so you are not forced to move later.</p></div><div class=\"art-faq-item\"><h3>Where should I show the installment amount so customers buy more?</h3><p>Right on the product page, next to the main price. The customer must understand, before reaching checkout, that this item is also sold in installments and roughly what the installment is. If the installment option is only visible at the last step, most of the customers who came for it never reach that step.</p></div><div class=\"art-faq-item\"><h3>Should I enable installment sales for all products?</h3><p>Usually not. For cheap products, the cost and complexity are not worth it, and for very expensive products the customer&#x27;s credit limit may not cover it. Set a minimum cart amount and only show the installment option above it. Choose this floor based on your margin and average cart, not by guessing.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/installment-sales-online-shop/",
+  "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/installment-sales-online-shop/",
+    "fa": "https://dadmor.com/articles/installment-sales-online-shop/",
+    "x-default": "https://dadmor.com/articles/installment-sales-online-shop/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-11",
+      "datePublished": "2026-12-11",
+      "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+      "headline": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
+      "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.png",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/installment-sales-online-shop/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the common model, the installment contract is between the customer and the credit provider, and collecting installments is that company's job, not the seller's. But the details differ in every contract; for example, in certain conditions part of the amount may be clawed back from your settlement. Before signing, read the clauses on non-payment and returns carefully and take those as the standard, not the words of that service's salesperson."
+          },
+          "name": "In installment sales, if the customer does not pay the installments, who loses?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Some website builders and shop builders have ready integrations with some installment services. The main question is whether the service you want is supported on that platform, and how much control you have over showing the installment amount and the return terms. If you have a specific service in mind, check this one item before choosing the platform, so you are not forced to move later."
+          },
+          "name": "To connect installment payments, do I have to have a custom website?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Right on the product page, next to the main price. The customer must understand, before reaching checkout, that this item is also sold in installments and roughly what the installment is. If the installment option is only visible at the last step, most of the customers who came for it never reach that step."
+          },
+          "name": "Where should I show the installment amount so customers buy more?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. For cheap products, the cost and complexity are not worth it, and for very expensive products the customer's credit limit may not cover it. Set a minimum cart amount and only show the installment option above it. Choose this floor based on your margin and average cart, not by guessing."
+          },
+          "name": "Should I enable installment sales for all products?"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+    "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/installment-sales-online-shop/"
+  },
+  "path": "en/articles/installment-sales-online-shop/index.html",
+  "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website | dadmor"
+}
