@@ -4351,8 +4351,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 
 
 /* Slim site footer (owner order 2026-12-11): a thin band, not a thick
-   block. Header colors, no logo, tight spacing, content aligned to the
-   start edge of the site container, never center-aligned. */
+   block. Header colors, no logo, tight spacing. The 680px content
+   block is centered in the page with equal margins both sides; text
+   inside stays start-aligned. */
 .site-footer {
   margin-block-start: var(--space-6);
   padding: 0;
@@ -4361,16 +4362,15 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   color: var(--color-foreground);
 }
 .footer-shell {
-  max-width: 680px;
-  margin-inline-start: max(var(--gutter), calc((100% - var(--container)) / 2));
-  margin-inline-end: var(--gutter);
+  width: min(680px, calc(100% - (var(--gutter) * 2)));
+  margin-inline: auto;
   padding-block: var(--space-4) var(--space-3);
   text-align: start;
 }
 .footer-link-columns {
   display: grid;
   grid-template-columns: repeat(3, auto);
-  justify-content: start;
+  justify-content: space-between;
   align-items: start;
   gap: var(--space-4) var(--space-7);
 }
