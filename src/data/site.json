@@ -645,6 +645,34 @@
       "hero": false
     },
     {
+      "path": "articles/essential-pages-online-shop/index.html",
+      "lang": "fa",
+      "title": "فروشگاه اینترنتی چه صفحه‌هایی لازم دارد؟ چک‌لیست قبل از سفارش سایت | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/admin-password-two-factor/index.html",
+      "lang": "fa",
+      "title": "رمز پنل مدیریت سایت را چطور امن نگه دارم؟ ورود دو مرحله‌ای برای صاحب فروشگاه | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/google-maps-business-listing/index.html",
+      "lang": "fa",
+      "title": "ثبت کسب‌وکار در گوگل مپ و نقشه‌های ایرانی: مشتری نزدیک را چطور پیدا کنیم؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/migrate-shop-builder-to-own-site/index.html",
+      "lang": "fa",
+      "title": "انتقال فروشگاه از سایت‌ساز به سایت اختصاصی بدون از دست دادن مشتری | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/order-tracking-page/index.html",
       "lang": "fa",
       "title": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟ | dadmor",
@@ -830,6 +858,34 @@
       "path": "en/articles/web-design-contract/index.html",
       "lang": "en",
       "title": "How do I read a web design contract before signing?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/essential-pages-online-shop/index.html",
+      "lang": "en",
+      "title": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/admin-password-two-factor/index.html",
+      "lang": "en",
+      "title": "How Do I Keep My Website Admin Password Safe? Two-Factor Authentication for Shop Owners",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/google-maps-business-listing/index.html",
+      "lang": "en",
+      "title": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/migrate-shop-builder-to-own-site/index.html",
+      "lang": "en",
+      "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
       "blocks": 16,
       "hero": false
     },
