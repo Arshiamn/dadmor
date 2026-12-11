@@ -4,7 +4,7 @@
 
 import { lazy, Suspense, useEffect, useRef, useState, type DetailedHTMLProps, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, otherLangPath, type Lang } from '../lib/site'
+import { CHROME, CONTACT, CTA_ESTIMATOR, NAV, SERVICES_MEGA, THEME_LABELS, metaForRoute, otherLangPath, type Lang } from '../lib/site'
 import { LionIcon, LionWordmark } from './Lion'
 
 /* The <plucked-underline> custom element (microinteractions.dev
@@ -733,40 +733,107 @@ export function Header({ lang, theme, onToggleTheme }: { lang: Lang; theme: 'dar
 
 export function Footer({ lang }: { lang: Lang }) {
   const chrome = CHROME[lang]
+  const privacyHref = lang === 'fa' ? '/privacy/' : '/en/privacy/'
+  const hasPrivacy = Boolean(metaForRoute(privacyHref))
+  const links = [
+    {
+      key: 'instagram',
+      label: lang === 'fa' ? 'اینستاگرام' : 'Instagram',
+      value: CONTACT.instagramHandle,
+      href: CONTACT.instagram,
+      icon: <InstagramIcon />,
+    },
+    {
+      key: 'telegram',
+      label: lang === 'fa' ? 'تلگرام' : 'Telegram',
+      value: CONTACT.telegramHandle,
+      href: CONTACT.telegram,
+      icon: <TelegramIcon />,
+    },
+    {
+      key: 'whatsapp',
+      label: lang === 'fa' ? 'واتس‌اپ' : 'WhatsApp',
+      value: CONTACT.whatsappLabel,
+      href: CONTACT.whatsapp,
+      icon: <WhatsAppIcon />,
+    },
+    {
+      key: 'email',
+      label: lang === 'fa' ? 'ایمیل' : 'Email',
+      value: CONTACT.email,
+      href: `mailto:${CONTACT.email}`,
+      icon: <EmailIcon />,
+    },
+  ]
   return (
     <footer className="site-footer">
       <div className="container">
-        <div className="footer-cols">
-          {chrome.columns.map((col) => (
-            <div key={col.heading}>
-              <h2 className="footer-h glitchable">{col.heading}</h2>
-              <ul>
-                {col.links.map((l) => {
-                  // Contact links (WhatsApp number, email, Telegram) are
-                  // Latin text with digits, in an RTL footer the bidi
-                  // algorithm scrambles the phone-number groups, so force
-                  // LTR on the link text. Owner report 2026-11-06 01:10.
-                  const contact = /^(https:\/\/wa\.me\/|mailto:|https:\/\/t\.me\/)/.test(l.href)
-                  return (
-                    <li key={l.href}>
-                      <Link to={l.href}>{contact ? <span dir="ltr">{l.text}</span> : l.text}</Link>
-                    </li>
-                  )
-                })}
-              </ul>
+        <div className="footer-card" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+          <div className="footer-top">
+            <div className="footer-navigation">
+              <Link
+                className="footer-brand"
+                to={lang === 'fa' ? '/' : '/en/'}
+                aria-label={lang === 'fa' ? 'دادمور، صفحه اصلی' : 'dadmor, home'}
+              >
+                <LionIcon className="footer-brand-icon" />
+                <LionWordmark className="footer-brand-wordmark" />
+              </Link>
+              <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
+                {chrome.columns.map((col) => (
+                  <section className="footer-link-group" key={col.heading}>
+                    <h2 className="footer-group-title">{col.heading}</h2>
+                    <ul>
+                      {col.links.map((link) => (
+                        <li key={link.href}>
+                          <Link to={link.href}>{link.text}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </nav>
             </div>
-          ))}
+            <div className="footer-cta">
+              <span className="footer-cta-label">
+                {lang === 'fa' ? 'پروژهای در ذهن داری؟' : 'GOT A PROJECT IN MIND?'}
+              </span>
+              <Link className="footer-cta-link" to={lang === 'fa' ? '/contact/' : '/en/contact/'}>
+                {lang === 'fa' ? 'حرف بزنیم' : "Let's talk"}
+              </Link>
+            </div>
+          </div>
+
+          <div className="footer-divider" aria-hidden="true" />
+
+          <div className="footer-bottom">
+            <div className="footer-legal">
+              {hasPrivacy && (
+                <Link to={privacyHref}>{lang === 'fa' ? 'حریم خصوصی' : 'Privacy'}</Link>
+              )}
+              <span className="footer-copyright" dir="ltr">
+                © dadmor {new Date().getFullYear()}
+              </span>
+            </div>
+            <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه‌های ارتباطی' : 'Social channels'}>
+              {links.map((link) => (
+                <a
+                  className="footer-social-link"
+                  key={link.key}
+                  href={link.href}
+                  aria-label={`${link.label} ${link.value}`}
+                  {...(link.key === 'email' ? {} : { target: '_blank', rel: 'noreferrer noopener' })}
+                >
+                  <span className="footer-social-icon">{link.icon}</span>
+                  <span className="footer-social-copy">
+                    <span className="footer-social-label">{link.label}</span>
+                    <span className="footer-social-value" dir="ltr">{link.value}</span>
+                  </span>
+                </a>
+              ))}
+            </nav>
+          </div>
         </div>
-        <div className="footer-contact">
-          <h2 className="footer-h glitchable">{lang === 'fa' ? 'ارتباط' : 'Contact'}</h2>
-          {/* Aesthetic fix 2026-11-16: was iconOnly, three bare icons with
-              no visible address/handle/number, so visitors had to click
-              blind. Show the text labels, stacked vertically. */}
-          <ChannelLinks layout="vertical" />
-        </div>
-        <p className="footer-note">
-          © dadmor {new Date().getFullYear()}
-        </p>
       </div>
     </footer>
   )
