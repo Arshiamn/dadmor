@@ -284,11 +284,17 @@
         },
         {
           "t": "p",
-          "html": "هر پروژه ی طراحی تجربه و رابط کاربری با یک زبان بصری کامل تحویل می شود، از صفحه ی اصلی تا ریزترین فهرست. وب سایت دوسالانه ی پوستر تهران را کامل منتشر کرده ایم تا پیش از هر گفت وگویی ببینید خروجی این خدمت دقیقا چیست: هویت بصری و تجربه ی دیجیتال یک جشنواره، از سه زاویه."
+          "html": "هر پروژه ی طراحی تجربه و رابط کاربری با یک زبان بصری کامل تحویل می شود، از صفحه ی اصلی تا ریزترین فهرست. دو نمونه را کامل منتشر کرده ایم تا پیش از هر گفت وگویی ببینید خروجی این خدمت دقیقا چیست: هویت بصری و تجربه ی دیجیتال یک جشنواره، و نمونه طراحی فروشگاه اینترنتی لباس ابسکورا."
         },
         {
           "t": "raw",
           "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/work/tehran-poster-biennale/\">دوسالانه ی پوستر تهران</a></h3> <p class=\"work-desc\">هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و نمایه ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳.</p> <p class=\"work-label\">صفحه ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته های جشنواره و تاریخ دوره در همان نگاه اول</p> <p class=\"work-label\">برنامه ی روزها و نمایه ی هنرمندان با همان زبان گرافیکی طراحی شده اند؛ جدول ها خوانا می مانند و به فرم های اداری تبدیل نمی شوند</p> </div> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/hero.png\" alt=\"صفحه ی اصلی وب سایت دوسالانه ی پوستر تهران\" loading=\"lazy\" width=\"3528\" height=\"2205\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/programme.png\" alt=\"برنامه ی روز اول دوسالانه ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> <figure class=\"work-item-shot\"><img src=\"/samples/ui-ux/tehran-poster-biennale/artists.png\" alt=\"نمایه ی هنرمندان دوسالانه ی پوستر تهران\" loading=\"lazy\" width=\"3712\" height=\"2320\"></figure> </article>",
+          "class": "work-item work-item-media",
+          "tag": "article"
+        },
+        {
+          "t": "raw",
+          "html": "<article class=\"work-item work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/work/obscura/\">ابسکورا</a></h3> <p class=\"work-desc\">ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.</p> <p class=\"work-label\">صفحه اصلی با تیتر بسیار بزرگ، تصویر قهرمان تمام صفحه و نوار متحرک در دنیای تیره و آینده گرا</p> <p class=\"work-label\">بخش دراپ با کارت محصول، انتخاب سایز، تعداد و افزودن به سبد خرید</p> <p class=\"work-label\">نسخه موبایل با همان زبان بصری، تیتر بزرگ و ناوبری پایین صفحه</p> </div> <figure class=\"work-item-shot\"><img src=\"/img/obscura-home-fa.jpg\" alt=\"صفحه اصلی ابسکورا، فروشگاه اینترنتی لباس در دنیای تیره و آینده گرا\" loading=\"lazy\" width=\"1280\" height=\"853\"></figure> <figure class=\"work-item-shot\"><img src=\"/img/obscura-drop-fa.jpg\" alt=\"صفحه دراپ ابسکورا، دراپ ۰۰۸ با انتخاب سایز و افزودن به سبد خرید\" loading=\"lazy\" width=\"1280\" height=\"853\"></figure> <figure class=\"work-item-shot\"><img src=\"/img/obscura-home-mobile-fa.jpg\" alt=\"نسخه موبایل صفحه اصلی ابسکورا\" loading=\"lazy\" width=\"390\" height=\"600\"></figure> </article>",
           "class": "work-item work-item-media",
           "tag": "article"
         }
