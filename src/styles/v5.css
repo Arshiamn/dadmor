@@ -4589,3 +4589,15 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 :root[data-theme="light"] .hero-text::before {
   background: none;
 }
+
+/* Scanline restored to its original width and strength (owner
+   2026-12-13: the softened version was too thin and small). */
+.hero-scanline {
+  inset-inline: 0;
+  background: linear-gradient(90deg, transparent, rgba(140, 128, 255, 0.55) 50%, transparent);
+  box-shadow: 0 0 12px 1px rgba(140, 128, 255, 0.35);
+}
+:root[data-theme="light"] .hero-scanline {
+  background: linear-gradient(90deg, transparent, rgba(92, 68, 96, 0.45) 50%, transparent);
+  box-shadow: 0 0 12px 1px rgba(92, 68, 96, 0.25);
+}
