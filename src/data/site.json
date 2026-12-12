@@ -659,6 +659,13 @@
       "hero": false
     },
     {
+      "path": "articles/admin-panel-without-developer/index.html",
+      "lang": "fa",
+      "title": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/abandoned-cart/index.html",
       "lang": "fa",
       "title": "سبد خرید رهاشده را چطور برگردانم؟ | dadmor",
@@ -914,6 +921,13 @@
       "path": "en/articles/ai-for-small-business/index.html",
       "lang": "en",
       "title": "AI on a small business website",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/admin-panel-without-developer/index.html",
+      "lang": "en",
+      "title": "The admin panel: run your shop yourself, without a developer | dadmor",
       "blocks": 16,
       "hero": false
     },
