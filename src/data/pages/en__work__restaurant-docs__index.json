@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Sofreh restaurant business plan",
+      "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
+      "url": "https://dadmor.com/en/work/restaurant-docs/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/restaurant-docs/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

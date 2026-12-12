@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "فرایند کار: پنج مرحله با ورودی و خروجی",
+      "description": "کشف، برنامه ریزی، طراحی، ساخت، لانچ و نگهداری. برای هر مرحله می نویسیم چه چیزی وارد می شود، چه چیزی تحویل می شود و چه چیزی کار را عقب می اندازد.",
+      "url": "https://dadmor.com/process/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/process/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

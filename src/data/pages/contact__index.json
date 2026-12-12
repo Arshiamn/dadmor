@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "تماس: پروژه تان را در چند خط بنویسید",
+      "description": "فرم کوتاه، ایمیل، واتس اپ، تلگرام یا اینستاگرام. پیش از هر پیشنهاد قیمت، یک گفت وگو درباره محدوده کار داریم.",
+      "url": "https://dadmor.com/contact/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/contact/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {
