@@ -4545,3 +4545,13 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 .art-pill-toggle[aria-expanded="true"] .art-pill-chevron {
   transform: rotate(180deg);
 }
+
+/* Lion square edge in light mode (owner 2026-12-12, phone + laptop):
+   the eyes glow drop-shadow was clipped by the SVG viewport into a
+   square frame around the logo. Let every lion svg overflow visibly
+   so the glow stays a round halo in both themes. */
+.lion-inline svg,
+.brand svg,
+.hero-lion svg {
+  overflow: visible;
+}
