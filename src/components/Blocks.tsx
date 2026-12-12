@@ -47,7 +47,7 @@ const SERVICE_ICON_MARKS = [
    added 2026-12-11 in the same colours the navbar already uses): each
    homepage service mark renders in its own colour; the small accent
    dot stays live green on all eight (CSS: [data-mark-accent]). */
-const SERVICE_ICON_COLORS = ['#2979FF', '#FF7EB6', '#FFC94D', '#6EC3FF', '#00E676', '#FF8A5C', '#B7A6FF', '#75D9C8']
+const SERVICE_ICON_COLORS = ['var(--icon-1)', 'var(--icon-2)', 'var(--icon-3)', 'var(--icon-4)', 'var(--icon-5)', 'var(--icon-6)', 'var(--icon-7)', 'var(--icon-8)']
 
 function withServiceIcon(html: string, index: number): string {
   const mark = SERVICE_ICON_MARKS[index]

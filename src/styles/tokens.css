@@ -92,6 +92,16 @@
      clashed with the identity. Section colour now comes from violet tints,
      live green (verified states only) and the single warm accent. */
   --acc-section: var(--violet-bright);
+  /* Service icon marks: neon on dark, muted clay family on light
+     (owner 2026-12-12: neon icons clash with greige-plum light). */
+  --icon-1: #2979ff;
+  --icon-2: #ff7eb6;
+  --icon-3: #ffc94d;
+  --icon-4: #6ec3ff;
+  --icon-5: #00e676;
+  --icon-6: #ff8a5c;
+  --icon-7: #b7a6ff;
+  --icon-8: #75d9c8;
   --acc-warm: var(--warm);
 
   /* Glass */
@@ -240,6 +250,14 @@
   --lion-ink: #5c4460;
   --lion-eyes: #1e7a46;
   --acc-section: #5c4460;
+  --icon-1: #4f6f8f;
+  --icon-2: #a85f74;
+  --icon-3: #96762f;
+  --icon-4: #5f8296;
+  --icon-5: #3f7a52;
+  --icon-6: #a8663f;
+  --icon-7: #6e5570;
+  --icon-8: #4f7d6e;
   --acc-warm: #86663c;
   --glass-tint: rgba(207, 194, 186, 0.85);
   --glass-fallback: #dad0c8;
