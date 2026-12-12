@@ -499,3 +499,73 @@
     font-size: 11pt;
   }
 }
+
+/* Owner fixes 2026-12-12: question titles INSIDE the box (legend was
+   sitting on the fieldset border). Form options have NO card frame:
+   just the tick box and its label, like mobile (owner order, replacing
+   the card design). Focus ring sits on the box itself, never a
+   full-width pill around the row. */
+.estimator-page .estimator-step legend {
+  float: inline-start;
+  width: 100%;
+  padding-inline: 0;
+  margin-block-end: var(--space-3);
+}
+.estimator-page .estimator-step legend + * {
+  clear: both;
+}
+.estimator-page .estimator-option,
+.estimator-page .estimator-step--03 .check-group .check {
+  padding: var(--space-1) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  margin-block: var(--space-1);
+  cursor: pointer;
+}
+.estimator-page .estimator-option:hover,
+.estimator-page .estimator-step--03 .check-group .check:hover {
+  border: 0;
+  color: var(--color-primary);
+}
+.estimator-page .estimator-option:has(input:checked),
+.estimator-page .estimator-step--03 .check-group .check:has(> input:checked) {
+  border: 0;
+  background: transparent;
+}
+.estimator-page .estimator-option:focus-within,
+.estimator-page .estimator-step--03 .check-group .check:focus-within {
+  outline: none;
+}
+.estimator-page .estimator-option input[type="radio"]:focus-visible,
+.estimator-page .estimator-option input[type="checkbox"]:focus-visible,
+.estimator-page .estimator-step--03 .check-group .check > input[type="checkbox"]:focus-visible {
+  outline: var(--focus-width) solid var(--color-ring);
+  outline-offset: 2px;
+}
+.estimator-page .estimator-step--03 .check-group {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1);
+  padding-block-start: 0;
+}
+.estimator-page .estimator-step--03 .check-group .check {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: auto;
+  min-height: var(--target-min);
+}
+.estimator-page .estimator-step--03 .check-group .check > input[type="checkbox"] {
+  position: static;
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  margin: 0;
+  opacity: 1;
+  accent-color: var(--color-primary);
+  pointer-events: auto;
+}
+.estimator-page .estimator-step--03 .check-group .check .check-badge {
+  display: none;
+}
