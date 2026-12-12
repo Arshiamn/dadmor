@@ -244,12 +244,29 @@
           "t": "list",
           "ordered": false,
           "items": [
-            "باند <span class=\"band-letters\"><span>S</span><span>،</span><span>M</span><span>یا</span><span>L</span></span> بر اساس تعداد جریان ها و صفحه های کلیدی. قیمت ثابت را بعد از گفت وگو درباره محدوده کار و در پیشنهاد کتبی می دهیم."
+            "باند <span class=\"band-letters\"><span>S</span><span>،</span><span>M</span><span>یا</span><span>L</span></span> بر اساس تعداد جریان ها و صفحه های کلیدی. قیمت مشخص را بعد از گفت وگو درباره محدوده کار و در پیشنهاد کتبی می دهیم."
           ]
         },
         {
           "t": "p",
           "html": "باند این خدمت برآورد اولیه است، نه قیمت و نه مدت؛ عدد قطعی بعد از گفت وگو درباره محدوده کار در پیشنهاد کتبی می آید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "قیمت"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">عدد آماده و ثابت برای همه نداریم. پیش از هر قیمت، یک گفت وگو درباره محدوده کار داریم و بعد پیشنهاد کتبی با قیمت مشخص برای محدوده کار روشن می فرستیم.</p></div>"
         }
       ]
     },

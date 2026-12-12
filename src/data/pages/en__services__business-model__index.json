@@ -247,7 +247,24 @@
         },
         {
           "t": "p",
-          "html": "The band is a starting estimate, not a price. Each phase gets its own fixed price after the scoping conversation, in a written proposal."
+          "html": "The band is a starting estimate, not a price. Each phase gets its own clear price after the scoping conversation, in a written proposal."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">There is no ready-made fixed number for everyone. Each phase gets a written proposal with a clear price after we talk through the scope.</p></div>"
         }
       ]
     },

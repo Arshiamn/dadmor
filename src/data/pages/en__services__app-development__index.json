@@ -264,12 +264,29 @@
           "t": "list",
           "ordered": false,
           "items": [
-            "Band S, M or L, worked out with the estimator's rule table. The fixed price comes after we talk, in a written proposal."
+            "Band S, M or L, worked out with the estimator's rule table. The clear price comes after we talk, in a written proposal."
           ]
         },
         {
           "t": "p",
           "html": "A settled process and ready data move this band more than anything technical. And a band is not a price or a deadline. Both of those come after the scoping conversation, in writing."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">There is no ready-made fixed number for everyone. Before any price, we talk through the scope, then send a written proposal with a clear price for that defined scope.</p></div>"
         }
       ]
     },

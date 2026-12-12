@@ -142,7 +142,7 @@
         },
         {
           "t": "p",
-          "html": "We have seen this scene up close, which is why we never start a site without a written scope: what will be built, at what price, and on what timeline, all on paper before work begins. You know the fixed price before we start, the code and the domain are yours, and handover documentation comes with it, so the site stays in your hands after launch. We have also opened up <a href=\"/en/articles/website-cost/\">what a website price is actually made of</a>, and if you sell on Instagram, <a href=\"/en/articles/instagram-vs-website/\">why an Instagram shop needs a website of its own</a>."
+          "html": "We have seen this scene up close, which is why we never start a site without a written scope: what will be built, at what price, and on what timeline, all on paper before work begins. You know the clear price before we start, the code and the domain are yours, and handover documentation comes with it, so the site stays in your hands after launch. We have also opened up <a href=\"/en/articles/website-cost/\">what a website price is actually made of</a>, and if you sell on Instagram, <a href=\"/en/articles/instagram-vs-website/\">why an Instagram shop needs a website of its own</a>."
         }
       ]
     },
@@ -302,12 +302,29 @@
           "t": "list",
           "ordered": false,
           "items": [
-            "Band S, M or L, using the estimator's rule table. We give a fixed price after the scoping conversation, in a written proposal."
+            "Band S, M or L, using the estimator's rule table. We give a clear price after the scoping conversation, in a written proposal."
           ]
         },
         {
           "t": "p",
           "html": "Content readiness and a clear page list move this band more than anything else. A band is not a price or a duration; both come after the scoping conversation, in the written proposal."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">There is no ready-made fixed number for everyone. Before any price, we talk through the scope, then send a written proposal with a clear price for that defined scope.</p></div>"
         }
       ]
     },

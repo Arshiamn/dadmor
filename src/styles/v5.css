@@ -4275,6 +4275,26 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   line-height: 1.75;
 }
 .service-row-main > p.service-notfor, .service-notfor, .pricing-shape { margin-block-start: var(--space-2); }
+.pricing-shape .pricing-estimate { color: var(--color-primary-bright); font-weight: 700; }
+.price-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  padding: var(--space-5);
+  margin-block-start: var(--space-4);
+}
+.price-card-label {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--color-primary-bright);
+  margin: 0;
+}
+.price-card-note {
+  margin-block-start: var(--space-2);
+  color: color-mix(in srgb, var(--color-foreground) 82%, var(--color-muted-foreground));
+  line-height: 1.75;
+}
 
 /* Narrow phones: the wordmark's later base rule previously overrode its
    mobile width, pushing the menu button outside the viewport. */

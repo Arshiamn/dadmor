@@ -244,12 +244,29 @@
           "t": "list",
           "ordered": false,
           "items": [
-            "Band S, M or L by number of flows and key screens. We give a fixed price after the scoping conversation, in a written proposal."
+            "Band S, M or L by number of flows and key screens. We give a clear price after the scoping conversation, in a written proposal."
           ]
         },
         {
           "t": "p",
           "html": "This band is a starting estimate, not a price and not a duration; the firm figure comes after the scoping conversation, in the written proposal."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">There is no ready-made fixed number for everyone. Before any price, we talk through the scope, then send a written proposal with a clear price for that defined scope.</p></div>"
         }
       ]
     },
