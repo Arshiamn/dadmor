@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/admin-panel-without-developer/",
+      cover: "/covers/cover-admin-panel-without-developer-card.webp",
+      alt: "کاور مقاله: پنل کنترل گلی با کلیدهای بزرگ بنفش و صورتی و دستی که کلید را تنظیم می کند",
+      category: "فروش و مدیریت فروشگاه",
+      title: "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن",
+      excerpt: "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس. چه چیزی باید دست تو باشد، چه چیزی پیش استودیو بماند و نشانه های قفل شدن کجاست.",
+      date: "۲۱ آذر ۱۴۰۵",
+      read: "۱۰ دقیقه خواندن",
+    },
+    {
       href: "/articles/instagram-to-website/",
       cover: "/covers/cover-migration-card.webp",
       alt: "کاور مقاله: گوشی با نشان اینستاگرام و چرخ دستی با جعبه های اسباب کشی",
@@ -536,6 +546,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/admin-panel-without-developer/",
+      cover: "/covers/cover-admin-panel-without-developer-card.webp",
+      alt: "Article cover: a clay control panel with big violet and pink switches and a hand adjusting a switch",
+      category: "Sales and shop management",
+      title: "The admin panel: run your shop yourself, without a developer",
+      excerpt: "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+      date: "12 December 2026",
+      read: "10 min read",
+    },
     {
       href: "/en/articles/instagram-to-website/",
       cover: "/covers/cover-migration-card.webp",
