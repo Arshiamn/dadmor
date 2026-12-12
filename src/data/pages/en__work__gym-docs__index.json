@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Tavan gym business plan",
+      "description": "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
+      "url": "https://dadmor.com/en/work/gym-docs/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/gym-docs/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

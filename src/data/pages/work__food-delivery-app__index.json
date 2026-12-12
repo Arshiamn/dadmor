@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "اپ سفارش غذا",
+      "description": "نمونه طراحی یک اپلیکیشن سفارش غذا: صفحه اصلی رستوران ها را با دسته بندی و جستجو نشان می دهد و هر کارت، امتیاز و زمان تحویل را کنار هم دارد؛ در صفحه غذا، اندازه و افزودنی ها انتخاب می شود و جمع مبلغ در سبد دیده می شود؛ تسویه هم روی موبایل با آدرس، زمان تحویل و روش پرداخت کامل می شود. این یک نمونه طراحی است، نه کار مشتری.",
+      "url": "https://dadmor.com/work/food-delivery-app/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/food-delivery-app/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

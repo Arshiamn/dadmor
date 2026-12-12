@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "برنامه تجاری فروشگاه اینترنتی لیانا",
+      "description": "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
+      "url": "https://dadmor.com/work/online-shop-docs/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/online-shop-docs/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

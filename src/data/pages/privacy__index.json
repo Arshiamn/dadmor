@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه",
+      "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند. فرم فقط با ارسال خود شما داده می فرستد.",
+      "url": "https://dadmor.com/privacy/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/privacy/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

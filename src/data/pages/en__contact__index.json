@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Contact: describe your project in a few lines",
+      "description": "A short form, email, WhatsApp, Telegram or Instagram. Before any price, we have a scoping conversation.",
+      "url": "https://dadmor.com/en/contact/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/contact/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

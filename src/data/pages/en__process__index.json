@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Process: five steps with inputs and outputs",
+      "description": "Discover, Plan, Design, Build, Launch and care. For each step we write what goes in, what comes out, and what tends to delay the work.",
+      "url": "https://dadmor.com/en/process/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/process/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

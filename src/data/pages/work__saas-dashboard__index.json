@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "داشبورد ساس",
+      "description": "نمونه طراحی داشبورد مدیریتی یک نرم افزار: مدیر محصول در یک نگاه کارت های شاخص و نمودار درآمد را می بیند، در صفحه تحلیل کاربران فعال، منابع ترافیک و نرخ تبدیل را بررسی می کند، و اعضای تیم را با نقش و وضعیت در یک جدول مدیریت می کند. این یک نمونه طراحی است، نه کار مشتری.",
+      "url": "https://dadmor.com/work/saas-dashboard/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/saas-dashboard/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

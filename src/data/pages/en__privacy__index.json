@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Privacy: what is collected and what is not",
+      "description": "This site uses Google Analytics 4, Microsoft Clarity and Cloudflare Web Analytics to measure visits. The form sends data only when you submit it.",
+      "url": "https://dadmor.com/en/privacy/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/privacy/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {
