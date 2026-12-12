@@ -29,7 +29,7 @@ function indexForLanguage(lang: Lang) {
 
 const UI: Record<
   Lang,
-  { searchLabel: string; placeholder: string; all: string; empty: string; reset: string }
+  { searchLabel: string; placeholder: string; all: string; empty: string; reset: string; more: string; less: string }
 > = {
   fa: {
     searchLabel: 'جستجوی مقالات',
@@ -37,6 +37,8 @@ const UI: Record<
     all: 'همه',
     empty: 'مقاله ای با این جستجو پیدا نشد.',
     reset: 'نمایش همه مقاله ها',
+    more: 'بیشتر',
+    less: 'کمتر',
   },
   en: {
     searchLabel: 'Search articles',
@@ -44,6 +46,8 @@ const UI: Record<
     all: 'All',
     empty: 'No article matches this search.',
     reset: 'Show all articles',
+    more: 'More',
+    less: 'Less',
   },
 }
 
@@ -63,6 +67,7 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
   const ui = UI[lang]
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<string | null>(null)
+  const [filtersOpen, setFiltersOpen] = useState(false)
 
   const categories = useMemo(
     () => [...new Set(data.articles.map((a) => a.category))],
@@ -77,6 +82,13 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
       return norm(`${a.title} ${a.excerpt} ${a.category}`).includes(q)
     })
   }, [data, query, category])
+
+  const COLLAPSED_COUNT = 7
+  const shownCategories = filtersOpen
+    ? categories
+    : categories.filter(
+        (c, i) => i < COLLAPSED_COUNT || c === category,
+      )
 
   const reset = () => {
     setQuery('')
@@ -131,7 +143,7 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
           >
             {ui.all}
           </button>
-          {categories.map((c) => (
+          {shownCategories.map((c) => (
             <button
               key={c}
               type="button"
@@ -142,6 +154,28 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
               {c}
             </button>
           ))}
+          {categories.length > COLLAPSED_COUNT && (
+            <button
+              type="button"
+              className="art-pill art-pill-toggle"
+              aria-expanded={filtersOpen}
+              onClick={() => setFiltersOpen(!filtersOpen)}
+            >
+              {filtersOpen ? ui.less : ui.more}
+              <svg
+                className="art-pill-chevron"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+          )}
         </div>
         {visible.length > 0 ? (
           <div className="art-grid art-grid-index">
