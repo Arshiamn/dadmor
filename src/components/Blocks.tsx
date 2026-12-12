@@ -44,7 +44,14 @@ const SERVICE_ICON_MARKS = [
 /* Per-service icon colours (owner-approved, 2026-12-04): each homepage
    service mark renders in its own colour; the small accent dot stays
    live green on all six (CSS: [data-mark-accent]). */
-const SERVICE_ICON_COLORS = ['#2979FF', '#FF7EB6', '#FFC94D', '#6EC3FF', '#00E676', '#FF8A5C']
+const SERVICE_ICON_COLORS = [
+  'var(--color-primary)',
+  'var(--color-primary-bright)',
+  'var(--color-live-graphics)',
+  'var(--color-error)',
+  'var(--acc-warm)',
+  'var(--color-muted-foreground)',
+]
 
 function withServiceIcon(html: string, index: number): string {
   const mark = SERVICE_ICON_MARKS[index]

@@ -148,7 +148,7 @@ for (const p of pages) {
   }
   out = out.replace('<html lang="fa" dir="rtl" data-theme="dark">', `<html lang="${head.lang}" dir="${head.dir}" data-theme="dark">`)
   out = out.replace(
-    '<title>dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت</title>',
+    /<title>[^<]*<\/title>/,
     `<title>${head.title}</title>`,
   )
   out = out.replace(

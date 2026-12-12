@@ -3,7 +3,7 @@
    page's real copy plus a working search, category filter pills, and
    a clean card grid. Content is verbatim from ARTICLES_INDEX; the
    static art-path CTA band below stays in the page data. Filtering is
-   client-side only: the prerender ships all six cards, so the page
+   client-side only: the prerender ships the full base article list, so the page
    is complete with JS disabled. */
 import { useMemo, useState } from 'react'
 import type { Lang } from '../lib/site'
@@ -146,7 +146,7 @@ export default function ArticlesIndex({ lang }: { lang: Lang }) {
         {visible.length > 0 ? (
           <div className="art-grid art-grid-index">
             {visible.map((a) => {
-              const TitleTag = data.articles.indexOf(a) === 0 ? 'h2' : 'h3'
+              const TitleTag = 'h3'
               return (
                 <a className="art-card" href={a.href} key={a.href}>
                   <span className="art-card-media">

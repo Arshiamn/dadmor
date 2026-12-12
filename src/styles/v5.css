@@ -36,7 +36,7 @@
 
 /* ---- Display scale: headings are BIG now (v5 §5.4). ---- */
 .hero h1 {
-  font-size: var(--text-display);
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
   /* 1.2, not 1.05: a wrapped Persian display line at 1.05 collides. */
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -446,27 +446,24 @@ h2 {
    in dark mode, light in light mode) and the headline/sub carry a
    shadow, so the text reads at any scroll position. ---- */
 .hero-text::before {
-  content: "";
-  position: absolute;
-  inset: -24px -32px;
-  z-index: -1;
-  pointer-events: none;
-  background: radial-gradient(ellipse 90% 80% at 50% 40%, rgba(11, 10, 20, 0.72), rgba(11, 10, 20, 0) 70%);
+  display: none;
+  content: none;
 }
 :root[data-theme="light"] .hero-text::before {
-  background: radial-gradient(ellipse 90% 80% at 50% 40%, rgba(250, 248, 243, 0.85), rgba(250, 248, 243, 0) 70%);
+  display: none;
+  content: none;
 }
 .hero h1 {
-  text-shadow: 0 2px 24px rgba(11, 10, 20, 0.55), 0 0 2px rgba(11, 10, 20, 0.4);
+  text-shadow: none;
 }
 .hero-text p {
-  text-shadow: 0 1px 12px rgba(11, 10, 20, 0.6);
+  text-shadow: none;
 }
 :root[data-theme="light"] .hero h1 {
   text-shadow: 0 2px 24px rgba(246, 244, 239, 0.7), 0 0 2px rgba(246, 244, 239, 0.55);
 }
 :root[data-theme="light"] .hero-text p {
-  text-shadow: 0 1px 12px rgba(246, 244, 239, 0.75);
+  text-shadow: none;
 }
 
 /* ---- (3) BRAND LOCKUP, one lion + the correct wordmark. LionWord used
@@ -856,10 +853,10 @@ html, body {
    accent words (.w-accent below) stay violet per the standing owner
    order (the whole «می ماند» is violet). */
 .hero h1 .w:nth-child(odd),
-.hero h1 .w:nth-child(even) { color: #F7F5FF; }
+.hero h1 .w:nth-child(even) { color: var(--color-foreground); }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd),
-:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: #1B1730; }
-.hero h1 .w.w-accent { color: var(--violet-bright); }
+:root[data-theme="light"] .hero h1 .w:nth-child(even) { color: var(--color-foreground); }
+.hero h1 .w.w-accent { color: var(--color-primary-bright); }
 :root[data-theme="light"] .hero h1 .w.w-accent { color: var(--color-primary-bright); }
 
 /* Direction 1 (2026-12-09): the holographic foil on the hero lion is
@@ -1426,15 +1423,15 @@ html, body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   justify-items: center;
-  row-gap: clamp(24px, 4vw, 36px);
-  padding-block: clamp(44px, 5.5vw, 68px);
+  row-gap: var(--space-5);
+  padding-block: var(--space-7);
 }
 /* Contact CTA: original Dadmor pointillist mark, not a newly drawn mascot. */
 @media (max-width: 899.98px) {
-  .home-contact { padding-block: 40px; }
+  .home-contact { padding-block: var(--space-6); }
 }
 @media (max-width: 599.98px) {
-  .home-contact { row-gap: 24px; padding-block: 32px; }
+  .home-contact { row-gap: var(--space-5); padding-block: var(--space-6); }
 }
 
 
@@ -4704,4 +4701,113 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   .footer-social-link {
     transition: none;
   }
+}
+
+/* Consistency audit: align audited page components with site tokens. */
+.reveal { opacity:1; transform:none; transition:none; }
+.art-mast h1,.art-head h1 { font-size:var(--text-h1); line-height:var(--leading-heading); }
+.art-manifesto,.art-hook { font-size:var(--text-lead); line-height:var(--leading-body); }
+.art-kicker::after,.art-cat::after,.art-stats,.art-path-list,.art-path-row + .art-path-row,.art-meta-row,.art-section,.art-summary h2,.art-admin-body th,.art-admin-body td { border-color:var(--color-border); }
+.art-kicker::after,.art-cat::after { border-top-style:dotted; }
+.art-stats,.art-path-list,.art-meta-row,.art-section { border-top-style:dotted; }
+.art-path-list,.art-stats { border-bottom-style:dotted; }
+.art-path-row + .art-path-row { border-inline-start-style:dotted; }
+.art-path-row + .art-path-row,.art-section { border-top-style:dotted; }
+.art-card,.art-toc,.art-summary,.art-cover,.art-empty,.wk-card,.wk-detail .work-item,.service-section .work-item { border-radius:var(--radius-card); background:var(--color-surface); border-color:var(--color-border); }
+.art-card-media { background:var(--color-surface); }
+.art-card-title { font-size:var(--text-h3); line-height:var(--leading-heading); }
+.art-grid { gap:var(--space-5); }
+.art-filter-row { margin-bottom:var(--space-5); }
+.art-pill,.art-empty-reset { min-height:var(--target-min); padding:var(--space-2) var(--space-4); border-radius:var(--radius-button); font-family:var(--font-button); background:var(--color-primary); border-color:var(--color-primary); color:var(--color-primary-foreground); }
+.art-pill[aria-pressed="true"] { background:var(--color-primary); color:var(--color-primary-foreground); }
+.art-path-num { font-family:var(--font-mono); }
+.art-admin-body h2,.art-section h2 { font-size:var(--text-h2); line-height:var(--leading-heading); }
+.art-admin-body h3,.art-section h3 { font-size:var(--text-h3); }
+.art-admin-body p,.art-admin-body li,.art-section p,.art-section ul,.art-section ol,.art-lede p { font-size:var(--text-body); }
+.art-toc,.art-summary { background:var(--color-surface); }
+.art-summary h2 { border-bottom-style:dotted; }
+.art-section { border-top-style:dotted; }
+.wk-card { border-radius:var(--radius-card); }
+.wk-card-view { opacity:1; transform:none; border-radius:var(--radius-button); }
+.wk-card-chip,.wk-head-chip { border-radius:var(--radius-button); padding:var(--space-1) var(--space-3); }
+.wk-card-chip { background:var(--color-primary-soft); color:var(--color-foreground); }
+.wk-head-chip { font-size:var(--text-small); }
+.wk-labels,.wk-labels li { border-color:var(--color-border); border-style:dotted; }
+.wk-labels li::before { width:var(--space-2); height:var(--space-2); box-shadow:none; }
+.wk-detail .work-item { border-radius:var(--radius-card); }
+.wk-detail .work-item > .work-item-shot { max-width:100%; }
+.wk-back,.channel-index-row { min-height:var(--target-min); display:inline-flex; align-items:center; }
+.channel-index { border-top-style:dotted; }
+.channel-index-row { border-bottom-style:dotted; }
+.contact-head h1 { font-family:var(--font-sans); font-weight:var(--weight-heading); font-size:var(--text-h1); line-height:var(--leading-heading); }
+.contact-head::before { background:var(--color-primary); }
+.contact-steps ol li { border-top-style:dotted; }
+.home-contact { gap:var(--space-4); padding-block:var(--space-7); }
+.dadmor-faq .dissolve-accordion-item:first-child,.dadmor-faq,.faq-static-item,.faq-static-item:last-child { border-color:var(--color-border); border-style:dotted; }
+.dadmor-faq .dissolve-accordion-trigger { min-height:var(--target-min); }
+.work-filters button,.work-filter button,.wk-filters button { min-height:var(--target-min); border-radius:var(--radius-button); font-family:var(--font-button); background:var(--color-primary); color:var(--color-primary-foreground); }
+.wk-head > p:not([class]) { font-size:var(--text-lead); }
+@media(max-width:767.98px){.wg-frame:has(.work-item-shot.wg-contain.active){aspect-ratio:3/4;}}
+/* Final token pass for audited links and card interaction details. */
+.breadcrumb a { display:inline-flex; align-items:center; min-height:var(--target-min); }
+.art-search input { min-height:var(--target-min); padding-block:var(--space-3); padding-inline-start:calc(var(--space-7) + var(--space-2)); }
+.art-card:hover,.wk-card:hover { box-shadow:var(--shadow-soft); }
+.art-cover { max-width:calc(var(--container) - 2 * var(--gutter)); }
+.wk-back { display:inline-flex; }
+.art-card-chip { border-radius:var(--radius-button); padding:var(--space-1) var(--space-3); }
+
+/* Final audited heading leads, fields, controls and accessible hit areas. */
+.page-lead > p:first-of-type { font-size:var(--text-lead); line-height:var(--leading-body); }
+main p a:not(.btn):not(.service-link):not(.channel-pill),main li a:not(.btn):not(.service-link):not(.channel-pill) { display:inline-flex; align-items:center; min-height:var(--target-min); vertical-align:middle; }
+.art-search input { border-color:var(--color-border-control); border-radius:var(--radius-button); }
+.art-search input:focus { outline:var(--focus-width) solid var(--color-ring); outline-offset:var(--focus-offset); box-shadow:none; }
+.channel-index-name { font-family:var(--font-sans); font-weight:var(--weight-heading); font-size:var(--text-h3); line-height:var(--leading-heading); }
+.contact-form-col form { border:var(--border-width) solid var(--color-border); }
+.contact-form-col .field :is(input[type="text"],input[type="email"],select,textarea) { min-height:var(--target-min); padding:var(--space-2) var(--space-3); background:var(--color-surface); border:var(--border-width) solid var(--color-border-control); border-radius:var(--radius-button); color:var(--color-foreground); font:inherit; }
+.contact-form-col .field textarea { min-height:120px; }
+.contact-form-col .field :is(input,select,textarea):focus-visible { outline:var(--focus-width) solid var(--color-ring); outline-offset:var(--focus-offset); background:var(--color-surface); box-shadow:none; }
+.contact-form-col .radio { display:inline-flex; align-items:center; min-height:var(--target-min); padding-inline:var(--space-1); }
+.contact-form-col .radio input { width:var(--target-floor); height:var(--target-floor); }
+.contact-form-col .form-success { border:var(--border-width) solid var(--color-border); background:var(--color-surface); }
+.wk-head-chip { background:var(--color-primary-soft); color:var(--color-foreground); border-color:var(--color-border); }
+.wk-card-chip { border-color:var(--color-border); }
+.wk-index + p { border-top:var(--border-width) dotted var(--color-border); padding-block-start:var(--space-4); }
+.wk-index + p + .service-cta { border-top:var(--border-width) dotted var(--color-border); padding-block-start:var(--space-4); }
+.home-services,.home-how,.home-work,.home-tools,.home-faq,.home-contact { border-block-start:var(--border-width) dotted var(--color-border); }
+.home-contact { gap:var(--space-5); padding-block:var(--space-7); }
+.wk-btn { width:var(--target-min); height:var(--target-min); border-radius:var(--radius-button); border-color:var(--color-primary); background:var(--color-primary); color:var(--color-primary-foreground); }
+.wk-btn:hover { border-color:var(--color-primary); background:var(--color-primary); color:var(--color-primary-foreground); }
+.wg-dots { gap:0; }
+.wg-dot { display:grid; place-items:center; position:relative; width:var(--target-min); height:var(--target-min); background:transparent; box-shadow:none; }
+.wg-dot::before { content:""; width:var(--space-2); height:var(--space-2); border-radius:50%; background:color-mix(in srgb,var(--color-primary) 35%,transparent); }
+.wg-dot.active { background:transparent; box-shadow:none; }
+.wg-dot.active::before { background:var(--color-primary); box-shadow:none; }
+.wk-btn:focus-visible,.wg-dot:focus-visible { outline:var(--focus-width) solid var(--color-ring); outline-offset:var(--focus-offset); }
+.breadcrumb a { min-width:var(--target-min); }
+main .btn { min-height:var(--target-min); }
+main :is(h2,h3) a:not(.btn) { display:inline-flex; align-items:center; min-height:var(--target-min); vertical-align:middle; }
+.service-link { display:inline-flex; align-items:center; min-height:var(--target-min); }
+.wk-card-live { display:flex; align-items:center; min-height:var(--target-min); }
+.wg-btn { width:var(--target-min); height:var(--target-min); border:var(--border-width) solid var(--color-primary); border-radius:var(--radius-button); background:var(--color-primary); color:var(--color-primary-foreground); box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; font-family:var(--font-button); }
+.wg-btn:hover { border-color:var(--color-primary); background:var(--color-primary); color:var(--color-primary-foreground); }
+.wg-dot { border-radius:var(--radius-button); }
+@media(max-width:767.98px){.home-contact { gap:var(--space-5); padding-block:var(--space-6); }}
+
+
+/* Consistency audit: keep short featured-work titles and contact field labels comfortably tappable. */
+.home-work .work-item-featured .work-item-text h3 > a {
+  display: inline-flex;
+  align-items: center;
+  min-inline-size: var(--target-min);
+  min-block-size: var(--target-min);
+}
+.contact-form-col div.field > label:not(.radio) {
+  display: flex;
+  align-items: center;
+  min-height: var(--target-min);
+}
+
+/* Keep service-index h2 rows on the 36px desktop heading scale. */
+.service-row-main h2 {
+  font-size: var(--text-h2);
 }

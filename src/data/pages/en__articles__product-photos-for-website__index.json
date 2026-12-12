@@ -40,7 +40,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-product-photos-for-website-card.webp\" alt=\"Article cover: a phone camera and studio light on a product\" width=\"600\" height=\"400\"></figure>",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-product-photos-for-website-card.webp\" alt=\"Article cover: a phone camera and light on a product\" width=\"600\" height=\"400\"></figure>",
      "t": "raw",
      "tag": "div"
     }

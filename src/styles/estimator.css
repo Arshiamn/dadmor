@@ -499,3 +499,25 @@
     font-size: 11pt;
   }
 }
+
+/* Consistency audit: estimator options and result controls share the tool system. */
+.estimator-page .estimator-step-heading.container,
+.estimator-page .brief-empty,
+.estimator-page .brief-output,
+.estimator-page .estimator-method-details,
+.estimator-page .estimator-method-details > summary { border-color:var(--color-border); }
+.estimator-page .estimator-step-heading.container,
+.estimator-page .brief-empty,
+.estimator-page .brief-output { border-top-style:dotted; }
+.estimator-page .estimator-method-details { border-block-style:dotted; }
+.estimator-page .estimator-option,
+.estimator-page .estimator-step--03 .check-group .check,
+.estimator-page .estimator-fields > fieldset > .check.estimator-option { min-height:var(--target-min); padding:0; border:0; border-radius:0; background:transparent; }
+.estimator-page .estimator-step--03 .check-group .check { height:auto; }
+.estimator-page .estimator-option input[type="radio"],
+.estimator-page .estimator-option input[type="checkbox"],
+.estimator-page .estimator-step--03 .check-group .check > input[type="checkbox"] { width:var(--space-4); height:var(--space-4); }
+@media print {
+  .estimator-page .estimator-brief-card { background:var(--color-surface); color:var(--color-foreground); }
+  .estimator-page .estimator-brief-heading,.estimator-page .brief-output,.estimator-page .brief-output * { color:var(--color-foreground)!important; }
+}

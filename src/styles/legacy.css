@@ -809,7 +809,7 @@ fieldset.field { border: none; padding: 0; margin-inline: 0; }
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  min-height: 32px;
+  min-height: var(--target-min);
   font-weight: var(--weight-body);
   margin-block: var(--space-1);
 }
@@ -1281,24 +1281,24 @@ fieldset:has(> .check-group) > .other-field input { flex: 1 1 auto; min-width: 0
 /* v33: the scroll text in/out @supports block below was deleted, every
    rule in it was .js-anim-gated and no JS ever added that class. */
 
-:root { --acc-cyan: #22D3EE; --acc-magenta: #F472B6; --acc-amber: #FBBF24; }
+:root { --acc-cyan: var(--acc-section); --acc-magenta: var(--acc-section); --acc-amber: var(--acc-section); }
 .home-services h2 { color: var(--acc-cyan); }
 .home-work h2 { color: var(--acc-amber); }
 .home-tools h2 { color: var(--acc-magenta); }
 .home-faq h2 { color: var(--color-live); }
 .home-contact h2 { color: var(--color-primary-bright); }
-.hero h1 .w:nth-child(odd) { color: #FFFFFF; }
+.hero h1 .w:nth-child(odd) { color: var(--color-foreground); }
 .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
 :root[data-theme="light"] .hero h1 .w:nth-child(odd) { color: var(--color-foreground); }
 :root[data-theme="light"] .hero h1 .w:nth-child(even) { color: var(--color-primary-bright); }
-.hero-eyebrow { color: var(--acc-cyan); }
-.dot-tag .dot-ring { box-shadow: 0 0 8px rgba(140, 128, 255, 0.45); }
+.hero-eyebrow { color: var(--acc-section); }
+.dot-tag .dot-ring { box-shadow: var(--shadow-glow-violet); }
 
 .btn, .nav-links a, .service-link, .lang-switch a, .footer-cols a, .link-list a { position: relative; }
 .btn-ghost { overflow: hidden; }
 .btn-ghost::after {
   content: ""; position: absolute; inset-block: 0; inset-inline-start: -60%;
-  width: 45%; background: linear-gradient(100deg, transparent, rgba(140, 128, 255, 0.35), transparent);
+  width: 45%; background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--color-primary) 35%, transparent), transparent);
   transform: skewX(-18deg); pointer-events: none;
   /* v27 (2026-11-06, owner order): the shine CUT OFF abruptly. It was an
      animation on :hover with no fill mode, when the mouse left (or the
@@ -1308,12 +1308,37 @@ fieldset:has(> .check-group) > .other-field input { flex: 1 1 auto; min-width: 0
   transition: inset-inline-start 550ms var(--ease-out-signature);
 }
 .btn-ghost:hover::after { inset-inline-start: 130%; }
-.nav-links a:hover, .footer-cols a:hover, .link-list a:hover { text-shadow: 0 0 12px rgba(140, 128, 255, 0.55); }
-.service-link:hover { letter-spacing: 0.01em; text-shadow: 0 0 10px rgba(140, 128, 255, 0.6); }
+.nav-links a:hover, .footer-cols a:hover, .link-list a:hover { text-shadow: 0 0 12px color-mix(in srgb, var(--color-primary) 55%, transparent); }
+.service-link:hover { letter-spacing: 0.01em; text-shadow: 0 0 10px color-mix(in srgb, var(--color-primary) 60%, transparent); }
 .service-row:hover :is(h2, h3) a { color: var(--acc-cyan); }
 .tool-row:hover h3 { color: var(--acc-magenta); }
 .work-item:hover :is(h2, h3) a { color: var(--acc-amber); }
-.faq-q button:hover { text-shadow: 0 0 10px rgba(0, 230, 118, 0.35); }
+.faq-q button:hover { text-shadow: none; }
 @media (prefers-reduced-motion: reduce) {
   .btn-ghost::after { transition: none; }
 }
+
+/* Consistency audit: shared section rhythm and touch sizing. */
+.service-row,.tool-row,.process-step,.faq-item,.faq-item:last-child,.service-section,.service-proof,.p404-folio,.p404-exits,.p404-exit,.faq-static-item,.faq-static-item:last-child { border-color:var(--color-border); }
+.service-row,.tool-row,.process-step,.faq-item,.faq-static-item,.service-section,.service-proof { border-top-style:dotted; }
+.service-row:first-child,.tool-row:first-of-type,.process-step:first-child { border-top:0; }
+.service-row-main > p,.service-section > p:first-of-type,.page-head > p:first-of-type { font-size:var(--text-lead); }
+.service-row h2 { font-size:var(--text-h2); }
+.service-row h3 { font-size:var(--text-h3); }
+.work-item,.work-item-featured { background:var(--color-surface); border-radius:var(--radius-card); border-color:var(--color-border); box-shadow:none; }
+.work-item :is(h2,h3) { font-size:var(--text-h3); }
+.faq-item,.faq-item:last-child { border-top-style:dotted; border-bottom-style:dotted; }
+.service-section ul,.service-section ol,.process-box ul,.faq-a ul,.faq-a ol { padding-inline-start:var(--space-5); }
+.p404-title { font-family:var(--font-sans); font-weight:var(--weight-heading); font-size:var(--text-h1); line-height:var(--leading-heading); }
+.p404-folio,.p404-exits,.p404-exit { border-style:dotted; }
+.p404-exit { min-height:var(--target-min); align-items:center; }
+.p404-exit-label { font-family:var(--font-sans); font-size:var(--text-h3); }
+.p404-main { background-image:none; }
+@media(max-width:767.98px){.about-main{padding-block-end:var(--space-5)}}
+.tool-fields :is(.radio,.check) { min-height:var(--target-min); }
+.tool-fields :is(.radio,.check) > input { width:var(--target-floor); height:var(--target-floor); }
+.tool-app .result-actions .btn { font-family:var(--font-button); }
+.p404-exit-search { border:var(--border-width) solid var(--color-primary); border-radius:var(--radius-button); background:var(--color-primary); color:var(--color-primary-foreground); }
+.p404-exit-search .p404-exit-label { font-family:var(--font-button); color:var(--color-primary-foreground); }
+.p404-exit-search .p404-exit-num,.p404-exit-search .p404-exit-hint { color:var(--color-primary-foreground); }
+.p404-exit-search .p404-exit-keys kbd { border-color:color-mix(in srgb,var(--color-primary-foreground) 55%,transparent); color:var(--color-primary-foreground); }

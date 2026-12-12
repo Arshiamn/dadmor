@@ -105,7 +105,7 @@ export function WorkIndex({ lang }: { lang: Lang }) {
       </div>
       <div className="wk-grid">
         {visible.map((s) => (
-          <WorkCard key={s.slug} s={s} lang={lang} headingLevel={2} />
+          <WorkCard key={s.slug} s={s} lang={lang} headingLevel={3} />
         ))}
       </div>
     </section>

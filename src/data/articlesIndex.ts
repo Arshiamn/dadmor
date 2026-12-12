@@ -27,10 +27,8 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
   fa: {
     kicker: "مقالات دادمور",
     h1: "چیزهایی که کاش قبل از سفارش سایت، یکی به ما گفته بود",
-    manifesto: "این ها مقاله های معمول بازار نیستند. ما این جا چیزهایی را می نویسیم که بقیه فقط در جلسه فروش می گویند: پول طراحی سایت دقیقا چه می خرد، چرا پیج اجاره ای است و ساختن خانه یعنی چه. <strong>اگر بعد از خواندن این ها پیش استودیوی دیگری هم بروید، پروژه بهتری می خرید.</strong>",
+    manifesto: "این ها مقاله های معمول بازار نیستند. ما این جا چیزهایی را می نویسیم که بقیه فقط در جلسه فروش می گویند: پول طراحی سایت دقیقا چه می خرد، چرا پیج اجاره ای است و ساختن خانه یعنی چه. <strong>اگر بعد از خواندن این ها پیش مجموعه دیگری هم بروید، پروژه بهتری می خرید.</strong>",
     stats: [
-      { value: "۲۰+", label: "پروژه تحویل شده" },
-      { value: "۵+", label: "سال تجربه ساخت و تحویل" },
       { value: "۰", label: "قول رتبه و نتیجه تضمینی در این مقاله ها" },
     ],
     articles: [
@@ -420,7 +418,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       alt: "کاور مقاله: برچسب قیمت و سکه ها",
       category: "هزینه و قیمت",
       title: "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
-      excerpt: "یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.",
+      excerpt: "یک درخواست واحد، دو پیش فاکتور: دو مبلغ متفاوت. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.",
       date: "۳۰ آبان ۱۴۰۵",
       read: "۸ دقیقه خواندن",
     },
@@ -469,10 +467,8 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
   en: {
     kicker: "dadmor articles",
     h1: "Things we wish someone had told us before ordering a website",
-    manifesto: "These are not the market’s usual articles. We write here what others only say in a sales meeting: what website money actually buys and why a page is rented land. <strong>If you read these and then go to another studio, you will buy a better project.</strong>",
+    manifesto: "These are not the market’s usual articles. We write here what others only say in a sales meeting: what website money actually buys and why a page is rented land. <strong>If you read these and then go to another team, you will buy a better project.</strong>",
     stats: [
-      { value: "20+", label: "projects delivered" },
-      { value: "5+", label: "years of building and delivery" },
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
@@ -619,7 +615,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/product-photos-for-website/",
       cover: "/covers/cover-product-photos-for-website-card.webp",
-      alt: "Article cover: a phone camera and studio light on a product",
+      alt: "Article cover: a phone camera and light on a product",
       category: "Sales and shop management",
       title: "Product photos for your website: how to take photos with your phone that customers trust",
       excerpt: "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
@@ -862,7 +858,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       alt: "Article cover: a price tag and coins",
       category: "Cost and pricing",
       title: "How much does a website cost? An honest anatomy of the price",
-      excerpt: "One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.",
+      excerpt: "One brief, two quotes: two different amounts. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.",
       date: "21 November 2026",
       read: "8 min read",
     },

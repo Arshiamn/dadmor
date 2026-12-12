@@ -2,7 +2,7 @@
   "path": "en/articles/website-cost/index.html",
   "lang": "en",
   "title": "How much does a website cost? An honest price anatomy | dadmor",
-  "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
+  "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a lower and higher quote can both be honest.",
   "canonical": "https://dadmor.com/en/articles/website-cost/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/website-cost/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "How much does a website cost? An honest price anatomy | dadmor",
-    "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
+    "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a lower and higher quote can both be honest.",
     "url": "https://dadmor.com/en/articles/website-cost/",
     "image": "https://dadmor.com/covers/cover-cost.png",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How much does a website cost? An honest anatomy of the price",
       "image": "https://dadmor.com/covers/cover-cost.png",
-      "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
+      "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a lower and higher quote can both be honest.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -52,7 +52,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why does one website cost five million and another fifty million?",
+          "name": "Why does one website cost lower amount and another higher amount?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Because the two sides are usually talking about two different things: one may be a five page brochure site on a ready template, the other a shop with a payment gateway, order SMS, invoicing and fully custom design. Both are called a website, but the work is not the same."
@@ -135,7 +135,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">Send one brief to two studios: one says <strong>five million</strong>, the other says <strong>fifty million</strong>. The strange part is that both can be telling the truth.</p>",
+          "html": "<p class=\"art-hook\">Send one brief to two providers: one says <strong>lower amount</strong>, the other says <strong>higher amount</strong>. The strange part is that both can be telling the truth.</p>",
           "class": "",
           "tag": "div"
         },
@@ -165,7 +165,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What exactly does your money buy?</a></li><li><a href=\"#sec-2\">How can five million and fifty million both be honest?</a></li><li><a href=\"#sec-3\">Where exactly does a cheap quote cut?</a></li><li><a href=\"#sec-4\">What moves the price?</a></li><li><a href=\"#sec-5\">Checklist: judge every quote like this</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What exactly does your money buy?</a></li><li><a href=\"#sec-2\">How can lower amount and higher amount both be honest?</a></li><li><a href=\"#sec-3\">Where exactly does a cheap quote cut?</a></li><li><a href=\"#sec-4\">What moves the price?</a></li><li><a href=\"#sec-5\">Checklist: judge every quote like this</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -189,7 +189,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "Almost every week someone asks us the same question: that place said five million, why do you say this much? The short answer is that “a website” is not the name of one product. It is the name of a chain of work, and every quote is a different selection from that chain. Until you see the list of work, comparing two numbers is like comparing the price of two sealed boxes."
+          "html": "Almost every week someone asks us the same question: that place said lower amount, why do you say this much? The short answer is that “a website” is not the name of one product. It is the name of a chain of work, and every quote is a different selection from that chain. Until you see the list of work, comparing two numbers is like comparing the price of two sealed boxes."
         },
         {
           "t": "p",
@@ -258,7 +258,7 @@
         },
         {
           "t": "p",
-          "html": "From now on, whenever you hear a number, ask one question: which rows of this table are in it, at what depth, and which rows are missing? The answer explains ninety percent of price differences."
+          "html": "From now on, whenever you hear a number, ask one question: which rows of this table are in it, at what depth, and which rows are missing? The answer helps explain why prices differ."
         }
       ]
     },
@@ -268,7 +268,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">How can five million and fifty million both be honest?</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">How can lower amount and higher amount both be honest?</h2>",
           "class": "",
           "tag": "h2"
         },
@@ -282,7 +282,7 @@
         },
         {
           "t": "p",
-          "html": "And the people differ. A freelancer has no office or team overhead and finishes cheaper, but their capacity and support are one person. A studio costs more because it has separate roles, and if one person falls ill the project does not sleep. None of this is fraud. What matters is knowing which one you are buying. The most dangerous sentence in this market is “a complete website, only this much”, because the word complete means there is no list against which completeness could be measured."
+          "html": "And the people differ. A freelancer has no office or team overhead and finishes cheaper, but their capacity and support are one person. A team costs more because it has separate roles, and if one person falls ill the project does not sleep. None of this is fraud. What matters is knowing which one you are buying. The most dangerous sentence in this market is “a complete website, only this much”, because the word complete means there is no list against which completeness could be measured."
         }
       ]
     },
@@ -475,7 +475,7 @@
         },
         {
           "t": "raw",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Why does one website cost five million and another fifty million?</h3><p>Because the two sides are usually talking about two different things: one may be a five page brochure site on a ready template, the other a shop with a payment gateway, order SMS, invoicing and fully custom design. Both are called a website, but the work is not the same.</p></div><div class=\"art-faq-item\"><h3>What stages is a website price built from?</h3><p>Seven stages: conversation and scope, structure and page map, interface design, build and development, content entry, testing, and handover and training. In any quote, each stage is either done in depth, done thinly, or not there at all.</p></div><div class=\"art-faq-item\"><h3>Where does a cheap quote usually cut?</h3><p>In three usual places: no written scope gets signed, no real purchase test is done, and handover and documentation are incomplete. You pay for all three later, at a higher price.</p></div><div class=\"art-faq-item\"><h3>How should I compare quotes?</h3><p>Do not compare the final number; compare the list of work and the depth of each stage. Ask every builder the seven checklist questions in this article and ask for the answers in writing.</p></div></div>",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Why does one website cost lower amount and another higher amount?</h3><p>Because the two sides are usually talking about two different things: one may be a five page brochure site on a ready template, the other a shop with a payment gateway, order SMS, invoicing and fully custom design. Both are called a website, but the work is not the same.</p></div><div class=\"art-faq-item\"><h3>What stages is a website price built from?</h3><p>Seven stages: conversation and scope, structure and page map, interface design, build and development, content entry, testing, and handover and training. In any quote, each stage is either done in depth, done thinly, or not there at all.</p></div><div class=\"art-faq-item\"><h3>Where does a cheap quote usually cut?</h3><p>In three usual places: no written scope gets signed, no real purchase test is done, and handover and documentation are incomplete. You pay for all three later, at a higher price.</p></div><div class=\"art-faq-item\"><h3>How should I compare quotes?</h3><p>Do not compare the final number; compare the list of work and the depth of each stage. Ask every builder the seven checklist questions in this article and ask for the answers in writing.</p></div></div>",
           "class": "",
           "tag": "div"
         }

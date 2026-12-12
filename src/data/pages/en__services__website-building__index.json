@@ -93,7 +93,7 @@
             "@type": "ListItem",
             "position": 3,
             "name": "Website building",
-            "item": "https://dadmor.com/en/"
+            "item": "https://dadmor.com/en/services/website-building/"
           }
         ]
       }
@@ -215,17 +215,6 @@
         {
           "t": "heading",
           "level": 2,
-          "html": "Deliverables"
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-section container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
           "html": "Custom code or WordPress?"
         },
         {
@@ -328,27 +317,8 @@
             "Writing the content is not part of this service unless it is in the scope; see Marketing and content for that.",
             "Domain, hosting and third-party service costs are yours, and the accounts stay in your name.",
             "Third-party services (payment gateways, booking) can change after launch; support after the handover period is by written agreement only.",
-            "We work as one studio and take a limited number of projects at once; the start date depends on capacity at that time."
+            "The start date depends on capacity at that time."
           ]
-        }
-      ]
-    },
-    {
-      "t": "group",
-      "class": "service-section container",
-      "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "Website work samples"
-        },
-        {
-          "t": "p",
-          "html": "Every site we have designed and built is published here with an exact account of what was built. Open any sample to see its full page."
-        },
-        {
-          "t": "raw",
-          "html": "<div data-work-samples=\"website\"></div>"
         }
       ]
     },

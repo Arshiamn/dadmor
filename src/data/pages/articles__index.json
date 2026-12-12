@@ -30,54 +30,258 @@
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "فروشگاه اینترنتی چه صفحه‌هایی لازم دارد؟ چک‌لیست قبل از سفارش سایت",
+          "url": "https://dadmor.com/articles/essential-pages-online-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "رمز پنل مدیریت سایت را چطور امن نگه دارم؟ ورود دو مرحله‌ای برای صاحب فروشگاه",
+          "url": "https://dadmor.com/articles/admin-password-two-factor/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ثبت کسب‌وکار در گوگل مپ و نقشه‌های ایرانی: مشتری نزدیک را چطور پیدا کنیم؟",
+          "url": "https://dadmor.com/articles/google-maps-business-listing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "انتقال فروشگاه از سایت‌ساز به سایت اختصاصی بدون از دست دادن مشتری",
+          "url": "https://dadmor.com/articles/migrate-shop-builder-to-own-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟",
+          "url": "https://dadmor.com/articles/web-design-contract/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟",
+          "url": "https://dadmor.com/articles/order-tracking-page/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه",
+          "url": "https://dadmor.com/articles/website-analytics-search-console/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "گواهی SSL چیست و چرا مرورگر می‌گوید سایتتان امن نیست؟",
+          "url": "https://dadmor.com/articles/website-ssl-certificate/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "مدیریت موجودی انبار فروشگاه اینترنتی: چطور جلوی فروش کالای تمام‌شده را بگیریم؟",
+          "url": "https://dadmor.com/articles/online-shop-inventory-sync/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "سبد خرید رهاشده را چطور برگردانم؟",
+          "url": "https://dadmor.com/articles/abandoned-cart/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "از کجا بفهمم سایتم هک شده؟ نشانه ها و اولین کارها",
+          "url": "https://dadmor.com/articles/how-to-know-site-hacked/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "مشتری های اینستاگرامم را چطور به سایت بیاورم؟",
+          "url": "https://dadmor.com/articles/instagram-customers-to-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد",
+          "url": "https://dadmor.com/articles/return-policy-page-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "برای سفارش سایت چه متن و عکس هایی باید آماده کنم؟ چک لیست قبل از شروع پروژه",
+          "url": "https://dadmor.com/articles/content-needed-before-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "عکس محصول برای سایت: با موبایل چطور عکسی بگیریم که مشتری اعتماد کند؟",
+          "url": "https://dadmor.com/articles/product-photos-for-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "کد تخفیف و جشنواره فروش در سایت را چطور تنظیم کنم که سودم نسوزد؟",
+          "url": "https://dadmor.com/articles/discount-code-festival-setup/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟",
+          "url": "https://dadmor.com/articles/shop-shipping-setup/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "بازطراحی سایت کی لازم است؟ نشانه هایی که سایت فعلی دارد فروش را کم می کند",
+          "url": "https://dadmor.com/articles/website-redesign-signs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "اطلاعات مشتری ها در سایت چطور امن می ماند؟",
+          "url": "https://dadmor.com/articles/site-security-customer-data/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "سایت نوبت دهی برای سالن و کلینیک چه فرقی با فروشگاه دارد؟",
+          "url": "https://dadmor.com/articles/booking-site-salon-clinic/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "بعد از راه اندازی سایت، اولین مشتری ها را از کجا بیاورم؟",
+          "url": "https://dadmor.com/articles/first-customers-after-launch/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه",
+          "url": "https://dadmor.com/articles/choose-domain-name/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟",
+          "url": "https://dadmor.com/articles/customer-reviews-on-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "هاست ایران بگیرم یا خارج؟ چطور انتخاب کنید که سایتتان هم سریع باشد هم در دسترس",
+          "url": "https://dadmor.com/articles/hosting-iran-or-abroad/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "برای فروشگاهم اپلیکیشن لازم است یا سایت کافی است؟",
+          "url": "https://dadmor.com/articles/app-or-website-for-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
           "name": "طراحی سایت چقدر طول می کشد؟ از Brief تا تحویل",
           "url": "https://dadmor.com/articles/website-design-timeline/"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 27,
           "name": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
           "url": "https://dadmor.com/articles/ir-or-com-domain/"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 28,
           "name": "چرا سایتم در گوگل دیده نمی شود؟ از بررسی تا درخواست ایندکس",
           "url": "https://dadmor.com/articles/site-not-indexed-google/"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 29,
+          "name": "می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟",
+          "url": "https://dadmor.com/articles/start-online-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+          "url": "https://dadmor.com/articles/wordpress-or-custom-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده",
+          "url": "https://dadmor.com/articles/website-maintenance-support/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "چطور فروشگاهم را به ترب وصل کنم؟ از پیش نیاز تا نمایش محصول",
+          "url": "https://dadmor.com/articles/connect-shop-to-torob/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد",
+          "url": "https://dadmor.com/articles/product-page-that-sells/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد",
+          "url": "https://dadmor.com/articles/domain-and-hosting/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی",
+          "url": "https://dadmor.com/articles/payment-gateway-trust-symbol/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "name": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک",
+          "url": "https://dadmor.com/articles/seo-for-small-shops/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "name": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند",
+          "url": "https://dadmor.com/articles/website-speed-and-sales/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
           "name": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
           "url": "https://dadmor.com/articles/instagram-vs-website/"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 39,
           "name": "هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت",
           "url": "https://dadmor.com/articles/website-cost/"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 40,
           "name": "محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید",
           "url": "https://dadmor.com/articles/project-scope/"
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 41,
           "name": "فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت",
           "url": "https://dadmor.com/articles/shop-builder-vs-own-site/"
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 42,
           "name": "پیج فروشگاهت هک شد؟ اول این کارها را بکن",
           "url": "https://dadmor.com/articles/instagram-hacked/"
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 43,
           "name": "بازدید داری، فروش نداری؟ این هفت جا را چک کن",
           "url": "https://dadmor.com/articles/traffic-but-no-sales/"
         }

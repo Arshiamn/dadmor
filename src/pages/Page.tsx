@@ -1,9 +1,7 @@
-/* Generic page: h1 + breadcrumb (raw blocks) + the extracted sections. */
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import type { PageData, Lang } from '../lib/site'
+import type { Block, PageData, Lang } from '../lib/site'
 import Blocks from '../components/Blocks'
-import { HeroLion } from '../components/HeroLion'
 
 export default function Page({ page, lang }: { page: PageData; lang: Lang }) {
   return (
@@ -13,29 +11,24 @@ export default function Page({ page, lang }: { page: PageData; lang: Lang }) {
   )
 }
 
-/* 404: v34 (owner order 2026-12-04), an editorial composition, not
-   the old centred card: ghost 404 + folio rule + Lalezar verdict +
-   ruled exit index from the data blocks, with the halftone lion as
-   the graphic counterweight in the grid's second column. The generic
-   <main> has no class, so the 404 content ran flush to the right
-   edge (QA FAIL) before p404-main existed.
-   v33: the data carries BOTH language blocks (p404-fa + p404-en), so
-   both h1s rendered (double h1, R-39). Only the block matching the
-   current route's language renders now, /en/* shows EN, everything
-   else FA. The static 404.html is prerendered from '/__not-found__'
-   (not /en), so it carries the FA block.
-   The exit index's search row is a raw-HTML button ([data-open-search]
-   in 404.json); this delegated handler summons the header search,
-   the header's own .search-toggle click, with the Ctrl+K keydown the
-   header listens for as the fallback. */
 export function NotFound({ page }: { page: PageData }) {
   const loc = useLocation()
   const lang: Lang = loc.pathname.startsWith('/en') ? 'en' : 'fa'
-  const blocks = page.blocks.filter((b) => {
-    const cls = (b.class as string) ?? ''
-    if (!cls.includes('p404-lang')) return true
-    return cls.includes(lang === 'fa' ? 'p404-fa' : 'p404-en')
-  })
+  const languageClass = lang === 'fa' ? 'p404-fa' : 'p404-en'
+  const languageGroup = page.blocks.find((block) =>
+    String(block.class ?? '').split(' ').includes(languageClass),
+  )
+  const blocks = (languageGroup?.blocks as Block[] | undefined) ?? []
+  const rawBlocks = blocks.filter((block) => block.t === 'raw')
+  const titleBlock = rawBlocks.find((block) => String(block.html ?? '').includes('<h1'))
+  const leadBlock = rawBlocks.find((block) => String(block.html ?? '').includes('<p'))
+  const exitsBlock = rawBlocks.find((block) => String(block.html ?? '').includes('class="p404-exits"'))
+  const extract = (html: string, tag: string) =>
+    html.match(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)<\\/${tag}>`))?.[1] ?? ''
+  const title = extract(String(titleBlock?.html ?? ''), 'h1')
+  const lead = extract(String(leadBlock?.html ?? ''), 'p')
+  const exits = String(exitsBlock?.html ?? '')
+
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
       if (!(e.target as HTMLElement).closest('[data-open-search]')) return
@@ -51,19 +44,20 @@ export function NotFound({ page }: { page: PageData }) {
     document.addEventListener('click', onClick)
     return () => document.removeEventListener('click', onClick)
   }, [])
+
   return (
     <main className="p404-main">
-      <span className="p404-ghost" aria-hidden="true">
-        404
-      </span>
-      <div className="p404-grid">
-        <div className="p404-copy">
-          <Blocks blocks={blocks} lang={lang} />
-        </div>
-        <span className="lion-stack p404-lion" aria-hidden="true">
-          <HeroLion density="d3" breathing={false} />
-        </span>
-      </div>
+      <nav className="breadcrumb container" aria-label={lang === 'fa' ? 'مسیر صفحه' : 'Breadcrumb'}>
+        <ol>
+          <li><a href={lang === 'fa' ? '/' : '/en/'}>{lang === 'fa' ? 'خانه' : 'Home'}</a></li>
+          <li aria-current="page">{lang === 'fa' ? 'صفحه پیدا نشد' : 'Page not found'}</li>
+        </ol>
+      </nav>
+      <section className="page-head container p404-head">
+        <h1 className="p404-title glitchable" dangerouslySetInnerHTML={{ __html: title }} />
+        <p className="lead p404-lede" dangerouslySetInnerHTML={{ __html: lead }} />
+      </section>
+      <div className="container p404-exit-wrap" dangerouslySetInnerHTML={{ __html: exits }} />
     </main>
   )
 }

@@ -1,7 +1,7 @@
 {
   "path": "en/index.html",
   "lang": "en",
-  "title": "Website Design & Development Studio | dadmor",
+  "title": "Website Design & Development team | dadmor",
   "description": "Website design and building, UI/UX design, business models, documentation, penetration testing and content, with written scope before work and handover docs at the end.",
   "canonical": "https://dadmor.com/en/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Website Design & Development Studio | dadmor",
+    "title": "Website Design & Development team | dadmor",
     "description": "Website design and building, UI/UX design, business models, documentation, penetration testing and content, with written scope before work and handover docs at the end.",
     "url": "https://dadmor.com/en/",
     "image": "https://dadmor.com/og.png",
@@ -64,14 +64,14 @@
   ],
   "hero": {
     "t": "hero",
-    "html": "<span class=\"hero-boot-sweep\" aria-hidden=\"true\"></span> <div class=\"hero-text\"> <h1><span class=\"w\">A</span> <span class=\"w\">structure</span> <span class=\"w\">that</span> <span class=\"w\">lasts.</span></h1> <p class=\"hero-sub\">For founders who need a website, product, business model, document, security test, or content system that is scoped clearly, works precisely, and can still be maintained after launch.</p> <div class=\"hero-ctas\"> <a class=\"btn btn-primary\" href=\"/en/tools/estimator/\">Scope your project</a> <a class=\"btn btn-ghost\" href=\"/en/services/\">See the services</a> </div> <p class=\"hero-stats\"><span class=\"stat\"><strong>20+</strong> Projects delivered</span><span class=\"stat\"><strong>5+</strong> Years of work</span><span class=\"stat\"><strong>8</strong> Services</span></p> <p class=\"hero-brandline\">dadmor plays on mordad; dad means both justice and gift.</p> </div> <div class=\"hero-lion\"> <span class=\"lion-stack\" aria-hidden=\"true\"> <svg class=\"hero-lion-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use data-lion-use=\"None\" href=\"/assets/img/hero-lion-d3.svg#lion-root\"></use></svg> <svg class=\"hero-eyes-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" data-lion-eyes=\"None\" href=\"/assets/img/hero-lion-d3.svg#eyes\"></use></svg> </span> </div>",
+    "html": "<span class=\"hero-boot-sweep\" aria-hidden=\"true\"></span> <div class=\"hero-text\"> <h1><span class=\"w\">A</span> <span class=\"w\">structure</span> <span class=\"w\">that</span> <span class=\"w\">lasts.</span></h1> <p class=\"hero-sub\">For founders who need a website, product, business model, document, security test, or content system that is scoped clearly, works precisely, and can still be maintained after launch.</p> <div class=\"hero-ctas\"> <a class=\"btn btn-primary\" href=\"/en/tools/estimator/\">Scope your project</a> <a class=\"btn btn-ghost\" href=\"/en/services/\">See the services</a> </div> <p class=\"hero-stats\"><span class=\"stat\"><strong>8</strong> Services</span></p> <p class=\"hero-brandline\">dadmor plays on mordad; dad means both justice and gift.</p> </div> <div class=\"hero-lion\"> <span class=\"lion-stack\" aria-hidden=\"true\"> <svg class=\"hero-lion-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use data-lion-use=\"None\" href=\"/assets/img/hero-lion-d3.svg#lion-root\"></use></svg> <svg class=\"hero-eyes-svg\" viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" data-lion-eyes=\"None\" href=\"/assets/img/hero-lion-d3.svg#eyes\"></use></svg> </span> </div>",
     "eyebrow": "",
     "h1_html": "<span class=\"w\">A</span> <span class=\"w\">structure</span> <span class=\"w\">that</span> <span class=\"w\">lasts.</span>",
     "h1_text": "A structure that lasts.",
     "paragraphs": [
       "",
       "For founders who need a website, product, business model, document, security test, or content system that is scoped clearly, works precisely, and can still be maintained after launch.",
-      "<span class=\"stat\"><strong>20+</strong> Projects delivered</span><span class=\"stat\"><strong>5+</strong> Years of work</span><span class=\"stat\"><strong>8</strong> Services</span>",
+      "<span class=\"stat\"><strong>8</strong> Services</span>",
       "dadmor plays on mordad; dad means both justice and gift."
     ],
     "ctas": [
@@ -110,7 +110,7 @@
           "ordered": false,
           "items": [
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M3.5 12h17\"/><path d=\"M12 3.5c2.7 2.4 4 5.2 4 8.5s-1.3 6.1-4 8.5c-2.7-2.4-4-5.2-4-8.5s1.3-6.1 4-8.5z\"/></svg></span><div class=\"service-row-main\"> <h3>Website building</h3> <p>A website with structure: modeled, built, and handed over with documentation, so it keeps working after launch day.</p> </div> <p class=\"service-notfor\">Not a fit if you only want a ready-made template in your brand colours.</p> <a class=\"service-link\" href=\"/en/services/website-building/\">About website building</a>",
-            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z\"/></svg></span><div class=\"service-row-main\"> <h3>UI/UX design</h3> <p>Interfaces decided by user tasks and evidence, delivered as a system developers can actually build from.</p> </div> <p class=\"service-notfor\">Not a fit if you only need a few screens to show investors.</p> <a class=\"service-link\" href=\"/en/services/ui-ux-design/\">About UI/UX design</a>",
+            "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z\"/></svg></span><div class=\"service-row-main\"> <h3>UI/UX design</h3> <p>Interfaces decided by user tasks and evidence, delivered as a system developers can actually build from.</p> </div> <p class=\"service-notfor\">Not a fit if you only need A few screens to show investors.</p> <a class=\"service-link\" href=\"/en/services/ui-ux-design/\">About UI/UX design</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 20v-6M12 20V6M18 20v-9\"/><path d=\"M3 20h18\"/></svg></span><div class=\"service-row-main\"> <h3>Business model design</h3> <p>A model you can test: assumptions, revenue logic, and kill/continue criteria, not just a convincing pitch deck.</p> </div> <p class=\"service-notfor\">Not a fit if you need a financial forecast or investment advice.</p> <a class=\"service-link\" href=\"/en/services/business-model/\">About business model design</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 2.5h8L19 8v13.5H6V2.5z\"/><path d=\"M13.5 2.5V8H19\"/><path d=\"M9 12.5h6M9 16h6\"/></svg></span><div class=\"service-row-main\"> <h3>Documentation</h3> <p>Documents the next maintainer can use, with a named audience, format, and update rule.</p> </div> <p class=\"service-notfor\">Not a fit if the document only needs to exist in a folder.</p> <a class=\"service-link\" href=\"/en/services/documentation/\">About documentation</a>",
             "<span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2.5 19 5.5v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10v-6l7-3z\"/><path d=\"m8.8 11.8 2.3 2.3 4.2-4.4\"/></svg></span><div class=\"service-row-main\"> <h3>Penetration testing</h3> <p>A manual, scoped test with a CVSS-scored report and a retest: proof of what was tested, and what was not.</p> </div> <p class=\"service-notfor\">Not a fit without written authorisation from the system owner, or if you want a \"fully secure\" certificate.</p> <a class=\"service-link\" href=\"/en/services/penetration-testing/\">About penetration testing</a>",
@@ -188,13 +188,13 @@
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/shokoufeh/\">Shokoufeh</a></h3> <p class=\"work-label\">Dadmor template · Flower boutique and weekly flower subscription</p> <a class=\"service-link\" href=\"/en/work/shokoufeh/\">See the Shokoufeh case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"Shokoufeh home page, a flower boutique in Tehran\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/shokoufeh/\">Shokoufeh</a></h3> <p class=\"work-label\">Dadmor template · Flower boutique and weekly flower subscription</p> <a class=\"service-link\" href=\"/en/work/shokoufeh/\">See the Shokoufeh case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"Shokoufeh home page, a flower boutique\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/diba/\">Diba</a></h3> <p class=\"work-label\">Dadmor template · Bridal atelier and photo and film studio</p> <a class=\"service-link\" href=\"/en/work/diba/\">See the Diba case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.jpg\" alt=\"Diba home page, a full-screen film entry with the bride’s film\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/diba/\">Diba</a></h3> <p class=\"work-label\">Dadmor template · Bridal atelier and photo and film team</p> <a class=\"service-link\" href=\"/en/work/diba/\">See the Diba case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.jpg\" alt=\"Diba home page, a full-screen film entry with the bride’s film\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
@@ -225,7 +225,7 @@
             {
               "title": "Project estimator",
               "href": "/en/tools/estimator/",
-              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:#8C80FF\"><path d=\"M4.6 17.2a7.6 7.6 0 1 1 14.8 0\"/><path d=\"M3.6 17.2h16.8\"/><path d=\"M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2\"/><path d=\"m12 17.2 4-4.6\"/><circle cx=\"12\" cy=\"17.2\" r=\"1.2\"/><circle data-mark-accent cx=\"16\" cy=\"12.6\" r=\".95\"/></svg></span> <div><h3>Project estimator</h3><p>a few questions about your project, and a printable scoped brief with an S, M or L effort band and the reason for it. It gives no price and no delivery date.</p></div> <a class=\"btn btn-ghost\" href=\"/en/tools/estimator/\">Open the project estimator</a> </div>"
+              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-primary)\"><path d=\"M4.6 17.2a7.6 7.6 0 1 1 14.8 0\"/><path d=\"M3.6 17.2h16.8\"/><path d=\"M6.3 13.9l1 .6M17.7 13.9l-1 .6M12 10v1.2\"/><path d=\"m12 17.2 4-4.6\"/><circle cx=\"12\" cy=\"17.2\" r=\"1.2\"/><circle data-mark-accent cx=\"16\" cy=\"12.6\" r=\".95\"/></svg></span> <div><h3>Project estimator</h3><p>A few questions about your project, and a printable scoped brief with an S, M or L effort band and the reason for it. It gives no price and no delivery date.</p></div> <a class=\"btn btn-ghost\" href=\"/en/tools/estimator/\">Open the project estimator</a> </div>"
             }
           ]
         },
@@ -236,7 +236,7 @@
             {
               "title": "Security self-check",
               "href": "/en/tools/security-check/",
-              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:#FF5252\"><path d=\"m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z\"/><circle cx=\"11\" cy=\"10.8\" r=\"3.1\"/><path d=\"m13.2 13 2.4 2.4\"/><circle data-mark-accent cx=\"11\" cy=\"10.8\" r=\".7\"/></svg></span> <div><h3>Security self-check</h3><p>twelve plain questions about your security habits, with a transparent score and next actions in order. It does not test your system and does not replace a penetration test.</p></div> <a class=\"btn btn-ghost\" href=\"/en/tools/security-check/\">Start the security self-check</a> </div>"
+              "html": "<div class=\"tool-row\"><span class=\"row-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"color:var(--color-error)\"><path d=\"m12 3.3 7.1 2.9-.2 5.3c-.2 4.3-2.7 7.4-6.9 9.2-4.1-1.8-6.6-4.9-6.8-9.2L5 6.2z\"/><circle cx=\"11\" cy=\"10.8\" r=\"3.1\"/><path d=\"m13.2 13 2.4 2.4\"/><circle data-mark-accent cx=\"11\" cy=\"10.8\" r=\".7\"/></svg></span> <div><h3>Security self-check</h3><p>Twelve plain questions about your security habits, with a transparent score and next actions in order. It does not test your system and does not replace a penetration test.</p></div> <a class=\"btn btn-ghost\" href=\"/en/tools/security-check/\">Start the security self-check</a> </div>"
             }
           ]
         },

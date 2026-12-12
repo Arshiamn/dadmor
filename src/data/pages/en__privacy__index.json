@@ -73,22 +73,22 @@
       "t": "group",
       "class": "service-section container",
       "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "2. The contact form"
-        },
-        {
-          "t": "p",
-          "html": "The form sends data only when you press \"Send message\" yourself. Only the form fields are sent: name, email, service, message and preferred way to reply. We use them only to reply to you and discuss the project, and we do not sell or pass them on."
-        },
-        {
-          "t": "p",
-          "html": "Form destination: the dadmor admin panel on the site's server, where the message is stored; a new-message notification is sent to roar@dadmor.com. Messages are kept only as long as needed to reply and discuss the project, and are never sold or passed on."
-        },
-        {
-          "t": "p",
-          "html": "If the form cannot send, a notice appears and you can use WhatsApp instead."
+      {
+        "t": "heading",
+        "level": 2,
+        "html": "2. The contact form"
+      },
+      {
+        "t": "p",
+        "html": "The form sends data only when you press “Send message” yourself. The submitted fields are your name, email address or mobile number, service, message and preferred reply channel. We use this information to handle and answer your request; we do not sell it."
+      },
+      {
+        "t": "p",
+        "html": "Requests are stored in the server-side admin inbox until an administrator deletes them. If Telegram notifications are configured on the server, your name, contact details, service and message may be sent to the configured Telegram chat(s)."
+      },
+      {
+        "t": "p",
+        "html": "If the form cannot send, a notice appears and you can use WhatsApp instead."
         }
       ]
     },
@@ -96,14 +96,14 @@
       "t": "group",
       "class": "service-section container",
       "blocks": [
-        {
-          "t": "heading",
-          "level": 2,
-          "html": "3. The tools"
-        },
-        {
-          "t": "p",
-          "html": "The project estimator and the security self-check run entirely in your own browser. They do not send or store your answers. If you close the page or press \"Clear all answers\", the answers are gone. Printing and copying happen only when you choose them."
+      {
+        "t": "heading",
+        "level": 2,
+        "html": "3. The tools"
+      },
+      {
+        "t": "p",
+        "html": "The project estimator and security self-check run in your browser; their answers are not sent to Dadmor or saved in browser storage. If you choose the estimator’s WhatsApp action, a project brief opens in WhatsApp. Printing and copying happen only when you choose them."
         }
       ]
     },

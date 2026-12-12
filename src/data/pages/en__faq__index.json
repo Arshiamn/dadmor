@@ -32,7 +32,7 @@
             "name": "What is dadmor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "dadmor is an independent, technical studio that builds websites, UI design, business models, documentation, penetration tests and content for founders. We take a limited number of projects at a time, so the people who write the scope also do the work."
+              "text": "dadmor is an independent technical team for founders, providing website building, UI/UX design, business model design, documentation, penetration testing, marketing and content, app and software development, and AI agents and business automation. We take a limited number of projects at a time, so the people who write the scope also do the work."
             }
           },
           {
@@ -167,6 +167,16 @@
     },
     {
       "t": "group",
+      "class": "page-lead container",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "dadmor is an independent technical team for founders, providing website building, UI/UX design, business model design, documentation, penetration testing, marketing and content, app and software development, and AI agents and business automation."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-cta container",
       "blocks": [
         {
@@ -204,7 +214,7 @@
                           "t": "list",
                           "ordered": false,
                           "items": [
-                            "dadmor is an independent, technical studio that builds websites, UI design, business models, documentation, penetration tests and content for founders. We take a limited number of projects at a time, so the people who write the scope also do the work."
+                            "dadmor is an independent technical team for founders, providing website building, UI/UX design, business model design, documentation, penetration testing, marketing and content, app and software development, and AI agents and business automation. We take a limited number of projects at a time, so the people who write the scope also do the work."
                           ]
                         }
                       ]
@@ -329,7 +339,7 @@
                           "ordered": false,
                           "items": [
                             "We hold a handover walkthrough and give you the handover documentation, so you or the next team can maintain the work. Each service's revision or retest rule is written into that service's scope.",
-                            "Support after the handover period is by written agreement only. Default handover rule: websites and UI/UX, fixes for issues reported in the first 14 days after launch; documentation, one revision round within 14 days; penetration testing, one retest of reported findings within 60 days.. For penetration testing, one retest of the reported findings is included in the price."
+                            "Support after the handover period is by written agreement only. Default handover rule: websites and UI/UX, fixes for issues reported in the first 14 days after launch; documentation, one revision round within 14 days; penetration testing, one retest of reported findings within 60 days. For penetration testing, one retest of the reported findings is included in the price."
                           ]
                         }
                       ]

@@ -1,17 +1,13 @@
-/* Hero, word-level typing tagline, breathing lion, muted field + calm wave.
-   Typing is WORD-level for Persian (never split a Persian word into
-   characters, joining breaks). The h1 words reveal one by one with a
-   caret; the glitch scheduler (lib/glitch) takes over after.
+/* Hero, word-level typing tagline and breathing lion.
+  Typing is WORD-level for Persian (never split a Persian word into
+  characters, joining breaks). The h1 words reveal one by one with a
+  caret; the glitch scheduler (lib/glitch) takes over after.
 
-   Hero Direction 1 (2026-12-09, owner choice: «میدان مات و موج آرام»):
-   the WebGL2 aurora is gone (HeroAurora deleted). Behind the lion only
-   a confined radial violet halo (8% dark / 6% light) and one thin SVG
-   wave, drawn once in 900ms then static - both confined to the lion
-   area, never under the headline or buttons. No fullscreen wash
-   behind the hero any more, no WebGL, no blur, no particles, no
-   mouse tracking. The foil is gone too (desktop + mobile): it washed
-   the lion out on desktop.
-   Removed earlier (2026-12-08, owner order):
+  Hero Direction 1 (2026-12-09, owner choice: «میدان مات و موج آرام»):
+  the WebGL2 aurora is gone (HeroAurora deleted). This page-consistency
+  audit removes the remaining one-off scanline, boot-sweep, and halo
+  overlays; the hero keeps its existing headline, actions, and lion.
+  Removed earlier (2026-12-08, owner order):
      01 dot-field - the lion's assemble entrance (per-circle scatter,
         eyes igniting last at ~2.2s) and the ambient 2D dot-field
         canvas (HeroDotField). The lion is now the static halftone-dot
@@ -29,13 +25,11 @@
    nothing scales the eyes any more: they render at their natural
    SVG size (28.5 x 19.8 user units each) with the breathing glow
    only - exactly as in the v27 hero the owner was happy with.
-   The hero used to carry a cyberpunk HUD (a status line, a live
-   pointer-coordinate readout, a hex stream and a scanline). The
-   status line went first, then the owner ordered the coords + hex
-   stream removed too (2026-12-09): only the scanline remains.
-   NO boxes, NO borders, NO panels around text or the lion (the
-   owner explicitly hates framing/boxing in the hero, especially on
-   mobile).
+  The hero previously carried one-off HUD and scanline decoration;
+  the remaining overlays are removed by this consistency audit.
+  NO boxes, NO borders, NO panels around text or the lion (the
+  owner explicitly hates framing/boxing in the hero, especially on
+  mobile).
    The lion and its breathing are EXACTLY as before (HeroLion.tsx,
    v5.css lion-breathe / lion-eyes-glow, --duration-breath 3000ms -
    do NOT touch). No element in the hero carries a `view-transition-name`,
@@ -48,10 +42,8 @@ import type { PageData, Lang } from '../lib/site'
 import { slogan } from '../lib/slogans'
 import { HeroLion } from './HeroLion'
 
-/* `dark` is passed by the parent (Home) but not read here any more:
-   the hero has no shader or theme-dependent JS, the halo and wave
-   read their colours from CSS variables - it stays in the type so
-   the call site (`<Hero … dark={dark} />`) keeps compiling. */
+/* `dark` is passed by the parent (Home) but not read here any more;
+   it stays in the type so the existing call site keeps compiling. */
 export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark: boolean }) {
   const hero = page.hero!
   const words = hero.h1_text.split(/\s+/).filter(Boolean)
@@ -79,8 +71,6 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
 
   return (
     <section className="hero container" data-hero>
-      <div className="hero-scanline" aria-hidden="true" />
-      <div className="hero-boot-sweep" aria-hidden="true" />
       <div className="hero-text">
         {hero.eyebrow ? <p className="hero-eyebrow glitchable">{slogan(hero.eyebrow)}</p> : null}
         {/* The space between words is a direct child text node of the h1
@@ -114,12 +104,6 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
         {brandHtml && <p className="hero-brandline" dangerouslySetInnerHTML={{ __html: brandHtml }} />}
       </div>
       <div className="hero-lion">
-        {/* Direction 1 (2026-12-09): confined radial halo, limited to
-            the lion area (behind the lion-stack, z-index 0), never under
-            the headline or buttons. The thin SVG wave was removed
-            2026-12-10: on a phone it crossed the lion's face at muzzle
-            height and read as a mustache. */}
-        <span className="hero-halo" aria-hidden="true" />
         <div className="lion-stack">
           <HeroLion density="d3" breathing label={lang === 'fa' ? 'شیر دادمور، ساخته از نقطه ها' : 'The dadmor lion, made of dots'} />
         </div>

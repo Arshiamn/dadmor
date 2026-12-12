@@ -104,7 +104,7 @@
   --glass-panel-filter: none;
 
   /* Typography, v5 display scale (headings are BIG now) */
-  --font-sans: "Inter", "Vazirmatn", Tahoma, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Vazirmatn", "Inter", Tahoma, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", "Vazirmatn", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   /* Buttons only (v27): Lalezar, a display face not used in any body
      text. Falls back to the body sans if it fails to load. */
@@ -115,6 +115,7 @@
   --text-caption: 0.75rem;
   --text-small: 0.875rem;
   --text-body: 1rem;
+  --text-lead: 1.25rem;
   --text-h3: 1.25rem;
   --text-h2: 1.75rem;
   --text-h1: 2.5rem;
@@ -137,7 +138,7 @@
   /* Shape and elevation */
   --radius-button: 8px;
   --radius-card: 12px;
-  --radius-card-lg: 16px;
+  --radius-card-lg: var(--radius-card);
   --border-width: 1px;
   --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-glow-violet: 0 0 18px rgba(140, 128, 255, 0.45), 0 0 42px rgba(140, 128, 255, 0.18);

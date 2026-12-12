@@ -30,54 +30,258 @@
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
+          "url": "https://dadmor.com/en/articles/essential-pages-online-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How Do I Keep My Website Admin Password Safe? Two-Factor Authentication for Shop Owners",
+          "url": "https://dadmor.com/en/articles/admin-password-two-factor/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
+          "url": "https://dadmor.com/en/articles/google-maps-business-listing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+          "url": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "How do I read a web design contract before signing?",
+          "url": "https://dadmor.com/en/articles/web-design-contract/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "The order tracking page in an online shop: how can customers check their own order status?",
+          "url": "https://dadmor.com/en/articles/order-tracking-page/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
+          "url": "https://dadmor.com/en/articles/website-analytics-search-console/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "What is an SSL certificate, and why does the browser say your site is not secure?",
+          "url": "https://dadmor.com/en/articles/website-ssl-certificate/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Online shop inventory management: how do you stop selling items that are out of stock?",
+          "url": "https://dadmor.com/en/articles/online-shop-inventory-sync/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "How do I win back abandoned carts?",
+          "url": "https://dadmor.com/en/articles/abandoned-cart/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "How do I know if my site has been hacked? The signs and the first steps",
+          "url": "https://dadmor.com/en/articles/how-to-know-site-hacked/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "How do I bring my Instagram customers to my website?",
+          "url": "https://dadmor.com/en/articles/instagram-customers-to-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "How should I write the return policy for an online shop? A page that builds trust and prevents loss",
+          "url": "https://dadmor.com/en/articles/return-policy-page-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "What text and photos should I prepare to order a website? A checklist before the project starts",
+          "url": "https://dadmor.com/en/articles/content-needed-before-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Product photos for your website: how to take photos with your phone that customers trust",
+          "url": "https://dadmor.com/en/articles/product-photos-for-website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "How do I set up discount codes and a sales festival on my website so my profit does not burn?",
+          "url": "https://dadmor.com/en/articles/discount-code-festival-setup/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment?",
+          "url": "https://dadmor.com/en/articles/shop-shipping-setup/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "When is a website redesign necessary? Signs your current website is reducing sales",
+          "url": "https://dadmor.com/en/articles/website-redesign-signs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "How does customer data stay safe on your website?",
+          "url": "https://dadmor.com/en/articles/site-security-customer-data/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "How is a booking site for a salon and clinic different from a shop?",
+          "url": "https://dadmor.com/en/articles/booking-site-salon-clinic/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "After launching my site, where do I get the first customers from?",
+          "url": "https://dadmor.com/en/articles/first-customers-after-launch/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "How should I choose a domain name? A guide to choosing a domain name for a shop",
+          "url": "https://dadmor.com/en/articles/choose-domain-name/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Where and how should I show customer reviews on my site?",
+          "url": "https://dadmor.com/en/articles/customer-reviews-on-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable",
+          "url": "https://dadmor.com/en/articles/hosting-iran-or-abroad/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Does my shop need an app, or is a website enough?",
+          "url": "https://dadmor.com/en/articles/app-or-website-for-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
           "name": "How long does a website take? From Brief to handover",
           "url": "https://dadmor.com/en/articles/website-design-timeline/"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 27,
           "name": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
           "url": "https://dadmor.com/en/articles/ir-or-com-domain/"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 28,
           "name": "Why is my site not showing on Google? From checking to requesting indexing",
           "url": "https://dadmor.com/en/articles/site-not-indexed-google/"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 29,
+          "name": "I want to start an online shop. Where do I begin?",
+          "url": "https://dadmor.com/en/articles/start-online-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "WordPress or a custom site? How to choose so you do not regret it later",
+          "url": "https://dadmor.com/en/articles/wordpress-or-custom-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "What does website support include? And how do you know it got done",
+          "url": "https://dadmor.com/en/articles/website-maintenance-support/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "How do I connect my shop to Torob? From requirements to live products",
+          "url": "https://dadmor.com/en/articles/connect-shop-to-torob/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "The product page that sells: how to present a product on your site so customers buy",
+          "url": "https://dadmor.com/en/articles/product-page-that-sells/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "What are a domain and hosting? And why both must be in your name",
+          "url": "https://dadmor.com/en/articles/domain-and-hosting/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "Payment gateway and trust symbol: how to connect your shop to real money",
+          "url": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "name": "What is SEO? A starter guide for small shops",
+          "url": "https://dadmor.com/en/articles/seo-for-small-shops/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "name": "Why website speed matters for sales, and what makes your site slow",
+          "url": "https://dadmor.com/en/articles/website-speed-and-sales/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
           "name": "Instagram page or website? Why your Instagram shop needs a website of its own",
           "url": "https://dadmor.com/en/articles/instagram-vs-website/"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 39,
           "name": "How much does a website cost? An honest anatomy of the price",
           "url": "https://dadmor.com/en/articles/website-cost/"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 40,
           "name": "What is a project scope? Take dadmor’s real template, free",
           "url": "https://dadmor.com/en/articles/project-scope/"
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 41,
           "name": "Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop",
           "url": "https://dadmor.com/en/articles/shop-builder-vs-own-site/"
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 42,
           "name": "Your shop page got hacked? Do these things first",
           "url": "https://dadmor.com/en/articles/instagram-hacked/"
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 43,
           "name": "Traffic but no sales? Check these seven places",
           "url": "https://dadmor.com/en/articles/traffic-but-no-sales/"
         }

@@ -1,8 +1,8 @@
 {
   "path": "en/about/index.html",
   "lang": "en",
-  "title": "About dadmor: an independent, technical studio | dadmor",
-  "description": "dadmor is an independent, technical studio for founders who want their work scoped clearly, built precisely and maintained honestly.",
+  "title": "About dadmor: an independent, technical team | dadmor",
+  "description": "dadmor is an independent, technical team for founders who want their work scoped clearly, built precisely and maintained honestly.",
   "canonical": "https://dadmor.com/en/about/",
   "hreflang": {
     "fa": "https://dadmor.com/about/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "About dadmor: an independent, technical studio | dadmor",
-    "description": "dadmor is an independent, technical studio for founders who want their work scoped clearly, built precisely and maintained honestly.",
+    "title": "About dadmor: an independent, technical team | dadmor",
+    "description": "dadmor is an independent, technical team for founders who want their work scoped clearly, built precisely and maintained honestly.",
     "url": "https://dadmor.com/en/about/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -42,7 +42,7 @@
         },
         {
           "t": "p",
-          "html": "dadmor is an independent, technical studio for founders who need a website, product, business model, document, security test, or content system that is scoped clearly, built precisely, and maintained honestly, not just delivered beautifully."
+          "html": "dadmor is an independent, technical team for founders who need a website, app or software, business model, documentation, security testing, marketing, content or business automation that is scoped clearly, built precisely and maintained honestly, not just delivered beautifully."
         }
       ]
     },
@@ -77,11 +77,11 @@
         },
         {
           "t": "p",
-          "html": "dadmor works as one studio: the people who scope your project stay with it to handover. We take a limited number of projects at a time, so scope, build and handover stay with the same people."
+          "html": "dadmor works as one team: the people who scope your project stay with it to handover. We take a limited number of projects at a time, so scope, build and handover stay with the same people."
         },
         {
           "t": "p",
-          "html": "Design and build (websites, UI, documentation) · Strategy and security (business model, penetration testing) · Content (marketing, copy, SEO)"
+          "html": "Website building · UI/UX design · Business model design · Documentation · Penetration testing · Marketing and content · App and software development · AI agents and business automation"
         }
       ]
     },
@@ -136,7 +136,7 @@
         },
         {
           "t": "p",
-          "html": "We could not find a studio that did all of it in one place, with one accountable owner and one consistent standard of quality. The ones that claimed to be complete did work we would not have accepted for our own project. So we decided to build the studio we had been looking for."
+          "html": "We could not find a team that did all of it in one place, with one accountable owner and one consistent standard of quality. The ones that claimed to be complete did work we would not have accepted for our own project. So we decided to build the team we had been looking for."
         },
         {
           "t": "p",
