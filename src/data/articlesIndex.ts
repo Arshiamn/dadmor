@@ -35,6 +35,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/whatsapp-business-sales/",
+      cover: "/covers/cover-whatsapp-card.webp",
+      alt: "کاور مقاله: گوشی گلی با نشان واتساپ روی صفحه، کنار کیسه های خرید و بسته سفارش",
+      category: "فروش آنلاین",
+      title: "واتساپ بیزینس برای فروشگاه و کسب وکار کوچک: از کاتالوگ تا سفارش",
+      excerpt: "مشتری از واتساپ می آید، سفارش می دهد و می رود؛ یا می ماند؟ کاتالوگ، پیام خوش آمد، برچسب و ثبت سفارش در واتساپ بیزینس، قدم به قدم و بدون هزینه اضافه.",
+      date: "۲۱ آذر ۱۴۰۵",
+      read: "۱۰ دقیقه خواندن",
+    },
+    {
       href: "/articles/instagram-to-website/",
       cover: "/covers/cover-migration-card.webp",
       alt: "کاور مقاله: گوشی با نشان اینستاگرام و چرخ دستی با جعبه های اسباب کشی",
@@ -536,6 +546,16 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/whatsapp-business-sales/",
+      cover: "/covers/cover-whatsapp-card.webp",
+      alt: "Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel",
+      category: "Selling online",
+      title: "WhatsApp Business for shops and small businesses: from catalogue to order",
+      excerpt: "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.",
+      date: "12 December 2026",
+      read: "10 min read",
+    },
     {
       href: "/en/articles/instagram-to-website/",
       cover: "/covers/cover-migration-card.webp",
