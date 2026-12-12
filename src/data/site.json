@@ -631,6 +631,34 @@
       "hero": false
     },
     {
+      "path": "articles/instagram-to-website/index.html",
+      "lang": "fa",
+      "title": "چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟ | dadmor",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "articles/shop-content-that-sells/index.html",
+      "lang": "fa",
+      "title": "محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟ | dadmor",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "articles/local-seo/index.html",
+      "lang": "fa",
+      "title": "سئوی محلی: چطور مشتری های شهر خودت پیدات کنن؟ | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/ai-for-small-business/index.html",
+      "lang": "fa",
+      "title": "هوش مصنوعی در سایت کسب و کارهای کوچک | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/abandoned-cart/index.html",
       "lang": "fa",
       "title": "سبد خرید رهاشده را چطور برگردانم؟ | dadmor",
@@ -859,6 +887,34 @@
       "lang": "en",
       "title": "Articles | dadmor",
       "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/articles/instagram-to-website/index.html",
+      "lang": "en",
+      "title": "How do I move from an Instagram shop to my own website?",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "en/articles/shop-content-that-sells/index.html",
+      "lang": "en",
+      "title": "Content for a small shop: what should I write so it sells?",
+      "blocks": 15,
+      "hero": false
+    },
+    {
+      "path": "en/articles/local-seo/index.html",
+      "lang": "en",
+      "title": "Local SEO: how do customers in your own city find you? | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/ai-for-small-business/index.html",
+      "lang": "en",
+      "title": "AI on a small business website",
+      "blocks": 16,
       "hero": false
     },
     {
