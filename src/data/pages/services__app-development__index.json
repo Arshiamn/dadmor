@@ -280,6 +280,23 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "قیمت"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">عدد آماده و ثابت برای همه نداریم. پیش از هر قیمت، یک گفت وگو درباره محدوده کار داریم و بعد پیشنهاد کتبی با قیمت مشخص برای محدوده کار روشن می فرستیم.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "محدودیت ها، از اول روشن"
         },
         {

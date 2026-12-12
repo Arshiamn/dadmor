@@ -320,6 +320,23 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "Price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">There is no ready-made fixed number for everyone. The setup fee and monthly care are set after the scoping conversation, in a written proposal.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "The fine print"
         },
         {
