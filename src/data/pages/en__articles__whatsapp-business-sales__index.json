@@ -1,0 +1,507 @@
+{
+  "path": "en/articles/whatsapp-business-sales/index.html",
+  "lang": "en",
+  "title": "WhatsApp Business for a small shop: catalogue, automatic messages and orders | dadmor",
+  "description": "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.",
+  "canonical": "https://dadmor.com/en/articles/whatsapp-business-sales/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/whatsapp-business-sales/",
+    "en": "https://dadmor.com/en/articles/whatsapp-business-sales/",
+    "x-default": "https://dadmor.com/articles/whatsapp-business-sales/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "WhatsApp Business for a small shop: catalogue, automatic messages and orders | dadmor",
+    "description": "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.",
+    "url": "https://dadmor.com/en/articles/whatsapp-business-sales/",
+    "image": "https://dadmor.com/covers/cover-whatsapp.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "WhatsApp Business for shops and small businesses: from catalogue to order",
+      "image": "https://dadmor.com/covers/cover-whatsapp.jpg",
+      "description": "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/whatsapp-business-sales/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between regular WhatsApp and WhatsApp Business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The chats are the same; WhatsApp Business adds a business profile, catalogue, automatic messages, quick replies, labels and simple statistics, and it is free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a WhatsApp catalogue made?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In WhatsApp Business, go to the business tools, open the catalogue, tap add product, write the photo, name, price and description, and save. You can send the catalogue link to anyone or put it in your Instagram bio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I set up the automatic greeting message?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the business tools, turn on the greeting message, write the text, and choose to send it only to new customers. Set the away message in the same place and write your working hours correctly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I register an order so it does not get lost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take the product name, quantity, full address with postal code and contact number in one message; send the order summary with the amount for the customer to confirm; after shipping, send the tracking code. Tag the chat \"Paid\" and \"Sent\" the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A personal number or a work number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Get a separate work number. A personal number for work means customers always have access to you and you are never off duty; sooner or later you tire of replying and lose the customer."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WhatsApp Business for shops and small businesses: from catalogue to order",
+          "item": "https://dadmor.com/en/articles/whatsapp-business-sales/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Selling online</li></ol></nav>",
+      "class": "breadcrumb",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Selling online</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>WhatsApp Business for shops and small businesses: from catalogue to order</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">WhatsApp is where you talk to customers, but without order, orders get <strong>lost in the chat</strong>. WhatsApp Business is the same familiar chat, with a few simple tools that tidy up selling.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article contents\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</a></li><li><a href=\"#sec-2\">The business profile: the first thing a customer sees</a></li><li><a href=\"#sec-3\">The catalogue: a shop window that is always open</a></li><li><a href=\"#sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</a></li><li><a href=\"#sec-5\">Labels: order in your orders, without an extra notebook</a></li><li><a href=\"#sec-6\">From chat to order: how to register an order and not lose it</a></li><li><a href=\"#sec-7\">WhatsApp alone is not enough: why you need a site</a></li><li><a href=\"#sec-8\">Common mistakes</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>WhatsApp Business is free and adds a business profile, catalogue, automatic messages, quick replies and labels to the chat.</li><li>A catalogue with real photos and clear prices removes half of the repeated questions customers ask.</li><li>Labels are your order book; check the paid and follow-up chats every morning.</li><li>WhatsApp is the front door of the house, not the house itself; the final order belongs on your own site.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "It is eleven at night. A customer has written on WhatsApp: \"How much is it?\" and you are asleep. In the morning you reply and see the message was read and the customer is gone. For many small shops, this scene repeats every day."
+        },
+        {
+          "t": "p",
+          "html": "WhatsApp Business was built for exactly this. It is the WhatsApp you use every day, with a few extra tools for business: a business profile, a product catalogue, automatic messages and labels. It is free and takes a few minutes to install. This article shows, step by step, how to use it so orders do not get lost, customers do not wait, and selling comes out of the chat."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "WhatsApp Business is the business version of WhatsApp. The chats are the same chats, but it has a few extra tools that regular WhatsApp does not:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>Business profile: you can put your address, working hours, email and website in the profile, so customers see them without asking.</li><li>Catalogue: you put products and services with photos and prices in one shop window and send its link to anyone.</li><li>Automatic messages: a greeting message for new customers and an away message for when you are not there.</li><li>Quick replies: you write repeated sentences once and send them again with a short keyword.</li><li>Labels: you tag each chat so you know which order is placed, which is paid and which has been sent.</li><li>Simple statistics: you can see how many messages were read; enough to start with.</li></ul>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "One important note: if you already talk to customers on regular WhatsApp, you can convert the account to Business; the chats and the number stay where they are."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The business profile: the first thing a customer sees</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before messaging you, a customer taps your name and sees the profile. An empty profile means a seller nobody can identify or locate. A complete profile means a few seconds of trust."
+        },
+        {
+          "t": "p",
+          "html": "Write these in the profile:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>The business name, the same one customers see on the packaging and the page.</li><li>One sentence about what you do. No slogan, no claim; just say what you sell or what service you provide.</li><li>Real working hours. If you do not reply at 9 at night, write that, so customers do not expect an instant answer.</li><li>Your address if you have a shop, and your website if you have one.</li><li>A work email.</li></ul>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Update the profile the same day anything changes; an outdated profile is worse than an empty one, because it sends customers to the wrong address."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The catalogue: a shop window that is always open</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The catalogue is the most important WhatsApp Business tool. Instead of sending a photo of each product separately in the chat, you build the catalogue once and then send its link. Customers see the products, see the prices, and order right there."
+        },
+        {
+          "t": "p",
+          "html": "For each product, write these:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>A real photo of the product. Stock photos and borrowed internet photos destroy trust. A phone and natural light can take a good photo; just clear the background and put the product in the middle of the frame.</li><li>The exact product name, the same as printed on the packaging.</li><li>The price. Not writing the price means the customer has to ask, and many do not ask; they leave.</li><li>One sentence of description: material, size, colour, or whatever sets the product apart.</li><li>If a product is sold out, remove it from the catalogue or mark it out of stock. Selling a product you do not have is the worst customer experience.</li></ul>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Keep the catalogue tidy. Add new products, remove sold-out ones, fix changed prices the same day. Put the catalogue link in your Instagram bio too, so anyone arriving from the page reaches the shop window directly. We wrote about the page, the site and their relation to selling in another article: <a href=\"/en/articles/instagram-to-website/\">How do I move from an Instagram shop to my own website?</a>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Customers message when you are not there. The greeting message is the first sentence they read from you; the away message is the sentence they read when you are away. Write both once and then forget them."
+        },
+        {
+          "t": "p",
+          "html": "A good greeting message says three things: hello, how you can help, and what the customer should do. For example: \"Hello, welcome to our shop. Look at the catalogue and send the product name so we can register your order.\" Short and clear. A long greeting message does not get read."
+        },
+        {
+          "t": "p",
+          "html": "The away message is just as simple: \"We are away now; our working hours are 9 in the morning to 9 at night. Send your message and we will reply first thing in the morning.\" When customers know when they will get an answer, they stay. When they do not know, they leave."
+        },
+        {
+          "t": "p",
+          "html": "Two mistakes with automatic messages:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>An automatic message instead of a real answer: a customer who asked a precise question is not satisfied by an automatic message. It is only a bridge until you arrive, not a replacement for you.</li><li>An automatic message for everyone: do not send the greeting to old customers too. WhatsApp Business lets the greeting go only to new customers; set it that way.</li></ul>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Labels: order in your orders, without an extra notebook</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "When orders grow, chats get mixed up: one person has paid and is waiting for shipping, one only asked the price, one ordered and has not answered yet. Labels are your order book."
+        },
+        {
+          "t": "p",
+          "html": "Make a few labels and tag each chat with one:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>New customer: someone messaging for the first time.</li><li>Order placed: the order is taken and waiting for payment.</li><li>Paid: the money has arrived and it is time to ship.</li><li>Sent: the parcel is gone and the tracking code has been given.</li><li>Follow-up: the customer messaged after buying and needs an answer.</li></ul>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "Every morning, first thing, look at the \"Paid\" chats and ship them; answer the \"Follow-up\" chats; remind the \"New customer\" chats you did not answer yesterday, once. Labels work when you visit them every day; if you only create them and walk away, they are like a notebook that never opens."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">From chat to order: how to register an order and not lose it</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "An order in chat has three stages: taking the details, confirming, and following up. If one of the three falls away, the order gets lost or arrives wrong."
+        },
+        {
+          "t": "p",
+          "html": "Taking the details: ask the customer for four things: the product name, the quantity, the full address with postal code, and a contact number. Write them all in one message so the customer answers in one place. Do not take orders by voice message; text is searchable, voice is not."
+        },
+        {
+          "t": "p",
+          "html": "Confirming: summarise the details in one message and send it: \"Your order: two handmade candles, 480 thousand tomans, shipping 45 thousand tomans, total 525 thousand tomans. Address: Tehran, ... Is that right?\" The customer says yes and then sends the money. This confirmation message is your receipt; if a dispute comes later, this message is the reference."
+        },
+        {
+          "t": "p",
+          "html": "Following up: after shipping, send the tracking code, and after the parcel arrives ask: \"Did it arrive? Any problem?\" That short message keeps the customer for the next purchase. Read about bringing old customers back: <a href=\"/en/articles/first-customers-after-launch/\">After launching my site, where do I get the first customers from?</a>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">WhatsApp alone is not enough: why you need a site</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "WhatsApp is a good tool for talking to customers, but it is not your house; it is rented land. It has three risks that no setting removes:"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>If WhatsApp restricts your number or closes the account, all the chats and customers go together. The WhatsApp catalogue has no downloadable backup you can restore somewhere else.</li><li>A new customer cannot find you on Google. WhatsApp does not appear in search; a site does.</li><li>If the admin of your page or WhatsApp changes, the orders and customers stay in that person's hands. This is exactly the story that has happened to many shops: the person who held every password worked with your own customers.</li></ul>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "p",
+          "html": "The answer is not deleting WhatsApp; it is putting it in its right place. The site is your house: the full catalogue, prices, orders, payment and follow-up, all in your own name and where Google can see it. WhatsApp is the front door of the house: the customer arrives from WhatsApp and the final order is registered on the site. Put a WhatsApp button on the site and the site link in the WhatsApp profile; both sides link to each other. A click-to-chat link does the same job: with one click, without saving the number, the customer enters the conversation."
+        },
+        {
+          "t": "p",
+          "html": "If you have no site, WhatsApp Business is a good start; but a start is not the destination. When orders grow and losing them starts to cost money, it is time to move ordering from chat to site. Read why a page and a chat do not replace a site: <a href=\"/en/articles/instagram-to-website/\">How do I move from an Instagram shop to my own website?</a>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Common mistakes</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "raw",
+          "html": "<ul><li>Broadcast messages to everyone: a promotional message to someone who asked a price once brings a block. Message only buyers, or people who asked to hear news.</li><li>Not writing prices in the catalogue: a hidden price tires the customer; it does not attract them.</li><li>A personal number for work: get a separate work number; when it is the same number, customers message at 2 in the morning too.</li><li>Orders only by voice message: you have to listen to the address and quantity again, and the chance of error is high.</li><li>Not answering after the away message: if you have not replied for three days, the away message has become a lie; an automatic message is a promise.</li></ul>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "The next step"
+        },
+        {
+          "t": "p",
+          "html": "Install WhatsApp Business today and build the catalogue with your first ten products. Write the greeting and away messages and make the labels. Those three jobs alone reduce lost orders. If orders grow and chat no longer answers, it is time to move ordering to a site, where the full catalogue, payment and follow-up are all in your own name. At dadmor we build shop websites where the order reaches you directly, with no middleman. If you want to see how a shop website works, look at the <a href=\"/en/services/website-building/\">website building</a> page or message us from the <a href=\"/en/contact/\">contact</a> page; we reply within one working day. A clear price comes in the written proposal after the scope is clarified."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone with the Instagram glyph and a hand truck with moving boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home, step by step.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/first-customers-after-launch/\"><span class=\"art-card-media\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"Article cover: an open shop door with a path of light leading to it\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After launching a site</span><h3 class=\"art-card-title\">After launching my site, where do I get the first customers from?</h3><span class=\"art-card-excerpt\">Your site is ready but no orders are coming in? How to bring in the first customers from Instagram, old customers, and search.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is the difference between regular WhatsApp and WhatsApp Business?</h3><p>The chats are the same; WhatsApp Business adds a business profile, catalogue, automatic messages, quick replies, labels and simple statistics, and it is free.</p></div><div class=\"art-faq-item\"><h3>How is a WhatsApp catalogue made?</h3><p>In WhatsApp Business, go to the business tools, open the catalogue, tap add product, write the photo, name, price and description, and save. You can send the catalogue link to anyone or put it in your Instagram bio.</p></div><div class=\"art-faq-item\"><h3>How do I set up the automatic greeting message?</h3><p>In the business tools, turn on the greeting message, write the text, and choose to send it only to new customers. Set the away message in the same place and write your working hours correctly.</p></div><div class=\"art-faq-item\"><h3>How do I register an order so it does not get lost?</h3><p>Take the product name, quantity, full address with postal code and contact number in one message; send the order summary with the amount for the customer to confirm; after shipping, send the tracking code. Tag the chat \"Paid\" and \"Sent\" the same day.</p></div><div class=\"art-faq-item\"><h3>A personal number or a work number?</h3><p>Get a separate work number. A personal number for work means customers always have access to you and you are never off duty; sooner or later you tire of replying and lose the customer.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

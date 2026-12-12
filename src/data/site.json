@@ -631,6 +631,13 @@
       "hero": false
     },
     {
+      "path": "articles/whatsapp-business-sales/index.html",
+      "lang": "fa",
+      "title": "واتساپ بیزینس برای فروشگاه کوچک: کاتالوگ، پیام خودکار و سفارش | dadmor",
+      "blocks": 17,
+      "hero": false
+    },
+    {
       "path": "articles/instagram-to-website/index.html",
       "lang": "fa",
       "title": "چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟ | dadmor",
@@ -894,6 +901,13 @@
       "lang": "en",
       "title": "Articles | dadmor",
       "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/articles/whatsapp-business-sales/index.html",
+      "lang": "en",
+      "title": "WhatsApp Business for a small shop: catalogue, automatic messages and orders | dadmor",
+      "blocks": 17,
       "hero": false
     },
     {
