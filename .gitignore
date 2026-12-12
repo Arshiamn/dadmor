@@ -28,3 +28,21 @@ public/covers/cms-*.jpg
 *.njsproj
 *.sln
 *.sw?
+
+# Binary assets restored from assets-b64/ by scripts/restore-assets.mjs
+# (predev/prebuild). Tracked copies used to win over the .b64 copies and
+# builds dirtied them, which blocked VPS deploys; the .b64 files are the
+# single source of truth for these paths.
+public/covers/cover-ir-or-com-domain-card.webp
+public/covers/cover-ir-or-com-domain.jpg
+public/covers/cover-site-not-indexed-google-card.webp
+public/covers/cover-site-not-indexed-google.jpg
+public/covers/cover-website-design-timeline-card.webp
+public/covers/cover-website-design-timeline.jpg
+public/fonts/inter-latin-var.woff2
+public/fonts/jetbrains-mono-var.woff2
+public/fonts/lalezar-arabic.woff2
+public/fonts/lalezar-latin.woff2
+public/fonts/vazirmatn-arabic-var.woff2
+public/img/home-lion-closed.png
+public/img/home-lion-roaring.png
