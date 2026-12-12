@@ -569,3 +569,9 @@
 .estimator-page .estimator-step--03 .check-group .check .check-badge {
   display: none;
 }
+
+/* Estimator question titles centered (owner 2026-12-12). */
+.estimator-page .estimator-step legend {
+  justify-content: center;
+  text-align: center;
+}
