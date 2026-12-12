@@ -1,0 +1,458 @@
+{
+  "path": "en/articles/admin-panel-without-developer/index.html",
+  "lang": "en",
+  "title": "The admin panel: run your shop yourself, without a developer | dadmor",
+  "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+  "canonical": "https://dadmor.com/en/articles/admin-panel-without-developer/",
+  "hreflang": {
+    "fa": "https://dadmor.com/articles/admin-panel-without-developer/",
+    "en": "https://dadmor.com/en/articles/admin-panel-without-developer/",
+    "x-default": "https://dadmor.com/articles/admin-panel-without-developer/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "article",
+    "title": "The admin panel: run your shop yourself, without a developer | dadmor",
+    "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+    "url": "https://dadmor.com/en/articles/admin-panel-without-developer/",
+    "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "The admin panel: run your shop yourself, without a developer",
+      "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
+      "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/admin-panel-without-developer/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly does a website admin panel do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The admin panel is the inner side of your site where, without programming, you change products, prices, photos and page text, and see orders and messages. The daily work of the shop should happen here, by your own hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I have a panel, do I still need the studio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for daily work, but technical and structural work such as new features, security updates and fault fixing stays with the studio. The difference is that this cooperation is your choice, not a necessity, because the access and accounts are yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Whose name should the domain and hosting be in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The business owner. The domain is your shop address, and if it is in the builder name, ending the cooperation can mean losing the address too. You can delegate the technical running, not the ownership."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if I am locked in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you do not hold the panel password, every small change needs a phone call and a fee, the accounts are not in your name, and you hold no backup, you have the warning signs. Get the list of accesses first, then talk about fixing it."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The admin panel: run your shop yourself, without a developer",
+          "item": "https://dadmor.com/en/articles/admin-panel-without-developer/"
+        }
+      ]
+    }
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">The admin panel</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<p class=\"art-cat\">Sales and shop management</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<h1>The admin panel: run your shop yourself, without a developer</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-hook\">Your site is built and delivered. Now a product price has changed. If that small job means calling a developer and waiting, <strong>the site is not yours</strong>; you are only renting it.</p>",
+          "class": "",
+          "tag": "div"
+        },
+        {
+          "t": "raw",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-admin-panel-without-developer-card.webp\" alt=\"Article cover: a clay control panel with big switches and sliders being adjusted by a hand\" width=\"600\" height=\"400\"></figure>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article contents\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is an admin panel and why does it matter?</a></li><li><a href=\"#sec-2\">What should be in your own hands?</a></li><li><a href=\"#sec-3\">What stays with the studio?</a></li><li><a href=\"#sec-4\">Warning signs: when your site is a hostage</a></li><li><a href=\"#sec-5\">Handover checklist: get these before you sign</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good admin panel means the daily work of the shop, products, prices, photos, stock and orders, is done by you in minutes, without a developer.</li><li>Technical and structural work stays with the studio, but access, domain and accounts must be in your name.</li><li>If every small change needs a phone call, the passwords are not yours, or the accounts are in the builder name, you are locked in; settle this before you order.</li></ol></aside>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Picture a Friday evening. The price of one of your products has changed, or an item has sold out and is still buyable on the site. A customer orders, pays, and only then do you realise you have nothing to send. Now you message the developer, wait for a reply, and hope they are reachable over the weekend. Many business owners know this scene, and its root is simple: they bought a site they do not actually run."
+        },
+        {
+          "t": "p",
+          "html": "The admin panel is the control room of your site; the place where, without knowing any programming, you add products, change prices, see orders and update page text. In this article we set out what a good panel must put in your hands, what sensibly stays with the studio, and how to tell you are being locked in before it is too late."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is an admin panel and why does it matter?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Every site has two faces: the one customers see, and the one you work with. The admin panel is the second face; a login page after which you see your products, orders, pages and main settings. Its job is to separate daily changes from technical work: changing a price should never mean seeing code or waiting for someone."
+        },
+        {
+          "t": "p",
+          "html": "It matters because of speed and independence. A real shop changes every day: new stock arrives, prices move, you take a better photo, opening hours change for a holiday. If each of those needs a phone call and days of waiting, your site is always behind your shop, and customers see things that are no longer true. A site that lags behind eats trust; a customer who meets a wrong price or a sold out item once rarely comes back."
+        },
+        {
+          "t": "p",
+          "html": "A good panel is not a crowded panel. A panel with a hundred buttons, half of which you do not understand, is as bad as an empty one. The right panel puts your daily work up front and keeps dangerous technical settings away from an honest mistake. That balance is exactly what should be settled in the scope before you order."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What should be in your own hands?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The rule is simple: anything that changes weekly in the real shop should change on the site by your own hand. These are the minimum jobs a proper admin panel must let you do without a developer, and before handover you should try every one of them yourself."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Products and services:</strong> add, remove and edit a product or service, with its description, category and published status; a new product should not wait for anyone.",
+            "<strong>Prices and stock:</strong> change a price, set a discount and mark an item sold out, in under a minute, from your phone too.",
+            "<strong>Photos and page text:</strong> replace product photos and edit the main pages such as about, contact and opening hours, without breaking the layout.",
+            "<strong>Orders:</strong> see a new order, change its status, print or send its details to the customer, and find an old order by search.",
+            "<strong>Messages and forms:</strong> see what came in through the contact form, so no customer goes unanswered.",
+            "<strong>Team users:</strong> if you have colleagues, give each person their own access at a defined level; the main password should not pass from hand to hand."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A simple test for any panel: ask the builder to add a new product with a photo and a price in front of you, then change that price. If it takes a few minutes and you can repeat it yourself, the panel is right. If that simple job needs a long explanation and several settings pages, in practice you will need help every time. In our article on <a href=\"/en/articles/shop-content-that-sells/\">content for a small shop</a> we covered how product text and photos should be written; a good panel means you can improve that text yourself, whenever you like."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What stays with the studio?</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Independence means daily work is yours, not that you do everything yourself. Some work is technical, rare, and expensive when it goes wrong. That work sensibly stays with the studio, as long as it is clear from the start what the work is, what it costs, and how long it takes."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Structure and new features:</strong> a page with new behaviour, a connection to a new service, or a change to the buying path is build work, done with a defined scope and a clear price.",
+            "<strong>Updates and security:</strong> keeping the system updated, closing holes and taking regular backups; invisible work whose absence one day takes the site down.",
+            "<strong>Speed and technical faults:</strong> a slow site, a payment error, or a page breaking on one particular phone needs technical diagnosis.",
+            "<strong>Design and identity:</strong> changing the look of the site, or a new section that must match the rest, is better left to the designer so the site does not become a patchwork."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The difference between work staying with the studio and being locked in is choice. When you hand technical work to the studio because you chose to, and could hand it to someone else tomorrow, that is cooperation. When you have to, because the passwords and access are not yours, that is a hostage situation. In our article on <a href=\"/en/articles/website-cost/\">what a website costs</a> we explained what your money actually buys; part of it must be this freedom after handover."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Warning signs: when your site is a hostage</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Lock in usually starts with one sentence: you cannot do this yourself, leave it to us. Sometimes that is true, and sometimes it is the start of dependence. Take these signs seriously, whether you are about to order or already have a site."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>You have no access:</strong> you do not hold the admin username and password, or your access is limited and you cannot change products and prices yourself.",
+            "<strong>Every change is a phone call:</strong> changing a simple text or a photo means sending a message, waiting, and paying each time.",
+            "<strong>The accounts are not in your name:</strong> the domain, hosting and payment gateway are registered to the builder; if the cooperation ends, your shop address goes with it.",
+            "<strong>The answers are vague:</strong> when you ask what happens if you want to continue with someone else, you get no clear answer, or a hint that the site might be switched off.",
+            "<strong>You hold no backup:</strong> no copy of the site or the customer data is in your hands, and you do not know what you would lose if the site went down tomorrow."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "None of these alone is a disaster, but together they mean your site is not your asset. The good news is that most of them can be prevented before signing, and fixed after handover with one clear conversation. If you are in this position now, get the list of accesses first, then deal with the rest."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<blockquote class=\"art-quote\">A site where changing one price means calling its builder is not your shop; it is their rented window.</blockquote>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Handover checklist: get these before you sign</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "Before ordering, or before final handover, put this list in front of you and get a clear answer on every item. None of these is an unusual demand; they are the minimum rights of a shop owner."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Full panel access:</strong> the main admin account in your name, with your password, plus a short training on the panel; a written guide or a short video to keep is better still.",
+            "<strong>Domain and hosting in your name:</strong> the domain registered with your details and access to the hosting panel in your hands, even if you leave the running of it to the studio.",
+            "<strong>Payment gateway and accounts:</strong> the payment gateway, the official email and every account tied to your business in your own name.",
+            "<strong>Backups:</strong> know where backups are taken, how often, and how you can take a copy for yourself.",
+            "<strong>A written scope:</strong> clear about which work is yours after handover, which is the studio, and what each costs and how long it takes; a clear price after the scope is settled, not spoken promises.",
+            "<strong>The way out:</strong> if one day you want to continue with another team, what you receive and within how long; ask this before starting, not in the middle of a dispute."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "If a builder is offended by this list, that reaction is itself an answer. The right studio welcomes these questions, because an informed customer is a lasting one. To see what a site with this independence needs, the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> is a good first step."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "class": "",
+          "tag": "h2"
+        },
+        {
+          "t": "p",
+          "html": "The admin panel is not decoration; it is the steering wheel of your shop. Products, prices, photos, stock and orders should be in your hands and done in minutes. Technical and structural work stays with the studio, but by your choice, not out of necessity. And the accounts, the domain and the access are in your name from day one."
+        },
+        {
+          "t": "p",
+          "html": "Before your next order, or this week for your current site, do three things: log in to the panel and change one price yourself, check whose name the accesses and accounts are in, and go through the checklist above with your builder. Wherever you get stuck is exactly the point that needs fixing."
+        },
+        {
+          "t": "p",
+          "html": "dadmor builds sites whose daily running belongs to the shop owner: a clear panel, handover training, and accounts in your name. See our <a href=\"/en/services/website-building/\">website building service</a> and how your site can be a shop you run yourself, not a window you have to knock on for every change."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Build a site you run yourself"
+        },
+        {
+          "t": "p",
+          "html": "With the dadmor <a href=\"/en/tools/estimator/\">project estimator</a>, see what a site with a clear admin panel and a complete handover needs, and in what range it is built."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Project estimator",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside the window of a site that is your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How to move from an Instagram shop to your own website</h3><span class=\"art-card-excerpt\">Keep the page as the window and move selling to your own house: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank page and a pink shopping bag\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what do I write that sells?</h3><span class=\"art-card-excerpt\">Product copy that answers the customer real question, an honest buying guide and the right photos: the three jobs your shop text must do.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What exactly does a website admin panel do?</h3><p>The admin panel is the inner side of your site where, without programming, you change products, prices, photos and page text, and see orders and messages. The daily work of the shop should happen here, by your own hand.</p></div><div class=\"art-faq-item\"><h3>If I have a panel, do I still need the studio?</h3><p>Not for daily work, but technical and structural work such as new features, security updates and fault fixing stays with the studio. The difference is that this cooperation is your choice, not a necessity, because the access and accounts are yours.</p></div><div class=\"art-faq-item\"><h3>Whose name should the domain and hosting be in?</h3><p>The business owner. The domain is your shop address, and if it is in the builder name, ending the cooperation can mean losing the address too. You can delegate the technical running, not the ownership.</p></div><div class=\"art-faq-item\"><h3>How do I know if I am locked in?</h3><p>If you do not hold the panel password, every small change needs a phone call and a fee, the accounts are not in your name, and you hold no backup, you have the warning signs. Get the list of accesses first, then talk about fixing it.</p></div></div>",
+          "class": "",
+          "tag": "div"
+        }
+      ]
+    }
+  ]
+}

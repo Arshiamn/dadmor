@@ -167,16 +167,6 @@
     },
     {
       "t": "group",
-      "class": "service-cta container",
-      "blocks": [
-        {
-          "t": "p",
-          "html": "<a class=\"btn btn-primary\" href=\"/en/contact/\">Ask through the contact page</a>"
-        }
-      ]
-    },
-    {
-      "t": "group",
       "class": "container faq-section",
       "blocks": [
         {
@@ -557,6 +547,16 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "<a class=\"btn btn-primary\" href=\"/en/contact/\">Ask through the contact page</a>"
         }
       ]
     }

@@ -4555,3 +4555,13 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 .hero-lion svg {
   overflow: visible;
 }
+
+/* Lion background must be seamless with the page (owner 2026-12-12):
+   the halo rectangle edge showed as a straight line under the lion in
+   light mode. Fade the halo out well before its box edges and mask it
+   radially so no straight edge can ever show. */
+.hero-halo {
+  inset: -32% -26%;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, black 42%, transparent 68%);
+  mask-image: radial-gradient(circle at 50% 50%, black 42%, transparent 68%);
+}
