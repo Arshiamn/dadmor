@@ -295,6 +295,23 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "قیمت"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">عدد آماده و ثابت برای همه نداریم. قیمت فقط بعد از امضای محدوده آزمون و در پیشنهاد کتبی مشخص می شود و یک بازتست هم ضمیمه آن است.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "محدودیت ها و ریسک ها"
         },
         {
