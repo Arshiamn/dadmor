@@ -4525,3 +4525,23 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
     transition: none;
   }
 }
+
+/* Article filter collapse (owner 2026-12-12): ~27 category pills filled
+   the whole phone screen before the first article. Collapsed shows
+   «همه» + first 7 categories + this toggle; the selected category
+   always stays visible. */
+.art-pill-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.art-pill-chevron {
+  width: 14px;
+  height: 14px;
+  transition: transform 200ms ease;
+}
+.art-pill-toggle[aria-expanded="true"] .art-pill-chevron {
+  transform: rotate(180deg);
+}

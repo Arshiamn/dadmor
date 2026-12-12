@@ -36,7 +36,7 @@ export const INK_TOTAL_MS = INK_SPREAD_MS + INK_FADE_MS
 
 /** Page background per theme, from capture.ts BACKGROUND of the old port. */
 const INK_COLOR: Record<InkTheme, string> = {
-  light: '#e9ebf7', // Pale Indigo
+  light: '#cfc2ba', // greige-plum light
   dark: '#0b0a14',
 }
 

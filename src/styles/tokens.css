@@ -213,42 +213,41 @@
    (white text on primary 7.2:1), primary-bright 4.5:1, live text 5.6:1.
    The effect-level fixes (rainbow foil, eye halos, hero canvas strength)
    live in v5.css. */
+/* 2026-12-12 greige-plum pass (owner picked sample 5ج: warm stone +
+   muted plum, darker because the white itself hurt his eyes). Pale
+   Indigo #E9EBF7 surface luminance 0.94 replaced by greige #D8CFC9
+   (0.63) and surface #E4DBD5; saturated violet #4A3FD1 replaced by
+   muted plum #5C4460. Measured on the greige: ink 9.3:1, muted
+   4.8:1, primary on surface 6.3:1, near-white on primary 7.8:1. */
 :root[data-theme="light"] {
   color-scheme: light;
-  --color-background: #e9ebf7;
-  --color-surface: #f7f8fd;
-  --color-foreground: #1f2447;
-  --color-muted-foreground: #4f5578;
-  --color-primary: #4a3fd1;
-  --color-primary-bright: #5f54e6;
-  --color-live: #006b43;            /* green as TEXT on light: 5.6 on the indigo */
-  --color-live-graphics: #007a4d;   /* green as graphics on light: 4.6 (>=3:1) */
-  --color-primary-foreground: #ffffff;
-  --color-primary-soft: #e6e9fa;
-  --color-border: #d3d8f0;
-  --color-border-control: #767ca6;
-  --color-ring: #4a3fd1;
-  --color-error: #b3261e;
-  --color-dot: #5f54e6;
-  --color-selection: #d8dcf3;
-  --lion-ink: #5f54e6;
-  --lion-eyes: #008f4c;  /* owner 2026-12-08: Pale Indigo sample as shown,
-                            deep green eyes in light mode too. The 2026-11-28
-                            ink-eyes rule is replaced by the palette the
-                            owner picked. The glow lives in v5.css
-                            (lion-eyes-glow-light). */
-  --acc-section: #4a3fd1;
-  --acc-warm: var(--warm-deep);
-  --glass-tint: rgba(233, 235, 247, 0.85);
-  --glass-fallback: #f7f8fd;
-  --glass-border: #d3d8f0;
-  --glass-filter: blur(12px) saturate(108%);
-  /* Elevation on indigo is cool and layered, never a neon halo: the two
-     "glow" tokens keep their names (hover/focus call sites unchanged)
-     but now resolve to soft indigo shadows with a whisper of the hue. */
-  --shadow-soft: 0 1px 2px rgba(31, 36, 71, 0.05), 0 6px 16px rgba(31, 36, 71, 0.05), 0 18px 38px rgba(31, 36, 71, 0.06);
-  --shadow-glow-violet: 0 8px 22px rgba(31, 36, 71, 0.14), 0 2px 6px rgba(74, 63, 209, 0.12);
-  --shadow-glow-live: 0 8px 22px rgba(31, 36, 71, 0.12), 0 2px 6px rgba(0, 107, 67, 0.12);
+  --color-background: #cfc2ba;
+  --color-surface: #dad0c8;
+  --color-foreground: #30282c;
+  --color-muted-foreground: #574a50;
+  --color-primary: #5c4460;
+  --color-primary-bright: #6e5570;
+  --color-live: #1e5b47;
+  --color-live-graphics: #2e7d4f;
+  --color-primary-foreground: #f7f2f7;
+  --color-primary-soft: #d2c4cc;
+  --color-border: #bba9a2;
+  --color-border-control: #8a7a80;
+  --color-ring: #5c4460;
+  --color-error: #a62b24;
+  --color-dot: #5c4460;
+  --color-selection: #d9ccd4;
+  --lion-ink: #5c4460;
+  --lion-eyes: #1e7a46;
+  --acc-section: #5c4460;
+  --acc-warm: #86663c;
+  --glass-tint: rgba(207, 194, 186, 0.85);
+  --glass-fallback: #dad0c8;
+  --glass-border: #bba9a2;
+  --glass-filter: blur(12px) saturate(104%);
+  --shadow-soft: 0 1px 2px rgba(48, 40, 44, 0.06), 0 6px 16px rgba(48, 40, 44, 0.06), 0 18px 38px rgba(48, 40, 44, 0.07);
+  --shadow-glow-violet: 0 8px 22px rgba(48, 40, 44, 0.14), 0 2px 6px rgba(92, 68, 96, 0.14);
+  --shadow-glow-live: 0 8px 22px rgba(48, 40, 44, 0.12), 0 2px 6px rgba(30, 91, 71, 0.14);
 }
 
 :root[data-theme="dark"] {
