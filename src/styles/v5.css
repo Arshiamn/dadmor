@@ -4565,3 +4565,27 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   -webkit-mask-image: radial-gradient(circle at 50% 50%, black 42%, transparent 68%);
   mask-image: radial-gradient(circle at 50% 50%, black 42%, transparent 68%);
 }
+
+/* Halo edge fully dissolved well inside its box; scanline shortened
+   and softened so neither reads as a square frame around the lion
+   (owner photos 2026-12-13, mobile bottom line + desktop side line). */
+.hero-halo {
+  inset: -45% -38%;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 52%);
+  mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 52%);
+}
+.hero-scanline {
+  inset-inline: 16%;
+  background: linear-gradient(90deg, transparent, rgba(140, 128, 255, 0.28) 50%, transparent);
+  box-shadow: none;
+}
+:root[data-theme="light"] .hero-scanline {
+  background: linear-gradient(90deg, transparent, rgba(92, 68, 96, 0.22) 50%, transparent);
+}
+
+/* The near-white text scrim read as a square panel on the greige light
+   ground (owner photos 2026-12-13: straight edge beside/under the
+   lion). Dark text on greige needs no scrim; remove it in light. */
+:root[data-theme="light"] .hero-text::before {
+  background: none;
+}
