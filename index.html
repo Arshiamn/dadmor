@@ -63,7 +63,8 @@
         var loaded = false
         function loadTrackers() {
           if (loaded) return
-          loaded = true;
+          loaded = true
+          try {
           (function(c,l,a,r,i,t,y){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -74,6 +75,7 @@
           b.src = 'https://static.cloudflareinsights.com/beacon.min.js'
           b.setAttribute('data-cf-beacon', '{"token": "5a727ec81fa34a42bfad7d82770f086e"}')
           document.head.appendChild(b)
+          } catch (e) { /* trackers are optional; never break the page */ }
         }
         if (document.readyState === 'complete') loadTrackers()
         else window.addEventListener('load', loadTrackers)

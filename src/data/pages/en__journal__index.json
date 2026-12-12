@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "dadmor journal moved to articles",
+      "description": "The dadmor journal has moved to the articles section; you are being redirected to the articles page.",
+      "url": "https://dadmor.com/en/articles/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/articles/"
+    }
+  ],
   "redirect": "https://dadmor.com/en/articles/",
   "noindex": true,
   "hero": null,

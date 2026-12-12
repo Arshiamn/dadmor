@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "درباره dadmor: استودیوی مستقل و فنی",
+      "description": "دادمور یک استودیوی مستقل و فنی است برای بنیان گذارانی که می خواهند کارشان با محدوده کار روشن، دقیق ساخته و صادقانه نگهداری شود.",
+      "url": "https://dadmor.com/about/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/about/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

@@ -21,7 +21,22 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Ashiane real-estate agency business plan",
+      "description": "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
+      "url": "https://dadmor.com/en/work/real-estate-docs/",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/en/work/real-estate-docs/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {

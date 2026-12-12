@@ -21,7 +21,22 @@
     "locale": "fa_IR",
     "locale:alternate": "en_US"
   },
-  "jsonld": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "نمونه کار: کارهایی که می توانید ببینید",
+      "description": "در این صفحه نمونه کارهای دادمور را ببینید: قالب های وب سایت، نمونه های طراحی رابط و تجربه ی کاربری و بسته های مستندسازی، در کنار وب سایت واقعی پورتفولیوی غزل علی دوست. هر نمونه به روشنی مشخص شده است که قالب آماده است، نمونه ی طراحی است یا یک پروژه ی واقعی.",
+      "url": "https://dadmor.com/work/",
+      "inLanguage": "fa-IR",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "mainEntityOfPage": "https://dadmor.com/work/"
+    }
+  ],
   "hero": null,
   "blocks": [
     {
