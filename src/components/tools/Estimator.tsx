@@ -8,6 +8,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { estimatorData, faDigits, type Lang } from '../../lib/tools'
+import ToolStepNavigation from './ToolStepNavigation'
 import '../../styles/estimator.css'
 
 /* Dadmor WhatsApp for the send-brief link (public contact number). */
@@ -34,6 +35,8 @@ interface State {
   shopInventory: boolean
 }
 
+type EstimatorStep = 'service' | 'type' | 'features' | 'shop' | 'integrations' | 'content' | 'timeline' | 'security'
+
 const EMPTY: State = {
   service: null,
   type: null,
@@ -59,6 +62,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
   const E = useMemo(() => estimatorData(lang), [lang])
   const S = E.strings
   const [st, setSt] = useState<State>(EMPTY)
+  const [activeStep, setActiveStep] = useState<EstimatorStep>('service')
   // Preselect the service from ?service= after mount (client-only; the
   // server render must not read window, or prerendering breaks).
   // Aliases: the v3 QA used ?service=pen-test, which is not a service key.
@@ -71,7 +75,10 @@ export default function Estimator({ lang }: { lang: Lang }) {
     const q = new URLSearchParams(window.location.search)
     const raw = q.get('service')
     const svcKey = raw ? SERVICE_ALIASES[raw] ?? raw : null
-    if (svcKey && E.services[svcKey]) setSt({ ...EMPTY, service: svcKey })
+    if (svcKey && E.services[svcKey]) {
+      setSt({ ...EMPTY, service: svcKey })
+      setActiveStep('type')
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
   const [copied, setCopied] = useState(false)
@@ -87,6 +94,32 @@ export default function Estimator({ lang }: { lang: Lang }) {
       )
     : -1
   const shopSelected = st.service === 'website-building' && shopIdx >= 0 && !!st.features[shopIdx]
+
+  const stepKeys = useMemo<EstimatorStep[]>(() => {
+    if (!svc) return ['service']
+    const steps: EstimatorStep[] = ['service', 'type', 'features']
+    if (shopSelected) steps.push('shop')
+    if (svc.integrations) steps.push('integrations')
+    if (svc.content) steps.push('content')
+    steps.push('timeline')
+    if (svc.security) steps.push('security')
+    return steps
+  }, [shopSelected, svc])
+  const currentStep = stepKeys.includes(activeStep) ? activeStep : stepKeys[0]
+  const currentStepIndex = Math.max(0, stepKeys.indexOf(currentStep))
+  const canContinue = currentStep === 'service'
+    ? Boolean(st.service)
+    : currentStep === 'type'
+      ? st.type !== null
+      : currentStep === 'content'
+        ? st.content !== null
+        : currentStep === 'timeline'
+          ? st.timeline !== null && (st.timeline !== 'fixed' || Boolean(st.date))
+          : true
+  const moveStep = (offset: number) => {
+    const next = stepKeys[currentStepIndex + offset]
+    if (next) setActiveStep(next)
+  }
 
   /* One shared shop line for the on-screen brief, the copy-text brief and
      the WhatsApp message. */
@@ -227,15 +260,22 @@ export default function Estimator({ lang }: { lang: Lang }) {
     }
   }
 
-  const fieldset = (legend: string, children: React.ReactNode, step?: number) => (
-    <fieldset className={`estimator-step${step ? ` estimator-step--${String(step).padStart(2, '0')}` : ' estimator-step--supplement'}`} data-step={step}>
-      <legend>
-        <span className="estimator-step-title">{legend}</span>
-        {step === 1 && <span className="estimator-required" aria-hidden="true">*</span>}
-      </legend>
-      {children}
-    </fieldset>
-  )
+  const fieldset = (key: EstimatorStep, legend: string, children: React.ReactNode, step?: number) => {
+    if (key !== currentStep) return null
+    const stepClass = step ? `estimator-step--${String(step).padStart(2, '0')}` : 'estimator-step--supplement'
+    return (
+      <fieldset className={`estimator-step ${stepClass}`} data-step={currentStepIndex + 1}>
+        <legend>
+          <span className="tool-step-number" aria-hidden="true">{faDigits(currentStepIndex + 1, lang)}</span>
+          <span className="tool-step-question">
+            <span className="estimator-step-title">{legend}</span>
+            {step === 1 && <span className="estimator-required" aria-hidden="true"> *</span>}
+          </span>
+        </legend>
+        {children}
+      </fieldset>
+    )
+  }
 
   return (
     <div className="tool-app estimator-app">
@@ -245,6 +285,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
           one narrow column with the other half of the page left empty. */}
       <div className="tool-fields estimator-fields">
       {fieldset(
+        'service',
         S.title,
         <>
           {Object.keys(E.services).map((s) => (
@@ -264,6 +305,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
       {svc && st.service && (
         <>
           {fieldset(
+            'type',
             S.legendType,
             E.types.map((t, i) => (
               <label key={i} className="radio estimator-option">
@@ -274,6 +316,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
             2,
           )}
           {fieldset(
+            'features',
             S.legendFeatures,
             <>
               <div className="check-group">
@@ -286,6 +329,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                       checked={!!st.features[fi]}
                       onChange={(e) => {
                         const checked = e.target.checked
+                        if (fi === shopIdx && !checked && activeStep === 'shop') setActiveStep('features')
                         setSt({
                           ...st,
                           features: { ...st.features, [fi]: checked },
@@ -341,6 +385,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
           )}
           {shopSelected &&
             fieldset(
+              'shop',
               S.legendShop,
               <>
                 <p>{S.shopProductsLabel}</p>
@@ -369,6 +414,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
             )}
           {svc.integrations &&
             fieldset(
+              'integrations',
               S.legendIntegrations,
               E.integrations.map((t, ti) => (
               <label key={ti} className="check estimator-option">
@@ -386,6 +432,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
             )}
           {svc.content &&
             fieldset(
+              'content',
               S.legendContent,
               E.content.map((t, i) => (
                 <label key={i} className="radio estimator-option">
@@ -396,6 +443,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
               5,
             )}
           {fieldset(
+            'timeline',
             S.legendTimeline,
             <>
               <label className="radio estimator-option">
@@ -417,6 +465,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
           )}
           {svc.security &&
             fieldset(
+              'security',
               S.legendSecurity,
               <>
                 {E.security.map((t, i) => (
@@ -440,6 +489,14 @@ export default function Estimator({ lang }: { lang: Lang }) {
             )}
         </>
       )}
+      <ToolStepNavigation
+        lang={lang}
+        current={currentStepIndex + 1}
+        total={st.service ? stepKeys.length : null}
+        canContinue={canContinue}
+        onPrevious={() => moveStep(-1)}
+        onNext={() => moveStep(1)}
+      />
       </div>
       <div className="tool-output estimator-brief-card" aria-live="polite">
         <div className="estimator-brief-meta">
@@ -527,6 +584,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
                 className="btn btn-ghost btn-small"
                 onClick={() => {
                   setSt(EMPTY)
+                  setActiveStep('service')
                   setOtherOpen(false)
                 }}
               >

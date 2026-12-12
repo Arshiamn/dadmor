@@ -7,6 +7,7 @@
    - never asks passwords / secret URLs / internal IPs; never diagnoses */
 import { useMemo, useState } from 'react'
 import { securityData, faDigits, t, type Lang } from '../../lib/tools'
+import ToolStepNavigation from './ToolStepNavigation'
 
 const OPTS = [
   { key: 'yes', pts: 2 },
@@ -19,7 +20,10 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
   const SC = useMemo(() => securityData(lang), [lang])
   const T = SC.strings
   const [answers, setAnswers] = useState<Record<number, string>>({})
+  const [activeStep, setActiveStep] = useState(0)
   const [copied, setCopied] = useState(false)
+  const currentStep = Math.min(activeStep, Math.max(0, SC.questions.length - 1))
+  const currentQuestion = SC.questions[currentStep]
 
   const score = useMemo(() => {
     let s = 0
@@ -79,31 +83,40 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="tool-app">
+    <div className="tool-app security-check-app">
       {/* Aesthetic fix 2026-11-16: questions in their own column
           (.tool-fields), result (.tool-output) beside them, see
           Estimator.tsx. */}
       <div className="tool-fields">
-      {SC.questions.map((q) => (
-        <fieldset key={q.n}>
+      {currentQuestion && (
+        <fieldset key={currentQuestion.n} className="security-check-step">
           <legend>
-            {faDigits(q.n, lang)}. {t(q.q, lang)}
+            <span className="tool-step-number" aria-hidden="true">{faDigits(currentStep + 1, lang)}</span>
+            <span className="tool-step-question">{t(currentQuestion.q, lang)}</span>
           </legend>
           {OPTS.map((o, i) => (
-            <label key={o.key} className="radio">
+            <label key={o.key} className="radio security-check-option">
               <input
                 type="radio"
-                name={`q${q.n}`}
+                name={`q${currentQuestion.n}`}
                 value={o.key}
-                checked={answers[q.n] === o.key}
-                onChange={() => setAnswers({ ...answers, [q.n]: o.key })}
+                checked={answers[currentQuestion.n] === o.key}
+                onChange={() => setAnswers((previous) => ({ ...previous, [currentQuestion.n]: o.key }))}
               />
               <span>{SC.options[i]}</span>
             </label>
           ))}
         </fieldset>
-      ))}
-      <p className="tool-hint">{(T.progress as string).replace('{n}', faDigits(score.answered, lang))}</p>
+      )}
+      <ToolStepNavigation
+        lang={lang}
+        current={currentStep + 1}
+        total={SC.questions.length}
+        canContinue={Boolean(currentQuestion && answers[currentQuestion.n])}
+        onPrevious={() => setActiveStep((step) => Math.max(0, step - 1))}
+        onNext={() => setActiveStep((step) => Math.min(SC.questions.length - 1, step + 1))}
+      />
+      <p className="tool-hint" aria-live="polite">{(T.progress as string).replace('{n}', faDigits(score.answered, lang))}</p>
       </div>
       <div className="tool-output" aria-live="polite">
         {score.answered < 12 && (
@@ -168,7 +181,11 @@ export default function SecurityCheck({ lang }: { lang: Lang }) {
               <button type="button" className="btn btn-ghost btn-small" onClick={copyResult}>
                 {lang === 'fa' ? 'کپی متن' : 'Copy text'}
               </button>
-              <button type="button" className="btn btn-ghost btn-small" onClick={() => setAnswers({})}>
+              <button type="button" className="btn btn-ghost btn-small" onClick={() => {
+                setAnswers({})
+                setActiveStep(0)
+                setCopied(false)
+              }}>
                 {lang === 'fa' ? 'پاک کردن همه پاسخ ها' : 'Clear all answers'}
               </button>
             </div>
