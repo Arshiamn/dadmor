@@ -901,10 +901,16 @@ html, body {
   z-index: 0;
   pointer-events: none;
   border-radius: 50%;
-  background: radial-gradient(ellipse 60% 50% at 50% 50%, color-mix(in srgb, var(--color-primary) 8%, transparent), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--color-primary) 8%, transparent), transparent 62%);
 }
 :root[data-theme="light"] .hero-halo {
-  background: radial-gradient(ellipse 60% 50% at 50% 50%, color-mix(in srgb, var(--color-primary) 6%, transparent), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--color-primary) 6%, transparent), transparent 62%);
+}
+/* Eye glow must spill past the SVG box as a round halo, never clip
+   into the square SVG viewport edge at peak brightness (owner
+   2026-12-12, desktop photo: square jpg-like border around lion). */
+.hero-lion-svg svg {
+  overflow: visible;
 }
 /* The lion-stack sits above the halo (z-index 0). */
 .hero-lion .lion-stack {
