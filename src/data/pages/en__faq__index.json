@@ -225,7 +225,7 @@
                           "ordered": false,
                           "items": [
                             "Before any price, we have a scoping conversation. After it, we send a written proposal with a clear price for a defined scope.",
-                            "The project estimator shows only an effort band (S, M or L), not a price. The main factors are the number of pages or features, integrations, content readiness and project type. For the monthly marketing service, the price is a fixed monthly amount, set in the same written proposal.",
+                            "The project estimator does not give a price; it only shows the effort band (S, M or L), the rough size of the work. That size comes from a few things: the number of pages or features, the integrations, how ready the content is and the type of project. The clear price comes in the written proposal after the scope is settled, so the number you see is tied to the work you actually need, not to a general guess.",
                             "We have also opened up what a website price is made of, hour by hour, in <a href=\"/en/articles/website-cost/\">How much does a website cost?</a>"
                           ]
                         }

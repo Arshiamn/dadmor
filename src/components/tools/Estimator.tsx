@@ -443,7 +443,6 @@ export default function Estimator({ lang }: { lang: Lang }) {
       </div>
       <div className="tool-output estimator-brief-card" aria-live="polite">
         <div className="estimator-brief-meta">
-          <span className="estimator-brief-index" dir="ltr">{lang === 'fa' ? 'برگه / ۰۱' : 'BRIEF / 01'}</span>
           <span className="estimator-brief-state" data-state={!st.service ? 'empty' : inputsComplete ? 'ready' : 'working'}>
             <span className="estimator-brief-dot" aria-hidden="true" />
             {!st.service ? S.d0 : S.d1}

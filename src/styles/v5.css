@@ -3095,14 +3095,14 @@ html[lang="en"] .art-summary li::before {
    coloured service marks elsewhere on the site. These selectors are
    intentionally limited to service rows; the two tool icons below
    carry their own colours. */
-.nav-mega .mega-list > li:nth-child(1) .row-icon { color: #2979ff; }
-.nav-mega .mega-list > li:nth-child(2) .row-icon { color: #ff7eb6; }
-.nav-mega .mega-list > li:nth-child(3) .row-icon { color: #ffc94d; }
-.nav-mega .mega-list > li:nth-child(4) .row-icon { color: #6ec3ff; }
-.nav-mega .mega-list > li:nth-child(5) .row-icon { color: #00e676; }
-.nav-mega .mega-list > li:nth-child(6) .row-icon { color: #ff8a5c; }
-.nav-mega .mega-list > li:nth-child(7) .row-icon { color: #b7a6ff; }
-.nav-mega .mega-list > li:nth-child(8) .row-icon { color: #75d9c8; }
+.nav-mega .mega-list > li:nth-child(1) .row-icon { color: var(--icon-1); }
+.nav-mega .mega-list > li:nth-child(2) .row-icon { color: var(--icon-2); }
+.nav-mega .mega-list > li:nth-child(3) .row-icon { color: var(--icon-3); }
+.nav-mega .mega-list > li:nth-child(4) .row-icon { color: var(--icon-4); }
+.nav-mega .mega-list > li:nth-child(5) .row-icon { color: var(--icon-5); }
+.nav-mega .mega-list > li:nth-child(6) .row-icon { color: var(--icon-6); }
+.nav-mega .mega-list > li:nth-child(7) .row-icon { color: var(--icon-7); }
+.nav-mega .mega-list > li:nth-child(8) .row-icon { color: var(--icon-8); }
 /* Free-tool marks coloured too (owner order 2026-12-11): estimator in
    dadmor violet, security self-check in dadmor green, still bare. */
 .nav-mega .mega-foot > .mega-tool:nth-child(1) .row-icon { color: #8c80ff; }
