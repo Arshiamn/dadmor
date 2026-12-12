@@ -142,7 +142,7 @@
               "items": [
                 "We read your message.",
                 "We set a time for a scoping conversation.",
-                "We send a written proposal with the scope, deliverables and a fixed price."
+                "We send a written proposal with the scope, deliverables and a clear price."
               ]
             }
           ]
@@ -190,7 +190,7 @@
       },
       {
         "title": "A written proposal",
-        "text": "We send a written proposal with the Scope, deliverables and a fixed price."
+        "text": "We send a written proposal with the Scope, deliverables and a clear price."
       }
     ],
     "privacyReminder": "Please do not include passwords or login details in your message.",
