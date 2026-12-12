@@ -87,7 +87,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<div class=\"estimator-step-heading-row\"><span class=\"estimator-step-count\" lang=\"en\" dir=\"ltr\">01 / 07</span><h2 class=\"glitchable\">Define the project, one step at a time</h2><span class=\"estimator-step-live\">Live Brief</span></div>",
+          "html": "<div class=\"estimator-step-heading-row\"><h2 class=\"glitchable\">Define the project, one step at a time</h2><span class=\"estimator-step-live\">Live Brief</span></div>",
           "class": "",
           "tag": "div"
         }
