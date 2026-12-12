@@ -645,6 +645,34 @@
       "hero": false
     },
     {
+      "path": "articles/sms-panel-order-notifications/index.html",
+      "lang": "fa",
+      "title": "پیامک سفارش فروشگاه اینترنتی: چه پیام هایی بفرستیم که مشتری خیالش راحت شود | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/whatsapp-order-vs-site-checkout/index.html",
+      "lang": "fa",
+      "title": "سفارش در واتساپ یا پرداخت در سایت؟ کدام برای فروشگاه شما بهتر است | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/landing-page-for-ads/index.html",
+      "lang": "fa",
+      "title": "صفحه فرود چیست؟ چرا تبلیغ را نباید به صفحه اصلی سایت بفرستید | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "articles/penetration-test-explained/index.html",
+      "lang": "fa",
+      "title": "تست نفوذ چیست؟ فروشگاه اینترنتی چه زمانی به آن نیاز دارد | dadmor",
+      "blocks": 16,
+      "hero": false
+    },
+    {
       "path": "articles/online-chat-support-website/index.html",
       "lang": "fa",
       "title": "چت آنلاین در سایت فروشگاه: لازم است یا مشتری را فراری می دهد؟ | dadmor",
@@ -872,6 +900,34 @@
       "path": "en/articles/web-design-contract/index.html",
       "lang": "en",
       "title": "How do I read a web design contract before signing?",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/sms-panel-order-notifications/index.html",
+      "lang": "en",
+      "title": "Online shop order SMS: which messages to send so the customer feels at ease",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/whatsapp-order-vs-site-checkout/index.html",
+      "lang": "en",
+      "title": "Ordering on WhatsApp or paying on the website? Which is better for your shop",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/landing-page-for-ads/index.html",
+      "lang": "en",
+      "title": "What is a landing page? Why you should not send ads to your homepage",
+      "blocks": 16,
+      "hero": false
+    },
+    {
+      "path": "en/articles/penetration-test-explained/index.html",
+      "lang": "en",
+      "title": "What is a penetration test? When does an online shop need one",
       "blocks": 16,
       "hero": false
     },

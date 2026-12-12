@@ -1,0 +1,409 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Order SMS messages</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Online sales</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Online shop order SMS: which messages to send so the customer feels at ease</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer has paid and is now staring at the website page. Was my order registered? When will it be sent? If they receive no message, they take matters into their own hands: they call, they message in direct messages, or worse, they start to doubt the shop. One simple SMS at the right moment prevents all of this.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-sms-panel-order-notifications-card.webp\" alt=\"Article cover: a clay notification bell beside message cards and a parcel\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What an SMS panel is and how it connects to the website</a></li><li><a href=\"#sec-2\">Four order messages that are really needed</a></li><li><a href=\"#sec-3\">What the text of each message should include</a></li><li><a href=\"#sec-4\">How a service message differs from a promotional message</a></li><li><a href=\"#sec-5\">Mistakes that turn an SMS into spam</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An order SMS is not a promotional message. Its job is that at each stage of the order, the customer knows what has happened and what the next step is.</li><li>Four messages are enough for most shops: order registration confirmation, preparation or dispatch, handover to post or courier together with a tracking code, and if needed, a refund message.</li><li>The message should be short, clear, and include the order number. Promotional messages are sent separately from order messages, and the customer's consent is needed for them.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Most shops, when they think of SMS, think of a sale event and a discount code. But the most valuable shop SMS is not promotional. It is the message that arrives immediately after payment and says your order has been registered. At that moment the customer is more worried about their money than at any other time, and a short message is the cheapest way to calm them.",
+          "t": "p"
+        },
+        {
+          "html": "In this article we look at how an SMS panel connects to the shop, which messages you should send, and how the text of each one should be written so the customer feels at ease and your message is not counted as spam.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What an SMS panel is and how it connects to the website</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An SMS panel is a service that sends SMS messages on behalf of your shop. You open an account with it, get a sender number or name, and connect your website to it. From then on, whenever something happens with an order, the website automatically tells the panel what message to send to which number.",
+          "t": "p"
+        },
+        {
+          "html": "The important point is that this connection is made once and then works by itself. You do not need to send a message manually for each order. When the order status changes in the website admin panel, the message for that stage goes automatically. The cost of SMS is also usually charged per message and deducted from the panel account balance, so the number of messages directly affects your monthly cost. That is another reason not to send extra messages.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Four order messages that are really needed</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "For most shops, these four messages are enough:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Order registration confirmation.</strong> Immediately after successful payment. It is the most important message of all and must not arrive late.",
+            "<strong>Order dispatch.</strong> When the parcel has left the shop. If you have a postal tracking code, this is where it belongs.",
+            "<strong>Delivery or a problem with delivery.</strong> If the order was delivered, or the courier could not find the customer, the customer should hear it from you, not have to follow up themselves.",
+            "<strong>Refund.</strong> If an order was cancelled and the money was returned, send its message so the customer is not left waiting and worried."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "Other messages, such as an abandoned cart reminder or a discount code, count as promotional and have separate rules, which we cover in section four. Do not mix them with order messages.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What the text of each message should include</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An order message text has three parts: the shop name, the order number, and what has happened. A simple example is this: \"Your shop: order 1234 has been registered. We will tell you the preparation and dispatch time in the next message.\" It is short, it is clear who it is from, and the customer knows what the next step is.",
+          "t": "p"
+        },
+        {
+          "html": "A few simple rules make the text better. First, in each message say only one thing that has happened, not three pieces of news together. Second, if the customer needs to do something, write that action clearly, for example for tracking with the tracking code. Third, put the order tracking link in the message so the customer sees the status on the website themselves instead of calling. And fourth, the tone of the message should match the tone of your shop. A dry, formal message from a shop that speaks warmly on Instagram reduces trust.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">After paying, the customer has only one question: was my order registered? Any message that does not answer this question is an extra message.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How a service message differs from a promotional message</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Order messages are service (transactional) messages: the customer has bought something and these messages are part of that same purchase. That is why they are usually sent from a service sender line and reach even numbers that have blocked promotional messages.",
+          "t": "p"
+        },
+        {
+          "html": "A promotional message is different. A discount code, a sale event, and introducing a new product are promotion, and should only go to someone who has agreed to receive promotional messages, for example by ticking the box when buying or registering. Sending promotion from a service sender line, or to a customer who has not given consent, both damages customer trust and may get your SMS sender line into trouble. Keep these two separate from day one.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Mistakes that turn an SMS into spam</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A few repeated mistakes turn a useful message into a nuisance. Too many messages for one order, for example a separate message for every small warehouse step. A message at an unsuitable hour, such as midnight for dispatch news. Vague text without an order number, so the customer does not understand which purchase it is about. And worst of all, mixing promotion with an order message, for example attaching a discount code to the payment confirmation message.",
+          "t": "p"
+        },
+        {
+          "html": "Another mistake happens on the website itself: the customer's mobile number is taken down wrongly and all the messages go to the wrong number. Taking the mobile number with one time code confirmation when registering or buying solves this problem from the start, and you make sure the message reaches the owner of the order.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An order SMS is the cheapest trust building tool a shop has, as long as it is few, on time, and clear. Automate the four main messages: order registration, dispatch with a tracking code, delivery, and refund. The text of each message should have the shop name and the order number, and keep promotion completely separate from service messages. A customer who has news at each stage does not call, does not worry, and comes back more easily for the next purchase.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If your shop does not yet have automatic messages, or you are just about to get a website, first define the features you need with the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> so your project needs assessment sheet becomes clear. Then, in the written <a href=\"/en/articles/project-scope/\">Scope</a>, it is fixed which messages are sent, with what text, and at which stage of the order. Our button says it plainly, first let us clarify the Scope.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Should I get the SMS panel myself, or should the website builder?</h3><p>The panel account and SMS sender line are better in your own name and account, like the domain and hosting. The website builder does the technical connection and sets up the message texts, but the balance and ownership of the sender line stay with you, so if one day you change builder, your SMS sender line stays in place.</p></div><div class=\"art-faq-item\"><h3>How many SMS messages are needed for each order?</h3><p>For most shops, two to four messages are enough: order registration, dispatch, and if needed, delivery or refund. More messages than this both raise the cost and tire the customer. Every message should carry fresh news.</p></div><div class=\"art-faq-item\"><h3>The customer does not want promotional messages, will their order message not arrive either?</h3><p>An order message is a service message and is sent from a service sender line, so blocking promotional messages does not stop it. The condition is that the message really is about that same order and contains no promotion.</p></div><div class=\"art-faq-item\"><h3>How do I get the postal tracking code to the customer?</h3><p>When you register the tracking code for the order in the website admin panel, the dispatch message goes to the customer at that same moment together with the code. If you also have an order tracking page on the website, put its link in that same message so the customer sees the status themselves and does not need to call.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/order-tracking-page/\"><span class=\"art-card-media\"><img src=\"/covers/cover-order-tracking-page-card.webp\" alt=\"Article cover: a parcel and a dashed route to a house\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Online shop</span><h3 class=\"art-card-title\">The order tracking page in an online shop: how can customers check their own order status?</h3><span class=\"art-card-excerpt\">Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/abandoned-cart/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cart-card.webp\" alt=\"Article cover: an open shop door and a shopping cart with a gift\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I win back abandoned carts?</h3><span class=\"art-card-excerpt\">Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>11 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/sms-panel-order-notifications/",
+  "description": "After paying, the customer is waiting for a sign that their order has been registered. In this article you will read how an SMS panel connects to the website, which order messages are really needed, and how not to send messages that the customer sees as spam.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/sms-panel-order-notifications/",
+    "fa": "https://dadmor.com/articles/sms-panel-order-notifications/",
+    "x-default": "https://dadmor.com/articles/sms-panel-order-notifications/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "description": "After paying, the customer is waiting for a sign that their order has been registered. In this article you will read how an SMS panel connects to the website, which order messages are really needed, and how not to send messages that the customer sees as spam.",
+      "headline": "Online shop order SMS: which messages to send so the customer feels at ease",
+      "image": "https://dadmor.com/covers/cover-sms-panel-order-notifications.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/sms-panel-order-notifications/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The panel account and SMS sender line are better in your own name and account, like the domain and hosting. The website builder does the technical connection and sets up the message texts, but the balance and ownership of the sender line stay with you, so if one day you change builder, your SMS sender line stays in place."
+          },
+          "name": "Should I get the SMS panel myself, or should the website builder?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most shops, two to four messages are enough: order registration, dispatch, and if needed, delivery or refund. More messages than this both raise the cost and tire the customer. Every message should carry fresh news."
+          },
+          "name": "How many SMS messages are needed for each order?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An order message is a service message and is sent from a service sender line, so blocking promotional messages does not stop it. The condition is that the message really is about that same order and contains no promotion."
+          },
+          "name": "The customer does not want promotional messages, will their order message not arrive either?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you register the tracking code for the order in the website admin panel, the dispatch message goes to the customer at that same moment together with the code. If you also have an order tracking page on the website, put its link in that same message so the customer sees the status themselves and does not need to call."
+          },
+          "name": "How do I get the postal tracking code to the customer?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/sms-panel-order-notifications/",
+          "name": "Online shop order SMS: which messages to send so the customer feels at ease",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "After paying, the customer is waiting for a sign that their order has been registered. In this article you will read how an SMS panel connects to the website, which order messages are really needed, and how not to send messages that the customer sees as spam.",
+    "image": "https://dadmor.com/covers/cover-sms-panel-order-notifications.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Online shop order SMS: which messages to send so the customer feels at ease | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/sms-panel-order-notifications/"
+  },
+  "path": "en/articles/sms-panel-order-notifications/index.html",
+  "title": "Online shop order SMS: which messages to send so the customer feels at ease | dadmor"
+}

@@ -1,0 +1,431 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Landing pages</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Sales and marketing</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>What is a landing page? Why you should not send ads to your homepage</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">Your ad was seen well, it got clicks too, but there were no sales. Before you blame the ad, look at its destination: the customer, from a specific ad about a specific product, has landed in the middle of your homepage, among dozens of products and menus and banners. Right there they got lost and went back.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-landing-page-for-ads-card.webp\" alt=\"Article cover: a clay airplane on a runway facing a product pedestal\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a landing page means and how it differs from the homepage</a></li><li><a href=\"#sec-2\">Why the homepage is not a good destination for an ad</a></li><li><a href=\"#sec-3\">The parts of a good landing page for a shop</a></li><li><a href=\"#sec-4\">The ad message and the page message must be the same</a></li><li><a href=\"#sec-5\">How to measure the result of a landing page</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A landing page is a separate page built for only one goal: the customer sees the ad, finds that same product or offer, and orders or sends a message right there. It has no busy menu and no dozens of other choices.</li><li>The homepage is for someone who is newly getting to know your shop and wants to browse. The ad customer has not come to browse; they have come for the very thing they saw in the ad, and if they do not find it within a few seconds, they leave.</li><li>A good landing page has three things: the same message and photo as the ad at the top of the page, a reason to trust you and clear buying terms, and one clear button for buying or messaging. Its result is also measured with numbers, not with guesses.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "The scenario is familiar. You advertise a product, for example on Instagram. The text and photo of the ad are good, people click and enter the site. Then what? Visits have gone up but no order has come in. The usual conclusion is that \"ads do not work\". But very often the ad has done its job and brought the customer to the shop door; the problem is inside the shop.",
+          "t": "p"
+        },
+        {
+          "html": "The ad customer is different from the ordinary site customer. The ordinary customer has come to browse and compare. The ad customer has seen a specific promise: this product, this price, these terms. Their mind has only one question: \"Where is the thing I saw, and how do I buy it?\" A page that does not answer that question within a few seconds loses that customer. A landing page is built exactly for those few seconds.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a landing page means and how it differs from the homepage</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A landing page is the page the ad customer first \"lands\" on. It is built for a specific campaign and asks the customer for only one thing: buying that product, placing an order, sending a message, or leaving a phone number. Everything else that distracts attention is removed from the page.",
+          "t": "p"
+        },
+        {
+          "html": "The homepage is the opposite. It is the window of the whole shop: categories, new products, offers of the week, about us, and ways to contact you. It is excellent for getting to know you and browsing, but for a customer who has come with a specific intention, it is too busy. These two pages have two different jobs and do not replace each other. The common mistake is using the homepage for both jobs, because \"we already have a site\".",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why the homepage is not a good destination for an ad</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "There are three simple reasons.",
+          "t": "p"
+        },
+        {
+          "html": "First, the customer does not find the advertised product. In the ad they saw one product, on the homepage they see dozens of products and have to search themselves to find that one. Most people do not search; they go back. Especially on mobile, where most ads are seen and the screen is small and patience is short.",
+          "t": "p"
+        },
+        {
+          "html": "Second, the messages do not match. The ad said one thing, for example \"free delivery until the end of the week\", but the homepage has no sign of that statement. The customer thinks they have come to the wrong place or that the ad promise was not real. Trust cracks right there.",
+          "t": "p"
+        },
+        {
+          "html": "Third, the next step is not clear. On the homepage there are several buttons and links, and none of them says \"your next step is this\". If the ad customer is forced to think about what the next step is, their next step is usually leaving the page.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The parts of a good landing page for a shop</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A landing page does not need to be complicated or expensive. It needs to be tidy and free of distractions. Its main parts are these:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>At the top of the page, the same message as the ad.</strong> The headline and main photo should be that same product and that same promise from the ad, so the customer is sure at first glance that they have come to the right place. The price too, if it was stated in the ad, should be written clearly right there.",
+            "<strong>A reason to buy, short and specific.</strong> A few real points about the product: material, size, use, care terms, or anything the customer asks about. Not long advertising text, not general praise. The same questions people ask you in direct messages should have their answers here.",
+            "<strong>Trust and buying terms.</strong> The delivery method and its cost, return terms, a real way to contact you, and if you have them, a trust badge and reviews from previous customers. A new customer does not know you; this part fills the gap left by not knowing you.",
+            "<strong>One clear button.</strong> The buy or place order button, with clear wording, repeated in several places on the page so the customer can act wherever they make their decision. A second and third button with other goals only makes the decision harder.",
+            "<strong>Speed and mobile.</strong> A landing page opens on mobile and the ad customer is in a hurry. Heavy photos and a slow page mean the customer has left before seeing the product."
+          ],
+          "ordered": true,
+          "t": "list"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">The ad customer has not come to browse. They have come for the very thing they saw in the ad. A landing page puts that thing in front of them.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The ad message and the page message must be the same</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The most important rule of a landing page is this: whatever you said in the ad, say the same on the page, with the same words and the same photo as far as possible. If the ad said \"light running shoes\", the page headline should also be about those same shoes, not \"welcome to our shop\". If the ad talked about a discount, the price before and after and the discount deadline should be clear on the page.",
+          "t": "p"
+        },
+        {
+          "html": "This consistency does two things. First, the customer is sure they have come to the right place and stays. Second, you yourself understand which ad really creates sales, because every campaign has its own page and the result of each one is seen separately. When all ads go to one homepage, you never understand which of them worked and which only brought visits.",
+          "t": "p"
+        },
+        {
+          "html": "One practical point: for every campaign, a separate page does not need to be built from zero. Have a good landing page template on your site and, for every ad, change its text and photo and product. The structure stays the same, the message changes.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to measure the result of a landing page</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A landing page without measurement is only a pretty guess. Three simple numbers are enough to know whether the page works or not:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "How many people entered the page from the ad.",
+            "How many of them pressed the buy or message button.",
+            "How many real orders came from this campaign."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "Putting these three numbers next to each other shows where the problem is. If clicks are many and orders are few, the problem is either in the page itself or in the price and buying terms. If clicks are few, the problem is in the ad, not the page. That same simple separation stops ad budget being wasted, because you no longer pay to fix the healthy part.",
+          "t": "p"
+        },
+        {
+          "html": "The site analytics tool shows these same numbers, and for every campaign a separate link can be made so the result of every ad is seen separately. You do not need a complicated system from the start; knowing for every campaign how much was spent and how many orders came in already puts you ahead of most shops.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "An ad brings the customer to the shop door, a landing page takes them inside and gets them to buy. The homepage is for browsing and is not the destination for an ad. For every campaign, build a separate page with the same message as the ad, clear buying terms, and one clear button, and measure its result with numbers. Next time an ad does not create sales, before switching it off, check its destination; very often the ad money was wasted right there, not in the ad itself.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you have a site but do not have a landing page for your ads, or your site has not launched yet, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to set out the features you need so your needs assessment sheet becomes clear. In our <a href=\"/en/services/website-building/\">website building</a> service, a campaign landing page template comes within the scope of the work so every ad has its own page. As always, the exact list of work is set out by the written Scope.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Do I need to build a separate landing page for every ad?</h3><p>For every different message, yes. If two ads are about two different products or two different offers, their destinations should also be separate so the customer of each one sees the very thing they saw in the ad. But building every page from zero is not necessary; have a fixed template and change the text and photo and product for every campaign.</p></div><div class=\"art-faq-item\"><h3>Can the product page of my own site be the destination of an ad?</h3><p>Sometimes it can, if it is the same advertised product, the price and buying terms are clear on it, and its buy button is within reach. A landing page becomes necessary when the ad offer is special, for example a time limited discount or a combined bundle, or when you want to measure the campaign result separately from the ordinary sales of the site. The simple rule is this: the destination of the ad must answer the ad promise exactly.</p></div><div class=\"art-faq-item\"><h3>Should the landing page also be in the site menu?</h3><p>No, it does not need to be. A landing page is for the ad customer and usually does not appear in the main site menu, so it does not make the browsing route of the ordinary customer busy. Its link is used only in that ad and campaign. After the campaign ends, you can also keep it or remove it without breaking the structure of the site.</p></div><div class=\"art-faq-item\"><h3>How do I know if my landing page is working well?</h3><p>Put three numbers next to each other: entries from the ad, clicks on the buy or message button, and real orders. If entries are many and orders are few, fix the page or the buying terms. If entries are few, fix the ad. There is no absolute good number; what matters is that the cost of each order from this campaign is worthwhile for you and gets better with every campaign.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/landing-page-for-ads/",
+  "description": "You paid for an Instagram ad and sent the customer to your homepage, but there were no sales. In this article you will read what a landing page is, what parts it has, and why the destination of an ad should be a separate page with one message and one button.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/landing-page-for-ads/",
+    "fa": "https://dadmor.com/articles/landing-page-for-ads/",
+    "x-default": "https://dadmor.com/articles/landing-page-for-ads/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "description": "You paid for an Instagram ad and sent the customer to your homepage, but there were no sales. In this article you will read what a landing page is, what parts it has, and why the destination of an ad should be a separate page with one message and one button.",
+      "headline": "What is a landing page? Why you should not send ads to your homepage",
+      "image": "https://dadmor.com/covers/cover-landing-page-for-ads.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/landing-page-for-ads/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For every different message, yes. If two ads are about two different products or two different offers, their destinations should also be separate so the customer of each one sees the very thing they saw in the ad. But building every page from zero is not necessary; have a fixed template and change the text and photo and product for every campaign."
+          },
+          "name": "Do I need to build a separate landing page for every ad?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes it can, if it is the same advertised product, the price and buying terms are clear on it, and its buy button is within reach. A landing page becomes necessary when the ad offer is special, for example a time limited discount or a combined bundle, or when you want to measure the campaign result separately from the ordinary sales of the site. The simple rule is this: the destination of the ad must answer the ad promise exactly."
+          },
+          "name": "Can the product page of my own site be the destination of an ad?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, it does not need to be. A landing page is for the ad customer and usually does not appear in the main site menu, so it does not make the browsing route of the ordinary customer busy. Its link is used only in that ad and campaign. After the campaign ends, you can also keep it or remove it without breaking the structure of the site."
+          },
+          "name": "Should the landing page also be in the site menu?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put three numbers next to each other: entries from the ad, clicks on the buy or message button, and real orders. If entries are many and orders are few, fix the page or the buying terms. If entries are few, fix the ad. There is no absolute good number; what matters is that the cost of each order from this campaign is worthwhile for you and gets better with every campaign."
+          },
+          "name": "How do I know if my landing page is working well?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/landing-page-for-ads/",
+          "name": "What is a landing page? Why you should not send ads to your homepage",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "You paid for an Instagram ad and sent the customer to your homepage, but there were no sales. In this article you will read what a landing page is, what parts it has, and why the destination of an ad should be a separate page with one message and one button.",
+    "image": "https://dadmor.com/covers/cover-landing-page-for-ads.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "What is a landing page? Why you should not send ads to your homepage | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/landing-page-for-ads/"
+  },
+  "path": "en/articles/landing-page-for-ads/index.html",
+  "title": "What is a landing page? Why you should not send ads to your homepage | dadmor"
+}

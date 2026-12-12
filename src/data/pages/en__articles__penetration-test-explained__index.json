@@ -1,0 +1,433 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Penetration testing</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Website security</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>What is a penetration test? When does an online shop need one</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">Your site is up, it takes orders, and nothing looks unusual. But how do you know there is not an open way into your site right now, one that nobody has found yet? A penetration test answers exactly that question: find it yourself, before an attacker finds it.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-penetration-test-explained-card.webp\" alt=\"Article cover: a clay castle wall with three doors, a pink ladder and one door ajar\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a penetration test means and how it is done</a></li><li><a href=\"#sec-2\">How a penetration test differs from an automated scan and a security plugin</a></li><li><a href=\"#sec-3\">When an online shop needs a penetration test</a></li><li><a href=\"#sec-4\">How the test scope is defined and why it must be written down</a></li><li><a href=\"#sec-5\">What the output is: report, fixes, and testing again</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A penetration test is a simulated attack carried out with the site owner's permission. A security specialist tries to get in through the same routes a real attacker would use, so weaknesses are found and closed before they are exploited.</li><li>An automated scan and a security plugin do not replace a penetration test. An automated tool only checks known weaknesses, but many ways in are created by several simple settings sitting next to each other, and those are only seen with human eyes.</li><li>A penetration test does not create complete or permanent security. Its value is that, within a defined period, it finds the real ways into your site so you can fix them. After every major change to the site, this work should be done again.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Most shop owners, when they hear the words penetration test, either think it is something for large companies and banks, or think it is a button you press and the site becomes secure. Neither is true.",
+          "t": "p"
+        },
+        {
+          "html": "Your online shop holds customer information, phone numbers, addresses, and order history, and it is connected to a payment gateway. For an attacker, that is enough. You do not need to be a large shop to become a target. Most attacks do not choose you personally at all; automated programs sweep through thousands of sites and go in wherever a door is open. The question is not how big your site is. The question is whether its door is open or not. A penetration test means asking someone to try the doors one by one, before a stranger does it.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a penetration test means and how it is done</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A penetration test is a practical security review. With your written permission, within a defined period of time, a specialist tries to get into your site, your admin panel, or your customer data. They use exactly the methods a real attacker would use, with one difference: their goal is to find the way in, not to use it.",
+          "t": "p"
+        },
+        {
+          "html": "The work usually goes like this. First the test scope is defined: which site, which parts, with what level of access, and at what hours. Then the specialist goes through the site like an ordinary visitor and maps it out: pages, forms, the login panel, registration routes, and every place where a user enters something. Then the attempts begin: weak passwords, wrong settings, old versions of software, forms that do not check input properly, and access rights that have been left more open than necessary.",
+          "t": "p"
+        },
+        {
+          "html": "The important point is that in a penetration test, finding a weakness is not the end of the work. The specialist checks how far that weakness leads. For example, does it only break one page, or does it really reach customer information as well? That is the difference between a small flaw and a serious risk, and it must be written clearly in the report.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">How a penetration test differs from an automated scan and a security plugin</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "Many shops have installed a security plugin or run an automated scan once a month, and their minds are at ease. These tools are not useless, but their work is limited.",
+          "t": "p"
+        },
+        {
+          "html": "An automated scan is like a ready made checklist: is the software version old or not, is this setting on or not, is this file in its place or not. It finds weaknesses that are already known and recorded in its list. But a real attacker does not only attack from a ready made list. Very often the way in is created by a combination of several simple things, each of which looks harmless on its own: an old user who still has admin access, a form that shows too much error information, and a password that has also been used somewhere else. No automated scan puts that combination together. A human does.",
+          "t": "p"
+        },
+        {
+          "html": "There is another difference too: an automated scan says \"this might be weak here\". A penetration test shows \"I really got in from here and reached this data\". For decision making and for prioritising fixes, the second is far more valuable, because you put your time and budget on a real risk, not on a guess.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">When an online shop needs a penetration test</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "You do not need to get a penetration test every month. But there are a few situations where doing one really becomes necessary:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Before launching the shop or just after it, when customer information and payments first sit on the site.",
+            "After every major change: a redesign, adding a user panel, connecting to a new service, or moving hosting.",
+            "When the team or the site builder has changed and you do not know what access rights have been left open from before.",
+            "When a business partner, a payment gateway, or an organisational customer asks you for evidence of a security review.",
+            "After a suspicious event, such as an unknown login to the panel or an unexplained change on pages, so you understand where the way in was and whether it has been closed."
+          ],
+          "ordered": false,
+          "t": "list"
+        },
+        {
+          "html": "If your shop has only just started and does not yet have many sales, the first priority is the basic work: a strong password and two step login for the panel, keeping the site up to date, and regular backups. A penetration test makes sense when you have real sales and real customer data on the site and you want to know how well that asset holds up against an attack.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">An automated scan says where things might be weak. A penetration test shows where someone can really get in.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How the test scope is defined and why it must be written down</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A penetration test without permission and a clear scope creates trouble, both legally and in practice. That is why, before starting, a short document is written that makes clear:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "Which domain and which parts of the site will be tested, and which parts are outside the test scope.",
+            "From what level the specialist starts: like a visitor without an account, or with an ordinary customer account, or with limited internal access.",
+            "At what hours the test is done, so it does not affect sales in busy hours.",
+            "If the specialist reaches real customer data, they stop right there and only report it. Customer data must not be copied or moved.",
+            "Who the report is delivered to, and who is responsible for fixing each item."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "This document has the same role that Scope has in a website building project: before starting, it fixes on paper what work will be done and what work will not be done. If someone wants to \"test\" your site without this document, do not accept it. Professional work starts from this piece of paper.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What the output is: report, fixes, and testing again</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The output of a penetration test is a report, not a stamp saying \"now secure\". A good report has these things for every finding: where the weakness is, how it was found, how far it leads, how serious it is, and what must be done to close it. A report that only lists technical names and does not say what each one means is of no use to a shop owner.",
+          "t": "p"
+        },
+        {
+          "html": "After the report, it is time for fixes. The site builder or the support team does this part, and the priority is the serious items: routes that reach customer data or the admin panel. When the fixes are done, those same items are tested once again so it is clear they really have been closed, not just that we think they have been closed.",
+          "t": "p"
+        },
+        {
+          "html": "And one honest point: no penetration test creates complete or permanent security. A site is alive, it changes every day, and attack methods change too. A penetration test means that at a specific point in time, you have found and closed the real ways in. That same work, if it is repeated after every major change, lowers your shop's risk in a real way. Anyone who promises one hundred percent security is, from the very start, saying something no specialist can stand behind.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "A penetration test is a practice attack with your permission, so you find the ways into your shop before an attacker does. Automated scans and security plugins are useful, but they do not replace human eyes. Before launch, after major changes, and when you have real customer data on the site, it is time. Put the test scope in writing, get a clear report, do the fixes, and test again. Shop security is not a fixed state, it is a repeating habit.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you do not know whether your site needs a penetration test right now or whether its basic work should be put right first, use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to set out your current situation so your needs assessment sheet becomes clear. In our <a href=\"/en/services/penetration-testing/\">penetration testing</a> service, the test scope is written down before starting, the report is delivered in clear language, and after the fixes, those same items are tested again. As always, the exact list of work is set out by the written Scope.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/penetration-testing/",
+              "t": "cta",
+              "text": "Penetration testing service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Will a penetration test damage my site and my sales?</h3><p>If it is done properly, no. The test scope and the hours are written down in advance, the test is not placed in busy sales hours, and the specialist is required to stop and only report if they reach real customer data. Before starting, a full backup of the site is also taken so that if something breaks, going back is possible.</p></div><div class=\"art-faq-item\"><h3>What is the difference between a penetration test and being hacked?</h3><p>In being hacked, an attacker gets in without permission and their goal is exploitation. In a penetration test, a specialist gets in with your written permission and within a defined test scope, and their goal is to find the way in and report it. The methods are similar, the permission and the goal are different. It is that written permission that makes the work legal and safe.</p></div><div class=\"art-faq-item\"><h3>How often should a penetration test be done?</h3><p>For most small shops, after launch and after every major change to the site is enough: a redesign, a new feature, moving hosting, or a change of team. If your sales and customer data have grown, a yearly periodic review is also reasonable. More important than the calendar is change: whenever the site has changed, the previous assumptions about security may have changed too.</p></div><div class=\"art-faq-item\"><h3>If a serious weakness is found in the report, does that mean my site has been hacked?</h3><p>No. It means the way in existed and now you have found it, before anyone used it. That is exactly the value of a penetration test. The next step is fixing that item and testing again. If there is a sign of real use, it is written separately and clearly in the report so you know what other work you need to do.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/how-to-know-site-hacked/\"><span class=\"art-card-media\"><img src=\"/covers/cover-how-to-know-site-hacked-card.webp\" alt=\"Article cover: a small shop with a half-open door, a broken padlock and footprints\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How do I know if my site has been hacked? The signs and the first steps</h3><span class=\"art-card-excerpt\">Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-security-customer-data/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How does customer data stay safe on your website?</h3><span class=\"art-card-excerpt\">Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/penetration-test-explained/",
+  "description": "A penetration test means a specialist attacks your site like an attacker, with your permission, so you can find the ways in before a hacker does. In this article you will read how a penetration test differs from an automated scan, when it is needed, and what its report should contain.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/penetration-test-explained/",
+    "fa": "https://dadmor.com/articles/penetration-test-explained/",
+    "x-default": "https://dadmor.com/articles/penetration-test-explained/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "description": "A penetration test means a specialist attacks your site like an attacker, with your permission, so you can find the ways in before a hacker does. In this article you will read how a penetration test differs from an automated scan, when it is needed, and what its report should contain.",
+      "headline": "What is a penetration test? When does an online shop need one",
+      "image": "https://dadmor.com/covers/cover-penetration-test-explained.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/penetration-test-explained/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If it is done properly, no. The test scope and the hours are written down in advance, the test is not placed in busy sales hours, and the specialist is required to stop and only report if they reach real customer data. Before starting, a full backup of the site is also taken so that if something breaks, going back is possible."
+          },
+          "name": "Will a penetration test damage my site and my sales?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In being hacked, an attacker gets in without permission and their goal is exploitation. In a penetration test, a specialist gets in with your written permission and within a defined test scope, and their goal is to find the way in and report it. The methods are similar, the permission and the goal are different. It is that written permission that makes the work legal and safe."
+          },
+          "name": "What is the difference between a penetration test and being hacked?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most small shops, after launch and after every major change to the site is enough: a redesign, a new feature, moving hosting, or a change of team. If your sales and customer data have grown, a yearly periodic review is also reasonable. More important than the calendar is change: whenever the site has changed, the previous assumptions about security may have changed too."
+          },
+          "name": "How often should a penetration test be done?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It means the way in existed and now you have found it, before anyone used it. That is exactly the value of a penetration test. The next step is fixing that item and testing again. If there is a sign of real use, it is written separately and clearly in the report so you know what other work you need to do."
+          },
+          "name": "If a serious weakness is found in the report, does that mean my site has been hacked?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/penetration-test-explained/",
+          "name": "What is a penetration test? When does an online shop need one",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "A penetration test means a specialist attacks your site like an attacker, with your permission, so you can find the ways in before a hacker does. In this article you will read how a penetration test differs from an automated scan, when it is needed, and what its report should contain.",
+    "image": "https://dadmor.com/covers/cover-penetration-test-explained.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "What is a penetration test? When does an online shop need one | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/penetration-test-explained/"
+  },
+  "path": "en/articles/penetration-test-explained/index.html",
+  "title": "What is a penetration test? When does an online shop need one | dadmor"
+}

@@ -1,0 +1,413 @@
+{
+  "blocks": [
+    {
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">WhatsApp orders vs checkout</li></ol></nav>",
+      "t": "raw",
+      "tag": "nav"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<p class=\"art-cat\">Online sales</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<h1>Ordering on WhatsApp or paying on the website? Which is better for your shop</h1>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-hook\">The customer has seen the product on the website, seen the price too, but there is no buy button. Instead it says: message us on WhatsApp to order. They have come half the way and now have to explain all over again in chat what they want. Some people take that route, some close the page right there.</p>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "page-head container art-head",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-whatsapp-order-vs-site-checkout-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp logo beside a shop checkout counter\" width=\"600\" height=\"400\"></figure>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why shops move ordering to WhatsApp</a></li><li><a href=\"#sec-2\">The hidden cost of chat ordering: your time and human error</a></li><li><a href=\"#sec-3\">What website checkout solves, and what it does not</a></li><li><a href=\"#sec-4\">The right model for most shops: both, with clear roles</a></li><li><a href=\"#sec-5\">If you only have chat for now, do these few things today</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Ordering on WhatsApp works for getting started and for custom products, but when the number of orders rises, chat becomes a bottleneck: late replies, wrong addresses, and orders that get lost in the middle of messages.</li><li>Website checkout registers the order automatically, settles stock, amount, and address on the spot, and saves you from typing out every single order.</li><li>The best setup for most shops is not removing WhatsApp. The main purchase happens inside the website, and messaging stays for questions, advice, and follow up.</li></ol></aside>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Almost every shop that started on Instagram has lived through a period of chat ordering. The customer messages in direct messages or on WhatsApp, you send a photo and a price, take the address, give a card number, check the receipt, and write the order in a notebook or an Excel file. For ten orders a week, this method works. The problem starts when orders increase and you are still the one person who has to answer every message.",
+          "t": "p"
+        },
+        {
+          "html": "The right question is not whether WhatsApp is good or bad. The question is what each of these two routes does in your shop, and where it falls short.",
+          "t": "p"
+        }
+      ],
+      "class": "container art-lede",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why shops move ordering to WhatsApp</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The reasons are real and should not be underestimated. First, Iranian customers are used to chat and like to ask questions before buying: is this colour exactly like that? How long does delivery to our city take? Second, setting up website checkout takes work: a payment gateway, a trust symbol, and the pages a shop needs. Third, for products whose price is not fixed, like custom work or a service where the customer's need has to be understood first, chat really is necessary.",
+          "t": "p"
+        },
+        {
+          "html": "So if you take orders in chat today, you are not necessarily making a mistake. The issue arises when chat is the only way to buy, and a customer who is ready to pay right now is forced to wait for your reply.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The hidden cost of chat ordering: your time and human error</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The cost of chat ordering does not show on an invoice, but it takes from your time every day. Every order means several rounds of messages: choosing the product, stock, address, delivery cost, payment, and confirming the receipt. If you have twenty orders a day, a large part of your day is spent typing, not selling and not looking after new customers.",
+          "t": "p"
+        },
+        {
+          "html": "Errors come from the same place. An address written incompletely, an amount calculated wrongly, a product that has sold out but is still sold in chat. In chat ordering no system stops these errors, because the system is you.",
+          "t": "p"
+        },
+        {
+          "html": "There is another problem that is less visible: chat ordering gives you no clean data. At the end of the month you do not know which product sold most, how many people asked the price and did not buy, and where most customers came from. Everything is scattered inside a few hundred messages.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What website checkout solves, and what it does not</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "When buying happens inside the website, the customer chooses the product themselves, enters the address, and pays. The order is registered with all its details, stock goes down, and you only see the ready order. Working hours also lose their meaning: a customer can buy at eleven at night too, without waiting for you to wake up.",
+          "t": "p"
+        },
+        {
+          "html": "But website checkout does not solve everything. A customer who has a question will not buy if they cannot find a way to ask. Custom and expensive products also usually need a conversation before payment. That is why removing messaging from the shop completely is as much of a mistake as having chat alone.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<blockquote class=\"art-quote\">A customer who is ready to buy does not wait for a message reply. They either buy in that moment, or go to a shop that sells in that moment.</blockquote>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The right model for most shops: both, with clear roles</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "The setup that works for most small shops is simple: a buy and checkout button inside the website, and a message button for questions next to it. The confident customer buys without delay. The hesitant customer asks a question, then returns to the same product page and buys.",
+          "t": "p"
+        },
+        {
+          "html": "Three points matter in this setup. First, both routes should be visible on the product page, but the buy button should be the main route, not a small link in the corner of the page. Second, when a customer asks a question in chat, send the reply with a link to that same product so they return and buy on the website, rather than taking the order again in chat from scratch. Third, after payment, an automatic order confirmation message should go to the customer so they do not return to chat for reassurance.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">If you only have chat for now, do these few things today</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "If you do not yet have an online shop website, or your website checkout is not ready, these few simple things make chat ordering more bearable:",
+          "t": "p"
+        },
+        {
+          "items": [
+            "<strong>Have a ready made order form.</strong> Ask the customer to send their name, contact number, full address, and product in one message, not in ten separate messages.",
+            "<strong>Write your reply hours.</strong> In your bio and welcome message, make clear which hours you reply, so the customer is not left waiting indefinitely.",
+            "<strong>Register orders in a file the moment they arrive.</strong> Do not trust chat memory. One row per order, with payment and delivery status.",
+            "<strong>State the price and delivery cost clearly.</strong> Most chat back and forth is about these two questions. The sooner they are clear, the faster the order is closed."
+          ],
+          "ordered": true,
+          "t": "list"
+        },
+        {
+          "html": "These are temporary solutions. When the number of orders passes the point where answering chat holds back your main work, it is time to move buying to the website.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "t": "raw",
+          "tag": "div"
+        },
+        {
+          "html": "WhatsApp is excellent for conversation and, when sales rise, falls short for registering orders. Website checkout is the opposite: it registers orders flawlessly, but does not replace conversation. A healthy shop has both, with clear roles: buying on the website, questions in chat. If today all your orders pass through chat and eat up your time, the issue is not that you are not working hard enough, the issue is the sales setup.",
+          "t": "p"
+        }
+      ],
+      "class": "service-section container art-section",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Where do you start?",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "html": "If you do not know what features your shop needs, first define them with the dadmor <a href=\"/en/tools/estimator/\">project estimator</a>. Its output is a needs assessment sheet that shows what parts your project has. Then, in the written <a href=\"/en/articles/project-scope/\">Scope</a>, everything is fixed before work starts: pages, checkout, automatic messages, and delivery time. Our button says it plainly, first let us clarify the Scope.",
+          "t": "p"
+        },
+        {
+          "blocks": [
+            {
+              "class": "btn btn-primary",
+              "href": "/en/tools/estimator/",
+              "t": "cta",
+              "text": "Project estimator"
+            },
+            {
+              "class": "btn btn-ghost",
+              "href": "/en/services/website-building/",
+              "t": "cta",
+              "text": "Website building service"
+            }
+          ],
+          "class": "btn-row",
+          "t": "group"
+        }
+      ],
+      "class": "service-cta container",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "Frequently asked questions",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>My customers only buy on WhatsApp, what use is a website to me?</h3><p>Customers buy on WhatsApp because you have not put another route in front of them. When the product page and checkout are ready, some of those same customers buy without sending a message, and your time is freed for customers who really do have questions. Messaging is not removed, it just comes out from under the burden of registering orders.</p></div><div class=\"art-faq-item\"><h3>What is needed for website checkout?</h3><p>A payment gateway, an electronic trust symbol, and the basic shop pages such as return terms and contact information. The order of getting these and preparing them is part of setting up the shop, and in the project Scope it is clear from the start who is responsible for each one.</p></div><div class=\"art-faq-item\"><h3>My product is custom and has no fixed price, is website checkout still needed?</h3><p>For a custom product, conversation before buying is necessary and chat has the main role. But even there, the fixed part of the work, such as a deposit or a starting fee, can be paid on the website so the order is officially registered and does not get lost in the middle of messages.</p></div><div class=\"art-faq-item\"><h3>How do I know it is time to move ordering from chat to the website?</h3><p>There are three clear signs: replying to messages takes more than a few hours, wrong or lost orders happen, and at the end of the month you do not know exactly what you have sold. Any one of these means chat is working beyond its capacity.</p></div></div>",
+          "t": "raw",
+          "tag": "div"
+        }
+      ],
+      "class": "service-section container art-section art-faq",
+      "t": "group"
+    },
+    {
+      "blocks": [
+        {
+          "html": "More articles",
+          "level": 2,
+          "t": "heading"
+        },
+        {
+          "items": [
+            {
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-customers-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-customers-to-website-card.webp\" alt=\"Article cover: a phone and a footprint path to a shop with shopping bags\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After your site launches</span><h3 class=\"art-card-title\">How do I bring my Instagram customers to my website?</h3><span class=\"art-card-excerpt\">Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website step by step, without losing followers, and why selling on the site is easier for both sides.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/abandoned-cart/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cart-card.webp\" alt=\"Article cover: an open shop door and a shopping cart with a gift\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I win back abandoned carts?</h3><span class=\"art-card-excerpt\">Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>11 min read</span></span></span></a>"
+            }
+          ],
+          "t": "cards"
+        }
+      ],
+      "class": "container art-related",
+      "t": "group"
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/whatsapp-order-vs-site-checkout/",
+  "description": "Many shops send customers from the website to WhatsApp to take the order there. In this article you will read where this method works, where it loses sales, and how to set up website checkout alongside messaging so customers do not slip away.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/whatsapp-order-vs-site-checkout/",
+    "fa": "https://dadmor.com/articles/whatsapp-order-vs-site-checkout/",
+    "x-default": "https://dadmor.com/articles/whatsapp-order-vs-site-checkout/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "description": "Many shops send customers from the website to WhatsApp to take the order there. In this article you will read where this method works, where it loses sales, and how to set up website checkout alongside messaging so customers do not slip away.",
+      "headline": "Ordering on WhatsApp or paying on the website? Which is better for your shop",
+      "image": "https://dadmor.com/covers/cover-whatsapp-order-vs-site-checkout.png",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/whatsapp-order-vs-site-checkout/",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        },
+        "name": "dadmor"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Customers buy on WhatsApp because you have not put another route in front of them. When the product page and checkout are ready, some of those same customers buy without sending a message, and your time is freed for customers who really do have questions. Messaging is not removed, it just comes out from under the burden of registering orders."
+          },
+          "name": "My customers only buy on WhatsApp, what use is a website to me?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A payment gateway, an electronic trust symbol, and the basic shop pages such as return terms and contact information. The order of getting these and preparing them is part of setting up the shop, and in the project Scope it is clear from the start who is responsible for each one."
+          },
+          "name": "What is needed for website checkout?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a custom product, conversation before buying is necessary and chat has the main role. But even there, the fixed part of the work, such as a deposit or a starting fee, can be paid on the website so the order is officially registered and does not get lost in the middle of messages."
+          },
+          "name": "My product is custom and has no fixed price, is website checkout still needed?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are three clear signs: replying to messages takes more than a few hours, wrong or lost orders happen, and at the end of the month you do not know exactly what you have sold. Any one of these means chat is working beyond its capacity."
+          },
+          "name": "How do I know it is time to move ordering from chat to the website?"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/",
+          "name": "Articles",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://dadmor.com/en/articles/whatsapp-order-vs-site-checkout/",
+          "name": "Ordering on WhatsApp or paying on the website? Which is better for your shop",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Many shops send customers from the website to WhatsApp to take the order there. In this article you will read where this method works, where it loses sales, and how to set up website checkout alongside messaging so customers do not slip away.",
+    "image": "https://dadmor.com/covers/cover-whatsapp-order-vs-site-checkout.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Ordering on WhatsApp or paying on the website? Which is better for your shop | dadmor",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/whatsapp-order-vs-site-checkout/"
+  },
+  "path": "en/articles/whatsapp-order-vs-site-checkout/index.html",
+  "title": "Ordering on WhatsApp or paying on the website? Which is better for your shop | dadmor"
+}
