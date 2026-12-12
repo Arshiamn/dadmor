@@ -41,8 +41,8 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         }
       },
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/shop-content-that-sells/"
     },
@@ -141,7 +141,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-meta-row\"><span>7 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
+          "html": "<p class=\"art-meta-row\"><span>12 December 2026</span><span aria-hidden=\"true\">·</span><span>10 min read</span><span aria-hidden=\"true\">·</span><span>The dadmor team</span></p>",
           "class": "",
           "tag": "div"
         }
@@ -153,7 +153,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a shop counter with products and a notebook being written in\" width=\"600\" height=\"400\"></figure>",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank sheet and a pink shopping bag\" width=\"600\" height=\"400\"></figure>",
           "class": "",
           "tag": "div"
         }
@@ -432,7 +432,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a shop with a glowing location pin on a city map and a magnifying glass\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your city looks for your work, let them find you: a complete profile, the same details everywhere, local pages and customer reviews.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }
