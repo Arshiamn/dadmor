@@ -4633,3 +4633,73 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   order: 3;
   flex-basis: 100%;
 }
+
+/* Audit pack 2 (owner approved 2026-12-13): readable measure, tighter
+   inner page heads, darker small green text in light, distinct
+   in-text links. Hero, headings, cards, copy and prices untouched. */
+
+/* 1. Body paragraphs at a readable 68ch on desktop. Headings, hero,
+   cards and mobile are excluded by scope. */
+@media (min-width: 768px) {
+  main section:not(.hero) p,
+  main article p,
+  .faq-a p,
+  .dissolve-accordion-content p {
+    max-width: var(--measure);
+  }
+  main section .card p,
+  main article .card p {
+    max-width: none;
+  }
+}
+
+/* 2. Inner pages: less empty space above the page title
+   (was 48px top / 32px bottom, now 24px / 20px). Home hero excluded
+   because it has no .page-head. */
+.page-head {
+  padding-block: var(--space-5) 20px;
+}
+.breadcrumb {
+  padding-block: var(--space-3) 0;
+}
+
+/* 3. Small green text in light mode: #1E5B47 measured 4.57:1 on the
+   greige ground, right at the AA edge. The text token darkens to
+   #17493A (5.89:1 on #CFC2BA, 6.75:1 on #DAD0C8); the lion eyes and
+   large green graphics keep their own tokens. */
+:root {
+  --color-live-text: var(--color-live);
+}
+:root[data-theme="light"] {
+  --color-live-text: #17493a;
+}
+.estimator-page .estimator-brief-card > .tool-hint,
+.home-faq h2,
+.dadmor-faq .dissolve-accordion-item[data-state="open"] .dissolve-accordion-chevron {
+  color: var(--color-live-text);
+}
+
+/* 4. In-text links stand apart from body copy in both modes:
+   brighter violet on dark (9.28:1 on #0B0A14, was 6.23:1), deeper
+   plum on light (6.38:1 on #CFC2BA, was 4.93:1), semibold with a
+   clear underline. Navigation, buttons and cards keep their styles. */
+:root {
+  --color-link: #b7a6ff;
+}
+:root[data-theme="light"] {
+  --color-link: #4a344e;
+}
+main p a,
+.faq-a a,
+.dissolve-accordion-content a {
+  color: var(--color-link);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+main p a:hover,
+.faq-a a:hover,
+.dissolve-accordion-content a:hover {
+  text-decoration-thickness: 2.5px;
+}
