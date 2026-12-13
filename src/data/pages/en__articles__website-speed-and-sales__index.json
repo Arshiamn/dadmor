@@ -15,7 +15,7 @@
     "title": "Why website speed matters for sales, and what makes your site slow | dadmor",
     "description": "Website speed affects sales directly: a mobile customer will not wait for a slow page. The most common causes of a slow shop site, how to measure speed with your own phone, and the right order to fix it.",
     "url": "https://dadmor.com/en/articles/website-speed-and-sales/",
-    "image": "https://dadmor.com/covers/cover-speed.png",
+    "image": "https://dadmor.com/covers/cover-speed.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Why website speed matters for sales, and what makes your site slow",
-      "image": "https://dadmor.com/covers/cover-speed.png",
+      "image": "https://dadmor.com/covers/cover-speed.jpg",
       "description": "Website speed affects sales directly: a mobile customer will not wait for a slow page. The most common causes of a slow shop site, how to measure speed with your own phone, and the right order to fix it.",
       "author": {
         "@type": "Organization",

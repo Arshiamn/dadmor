@@ -15,7 +15,7 @@
     "title": "I want to start an online shop. Where do I begin? | dadmor",
     "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
     "url": "https://dadmor.com/en/articles/start-online-shop/",
-    "image": "https://dadmor.com/covers/cover-start-online-shop.png",
+    "image": "https://dadmor.com/covers/cover-start-online-shop.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "I want to start an online shop. Where do I begin?",
-      "image": "https://dadmor.com/covers/cover-start-online-shop.png",
+      "image": "https://dadmor.com/covers/cover-start-online-shop.jpg",
       "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
       "author": {
         "@type": "Organization",

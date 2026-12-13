@@ -232,6 +232,13 @@ export default function Estimator({ lang }: { lang: Lang }) {
       <legend>
         <span className="estimator-step-title">{legend}</span>
         {step === 1 && <span className="estimator-required" aria-hidden="true">*</span>}
+        {step !== undefined && (
+          <span className="estimator-step-progress">
+            {lang === 'fa'
+              ? `مرحله ${'۰۱۲۳۴۵۶۷۸۹'[step]} از ۷`
+              : `Step ${step} of 7`}
+          </span>
+        )}
       </legend>
       {children}
     </fieldset>

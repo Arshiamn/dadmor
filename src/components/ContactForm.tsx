@@ -19,7 +19,7 @@ const COPY = {
     privacyHref: '/privacy/', channelLegend: 'راه ترجیحی برای پاسخ (اختیاری)',
     channels: [{ value: 'email', label: 'ایمیل' }, { value: 'whatsapp', label: 'واتس اپ' }, { value: 'telegram', label: 'تلگرام' }, { value: 'instagram', label: 'اینستاگرام' }],
     services: ['طراحی وب سایت', 'UI/UX', 'فروشگاه آنلاین', 'توسعه اپلیکیشن', 'ایجنت هوش مصنوعی', 'امنیت', 'نگهداری', 'هنوز مطمئن نیستم'],
-    submit: 'فرستادن پیام', sending: 'در حال فرستادن...', summary: 'لطفاً این موارد را اصلاح کنید:',
+    submit: 'فرستادن پیام', nextStep: 'فرم کوتاه است. در یک روز کاری جواب می دهیم و قدم بعد را همان جا روشن می کنیم.', sending: 'در حال فرستادن...', summary: 'لطفاً این موارد را اصلاح کنید:',
     errName: 'لطفاً نام تان را بنویسید.', errContact: 'ایمیل معتبر یا شماره موبایل وارد کنید.',
     errService: 'یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».', errMessage: 'لطفاً پیام تان را بنویسید.',
     successH: 'درخواست تان رسید.', successP: 'در یک روز کاری پاسخ می دهیم.',
@@ -35,7 +35,7 @@ const COPY = {
     privacyHref: '/en/privacy/', channelLegend: 'Preferred reply channel (optional)',
     channels: [{ value: 'email', label: 'Email' }, { value: 'whatsapp', label: 'WhatsApp' }, { value: 'telegram', label: 'Telegram' }, { value: 'instagram', label: 'Instagram' }],
     services: ['Website design', 'UI/UX', 'Online shop', 'App development', 'AI agent', 'Security', 'Maintenance', 'Not sure yet'],
-    submit: 'Send message', sending: 'Sending...', summary: 'Please fix the following:',
+    submit: 'Send message', nextStep: 'The form is short. We reply within one working day and make the next step clear right there.', sending: 'Sending...', summary: 'Please fix the following:',
     errName: 'Please enter your name.', errContact: 'Enter a valid email address or mobile number.',
     errService: 'Choose a service, or "Not sure yet".', errMessage: 'Please write your message.',
     successH: 'Your request has arrived.', successP: 'We reply within one working day.',
@@ -162,6 +162,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
         </label>)}
       </fieldset>
       <button className="btn btn-primary" type="submit" disabled={sending}>{sending ? T.sending : T.submit}</button>
+      <p className="field-hint">{T.nextStep}</p>
       <p className="field-hint"><Link to={T.privacyHref}>{T.privacy}</Link></p>
     </form>
   )
