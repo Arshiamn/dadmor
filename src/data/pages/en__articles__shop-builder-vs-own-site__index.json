@@ -15,7 +15,7 @@
     "title": "Shop builder or own website? Rented stall or your own shop",
     "description": "Shop builder or your own website? Monthly rent and mall rules against a one time cost and ownership: what a builder sells, when it is right, and when to switch.",
     "url": "https://dadmor.com/en/articles/shop-builder-vs-own-site/",
-    "image": "https://dadmor.com/covers/cover-builder.png",
+    "image": "https://dadmor.com/covers/cover-builder.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Shop builder or your own website? A stall in someone else’s mall, or a shop with your name on it",
-      "image": "https://dadmor.com/covers/cover-builder.png",
+      "image": "https://dadmor.com/covers/cover-builder.jpg",
       "description": "Shop builder or your own website? Monthly rent and mall rules against a one time cost and ownership: what a builder sells, when it is right, and when to switch.",
       "author": {
         "@type": "Organization",

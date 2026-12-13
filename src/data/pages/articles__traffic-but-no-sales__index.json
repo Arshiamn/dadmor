@@ -15,7 +15,7 @@
     "title": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
     "description": "سایتتان بازدید دارد ولی فروش نه؟ هفت جا را به ترتیب چک کنید: اعتماد در ده ثانیه اول، جواب های صفحه محصول، صندوق روی گوشی ارزان، سرعت و پیگیری سبد رها شده.",
     "url": "https://dadmor.com/articles/traffic-but-no-sales/",
-    "image": "https://dadmor.com/covers/cover-nosales.png",
+    "image": "https://dadmor.com/covers/cover-nosales.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن",
-      "image": "https://dadmor.com/covers/cover-nosales.png",
+      "image": "https://dadmor.com/covers/cover-nosales.jpg",
       "description": "سایتتان بازدید دارد ولی فروش نه؟ هفت جا را به ترتیب چک کنید: اعتماد در ده ثانیه اول، جواب های صفحه محصول، صندوق روی گوشی ارزان، سرعت و پیگیری سبد رها شده.",
       "author": {
         "@type": "Organization",

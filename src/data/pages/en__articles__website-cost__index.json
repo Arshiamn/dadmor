@@ -15,7 +15,7 @@
     "title": "How much does a website cost? An honest price anatomy | dadmor",
     "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
     "url": "https://dadmor.com/en/articles/website-cost/",
-    "image": "https://dadmor.com/covers/cover-cost.png",
+    "image": "https://dadmor.com/covers/cover-cost.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How much does a website cost? An honest anatomy of the price",
-      "image": "https://dadmor.com/covers/cover-cost.png",
+      "image": "https://dadmor.com/covers/cover-cost.jpg",
       "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
       "author": {
         "@type": "Organization",

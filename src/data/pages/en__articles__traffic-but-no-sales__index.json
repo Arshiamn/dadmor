@@ -15,7 +15,7 @@
     "title": "Traffic but no sales? Check these seven places, in order",
     "description": "Traffic but no sales? Check seven places in order: trust in the first ten seconds, product page answers, checkout on a cheap phone, speed, and cart follow up.",
     "url": "https://dadmor.com/en/articles/traffic-but-no-sales/",
-    "image": "https://dadmor.com/covers/cover-nosales.png",
+    "image": "https://dadmor.com/covers/cover-nosales.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Traffic but no sales? Check these seven places, in order",
-      "image": "https://dadmor.com/covers/cover-nosales.png",
+      "image": "https://dadmor.com/covers/cover-nosales.jpg",
       "description": "Traffic but no sales? Check seven places in order: trust in the first ten seconds, product page answers, checkout on a cheap phone, speed, and cart follow up.",
       "author": {
         "@type": "Organization",

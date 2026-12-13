@@ -15,7 +15,7 @@
     "title": "صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد | dadmor",
     "description": "مشتری وارد صفحه محصول می شود و در چند ثانیه تصمیم می گیرد بماند یا برود. این مقاله می گوید عکس، عنوان، توضیح، قیمت و دکمه خرید چطور باید کنار هم باشند تا صفحه محصول فروشگاهتان واقعا بفروشد.",
     "url": "https://dadmor.com/articles/product-page-that-sells/",
-    "image": "https://dadmor.com/covers/cover-product-page.png",
+    "image": "https://dadmor.com/covers/cover-product-page.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد",
-      "image": "https://dadmor.com/covers/cover-product-page.png",
+      "image": "https://dadmor.com/covers/cover-product-page.jpg",
       "description": "مشتری وارد صفحه محصول می شود و در چند ثانیه تصمیم می گیرد بماند یا برود. این مقاله می گوید عکس، عنوان، توضیح، قیمت و دکمه خرید چطور باید کنار هم باشند تا صفحه محصول فروشگاهتان واقعا بفروشد.",
       "author": {
         "@type": "Organization",
