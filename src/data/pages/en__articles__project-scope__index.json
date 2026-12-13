@@ -15,7 +15,7 @@
     "title": "What is a project scope? dadmor's real template, free",
     "description": "What is a project scope? The paper that fixes everything before a website is built. dadmor publishes its template in full: ten sections and a filled example.",
     "url": "https://dadmor.com/en/articles/project-scope/",
-    "image": "https://dadmor.com/covers/cover-scope.png",
+    "image": "https://dadmor.com/covers/cover-scope.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What is a project scope? Take dadmor’s real template, free",
-      "image": "https://dadmor.com/covers/cover-scope.png",
+      "image": "https://dadmor.com/covers/cover-scope.jpg",
       "description": "What is a project scope? The paper that fixes everything before a website is built. dadmor publishes its template in full: ten sections and a filled example.",
       "author": {
         "@type": "Organization",

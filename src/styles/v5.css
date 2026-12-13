@@ -4601,3 +4601,35 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   background: linear-gradient(90deg, transparent, rgba(92, 68, 96, 0.45) 50%, transparent);
   box-shadow: 0 0 12px 1px rgba(92, 68, 96, 0.25);
 }
+
+/* Audit quick win A10 (2026-12-13): every mobile header control gets a
+   44px touch target. Language links were ~32px wide and the menu
+   button dropped to 40px under 380px. */
+.lang-switch a {
+  min-width: 44px;
+  justify-content: center;
+}
+@media (max-width: 379.98px) {
+  .menu-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+/* Audit quick win A21 (2026-12-13): textual step indicator inside each
+   estimator legend, small and muted under the centered question title. */
+.estimator-step-progress {
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-size: var(--text-small);
+  color: var(--color-muted-foreground);
+  margin-block-start: var(--space-1);
+}
+.estimator-page .estimator-step legend {
+  flex-wrap: wrap;
+  row-gap: var(--space-1);
+}
+.estimator-page .estimator-step-progress {
+  order: 3;
+  flex-basis: 100%;
+}

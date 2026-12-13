@@ -15,7 +15,7 @@
     "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاهتان به سایت نیاز دارد",
     "description": "صبحی که پیج فروشگاهتان نباشد، چه می شود؟ پیج چه چیزی را اجاره می دهد و سایت چه چیزی را مال شما می کند، و چه زمانی همان پیج به تنهایی کافی است. راهنمای بی پرده دادمور.",
     "url": "https://dadmor.com/articles/instagram-vs-website/",
-    "image": "https://dadmor.com/covers/cover-instagram.png",
+    "image": "https://dadmor.com/covers/cover-instagram.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد",
-      "image": "https://dadmor.com/covers/cover-instagram.png",
+      "image": "https://dadmor.com/covers/cover-instagram.jpg",
       "description": "صبحی که پیج فروشگاهتان نباشد، چه می شود؟ پیج چه چیزی را اجاره می دهد و سایت چه چیزی را مال شما می کند، و چه زمانی همان پیج به تنهایی کافی است. راهنمای بی پرده دادمور.",
       "author": {
         "@type": "Organization",

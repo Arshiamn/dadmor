@@ -15,7 +15,7 @@
     "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
     "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
     "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
-    "image": "https://dadmor.com/covers/cover-torob.png",
+    "image": "https://dadmor.com/covers/cover-torob.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How do I connect my shop to Torob? From requirements to live products",
-      "image": "https://dadmor.com/covers/cover-torob.png",
+      "image": "https://dadmor.com/covers/cover-torob.jpg",
       "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
       "author": {
         "@type": "Organization",

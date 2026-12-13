@@ -15,7 +15,7 @@
     "title": "Your shop page got hacked? Do these things first | dadmor",
     "description": "Shop page hacked? How to get it back through Meta’s official path, the recovery scammers to avoid, and prevention that works: two factor and backup codes.",
     "url": "https://dadmor.com/en/articles/instagram-hacked/",
-    "image": "https://dadmor.com/covers/cover-hacked.png",
+    "image": "https://dadmor.com/covers/cover-hacked.jpg",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Your shop page got hacked? Do these things first",
-      "image": "https://dadmor.com/covers/cover-hacked.png",
+      "image": "https://dadmor.com/covers/cover-hacked.jpg",
       "description": "Shop page hacked? How to get it back through Meta’s official path, the recovery scammers to avoid, and prevention that works: two factor and backup codes.",
       "author": {
         "@type": "Organization",
