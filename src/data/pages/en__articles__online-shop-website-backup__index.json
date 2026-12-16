@@ -1,0 +1,570 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online shop website backup</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Website security</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>Online shop website backup: what to copy, how often, and where to keep it</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\">An online shop website backup is complete only when files, database, uploaded images, and settings are copied together at one clear point in time, with one copy kept outside the main host. Files alone do not hold orders, and a database alone does not bring back the theme and product images in full.</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>16 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-online-shop-website-backup-card.webp\" alt=\"Article cover: clay archive boxes and a clay hard drive beside an order parcel\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a complete online shop website backup actually includes</a></li><li><a href=\"#sec-2\">Why orders live apart from files, and what losing a few hours of orders means</a></li><li><a href=\"#sec-3\">How often to back up: a schedule by orders per day</a></li><li><a href=\"#sec-4\">The 3-2-1 rule in plain words: where to keep copies</a></li><li><a href=\"#sec-5\">A step by step restore test, before the day you need it</a></li><li><a href=\"#sec-6\">Common backup mistakes shop owners make</a></li><li><a href=\"#sec-7\">Wrap up and next step</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Summary: A full backup means files plus database plus uploads and configuration.</li><li>Orders are the sensitive part, because money, customer addresses, and stock are tied to them.</li><li>More daily orders means a shorter backup interval.</li><li>The 3-2-1 rule means three copies, on two types of storage, with one copy away from the main location.</li></ol></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "An online shop website backup is complete only when files, database, uploaded images, and settings are copied together at one clear point in time, with one copy kept outside the main host. Files alone do not hold orders, and a database alone does not bring back the theme and product images in full. Set the interval by daily order volume and test the restore on a separate environment. A backup reduces loss. It does not make a site invulnerable."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a complete online shop website backup actually includes</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Many shop owners picture a backup as one zip file of the site. That picture is incomplete, because the parts of a shop live in different places. If one part is missing, restore day gives you a half working shop."
+        },
+        {
+          "t": "p",
+          "html": "The first part is the site files. The theme, plugins or modules, custom code, and system files sit here. These files build the look and behaviour of the shop. Without them, even with a healthy database, the shop does not return to its previous form and has to be installed and configured again."
+        },
+        {
+          "t": "p",
+          "html": "The second part is the database. Products, prices, categories, customers, orders, discount codes, payment and shipping settings, and page text are mostly stored in the database. The database usually lives outside the site files folder. That is why downloading the site folder does not, by itself, copy the database. The WordPress documentation makes the same point clearly: a full restore needs both files and database, and the two should be treated as one set taken at about the same time."
+        },
+        {
+          "t": "p",
+          "html": "The third part is uploaded files: product photos, videos, downloadable files, and documents from the admin panel. The fourth part is settings: the database connection, payment gateway keys, and SMS or email settings. They are small, but missing them means hours of reconfiguration while the shop is down."
+        },
+        {
+          "t": "p",
+          "html": "So an online shop website backup means a set, not a single file:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Theme, plugin, and custom code files",
+            "A full database export from the same time window",
+            "The uploads folder with product images and files",
+            "Important settings and configuration files",
+            "A short note of versions and the backup date, so restore day does not become guesswork about which version matches which"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Files and database should come from close moments in time. If the database is from today and the files are from two months ago, a plugin that orders depend on may be missing or in a different version. A matched set makes the restore predictable."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why orders live apart from files, and what losing a few hours of orders means</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Shop files usually change slowly. You do not edit the theme every day, and product images are added now and then. Orders are alive. Every new order is a fresh record in the database, a payment, an address, a stock decrease, and a shipping status. That is why the backup interval for a shop should not be set by theme changes. It should be set by order speed."
+        },
+        {
+          "t": "p",
+          "html": "Now imagine your last backup is from last night and the site is lost at noon today. You restore from last night and the shop looks healthy. But the orders from morning to noon are not in the restored copy. What does that mean in practice?"
+        },
+        {
+          "t": "p",
+          "html": "First, money is paid but the order is invisible. The customer has paid, holds a receipt, and waits for delivery, while your panel shows nothing. You have to find the order by hand from the payment gateway, messages, and calls. For a few orders that may be doable. For dozens of orders it means a full day of manual work with real room for error."
+        },
+        {
+          "t": "p",
+          "html": "Second, the delivery address and details are gone. Even if you find the amount in the gateway, the exact address, postal code, phone number, and customer note lived in that order record. Calling every customer to ask for the address again takes time and costs trust."
+        },
+        {
+          "t": "p",
+          "html": "Third, stock levels break. An item sold in the morning still shows as available in the restored copy. The next buyer orders the same item while the shelf is empty. The result is a cancelled order, a refund, and an unhappy customer. If you also sell through social media or marketplaces, this mismatch shows up even faster."
+        },
+        {
+          "t": "p",
+          "html": "Fourth, tracking codes and shipping status disappear. A parcel already sent shows as still being prepared, or does not show at all. The customer messages you, support does not know what to answer, and you rebuild the status from the courier and from paper or message receipts."
+        },
+        {
+          "t": "p",
+          "html": "The right question is not whether you have a backup. It is how many hours of orders you would lose if the site went down right now, and whether you can bear that. That question sets the interval. If losing one hour of orders is a serious problem, a daily backup is too late."
+        },
+        {
+          "t": "p",
+          "html": "Protecting customer data is not only about backups, and panel access matters too. We cover that side in <a href=\"/en/articles/site-security-customer-data/\">website security and customer data</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How often to back up: a schedule by orders per day</h2>"
+        },
+        {
+          "t": "p",
+          "html": "There is no single rule for every shop. A shop taking two orders a day and a shop taking two hundred orders a day do not need the same plan. The table below is a practical starting recommendation, not a universal law. Adapt it to your shop: margin, team size, sales season, and how long rebuilding a few orders by hand would take you."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Orders per day</th><th>Database backup</th><th>Full backup</th><th>Keep</th></tr></thead><tbody><tr><td>Fewer than 5</td><td>Daily</td><td>Weekly and before important changes</td><td>14 daily and 4 weekly copies</td></tr><tr><td>5 to 30</td><td>Every 12 hours</td><td>Daily or every two days</td><td>At least 14 days</td></tr><tr><td>30 to 100</td><td>Every 4 to 6 hours</td><td>Daily</td><td>14 to 30 days</td></tr><tr><td>More than 100</td><td>Every 1 to 2 hours</td><td>Daily</td><td>At least 30 days and monthly copies</td></tr></tbody></table>"
+        },
+        {
+          "t": "p",
+          "html": "A database backup is lighter than a full backup and can run more often. Orders live in the database, so that part must stay fresh. Files and images change more slowly, unless you add products and photos every day."
+        },
+        {
+          "t": "p",
+          "html": "Run the full backup in a quiet sales hour so the site does not slow down at peak time. Light database backups through the day put less pressure on the site."
+        },
+        {
+          "t": "p",
+          "html": "Third, take a separate manual backup before any important change. A theme update, a new plugin, a payment gateway change, a host move, and bulk price edits are all moments when one clean copy from before the change saves you from a large problem. Keep that copy apart from the automatic cycle so later copies do not write over it."
+        },
+        {
+          "t": "p",
+          "html": "Fourth, keep copies longer than you first think. If a problem enters the site today and you notice it a week later, yesterday backup holds the same problem. CISA guidance for businesses stresses being able to roll data back at least seven days. For a shop, keeping a few weeks of copies and a few monthly copies costs little storage and makes a large difference on the bad day."
+        },
+        {
+          "t": "p",
+          "html": "In busy seasons and campaigns, shorten the interval, because orders are many and tolerance for losing them is low. Return to the normal plan after the campaign."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The 3-2-1 rule in plain words: where to keep copies</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The 3-2-1 rule is an old, simple rule for keeping copies, and CISA recommends it for businesses. Three means keep three copies of important data: the live copy on the site and two backups. Two means the copies sit on two different types of storage, for example the host and a separate cloud space, or an external drive and cloud storage. One means one copy lives away from the main location, away from the same server and the same account."
+        },
+        {
+          "t": "p",
+          "html": "The rule exists for days when one failure takes every copy together: the host fails and the backup was on the same host, or a human error replaces the healthy copy with a broken one."
+        },
+        {
+          "t": "p",
+          "html": "For a small shop, the live copy is on the site. The second copy goes automatically to cloud storage separate from the host, under a separate account and password. The third copy is kept weekly or monthly on an external drive or separate space, not connected to the site. That offline copy earns its value against accidental deletion and attacks that hunt for reachable backups."
+        },
+        {
+          "t": "p",
+          "html": "A backup on the same host does not count as a backup, because if the host or account is lost, that copy is gone too. Limit access to copies, because a backup file means orders and customer details. A strong password and two factor sign in for the cloud account are part of the plan. We explain that side in <a href=\"/en/articles/admin-password-two-factor/\">admin password and two factor sign in</a>."
+        },
+        {
+          "t": "p",
+          "html": "Encrypt the copies, especially the one outside the host. If the storage or drive falls into the wrong hands, a readable file means customer data ready for misuse. Keep the encryption password apart from the copy itself."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">A step by step restore test, before the day you need it</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Taking backups is half the work. The other half is proving that a copy actually comes back. Both CISA and NIST guidance stand on this point: backups must be tested, not only taken. A restore test means bringing one copy back in an environment separate from the live site, then checking the shop as a customer and as an admin."
+        },
+        {
+          "t": "p",
+          "html": "Do this step by step on a calm day, not in the middle of an incident:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "Build a separate test environment, such as a subdomain, a separate host, or your own computer. The live site must stay untouched.",
+            "Choose the newest full copy, from the same plan that runs every day.",
+            "Restore the files and database and note the start and finish times.",
+            "Open the home page, a product, the cart, and checkout. Images and prices should be correct.",
+            "In the admin panel, compare latest orders, customers, and best seller stock with the live site.",
+            "Take a test order to the payment step and check the gateway and messages carefully.",
+            "Write down the date, copy used, restore time, and problems seen.",
+            "Close the test environment or limit its access, because it holds real customer data."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "For an active shop, a monthly test is a practical rhythm, with a separate test after any large change to the theme, core plugins, or host. A test that never happens means incident day becomes your first test."
+        },
+        {
+          "t": "p",
+          "html": "Make two numbers clear: how much data you can afford to lose, and how long the shop can stay down. If the test restore took six hours and your tolerance is two, the plan works on paper and not in practice."
+        },
+        {
+          "t": "p",
+          "html": "Know the signs of trouble too. Our article on <a href=\"/en/articles/how-to-know-site-hacked/\">how to tell if a site has been hacked</a> is for that moment, because restoring a healthy copy only helps when you know where the problem started."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Common backup mistakes shop owners make</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The first mistake is relying fully on host backups. Their interval, retention, and restore speed are not yours to set. A host backup is a good extra layer, but it should not be the whole plan. Ask for its terms in writing and keep the answer."
+        },
+        {
+          "t": "p",
+          "html": "The second mistake is backing up files only. The site folder is downloaded, but orders were in the database and were never copied. The reverse also happens: only the database is taken, and images and theme are left behind."
+        },
+        {
+          "t": "p",
+          "html": "The third mistake is not noticing when automatic backups stop. The tool is set up, then quietly stops because storage filled, a subscription ended, or a password changed. Turn on success and failure alerts and check the newest copy and its size weekly."
+        },
+        {
+          "t": "p",
+          "html": "The fourth mistake is keeping copies for too short a time. With only the last three copies, a problem that entered a week ago sits in all three. Weekly and monthly copies keep the road back open."
+        },
+        {
+          "t": "p",
+          "html": "The fifth mistake is a backup with no return plan. On incident day nobody knows where the storage password is, which copy is healthy, or how to inform customers. Write a simple sheet: where copies are, who holds access, and the restore steps in order. Keep it outside the site."
+        },
+        {
+          "t": "p",
+          "html": "The sixth mistake is treating backup as security. A backup reduces loss, but it does not stop an attacker entering or data leaking. Updates, strong passwords, and regular maintenance are separate work. We explain that rhythm in <a href=\"/en/articles/website-maintenance-support/\">website maintenance and support</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Wrap up and next step</h2>"
+        },
+        {
+          "t": "p",
+          "html": "A backup plan is built from three decisions: what gets copied, how often, and where it is kept. Put a monthly restore test on top, and the plan moves from guesswork to confidence."
+        },
+        {
+          "t": "p",
+          "html": "If you want this plan built for your shop with a clear scope of work, use the project estimator for a tailored estimate, so the proposal is specific to your shop. Maintenance and security sit beside the backup, so the road back and prevention are covered together."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "CISA, Back Up Business Data: <a href=\"https://www.cisa.gov/back-business-data\" target=\"_blank\" rel=\"noreferrer noopener\">https://www.cisa.gov/back-business-data</a>",
+            "WordPress.org, Backups, Advanced Administration Handbook: <a href=\"https://developer.wordpress.org/advanced-administration/security/backup\" target=\"_blank\" rel=\"noreferrer noopener\">https://developer.wordpress.org/advanced-administration/security/backup</a>",
+            "NIST NCCoE, Protecting Data From Ransomware and Other Data Loss Events: <a href=\"https://www.nccoe.nist.gov/sites/default/files/library/supplemental-files/msp-protecting-data-extended.pdf\" target=\"_blank\" rel=\"noreferrer noopener\">https://www.nccoe.nist.gov/sites/default/files/library/supplemental-files/msp-protecting-data-extended.pdf</a>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Set the backup plan before the bad day"
+        },
+        {
+          "t": "p",
+          "html": "Use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> for a tailored estimate. Its output is a needs sheet, and after that a specific proposal and a specific price are given on the basis of that scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clear the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website maintenance and support",
+              "href": "/en/articles/website-maintenance-support/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/site-security-customer-data/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How does customer data stay safe on your website?</h3><span class=\"art-card-excerpt\">Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-maintenance-support/\"><span class=\"art-card-media\"><img src=\"/covers/cover-support-card.webp\" alt=\"Article cover: a small shop with a smiling wrench and a checklist clipboard with a green checkmark\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After your site launches</span><h3 class=\"art-card-title\">What does website support include? And how do you know it got done</h3><span class=\"art-card-excerpt\">You took delivery of your site and pay for support every month, but you do not know exactly what work should be done. This article lists the fixed support tasks, draws the line between support and new work, and shows how a simple report lets you check it got done.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is a host backup enough for a shop?</h3><p>Not on its own. You do not set its interval, retention, or restore method. A shop needs an independent plan with a copy outside the host and a restore test.</p></div><div class=\"art-faq-item\"><h3>How often should we back up the shop?</h3><p>It depends on daily order volume. A low order shop starts well with daily database backups, and the interval should move to a few hours as orders grow. The table here is a starting point.</p></div><div class=\"art-faq-item\"><h3>Where should we keep backups so they stay safe?</h3><p>Keep at least one copy outside the host, in separate storage with a separate password and two factor sign in. Keep one offline copy, encrypt copies, and limit access.</p></div><div class=\"art-faq-item\"><h3>If the site is hacked, is restoring a backup enough?</h3><p>No. The entry path and start time must be clear first, or the restored copy leaves the same door open. Restore a copy from before the problem and change passwords and access.</p></div><div class=\"art-faq-item\"><h3>How often should we run a restore test?</h3><p>Monthly for an active shop, plus a separate test after theme, core plugin, gateway, or host changes. Write down the result and restore time.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/online-shop-website-backup/",
+  "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/online-shop-website-backup/",
+    "fa": "https://dadmor.com/articles/online-shop-website-backup/",
+    "x-default": "https://dadmor.com/articles/online-shop-website-backup/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Online shop website backup: what to copy, how often, and where to keep it",
+      "image": "https://dadmor.com/covers/cover-online-shop-website-backup.png",
+      "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/online-shop-website-backup/",
+      "citation": [
+        "https://www.cisa.gov/back-business-data",
+        "https://developer.wordpress.org/advanced-administration/security/backup",
+        "https://www.nccoe.nist.gov/sites/default/files/library/supplemental-files/msp-protecting-data-extended.pdf"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a host backup enough for a shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on its own. You do not set its interval, retention, or restore method. A shop needs an independent plan with a copy outside the host and a restore test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should we back up the shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on daily order volume. A low order shop starts well with daily database backups, and the interval should move to a few hours as orders grow. The table here is a starting point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should we keep backups so they stay safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep at least one copy outside the host, in separate storage with a separate password and two factor sign in. Keep one offline copy, encrypt copies, and limit access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If the site is hacked, is restoring a backup enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The entry path and start time must be clear first, or the restored copy leaves the same door open. Restore a copy from before the problem and change passwords and access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should we run a restore test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Monthly for an active shop, plus a separate test after theme, core plugin, gateway, or host changes. Write down the result and restore time."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Online shop website backup: what to copy, how often, and where to keep it",
+          "item": "https://dadmor.com/en/articles/online-shop-website-backup/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
+    "image": "https://dadmor.com/covers/cover-online-shop-website-backup.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Online shop website backup: what to copy, how often, and where to keep it",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/online-shop-website-backup/"
+  },
+  "path": "en/articles/online-shop-website-backup/index.html",
+  "title": "Online shop website backup: what to copy, how often, and where to keep it"
+}

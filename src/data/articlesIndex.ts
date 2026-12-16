@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/digikala-marketplace-vs-own-site/",
+      cover: "/covers/cover-digikala-marketplace-vs-own-site-card.webp",
+      alt: "کاور مقاله: دروازه بازارگاه گلی و مغازه مستقل گلی با بسته های سفارش",
+      category: "فروش آنلاین",
+      title: "فروش در دیجی کالا یا سایت خودتان؟ حساب واقعی هر دو مسیر",
+      excerpt: "فروش در دیجی کالا سریع دیده می شوید ولی کمیسیون و داده مشتری مال شما نیست. حساب هر دو مسیر و مدل ترکیبی را اینجا ببینید.",
+      date: "۲۵ آذر ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
+      href: "/articles/online-shop-website-backup/",
+      cover: "/covers/cover-online-shop-website-backup-card.webp",
+      alt: "کاور مقاله: جعبه های بایگانی گلی و هارد دیسک گلی کنار بسته سفارش",
+      category: "امنیت سایت",
+      title: "بکاپ سایت فروشگاه اینترنتی: چه چیزی، هر چند وقت، کجا نگه دارید",
+      excerpt: "بکاپ سایت فروشگاه یعنی فایل و دیتابیس و سفارش ها با هم. برنامه زمان بندی، قانون سه دو یک و تست بازیابی را قدم به قدم ببینید.",
+      date: "۲۵ آذر ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
       href: "/articles/admin-panel-without-developer/",
       cover: "/covers/cover-admin-panel-without-developer-card.webp",
       alt: "کاور مقاله: پنل کنترل گلی با کلیدهای بزرگ بنفش و صورتی و دستی که کلید را تنظیم می کند",
@@ -556,6 +576,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/digikala-marketplace-vs-own-site/",
+      cover: "/covers/cover-digikala-marketplace-vs-own-site-card.webp",
+      alt: "Article cover: a clay marketplace gate and a standalone clay shop with order parcels",
+      category: "Selling online",
+      title: "Selling on Digikala or your own site? The real account",
+      excerpt: "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+      date: "16 December 2026",
+      read: "15 min read",
+    },
+    {
+      href: "/en/articles/online-shop-website-backup/",
+      cover: "/covers/cover-online-shop-website-backup-card.webp",
+      alt: "Article cover: clay archive boxes and a clay hard drive beside an order parcel",
+      category: "Website security",
+      title: "Online shop website backup: what to copy, how often, and where to keep it",
+      excerpt: "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
+      date: "16 December 2026",
+      read: "14 min read",
+    },
     {
       href: "/en/articles/admin-panel-without-developer/",
       cover: "/covers/cover-admin-panel-without-developer-card.webp",
