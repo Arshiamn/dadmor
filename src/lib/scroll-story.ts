@@ -232,10 +232,14 @@ export function useScrollStory(dep: string) {
     let cancelled = false
     let motionPo: PerformanceObserver | null = null
     let motionTimer: number | undefined
+    let motionStarted = false
+    const motionEvents = ['scroll', 'touchstart', 'pointerdown', 'keydown'] as const
     const startMotion = () => {
-      if (cancelled || motionCleanup) return
+      if (cancelled || motionStarted) return
+      motionStarted = true
       if (motionTimer !== undefined) window.clearTimeout(motionTimer)
       if (motionPo) motionPo.disconnect()
+      motionEvents.forEach((ev) => window.removeEventListener(ev, startMotion))
       void import('./scroll-story-impl')
         .then((m) => {
           if (cancelled) return
@@ -245,21 +249,64 @@ export function useScrollStory(dep: string) {
           /* Motion is an enhancement; the page stays fully usable. */
         })
     }
-    try {
-      motionPo = new PerformanceObserver((list) => {
-        if (list.getEntries().some((e) => e.name === 'first-contentful-paint')) startMotion()
-      })
-      motionPo.observe({ type: 'paint', buffered: true })
-    } catch {
-      motionPo = null
+    /* Mobile speed fix (owner order 2026-12-16): on coarse-pointer /
+       small screens the 135KB motion chunk (GSAP + ScrollTrigger +
+       Lenis + Anime.js) no longer loads right after first paint.
+       Lenis smooth-wheel does nothing on touch and the mobile hero
+       effect is only a scrub fade, yet parsing/executing the chunk
+       inside the load window was the main-thread cost behind the
+       homepage mobile PageSpeed 43. It now arms on the reader's
+       first scroll/touch/key interaction; the impl's past-hero guard
+       keeps a late setup from displacing anything, and titles stay
+       visible static until then. Desktop behavior is unchanged. */
+    const deferMotion =
+      window.matchMedia('(pointer: coarse)').matches || window.innerWidth < 768
+    if (deferMotion) {
+      motionEvents.forEach((ev) =>
+        window.addEventListener(ev, startMotion, { passive: true, once: true })
+      )
+    } else {
+      try {
+        motionPo = new PerformanceObserver((list) => {
+          if (list.getEntries().some((e) => e.name === 'first-contentful-paint')) startMotion()
+        })
+        motionPo.observe({ type: 'paint', buffered: true })
+      } catch {
+        motionPo = null
+      }
+      motionTimer = window.setTimeout(startMotion, 1600)
     }
-    motionTimer = window.setTimeout(startMotion, 1600)
+
+    /* Pause infinite CSS animations while their section is offscreen
+       (lion breathing, hero scanline, dot-stream pulse/comets):
+       they cost main-thread/compositor work even when nobody can
+       see them. Visible state is pixel-identical. */
+    let animPauseCleanup: (() => void) | null = null
+    {
+      const animated = Array.from(
+        document.querySelectorAll('.hero, .dot-stream')
+      ) as HTMLElement[]
+      if (animated.length > 0) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            for (const e of entries) {
+              ;(e.target as HTMLElement).classList.toggle('anim-paused', !e.isIntersecting)
+            }
+          },
+          { rootMargin: '80px 0px' }
+        )
+        animated.forEach((el) => io.observe(el))
+        animPauseCleanup = () => io.disconnect()
+      }
+    }
 
     return () => {
       cancelled = true
       if (sweepTimer !== undefined) window.clearTimeout(sweepTimer)
       if (motionTimer !== undefined) window.clearTimeout(motionTimer)
       if (motionPo) motionPo.disconnect()
+      motionEvents.forEach((ev) => window.removeEventListener(ev, startMotion))
+      animPauseCleanup?.()
       motionCleanup?.()
       progressCleanup?.()
       revealCleanup?.()
