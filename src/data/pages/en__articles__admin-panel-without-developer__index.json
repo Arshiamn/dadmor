@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/admin-panel-without-developer/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/admin-panel-without-developer/",
+      "citation": [
+        "https://owasp.org/",
+        "https://www.nist.gov/",
+        "https://wordpress.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -193,7 +198,7 @@
         },
         {
           "t": "p",
-          "html": "The admin panel is the control room of your site; the place where, without knowing any programming, you add products, change prices, see orders and update page text. In this article we set out what a good panel must put in your hands, what sensibly stays with the studio, and how to tell you are being locked in before it is too late."
+          "html": "The <a href=\"https://wordpress.org/\" target=\"_blank\" rel=\"noreferrer noopener\">admin panel</a> is the control room of your site; the place where, without knowing any programming, you add products, change prices, see orders and update page text. In this article we set out what a good panel must put in your hands, what sensibly stays with the studio, and how to tell you are being locked in before it is too late."
         }
       ]
     },
@@ -272,14 +277,14 @@
           "ordered": false,
           "items": [
             "<strong>Structure and new features:</strong> a page with new behaviour, a connection to a new service, or a change to the buying path is build work, done with a defined scope and a clear price.",
-            "<strong>Updates and security:</strong> keeping the system updated, closing holes and taking regular backups; invisible work whose absence one day takes the site down.",
+            "<strong>Updates and <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">security</a>:</strong> keeping the system updated, closing holes and taking regular backups; invisible work whose absence one day takes the site down.",
             "<strong>Speed and technical faults:</strong> a slow site, a payment error, or a page breaking on one particular phone needs technical diagnosis.",
             "<strong>Design and identity:</strong> changing the look of the site, or a new section that must match the rest, is better left to the designer so the site does not become a patchwork."
           ]
         },
         {
           "t": "p",
-          "html": "The difference between work staying with the studio and being locked in is choice. When you hand technical work to the studio because you chose to, and could hand it to someone else tomorrow, that is cooperation. When you have to, because the passwords and access are not yours, that is a hostage situation. In our article on <a href=\"/en/articles/website-cost/\">what a website costs</a> we explained what your money actually buys; part of it must be this freedom after handover."
+          "html": "The difference between work staying with the studio and being locked in is choice. When you hand technical work to the studio because you chose to, and could hand it to someone else tomorrow, that is cooperation. When you have to, because the <a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noreferrer noopener\">password</a>s and access are not yours, that is a hostage situation. In our article on <a href=\"/en/articles/website-cost/\">what a website costs</a> we explained what your money actually buys; part of it must be this freedom after handover."
         }
       ]
     },
@@ -431,7 +436,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside the window of a site that is your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How to move from an Instagram shop to your own website</h3><span class=\"art-card-excerpt\">Keep the page as the window and move selling to your own house: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank page and a pink shopping bag\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what do I write that sells?</h3><span class=\"art-card-excerpt\">Product copy that answers the customer real question, an honest buying guide and the right photos: the three jobs your shop text must do.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside the window of a site that is your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How to move from an Instagram shop to your own website</h3><span class=\"art-card-excerpt\">Keep the page as the window and move selling to your own house: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank page and a pink shopping bag\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what do I write that sells?</h3><span class=\"art-card-excerpt\">Product copy that answers the customer real question, an honest buying guide and the right photos: the three jobs your shop text must do.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }

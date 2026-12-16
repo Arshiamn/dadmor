@@ -190,7 +190,7 @@
      "t": "p"
     },
     {
-     "html": "At the payment stage too, the discount amount must be seen separately and clearly. The customer should not have to guess whether their code was applied or not. This small transparency prevents a large part of the \"my discount code did not work\" messages.",
+     "html": "At the <a href=\"https://www.shaparak.ir\" target=\"_blank\" rel=\"noreferrer noopener\">payment</a> stage too, the discount amount must be seen separately and clearly. The customer should not have to guess whether their code was applied or not. This small transparency prevents a large part of the \"my discount code did not work\" messages.",
      "t": "p"
     }
    ],
@@ -345,7 +345,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/merchants/",
+    "https://support.google.com/analytics/",
+    "https://www.shaparak.ir"
+   ]
   },
   {
    "@context": "https://schema.org",

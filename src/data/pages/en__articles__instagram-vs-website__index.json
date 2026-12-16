@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-vs-website/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-vs-website/",
+      "citation": [
+        "https://help.instagram.com/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://www.enamad.ir"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,7 +194,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "It is seven in the morning. You pick up your phone to answer last night’s orders. You open Instagram and instead of your shop page you see a message: this account is not available."
+          "html": "It is seven in the morning. You pick up your phone to answer last night’s orders. You open <a href=\"https://help.instagram.com/\" target=\"_blank\" rel=\"noreferrer noopener\">Instagram</a> and instead of your shop page you see a message: this account is not available."
         },
         {
           "t": "p",
@@ -305,7 +310,7 @@
         },
         {
           "t": "p",
-          "html": "In practice the winning combination is not a choice between the two. The page gets seen every day, talks and builds trust. The bio link takes the warmed up customer to that product’s page on your site. The purchase finishes on the site with a payment gateway, an invoice and an order number. Next time, you send the sale news yourself by SMS or email instead of waiting for the algorithm’s kindness."
+          "html": "In practice the winning combination is not a choice between the two. The page gets seen every day, talks and builds <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a>. The bio link takes the warmed up customer to that product’s page on your site. The purchase finishes on the site with a payment gateway, an invoice and an order number. Next time, you send the sale news yourself by SMS or email instead of waiting for the algorithm’s kindness."
         },
         {
           "t": "p",
@@ -398,7 +403,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/shop-builder-vs-own-site/"
+      "mainEntityOfPage": "https://dadmor.com/articles/shop-builder-vs-own-site/",
+      "citation": [
+        "https://www.enamad.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -193,7 +198,7 @@
         },
         {
           "t": "p",
-          "html": "امروز همان فروشگاه چند برابر آن اجاره اول را می دهد، برای هر قابلیت تازه یک افزونه پولی دیگر می خواهد و ماه پیش، وقتی خواست از آن پلتفرم برود، فهمید نه آدرسش را می تواند با خودش ببرد، نه اعتباری را که در گوگل جمع کرده، نه حتی فهرست کامل مشتری هایش را آن طور که لازم دارد. فروشگاه مال اوست؛ زمینش مال او نیست."
+          "html": "امروز همان فروشگاه چند برابر آن اجاره اول را می دهد، برای هر قابلیت تازه یک افزونه پولی دیگر می خواهد و ماه پیش، وقتی خواست از آن پلتفرم برود، فهمید نه آدرسش را می تواند با خودش ببرد، نه اعتباری را که در <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل</a> جمع کرده، نه حتی فهرست کامل مشتری هایش را آن طور که لازم دارد. فروشگاه مال اوست؛ زمینش مال او نیست."
         },
         {
           "t": "p",
@@ -421,7 +426,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

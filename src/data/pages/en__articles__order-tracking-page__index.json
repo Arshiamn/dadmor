@@ -79,7 +79,7 @@
           "t": "p"
         },
         {
-          "html": "Shops that have a tracking page have lifted this pressure off their direct messages and phone. The customer has the tracking link, looks themselves, and only messages when there really is a problem. This article explains what such a page should have and how it should work so it truly reduces messages, instead of being just a decorative page.",
+          "html": "Shops that have a tracking page have lifted this pressure off their direct <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">messages</a> and phone. The customer has the tracking link, looks themselves, and only messages when there really is a problem. This article explains what such a page should have and how it should work so it truly reduces messages, instead of being just a decorative page.",
           "t": "p"
         }
       ],
@@ -141,7 +141,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How SMS, the postal tracking code and the tracking page work together</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How SMS, the <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">postal</a> tracking code and the tracking page work together</h2>",
           "t": "raw",
           "tag": "div"
         },
@@ -316,7 +316,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/shop-shipping-setup/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"Article cover: a parcel box and a delivery route on a map\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Online shop</span><h3 class=\"art-card-title\">How do I set shipping cost and methods in an online shop so customers do not abandon at payment?</h3><span class=\"art-card-excerpt\">Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and customer trust</span><h3 class=\"art-card-title\">How should I write the return policy for an online shop? A page that builds trust and prevents loss</h3><span class=\"art-card-excerpt\">A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-shipping-setup/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"Article cover: a parcel box and a delivery route on a map\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Online shop</span><h3 class=\"art-card-title\">How do I set shipping cost and methods in an online shop so customers do not abandon at payment?</h3><span class=\"art-card-excerpt\">Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and customer trust</span><h3 class=\"art-card-title\">How should I write the return policy for an online shop? A page that builds trust and prevents loss</h3><span class=\"art-card-excerpt\">A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -357,7 +357,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://post.ir/",
+        "https://faq.whatsapp.com/",
+        "https://schema.org/"
+      ]
     },
     {
       "@context": "https://schema.org",

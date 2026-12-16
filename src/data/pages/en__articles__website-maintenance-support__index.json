@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/website-maintenance-support/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-maintenance-support/",
+      "citation": [
+        "https://owasp.org/",
+        "https://wordpress.org/",
+        "https://support.google.com/webmasters/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -244,7 +249,7 @@
           "t": "list",
           "ordered": true,
           "items": [
-            "<strong>Updating the site's software.</strong> The content management system, plugins and theme are kept up to date. An old version is an entry point for security problems, and many breakdowns start right there.",
+            "<strong>Updating the site's software.</strong> The content management system, plugins and theme are kept up to date. An old version is an entry point for <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">security</a> problems, and many breakdowns start right there.",
             "<strong>Regular backups.</strong> A backup of the site's files and database is taken and kept somewhere separate from the site itself. A backup that sits on the same hosting as the site is lost together with it when the hosting has a problem.",
             "<strong>Checking the site is up.</strong> The site is checked regularly to make sure it opens and the main pages return no errors. Customers often see a breakdown before the site owner does; support means you hear about it first.",
             "<strong>Basic security checks.</strong> Suspicious logins, changed files and security warnings are reviewed. Nobody can promise a site will never be hacked, but they can promise the signs are spotted early and handled fast.",
@@ -318,7 +323,7 @@
           "ordered": true,
           "items": [
             "<strong>A short monthly report.</strong> A short message or file at the end of each month: which updates were done, when the last backup was taken, how many times the site was checked, and which errors were fixed. It does not need to be long; a few lines are enough.",
-            "<strong>Access to the site's admin panel.</strong> You should be able to log into your site's panel yourself and see the date of the last plugin updates. Having access is the best basis for trust.",
+            "<strong>Access to the site's <a href=\"https://wordpress.org/\" target=\"_blank\" rel=\"noreferrer noopener\">admin panel</a>.</strong> You should be able to log into your site's panel yourself and see the date of the last plugin updates. Having access is the best basis for trust.",
             "<strong>A backup report.</strong> Ask support to show the date and storage location of the latest backup. A backup whose date cannot be seen is not a backup.",
             "<strong>Your own test.</strong> Once a month, open the site on your phone yourself, fill in a form, and take a test purchase up to the payment step. If something was broken and nobody knew, the support is not working in practice."
           ]
@@ -434,7 +439,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

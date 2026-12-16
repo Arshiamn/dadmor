@@ -22,7 +22,7 @@
     },
     {
      "class": "",
-     "html": "<p class=\"art-hook\">A customer has seen your shop's name on Instagram and wants to open your site, but types the address incorrectly and ends up on someone else's site instead of yours. A domain name is the thing the customer has to remember and write correctly. If those two things are hard, you are losing customers every day.</p>",
+     "html": "<p class=\"art-hook\">A customer has seen your shop's name on Instagram and wants to open your site, but types the address incorrectly and ends up on someone else's site instead of yours. A <a href=\"https://www.icann.org/\" target=\"_blank\" rel=\"noreferrer noopener\">domain</a> name is the thing the customer has to remember and write correctly. If those two things are hard, you are losing customers every day.</p>",
      "t": "raw",
      "tag": "div"
     },
@@ -75,7 +75,7 @@
   {
    "blocks": [
     {
-     "html": "When you launch a shop on Instagram, you choose the page name in a few minutes, and if you do not like it later, you change it. A domain is not like that. A domain is the address that stays on your business card, on your product packaging, and in the customer's mind. Changing it means changing the address everywhere and losing the customers who have memorized the old address.",
+     "html": "When you launch a shop on Instagram, you choose the page name in a few minutes, and if you do not like it later, you change it. A <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">domain</a> is not like that. A domain is the address that stays on your business card, on your product packaging, and in the customer's mind. Changing it means changing the address everywhere and losing the customers who have memorized the old address.",
      "t": "p"
     },
     {
@@ -233,7 +233,7 @@
      "items": [
       "<strong>Check that the domain is available.</strong> On the registrar company's site, search for the name and extension you want. If it is taken, the company usually suggests similar names. Look at those suggestions with the same rules from the first section, not in a hurry.",
       "<strong>Check the name on social media.</strong> If your shop name has one handle on Instagram and your domain is something else, the customer gets confused. Try to make the domain name and the Instagram handle the same or very close.",
-      "<strong>Search for the name on Google.</strong> See whether another business works under the same name or a very similar name. If another shop exists with a name almost like yours, customers will mix them up and orders will go to the wrong place.",
+      "<strong>Search for the name on <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">Google</a>.</strong> See whether another business works under the same name or a very similar name. If another shop exists with a name almost like yours, customers will mix them up and orders will go to the wrong place.",
       "<strong>Register ownership in your own name from the start.</strong> Register the domain in your own account and with your own email, not in the site builder's account. In the article on what a domain and hosting are, we have written in detail why domain ownership must be in your name and what access you must receive at handover."
      ],
      "ordered": true,
@@ -363,7 +363,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://www.icann.org/",
+    "https://faq.nic.ir/faq",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+   ]
   },
   {
    "@context": "https://schema.org",

@@ -44,7 +44,12 @@
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/website-speed-and-sales/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-speed-and-sales/",
+      "citation": [
+        "https://web.dev/articles/vitals",
+        "https://pagespeed.web.dev/",
+        "https://developer.mozilla.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">A customer taps your site’s link from Instagram and the page stays white. A few seconds later they are back where they were: they never saw the price, never saw the product. <strong>Website speed</strong> is the customer’s first meeting with your shop, and very often their last.</p>",
+          "html": "<p class=\"art-hook\">A customer taps your site’s link from Instagram and the page stays white. A few seconds later they are back where they were: they never saw the price, never saw the product. <strong>Web<a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">site speed</a></strong> is the customer’s first meeting with your shop, and very often their last.</p>",
           "class": "",
           "tag": "div"
         },
@@ -193,7 +198,7 @@
         },
         {
           "t": "p",
-          "html": "Website speed means the time between the customer tapping your link and being able to see the product and press the buy button. That time should be measured on a phone and on the customer’s ordinary mobile data, not on your office Wi-Fi and your own laptop, where everything is fast."
+          "html": "Website <a href=\"https://pagespeed.web.dev/\" target=\"_blank\" rel=\"noreferrer noopener\">speed</a> means the time between the customer tapping your link and being able to see the product and press the buy button. That time should be measured on a phone and on the customer’s ordinary mobile data, not on your office Wi-Fi and your own laptop, where everything is fast."
         },
         {
           "t": "p",
@@ -349,7 +354,7 @@
         },
         {
           "t": "p",
-          "html": "Measure it with the phone test first; half the answer shows up right there. If you want your new site built fast from day one, the project estimator shows its cost and time, and the website building page shows how we treat speed from the start."
+          "html": "Measure it with the phone test first; half the answer shows up right there. If you want your new site built fast from day one, the project estimator shows its cost and time, and the <a href=\"https://developer.mozilla.org/\" target=\"_blank\" rel=\"noreferrer noopener\">web</a>site building page shows how we treat speed from the start."
         },
         {
           "t": "group",
@@ -387,7 +392,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

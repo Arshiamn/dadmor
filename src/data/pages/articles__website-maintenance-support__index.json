@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/website-maintenance-support/"
+      "mainEntityOfPage": "https://dadmor.com/articles/website-maintenance-support/",
+      "citation": [
+        "https://owasp.org/",
+        "https://wordpress.org/",
+        "https://support.google.com/webmasters/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -244,7 +249,7 @@
           "t": "list",
           "ordered": true,
           "items": [
-            "<strong>به روزرسانی نرم افزار سایت.</strong> سیستم مدیریت محتوا، افزونه ها و قالب سایت به روزرسانی می شوند. نسخه قدیمی، راه ورود مشکلات امنیتی است و خیلی از خرابی ها از همین جا شروع می شود.",
+            "<strong>به روزرسانی نرم افزار سایت.</strong> سیستم مدیریت محتوا، افزونه ها و قالب سایت به روزرسانی می شوند. نسخه قدیمی، راه ورود مشکلات <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">امنیت</a>ی است و خیلی از خرابی ها از همین جا شروع می شود.",
             "<strong>پشتیبان گیری منظم.</strong> از فایل ها و دیتابیس سایت نسخه پشتیبان گرفته می شود و در جایی جدا از خود سایت نگه داشته می شود. پشتیبانی که روی همان هاست سایت باشد، وقتی هاست مشکل پیدا کند با هم از دست می رود.",
             "<strong>بررسی این که سایت بالا است.</strong> سایت به طور منظم چک می شود که باز شود و صفحات اصلی خطا ندهند. خیلی از خرابی ها را مشتری زودتر از صاحب سایت می بیند؛ پشتیبانی یعنی شما زودتر بفهمید.",
             "<strong>بررسی امنیتی پایه.</strong> ورودهای مشکوک، فایل های عوض شده و هشدارهای امنیتی بررسی می شوند. هیچ کس نمی تواند قول بدهد سایت هرگز هک نمی شود، ولی می شود قول داد که نشانه ها زود دیده و سریع رسیدگی می شوند.",
@@ -318,7 +323,7 @@
           "ordered": true,
           "items": [
             "<strong>گزارش ماهانه کوتاه.</strong> یک پیام یا فایل کوتاه در پایان هر ماه: چه به روزرسانی هایی انجام شد، آخرین پشتیبان چه زمانی گرفته شد، سایت چند بار چک شد و چه خطایی رفع شد. گزارش طولانی لازم نیست؛ همین چند خط کافی است.",
-            "<strong>دسترسی به پنل مدیریت سایت.</strong> خودتان باید بتوانید وارد پنل سایت شوید و تاریخ آخرین به روزرسانی افزونه ها را ببینید. دسترسی داشتن، بهترین راه اعتماد است.",
+            "<strong>دسترسی به <a href=\"https://wordpress.org/\" target=\"_blank\" rel=\"noreferrer noopener\">پنل مدیریت</a> سایت.</strong> خودتان باید بتوانید وارد پنل سایت شوید و تاریخ آخرین به روزرسانی افزونه ها را ببینید. دسترسی داشتن، بهترین راه اعتماد است.",
             "<strong>گزارش پشتیبان گیری.</strong> از پشتیبان بخواهید تاریخ و محل ذخیره آخرین نسخه پشتیبان را نشان دهد. پشتیبانی که نمی شود تاریخش را دید، پشتیبان نیست.",
             "<strong>تست خودتان.</strong> ماهی یک بار خودتان سایت را با گوشی باز کنید، یک فرم را پر کنید و یک خرید آزمایشی تا مرحله پرداخت بروید. اگر چیزی خراب بود و کسی خبر نداشت، پشتیبانی در عمل کار نکرده است."
           ]
@@ -434,7 +439,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

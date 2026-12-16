@@ -1,7 +1,7 @@
 {
   "path": "en/articles/start-online-shop/index.html",
   "lang": "en",
-  "title": "I want to start an online shop. Where do I begin? | dadmor",
+  "title": "Online shop website design: where do I start? | dadmor",
   "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
   "canonical": "https://dadmor.com/en/articles/start-online-shop/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "I want to start an online shop. Where do I begin? | dadmor",
+    "title": "Online shop website design: where do I start? | dadmor",
     "description": "Where do you start an online shop? From choosing the product and the domain to the payment gateway, the trust symbol and the first order: the steps to launching an online shop, in the right order.",
     "url": "https://dadmor.com/en/articles/start-online-shop/",
     "image": "https://dadmor.com/covers/cover-start-online-shop.jpg",
@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/start-online-shop/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/start-online-shop/",
+      "citation": [
+        "https://www.enamad.ir",
+        "https://www.shaparak.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">You have made the decision: you want to sell online. But between that decision and the first order there is a path: domain, website, payment gateway, trust symbol, products and shipping. This article walks that path step by step, in the right order, so you do not discover halfway that you skipped an important step.</p>",
+          "html": "<p class=\"art-hook\">You have made the decision: you want to sell online. But between that decision and the first order there is a path: domain, website, <a href=\"https://www.shaparak.ir\" target=\"_blank\" rel=\"noreferrer noopener\">payment gateway</a>, <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust symbol</a>, products and shipping. This article walks that path step by step, in the right order, so you do not discover halfway that you skipped an important step.</p>",
           "class": "",
           "tag": "div"
         },
@@ -367,7 +372,7 @@
         },
         {
           "t": "p",
-          "html": "Starting an online shop has six steps: decide the product and the customer, take the name, domain and hosting in your own name, build the shop website, get the payment gateway and the trust symbol, add the products with clear photos and prices, and place one full test order before opening. After that it is the customers' turn: connect your shop to Torob so customers who compare prices can see you, and gradually bring your Instagram customers to the site; the page is where you start, the site is your home."
+          "html": "Starting an online shop has six steps: decide the product and the customer, take the name, domain and hosting in your own name, build the shop website, get the payment gateway and the trust symbol, add the products with clear photos and prices, and place one full test order before opening. After that it is the customers' turn: connect your shop to <a href=\"https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/\" target=\"_blank\" rel=\"noreferrer noopener\">Torob</a> so customers who compare prices can see you, and gradually bring your Instagram customers to the site; the page is where you start, the site is your home."
         }
       ]
     },
@@ -420,7 +425,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/connect-shop-to-torob/\"><span class=\"art-card-media\"><img src=\"/covers/cover-torob-card.webp\" alt=\"Article cover: a row of small shops with price tags and a magnifying glass held over one of them\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I connect my shop to Torob? From requirements to live products</h3><span class=\"art-card-excerpt\">A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. This article walks through the requirements for connecting to Torob, how registration works, how products get listed, and how the cost is calculated.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/connect-shop-to-torob/\"><span class=\"art-card-media\"><img src=\"/covers/cover-torob-card.webp\" alt=\"Article cover: a row of small shops with price tags and a magnifying glass held over one of them\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I connect my shop to Torob? From requirements to live products</h3><span class=\"art-card-excerpt\">A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. This article walks through the requirements for connecting to Torob, how registration works, how products get listed, and how the cost is calculated.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

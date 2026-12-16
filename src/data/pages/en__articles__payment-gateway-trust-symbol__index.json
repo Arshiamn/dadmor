@@ -44,7 +44,12 @@
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
+      "citation": [
+        "https://www.enamad.ir",
+        "https://www.shaparak.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">As long as money moves by manual card transfers and screenshot receipts, your shop has a ceiling: every order is a chat and every payment is a worry. <strong>A payment gateway and a trust symbol</strong> are the two pieces that turn an Instagram shop into a real store.</p>",
+          "html": "<p class=\"art-hook\">As long as money moves by manual card transfers and screenshot receipts, your shop has a ceiling: every order is a chat and every payment is a worry. <strong>A payment gateway and a <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust symbol</a></strong> are the two pieces that turn an Instagram shop into a real store.</p>",
           "class": "",
           "tag": "div"
         },
@@ -249,7 +254,7 @@
           "ordered": false,
           "items": [
             "<strong>Direct bank gateway:</strong> you take it from the bank itself. It requires the trust symbol, a tax tracking code and a business bank account. Its fees are lower, but setting it up takes more documents and more time.",
-            "<strong>Payment facilitator:</strong> companies that work under Shaparak, the national payment network, and hand you a ready gateway. It starts with identity verification and a live website, and usually does not require the trust symbol on day one. In return, they take a percentage fee on each transaction."
+            "<strong>Payment facilitator:</strong> companies that work under <a href=\"https://www.shaparak.ir\" target=\"_blank\" rel=\"noreferrer noopener\">Shaparak</a>, the national payment network, and hand you a ready gateway. It starts with identity verification and a live website, and usually does not require the trust symbol on day one. In return, they take a percentage fee on each transaction."
           ]
         },
         {
@@ -421,7 +426,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

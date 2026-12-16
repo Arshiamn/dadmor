@@ -75,7 +75,7 @@
     {
       "blocks": [
         {
-          "html": "On Instagram, almost every seller has heard the question &quot;Do you sell in installments?&quot; The traditional answer was cheques, promissory notes, and personal trust, a method that does not work for selling to strangers on the internet. Credit and installment payment companies filled this gap: the customer gets credit, buys in installments, and the seller never chases installment collection.",
+          "html": "On Instagram, almost every seller has heard the question &quot;Do you sell in <a href=\"https://pay.snapp.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">installments</a>?&quot; The traditional answer was cheques, promissory notes, and personal trust, a method that does not work for selling to strangers on the internet. Credit and installment payment companies filled this gap: the customer gets credit, buys in <a href=\"https://www.mydigipay.com/\" target=\"_blank\" rel=\"noreferrer noopener\">installments</a>, and the seller never chases installment collection.",
           "t": "p"
         },
         {
@@ -249,7 +249,7 @@
           "tag": "div"
         },
         {
-          "html": "If your customers ask about installments and your product price makes paying in full hard, installment sales can bring back lost sales. The right order of work is this: first measure the demand, then prepare the gateway, trust symbol, and return terms, read the credit company&#x27;s contract with open eyes, and finally hand the technical integration to the builder with clear specifications in the Scope. The installment payment button is the last step, not the first.",
+          "html": "If your customers ask about installments and your product price makes paying in full hard, installment sales can bring back lost sales. The right order of work is this: first measure the demand, then prepare the gateway, <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust symbol</a>, and return terms, read the credit company&#x27;s contract with open eyes, and finally hand the technical integration to the builder with clear specifications in the Scope. The installment payment button is the last step, not the first.",
           "t": "p"
         }
       ],
@@ -317,7 +317,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -358,7 +358,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://pay.snapp.ir/",
+        "https://www.mydigipay.com/",
+        "https://www.enamad.ir"
+      ]
     },
     {
       "@context": "https://schema.org",

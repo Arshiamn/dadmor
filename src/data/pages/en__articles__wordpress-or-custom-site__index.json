@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/wordpress-or-custom-site/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
+      "citation": [
+        "https://wordpress.org/",
+        "https://owasp.org/",
+        "https://web.dev/articles/vitals"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">Before signing the contract, almost everyone asks this question: should I build my site with WordPress or custom? The answer is not “WordPress is better” or “custom is better”; it depends on your work, and a mistake in this very choice is what costs money and time later.</p>",
+          "html": "<p class=\"art-hook\">Before signing the contract, almost everyone asks this question: should I build my site with <a href=\"https://wordpress.org/\" target=\"_blank\" rel=\"noreferrer noopener\">WordPress</a> or custom? The answer is not “WordPress is better” or “custom is better”; it depends on your work, and a mistake in this very choice is what costs money and time later.</p>",
           "class": "",
           "tag": "div"
         },
@@ -232,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Getting started: speed, cost and the first hassle</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Getting started: <a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">speed</a>, cost and the first hassle</h2>",
           "class": "",
           "tag": "div"
         },
@@ -308,7 +313,7 @@
         },
         {
           "t": "p",
-          "html": "No site ends when it is handed over; security and maintenance are the work after handover, and both paths need them."
+          "html": "No site ends when it is handed over; <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">security</a> and maintenance are the work after handover, and both paths need them."
         },
         {
           "t": "list",
@@ -420,7 +425,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

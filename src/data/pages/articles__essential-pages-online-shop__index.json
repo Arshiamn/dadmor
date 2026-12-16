@@ -118,7 +118,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">صفحه هایی که اعتماد می سازد</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">صفحه هایی که <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a> می سازد</h2>",
           "t": "raw",
           "tag": "div"
         },
@@ -296,7 +296,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟</h3><span class=\"art-card-excerpt\">تصمیم گرفته اید آنلاین بفروشید، ولی نمی دانید از کجا شروع کنید. این مقاله قدم های راه اندازی فروشگاه اینترنتی را به ترتیب درست می گوید: از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟</h3><span class=\"art-card-excerpt\">تصمیم گرفته اید آنلاین بفروشید، ولی نمی دانید از کجا شروع کنید. این مقاله قدم های راه اندازی فروشگاه اینترنتی را به ترتیب درست می گوید: از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -337,7 +337,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://www.enamad.ir",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://schema.org/"
+      ]
     },
     {
       "@context": "https://schema.org",

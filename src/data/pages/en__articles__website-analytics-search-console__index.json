@@ -99,7 +99,7 @@
           "t": "p"
         },
         {
-          "html": "Search Console (Google Search Console) answers the first question: in Google search, for which words your site was shown, how many people saw it, and how many clicked on it. Google Analytics answers the second question: where the person who entered the site came from, which pages they saw, where they gave up, and whether they bought or not.",
+          "html": "<a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">Search Console</a> (Google Search Console) answers the first question: in Google search, for which words your site was shown, how many people saw it, and how many clicked on it. <a href=\"https://support.google.com/analytics/\" target=\"_blank\" rel=\"noreferrer noopener\">Google Analytics</a> answers the second question: where the person who entered the site came from, which pages they saw, where they gave up, and whether they bought or not.",
           "t": "p"
         },
         {
@@ -320,7 +320,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-not-indexed-google/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-not-indexed-google-card.webp\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">Why is my site not showing on Google? From checking to requesting indexing</h3><span class=\"art-card-excerpt\">The site is up, you type its name into Google, and nothing comes up. This guide helps you use Google's own tools to find which stage the page is stuck at, and how to request indexing after fixing the problem.</span><span class=\"art-card-meta\"><span>6 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-not-indexed-google/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-not-indexed-google-card.webp\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">Why is my site not showing on Google? From checking to requesting indexing</h3><span class=\"art-card-excerpt\">The site is up, you type its name into Google, and nothing comes up. This guide helps you use Google's own tools to find which stage the page is stuck at, and how to request indexing after fixing the problem.</span><span class=\"art-card-meta\"><span>6 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -361,7 +361,11 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://support.google.com/analytics/",
+        "https://support.google.com/webmasters/"
+      ]
     },
     {
       "@context": "https://schema.org",

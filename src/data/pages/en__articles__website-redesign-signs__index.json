@@ -22,7 +22,7 @@
     },
     {
      "class": "",
-     "html": "<p class=\"art-hook\">Your website is up, it even gets visits sometimes, but orders still come through direct messages. The question is not whether your website has become old. The question is where in the buying journey you are losing the customer.</p>",
+     "html": "<p class=\"art-hook\">Your website is up, it even gets <a href=\"https://support.google.com/analytics/\" target=\"_blank\" rel=\"noreferrer noopener\">visits</a> sometimes, but orders still come through direct messages. The question is not whether your website has become old. The question is where in the buying journey you are losing the customer.</p>",
      "t": "raw",
      "tag": "div"
     },
@@ -99,7 +99,7 @@
      "tag": "div"
     },
     {
-     "html": "A repair means fixing one specific problem in the same current website: the speed of a page, a broken buy button, the contact form, or the layout of the product page. The website structure stays and only that point is corrected.",
+     "html": "A repair means fixing one specific problem in the same current website: the <a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">speed</a> of a page, a broken buy button, the contact form, or the layout of the product page. The website structure stays and only that point is corrected.",
      "t": "p"
     },
     {
@@ -118,7 +118,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">First sign: customers cannot buy comfortably on mobile</h2>",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">First sign: <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a> cannot buy comfortably on mobile</h2>",
      "t": "raw",
      "tag": "div"
     },
@@ -353,7 +353,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/analytics/",
+    "https://web.dev/articles/vitals",
+    "https://www.nngroup.com/"
+   ]
   },
   {
    "@context": "https://schema.org",

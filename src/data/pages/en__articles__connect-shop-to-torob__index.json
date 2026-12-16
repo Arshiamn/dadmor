@@ -1,7 +1,7 @@
 {
   "path": "en/articles/connect-shop-to-torob/index.html",
   "lang": "en",
-  "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
+  "title": "Connect your shop to Torob: requirements to live products | dadmor",
   "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
   "canonical": "https://dadmor.com/en/articles/connect-shop-to-torob/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "How do I connect my shop to Torob? From requirements to live products | dadmor",
+    "title": "Connect your shop to Torob: requirements to live products | dadmor",
     "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
     "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
     "image": "https://dadmor.com/covers/cover-torob.jpg",
@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/connect-shop-to-torob/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/connect-shop-to-torob/",
+      "citation": [
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/",
+        "https://www.enamad.ir",
+        "https://support.google.com/merchants/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">A customer searches for your product on Torob, sees the prices side by side, and clicks the shop they choose. If your shop is not there, that customer never learns you exist. Connecting to Torob is not difficult, but it has specific requirements and steps that have to be done in order.</p>",
+          "html": "<p class=\"art-hook\">A customer searches for your product on <a href=\"https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/\" target=\"_blank\" rel=\"noreferrer noopener\">Torob</a>, sees the prices side by side, and clicks the shop they choose. If your shop is not there, that customer never learns you exist. Connecting to Torob is not difficult, but it has specific requirements and steps that have to be done in order.</p>",
           "class": "",
           "tag": "div"
         },
@@ -244,7 +249,7 @@
           "t": "list",
           "ordered": false,
           "items": [
-            "<strong>Enamad:</strong> an online shop must hold the electronic trust symbol. If you do not have it yet, or yours has expired, sort that out first; our article on the payment gateway and trust symbol covers the whole path.",
+            "<strong><a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">Enamad</a>:</strong> an online shop must hold the electronic trust symbol. If you do not have it yet, or yours has expired, sort that out first; our article on the payment gateway and trust symbol covers the whole path.",
             "<strong>A website on an independent domain:</strong> your shop's address must be your own domain. Shop builder subdomains, such as myshop.mixin.website, are not accepted. If you use a shop builder, get the independent domain from the same service and connect it to your shop.",
             "<strong>A name that matches the domain:</strong> the name shown on Torob must be the same name as your website and should recall your domain. Using the word \"Torob\" in the shop name is also forbidden.",
             "<strong>A shop where the purchase completes:</strong> products must be on the site with real prices and stock, and the customer must be able to go all the way to payment. Since the purchase completes on your site after the Torob click, an active payment gateway on the site is part of this readiness."
@@ -433,7 +438,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

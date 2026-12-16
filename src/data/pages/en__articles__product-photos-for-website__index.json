@@ -75,7 +75,7 @@
   {
    "blocks": [
     {
-     "html": "Most shops that come from Instagram to a website have photos taken for stories and posts: they have a filter, they have text on them, or the product is lost in the middle of a busy scene. Those photos might work on Instagram, but on a product page on a website the customer is looking for something else.",
+     "html": "Most shops that come from Instagram to a website have <a href=\"https://www.w3.org/WAI/standards-guidelines/wcag/\" target=\"_blank\" rel=\"noreferrer noopener\">photos</a> taken for stories and posts: they have a filter, they have text on them, or the product is lost in the middle of a busy scene. Those photos might work on Instagram, but on a product page on a website the customer is looking for something else.",
      "t": "p"
     },
     {
@@ -348,7 +348,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/merchants/",
+    "https://web.dev/articles/vitals",
+    "https://www.w3.org/WAI/standards-guidelines/wcag/"
+   ]
   },
   {
    "@context": "https://schema.org",

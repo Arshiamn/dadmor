@@ -44,7 +44,12 @@
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/seo-for-small-shops/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/seo-for-small-shops/",
+      "citation": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://support.google.com/webmasters/",
+        "https://support.google.com/business/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">Your next customer is searching Google right now for something you sell. <strong>SEO</strong> is how your shop shows up among the answers when they search. It is not magic and it is not a promise of ranking first; it is a set of concrete jobs you can start this week.</p>",
+          "html": "<p class=\"art-hook\">Your next customer is searching <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">Google</a> right now for something you sell. <strong><a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">SEO</a></strong> is how your shop shows up among the answers when they search. It is not magic and it is not a promise of ranking first; it is a set of concrete jobs you can start this week.</p>",
           "class": "",
           "tag": "div"
         },
@@ -266,7 +271,7 @@
           "items": [
             "The site opens correctly and quickly on mobile; most of your customers arrive on a phone.",
             "Every page has its own clear address, so Google can find all of them.",
-            "The site is registered in Google Search Console, Google’s own free tool that shows whether your site is being seen at all."
+            "The site is registered in Google <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">Search Console</a>, Google’s own free tool that shows whether your site is being seen at all."
           ]
         }
       ]
@@ -448,7 +453,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: which part of your business stands on your own land?</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: which part of your business stands on your own land?</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

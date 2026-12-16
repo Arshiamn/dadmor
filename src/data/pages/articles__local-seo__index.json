@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/local-seo/"
+      "mainEntityOfPage": "https://dadmor.com/articles/local-seo/",
+      "citation": [
+        "https://support.google.com/business/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://neshan.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -193,7 +198,7 @@
         },
         {
           "t": "p",
-          "html": "سئوی محلی دقیقا برای همین لحظه ساخته شده است. این شاخه از سئو به جای آن که تو را در کل اینترنت بالا ببرد، تو را پیش آدم هایی می گذارد که نزدیک تو هستند و همین حالا خریدارند. خبر خوب این است که برای این کار لازم نیست بودجه تبلیغاتی بزرگ داشته باشی یا برنامه نویس باشی. بیشتر کار، مرتب کردن اطلاعاتی است که همین حالا هم داری و گفتن روشن و کامل آن ها به موتور جست و جو و به مشتری. در این مقاله، قدم به قدم همین کار را انجام می دهیم."
+          "html": "<a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">سئو</a>ی محلی دقیقا برای همین لحظه ساخته شده است. این شاخه از سئو به جای آن که تو را در کل اینترنت بالا ببرد، تو را پیش آدم هایی می گذارد که نزدیک تو هستند و همین حالا خریدارند. خبر خوب این است که برای این کار لازم نیست بودجه تبلیغاتی بزرگ داشته باشی یا برنامه نویس باشی. بیشتر کار، مرتب کردن اطلاعاتی است که همین حالا هم داری و گفتن روشن و کامل آن ها به موتور جست و جو و به مشتری. در این مقاله، قدم به قدم همین کار را انجام می دهیم."
         }
       ]
     },
@@ -209,7 +214,7 @@
         },
         {
           "t": "p",
-          "html": "وقتی کسی عبارتی مثل «آرایشگاه زنانه در ونک» یا «بهترین پیتزا نزدیک من» را جست و جو می کند، موتور جست و جو دو کار می کند: اول صفحه هایی را پیدا می کند که به آن موضوع ربط دارند، بعد از میان آن ها آن هایی را جلو می گذارد که به محل آن شخص نزدیک اند و نشانه اعتماد دارند. سئوی محلی یعنی به موتور جست و جو کمک کنی هر دو کار را راحت انجام دهد: موضوع کارت روشن باشد و محل و اعتبار تو هم روشن باشد."
+          "html": "وقتی کسی عبارتی مثل «آرایشگاه زنانه در ونک» یا «بهترین پیتزا نزدیک من» را جست و جو می کند، موتور جست و جو دو کار می کند: اول صفحه هایی را پیدا می کند که به آن موضوع ربط دارند، بعد از میان آن ها آن هایی را جلو می گذارد که به محل آن شخص نزدیک اند و <a href=\"https://neshan.org/\" target=\"_blank\" rel=\"noreferrer noopener\">نشان</a>ه اعتماد دارند. سئوی محلی یعنی به موتور جست و جو کمک کنی هر دو کار را راحت انجام دهد: موضوع کارت روشن باشد و محل و اعتبار تو هم روشن باشد."
         },
         {
           "t": "p",
@@ -238,7 +243,7 @@
         },
         {
           "t": "p",
-          "html": "اولین جایی که مشتری تو را می بیند، معمولا سایت تو نیست؛ پروفایل کسب و کار تو در نقشه و جست و جو است. همان کارتی که نشانی، شماره تلفن، ساعت کاری، عکس و نظرها را نشان می دهد. اگر این کارت خالی یا قدیمی باشد، مشتری فرض می کند مغازه بسته است یا اصلا وجود ندارد. پر کردن کامل این پروفایل، ارزان ترین و سریع ترین قدم سئوی محلی است و بیشتر کسب و کارهای کوچک آن را نصفه رها کرده اند."
+          "html": "اولین جایی که مشتری تو را می بیند، معمولا سایت تو نیست؛ پروفایل کسب و کار تو در <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">نقشه</a> و جست و جو است. همان کارتی که نشانی، شماره تلفن، ساعت کاری، عکس و نظرها را نشان می دهد. اگر این کارت خالی یا قدیمی باشد، مشتری فرض می کند مغازه بسته است یا اصلا وجود ندارد. پر کردن کامل این پروفایل، ارزان ترین و سریع ترین قدم سئوی محلی است و بیشتر کسب و کارهای کوچک آن را نصفه رها کرده اند."
         },
         {
           "t": "p",
@@ -453,7 +458,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"کاور مقاله: گوشی تلفن در کنار ویترین سایتی که مال خودت است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</h3><span class=\"art-card-excerpt\">پیج را ویترین نگه دار و فروش را به خانه خودت ببر: کاتالوگ، پرداخت و مشتری ها را قدم به قدم منتقل کن، بدون این که مخاطب را از دست بدهی.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"کاور مقاله: ماشین تحریر گلی با برگه خالی و کیسه خرید صورتی\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محتوا و فروش</span><h3 class=\"art-card-title\">محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟</h3><span class=\"art-card-excerpt\">توضیح محصولی که سؤال واقعی مشتری را جواب می دهد، راهنمای خرید صادقانه و عکس درست، سه کاری هستند که متن فروشگاه تو باید انجام دهد.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"کاور مقاله: گوشی تلفن در کنار ویترین سایتی که مال خودت است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</h3><span class=\"art-card-excerpt\">پیج را ویترین نگه دار و فروش را به خانه خودت ببر: کاتالوگ، پرداخت و مشتری ها را قدم به قدم منتقل کن، بدون این که مخاطب را از دست بدهی.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"کاور مقاله: ماشین تحریر گلی با برگه خالی و کیسه خرید صورتی\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محتوا و فروش</span><h3 class=\"art-card-title\">محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟</h3><span class=\"art-card-excerpt\">توضیح محصولی که سؤال واقعی مشتری را جواب می دهد، راهنمای خرید صادقانه و عکس درست، سه کاری هستند که متن فروشگاه تو باید انجام دهد.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

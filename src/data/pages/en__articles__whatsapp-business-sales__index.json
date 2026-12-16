@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/whatsapp-business-sales/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/whatsapp-business-sales/",
+      "citation": [
+        "https://business.whatsapp.com/",
+        "https://faq.whatsapp.com/",
+        "https://business.facebook.com/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -143,7 +148,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">WhatsApp is where you talk to customers, but without order, orders get <strong>lost in the chat</strong>. WhatsApp Business is the same familiar chat, with a few simple tools that tidy up selling.</p>",
+          "html": "<p class=\"art-hook\"><a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">WhatsApp</a> is where you talk to customers, but without order, orders get <strong>lost in the chat</strong>. <a href=\"https://business.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">WhatsApp Business</a> is the same familiar chat, with a few simple tools that tidy up selling.</p>",
           "class": "",
           "tag": "div"
         },
@@ -287,7 +292,7 @@
         },
         {
           "t": "p",
-          "html": "Keep the catalogue tidy. Add new products, remove sold-out ones, fix changed prices the same day. Put the catalogue link in your Instagram bio too, so anyone arriving from the page reaches the shop window directly. We wrote about the page, the site and their relation to selling in another article: <a href=\"/en/articles/instagram-to-website/\">How do I move from an Instagram shop to my own website?</a>"
+          "html": "Keep the catalogue tidy. Add new products, remove sold-out ones, fix changed prices the same day. Put the catalogue link in your <a href=\"https://business.facebook.com/\" target=\"_blank\" rel=\"noreferrer noopener\">Instagram</a> bio too, so anyone arriving from the page reaches the shop window directly. We wrote about the page, the site and their relation to selling in another article: <a href=\"/en/articles/instagram-to-website/\">How do I move from an Instagram shop to my own website?</a>"
         }
       ]
     },
@@ -480,7 +485,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone with the Instagram glyph and a hand truck with moving boxes\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home, step by step.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/first-customers-after-launch/\"><span class=\"art-card-media\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"Article cover: an open shop door with a path of light leading to it\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After launching a site</span><h3 class=\"art-card-title\">After launching my site, where do I get the first customers from?</h3><span class=\"art-card-excerpt\">Your site is ready but no orders are coming in? How to bring in the first customers from Instagram, old customers, and search.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone with the Instagram glyph and a hand truck with moving boxes\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home, step by step.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/first-customers-after-launch/\"><span class=\"art-card-media\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"Article cover: an open shop door with a path of light leading to it\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After launching a site</span><h3 class=\"art-card-title\">After launching my site, where do I get the first customers from?</h3><span class=\"art-card-excerpt\">Your site is ready but no orders are coming in? How to bring in the first customers from Instagram, old customers, and search.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

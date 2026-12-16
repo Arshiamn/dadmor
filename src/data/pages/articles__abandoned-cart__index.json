@@ -44,7 +44,12 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/abandoned-cart/"
+      "mainEntityOfPage": "https://dadmor.com/articles/abandoned-cart/",
+      "citation": [
+        "https://support.google.com/analytics/",
+        "https://www.nngroup.com/",
+        "https://faq.whatsapp.com/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -270,7 +275,7 @@
         },
         {
           "t": "p",
-          "html": "زمان یادآوری مهم تر از تعداد آن است. یک یادآوری چند ساعت بعد، یک یادآوری روز بعد و تمام. پیام سوم و چهارم معمولا دیگر کمک نمی کند؛ فقط مزاحم می شود و مشتری یا اعلان را خاموش می کند یا فروشگاه را فراموش می کند. کانال یادآوری هم مهم است: پیامک معمولا دیده می شود ولی هزینه دارد؛ ایمیل ارزان است ولی ممکن است باز نشود؛ اعلان مرورگر و پیام واتساپ وسط این دو هستند. کانالی را انتخاب کنید که مشتری های شما واقعا با آن راحت اند."
+          "html": "زمان یادآوری مهم تر از تعداد آن است. یک یادآوری چند ساعت بعد، یک یادآوری روز بعد و تمام. پیام سوم و چهارم معمولا دیگر کمک نمی کند؛ فقط مزاحم می شود و مشتری یا اعلان را خاموش می کند یا فروشگاه را فراموش می کند. کانال یادآوری هم مهم است: پیامک معمولا دیده می شود ولی هزینه دارد؛ ایمیل ارزان است ولی ممکن است باز نشود؛ اعلان مرورگر و پیام <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">واتساپ</a> وسط این دو هستند. کانالی را انتخاب کنید که مشتری های شما واقعا با آن راحت اند."
         },
         {
           "t": "p",
@@ -298,7 +303,7 @@
         },
         {
           "t": "p",
-          "html": "سومین نشانه، حرف مشتری های قبلی است. نظر و امتیاز واقعی، عکس مشتری از محصول و تجربه خرید، در لحظه آخر بیشتر از هر تبلیغی اثر می کند. اگر هنوز نظری ندارید، از اولین مشتری ها بخواهید نظر بدهند؛ حتی چند نظر واقعی بهتر از هیچ نظر است. و آخرین نشانه، تماس انسانی است: شماره تماس یا چت که واقعا جواب بدهد. مشتری وقتی می بیند پشت سایت یک آدم واقعی هست، راحت تر پرداخت می کند."
+          "html": "سومین نشانه، حرف مشتری های قبلی است. نظر و امتیاز واقعی، عکس مشتری از محصول و <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">تجربه خرید</a>، در لحظه آخر بیشتر از هر تبلیغی اثر می کند. اگر هنوز نظری ندارید، از اولین مشتری ها بخواهید نظر بدهند؛ حتی چند نظر واقعی بهتر از هیچ نظر است. و آخرین نشانه، تماس انسانی است: شماره تماس یا چت که واقعا جواب بدهد. مشتری وقتی می بیند پشت سایت یک آدم واقعی هست، راحت تر پرداخت می کند."
         },
         {
           "t": "p",
@@ -407,7 +412,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

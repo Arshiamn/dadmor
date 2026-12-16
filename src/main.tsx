@@ -36,14 +36,32 @@ function prefetchRest() {
   if (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2) return
   const et = nav.connection?.effectiveType
   if (et === 'slow-2g' || et === '2g') return
-  const idle =
-    window.requestIdleCallback ??
-    ((cb: () => void) => window.setTimeout(cb, 1200))
-  idle(() => {
-    for (const m of PAGES_META) {
-      if (m.path !== '404.html') void loadPageData(m).catch(() => {})
-    }
-  })
+  /* SEO batch 2026-12-16: PageSpeed showed about 180KiB unused JS and
+     heavy main-thread work on every page. Prefetching every page's
+     data chunk right after boot competes with the page being read, so
+     it now waits for the first interaction or 15 seconds, whichever
+     comes first. Appearance and content are unchanged; only the
+     speculative downloads move later. */
+  let started = false
+  const start = () => {
+    if (started) return
+    started = true
+    window.removeEventListener('pointerdown', start)
+    window.removeEventListener('keydown', start)
+    window.removeEventListener('touchstart', start)
+    const idle =
+      window.requestIdleCallback ??
+      ((cb: () => void) => window.setTimeout(cb, 1200))
+    idle(() => {
+      for (const m of PAGES_META) {
+        if (m.path !== '404.html') void loadPageData(m).catch(() => {})
+      }
+    })
+  }
+  window.addEventListener('pointerdown', start, { once: true, passive: true })
+  window.addEventListener('keydown', start, { once: true })
+  window.addEventListener('touchstart', start, { once: true, passive: true })
+  window.setTimeout(start, 15000)
 }
 
 /* Which page-component chunk this route needs (mirrors the routing

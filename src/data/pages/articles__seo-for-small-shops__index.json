@@ -44,7 +44,12 @@
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/seo-for-small-shops/"
+      "mainEntityOfPage": "https://dadmor.com/articles/seo-for-small-shops/",
+      "citation": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://support.google.com/webmasters/",
+        "https://support.google.com/business/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">مشتری بعدی شما همین حالا در گوگل دنبال چیزی می گردد که شما می فروشید. <strong>سئو</strong> یعنی وقتی سرچ می کند، مغازه شما را هم بین جواب ها ببیند. نه جادو است، نه قول رتبه یک؛ یک سری کار مشخص است که از همین هفته می شود شروعشان کرد.</p>",
+          "html": "<p class=\"art-hook\">مشتری بعدی شما همین حالا در <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل</a> دنبال چیزی می گردد که شما می فروشید. <strong><a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">سئو</a></strong> یعنی وقتی سرچ می کند، مغازه شما را هم بین جواب ها ببیند. نه جادو است، نه قول رتبه یک؛ یک سری کار مشخص است که از همین هفته می شود شروعشان کرد.</p>",
           "class": "",
           "tag": "div"
         },
@@ -266,7 +271,7 @@
           "items": [
             "سایت روی موبایل درست و سریع باز شود؛ بیشتر مشتری های شما با گوشی می آیند.",
             "هر صفحه آدرس جدا و واضح خودش را داشته باشد تا گوگل همه صفحه ها را پیدا کند.",
-            "سایت در سرچ کنسول گوگل ثبت شده باشد؛ ابزار رایگان خود گوگل که نشان می دهد سایتتان اصلا دیده می شود یا نه."
+            "سایت در <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">سرچ کنسول</a> گوگل ثبت شده باشد؛ ابزار رایگان خود گوگل که نشان می دهد سایتتان اصلا دیده می شود یا نه."
           ]
         }
       ]
@@ -448,7 +453,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: کدام بخش کسب و کارتان روی زمین خودتان ایستاده است؟</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: کدام بخش کسب و کارتان روی زمین خودتان ایستاده است؟</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

@@ -121,7 +121,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "پروژه واقعی · هویت بصری و تجربه ی دیجیتال جشنواره",
       desc: "هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و نمایه ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳. این یک پروژه واقعی است، نه نمونه نمایشی.",
       labels: ["صفحه ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته های جشنواره و تاریخ دوره در همان نگاه اول", "برنامه ی روزها و نمایه ی هنرمندان با همان زبان گرافیکی طراحی شده اند؛ جدول ها خوانا می مانند و به فرم های اداری تبدیل نمی شوند"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه ی اصلی وب سایت دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه ی روز اول دوسالانه ی پوستر تهران", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه ی هنرمندان دوسالانه ی پوستر تهران", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه ی اصلی وب سایت دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه ی روز اول دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه ی هنرمندان دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -151,7 +151,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: کندو، فروشگاه عسل و خشکبار در تجریش تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/honey-shop-package.pdf",
-      images: [{ src: "/samples/documentation/honey-shop.png", alt: "جلد مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/honey-shop.png", alt: "جلد مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'salon',
@@ -161,7 +161,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: مروارید، سالن زیبایی در الهیه تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/salon-package.pdf",
-      images: [{ src: "/samples/documentation/salon.png", alt: "جلد مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/salon.png", alt: "جلد مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'language-institute',
@@ -171,7 +171,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: گویش، آموزشگاه زبان در میرداماد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/language-institute-package.pdf",
-      images: [{ src: "/samples/documentation/language-institute.png", alt: "جلد مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/language-institute.png", alt: "جلد مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'restaurant-cafe',
@@ -264,7 +264,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار رستوران سفره: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
       labels: ["کسب و کار مستندشده: سفره، رستوران و کافه در سعادت آباد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/restaurant-docs-package.pdf",
-      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "جلد مستندسازی کسب و کار رستوران سفره: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "جلد مستندسازی کسب و کار رستوران سفره: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'real-estate-docs',
@@ -274,7 +274,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: آشیانه، آژانس املاک در ونک تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/real-estate-docs-package.pdf",
-      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "جلد مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "جلد مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'gym-docs',
@@ -284,7 +284,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: توان، باشگاه و فیتنس در شهرک غرب تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/gym-docs-package.pdf",
-      images: [{ src: "/samples/documentation/gym-docs.png", alt: "جلد مستندسازی کسب و کار باشگاه توان: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/gym-docs.png", alt: "جلد مستندسازی کسب و کار باشگاه توان: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'online-shop-docs',
@@ -294,7 +294,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: لیانا، فروشگاه اینترنتی آرایشی و زیبایی", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/online-shop-docs-package.pdf",
-      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "جلد مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار، مدل مالی و نقشه راه", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "جلد مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
     },
     ],
   },
@@ -375,7 +375,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Real project · Festival visual identity and digital experience",
       desc: "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403. This is a real client project, not a design sample.",
       labels: ["Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance", "The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -405,7 +405,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Kandoo, a honey and dry fruits shop in Tajrish, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/honey-shop-package.pdf",
-      images: [{ src: "/samples/documentation/honey-shop.png", alt: "Cover of the Kandoo honey shop business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/honey-shop.png", alt: "Cover of the Kandoo honey shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'salon',
@@ -415,7 +415,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Morvarid, a beauty salon in Elahiyeh, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/salon-package.pdf",
-      images: [{ src: "/samples/documentation/salon.png", alt: "Cover of the Morvarid beauty salon business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/salon.png", alt: "Cover of the Morvarid beauty salon business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'language-institute',
@@ -425,7 +425,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Goyesh, a language institute in Mirdamad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/language-institute-package.pdf",
-      images: [{ src: "/samples/documentation/language-institute.png", alt: "Cover of the Goyesh language institute business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/language-institute.png", alt: "Cover of the Goyesh language institute business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'restaurant-cafe',
@@ -518,7 +518,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       labels: ["Business documented: Sofreh, a restaurant and café in Saadat Abad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/restaurant-docs-package.pdf",
-      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "Cover of the Sofreh restaurant business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "Cover of the Sofreh restaurant business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'real-estate-docs',
@@ -528,7 +528,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Ashiane, a real-estate agency in Vanak, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/real-estate-docs-package.pdf",
-      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "Cover of the Ashiane real-estate agency business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "Cover of the Ashiane real-estate agency business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'gym-docs',
@@ -538,7 +538,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Tavan, a gym and fitness club in Shahrak-e Gharb, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/gym-docs-package.pdf",
-      images: [{ src: "/samples/documentation/gym-docs.png", alt: "Cover of the Tavan gym business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/gym-docs.png", alt: "Cover of the Tavan gym business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'online-shop-docs',
@@ -548,7 +548,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Liana online cosmetics shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Liana, an online cosmetics and beauty store", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/online-shop-docs-package.pdf",
-      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "Cover of the Liana online shop business documentation: market analysis, financial model and roadmap", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "Cover of the Liana online shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
     },
     ],
   },

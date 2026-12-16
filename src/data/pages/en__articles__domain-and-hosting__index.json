@@ -44,7 +44,12 @@
       "datePublished": "2026-12-03",
       "dateModified": "2026-12-03",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/domain-and-hosting/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/domain-and-hosting/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.icann.org/",
+        "https://developer.mozilla.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">Your website builder no longer answers the phone, and the domain is in their name. That is the day you learn that what you paid for is not, on paper, yours. This article exists so that day never comes.</p>",
+          "html": "<p class=\"art-hook\">Your website builder no longer answers the phone, and the <a href=\"https://www.icann.org/\" target=\"_blank\" rel=\"noreferrer noopener\">domain</a> is in their name. That is the day you learn that what you paid for is not, on paper, yours. This article exists so that day never comes.</p>",
           "class": "",
           "tag": "div"
         },
@@ -209,7 +214,7 @@
         },
         {
           "t": "p",
-          "html": "A domain is the address a customer types into the browser to reach your site; dadmor.com, for example. It is like the sign above your shop door and its address: that is how customers find you."
+          "html": "A domain is the address a customer types into the <a href=\"https://developer.mozilla.org/\" target=\"_blank\" rel=\"noreferrer noopener\">browser</a> to reach your site; dadmor.com, for example. It is like the sign above your shop door and its address: that is how customers find you."
         },
         {
           "t": "p",
@@ -220,7 +225,7 @@
           "ordered": false,
           "items": [
             "You do not buy a domain to own it forever; you rent it, usually year by year. As long as you renew it, it is yours, and when you stop renewing, it is released and someone else may take it.",
-            "A domain has two parts: the name (like dadmor) and the suffix (like .com or .ir). The .ir suffix is Iran's national domain and is issued by the national registry (IRNIC). The .com suffix is international and comes from foreign registrars or their local resellers.",
+            "A domain has two parts: the name (like dadmor) and the suffix (like .com or .ir). The .ir suffix is Iran's national domain and is issued by the national registry (<a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">IRNIC</a>). The .com suffix is international and comes from foreign registrars or their local resellers.",
             "For each name there is only one domain. If someone else has already taken your shop's name, you must pick a different name or a different suffix."
           ]
         },
@@ -448,7 +453,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

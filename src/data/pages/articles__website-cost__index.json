@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/website-cost/"
+      "mainEntityOfPage": "https://dadmor.com/articles/website-cost/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.enamad.ir",
+        "https://wordpress.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -317,8 +322,8 @@
           "ordered": false,
           "items": [
             "<strong>از محدوده کار:</strong> فهرست مکتوبی امضا نمی شود تا قیمت پایین بماند. بعد هر «فقط یه صفحه اضافه کن» و «فکر کردم پرداخت هم هست» تبدیل به بحث و هزینه جدا می شود. شما ارزان شروع می کنید و اقساطی، با اعصاب، تمام می کنید.",
-            "<strong>از تست:</strong> درگاه وصل می شود اما خرید ناموفق، انصراف در صفحه بانک و خطای پیامک هیچ وقت آزموده نمی شود. اولین تستر واقعی سایت، مشتری واقعی شماست و هزینه تست را با خرید از دست رفته و اعتمادی که می ریزد می پردازید.",
-            "<strong>از تحویل و مستند:</strong> دامنه و هاست به نام سازنده می ماند، آموزشی داده نمی شود و مستندی تحویل نمی گیرید. برای عوض کردن یک شماره تلفن هم باید زنگ بزنید و منتظر بمانید. این وابستگی، اقساط پنهان سایت ارزان است و سقفی هم ندارد."
+            "<strong>از تست:</strong> درگاه وصل می شود اما خرید ناموفق، انصراف در صفحه بانک و خطای پیامک هیچ وقت آزموده نمی شود. اولین تستر واقعی سایت، مشتری واقعی شماست و هزینه تست را با خرید از دست رفته و <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a>ی که می ریزد می پردازید.",
+            "<strong>از تحویل و مستند:</strong> <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">دامنه</a> و هاست به نام سازنده می ماند، آموزشی داده نمی شود و مستندی تحویل نمی گیرید. برای عوض کردن یک شماره تلفن هم باید زنگ بزنید و منتظر بمانید. این وابستگی، اقساط پنهان سایت ارزان است و سقفی هم ندارد."
           ]
         },
         {
@@ -458,7 +463,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

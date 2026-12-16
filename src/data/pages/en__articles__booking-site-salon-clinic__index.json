@@ -75,7 +75,7 @@
   {
    "blocks": [
     {
-     "html": "The owner of a beauty salon told us a while ago that half her day is spent answering messages that all ask one question: do you have time? The customer asks in a direct message, she checks the calendar, she replies, the customer says okay, I will let you know, and nothing more is heard. Her time was spent, and the customer did not come either.",
+     "html": "The owner of a beauty salon told us a while ago that half her day is spent answering <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">messages</a> that all ask one question: do you have time? The customer asks in a direct message, she checks the calendar, she replies, the customer says okay, I will let you know, and nothing more is heard. Her time was spent, and the customer did not come either.",
      "t": "p"
     },
     {
@@ -356,7 +356,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://schema.org/",
+    "https://support.google.com/business/",
+    "https://faq.whatsapp.com/"
+   ]
   },
   {
    "@context": "https://schema.org",

@@ -44,7 +44,12 @@
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/payment-gateway-trust-symbol/"
+      "mainEntityOfPage": "https://dadmor.com/articles/payment-gateway-trust-symbol/",
+      "citation": [
+        "https://www.enamad.ir",
+        "https://www.shaparak.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، فروشگاهتان سقف دارد: هر سفارش یک چت است و هر پرداخت یک نگرانی. <strong>درگاه پرداخت و نماد اعتماد</strong> همان دو قطعه ای هستند که فروشگاه اینستاگرامی را به یک فروشگاه واقعی تبدیل می کنند.</p>",
+          "html": "<p class=\"art-hook\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، فروشگاهتان سقف دارد: هر سفارش یک چت است و هر پرداخت یک نگرانی. <strong>درگاه پرداخت و <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">نماد اعتماد</a></strong> همان دو قطعه ای هستند که فروشگاه اینستاگرامی را به یک فروشگاه واقعی تبدیل می کنند.</p>",
           "class": "",
           "tag": "div"
         },
@@ -249,7 +254,7 @@
           "ordered": false,
           "items": [
             "<strong>درگاه مستقیم بانکی:</strong> از خود بانک می گیرید. پیش نیازش نماد اعتماد، کد رهگیری مالیاتی و حساب بانکی کسب و کار است. کارمزدش کمتر است، ولی راه انداختنش مدارک و زمان بیشتری می خواهد.",
-            "<strong>پرداخت یار یا درگاه واسط:</strong> شرکت هایی که زیر نظر شاپرک کار می کنند و درگاه را آماده تحویل می دهند. با احراز هویت و داشتن یک سایت فعال شروع می شود و معمولا از روز اول نماد اعتماد شرطش نیست. در عوض، از هر تراکنش کارمزد درصدی می گیرند."
+            "<strong>پرداخت یار یا درگاه واسط:</strong> شرکت هایی که زیر نظر <a href=\"https://www.shaparak.ir\" target=\"_blank\" rel=\"noreferrer noopener\">شاپرک</a> کار می کنند و درگاه را آماده تحویل می دهند. با احراز هویت و داشتن یک سایت فعال شروع می شود و معمولا از روز اول نماد اعتماد شرطش نیست. در عوض، از هر تراکنش کارمزد درصدی می گیرند."
           ]
         },
         {
@@ -421,7 +426,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }
