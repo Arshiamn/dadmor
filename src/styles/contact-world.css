@@ -56,6 +56,7 @@
 .island-scene text { fill: var(--isl-cream); }
 :root[data-theme="light"] .island-scene text { fill: var(--isl-ink); }
 :root[data-theme="light"] .island-scene [fill="#fff3cf"] { fill: var(--isl-gold); }
+:root[data-theme="light"] .island-scene .island-beam { fill: #d99a2b; opacity: 0.5; }
 .island-panel {
   max-width: 920px; margin: -64px auto 0; position: relative; z-index: 2;
   background: var(--color-surface); border: 1.5px solid var(--isl-line);

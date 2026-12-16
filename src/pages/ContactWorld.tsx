@@ -86,7 +86,7 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
 <rect x="-34" y="-96" width="52" height="17" rx="3" transform="rotate(-2)" fill="#16131f" stroke="#efe3c2" strokeWidth="1.6" />
 <text x="-8" y="-83" textAnchor="middle" fontFamily="Vazirmatn" fontSize="11.5" fontWeight="700" fill="#efe3c2" >{copy.postOffice}</text >
 </g ><g transform="translate(856 292) rotate(1.6) scale(1.18)" >
-<path d="M14 -138 L150 -172 L146 -96 Z" fill="#f2c96b" opacity=".16" />
+<path className="island-beam" d="M14 -138 L150 -172 L146 -96 Z" fill="#f2c96b" opacity=".16" />
 <path d="M-24 0 L-14 -118 L18 -120 L27 1 Z" fill="#efe3c2" stroke="#120e20" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
 <path d="M-19 -44 L23 -46 L25 -18 L-21 -16 Z" fill="#6c5ce7" stroke="#120e20" strokeLinejoin="round" strokeLinecap="round" strokeWidth="2.5" />
 <path d="M-16 -88 L20 -90 L21 -68 L-17 -66 Z" fill="#6c5ce7" stroke="#120e20" strokeLinejoin="round" strokeLinecap="round" strokeWidth="2.5" />
@@ -100,7 +100,7 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
 <path d="M-70 30 q14 -7 28 0 q14 7 28 0 M14 34 q13 -6 26 0 q13 6 26 0" fill="none" stroke="#57c98a" strokeWidth="2.5" strokeLinecap="round" opacity=".75" />
 </g >
 <g fontFamily="Vazirmatn" fontSize="13" fontWeight="700" fill="#efe3c2" >
-<text x="812" y="104" transform="rotate(2 812 104)" >{copy.lighthouseOn}</text ></g ></svg >
+<text x="698" y="122" transform="rotate(2 698 122)" >{copy.lighthouseOn}</text ></g ></svg >
         </div>
 
         <section className="island-panel" id="message-station" aria-labelledby="island-station-title">
