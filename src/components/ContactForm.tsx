@@ -18,7 +18,7 @@ const COPY = {
     privacy: 'اطلاعات این فرم فقط برای پاسخ به درخواست شما استفاده می شود. جزئیات در صفحه حریم خصوصی.',
     privacyHref: '/privacy/', channelLegend: 'راه ترجیحی برای پاسخ (اختیاری)',
     channels: [{ value: 'email', label: 'ایمیل' }, { value: 'whatsapp', label: 'واتس اپ' }, { value: 'telegram', label: 'تلگرام' }, { value: 'instagram', label: 'اینستاگرام' }],
-    services: ['طراحی وب سایت', 'UI/UX', 'فروشگاه آنلاین', 'توسعه اپلیکیشن', 'ایجنت هوش مصنوعی', 'امنیت', 'نگهداری', 'هنوز مطمئن نیستم'],
+    services: ['طراحی وب سایت', 'UI/UX', 'فروشگاه آنلاین', 'توسعه اپلیکیشن', 'ایجنت هوش مصنوعی', 'امنیت', 'سئو', 'نگهداری', 'هنوز مطمئن نیستم'],
     submit: 'فرستادن پیام', nextStep: 'فرم کوتاه است. در یک روز کاری جواب می دهیم و قدم بعد را همان جا روشن می کنیم.', sending: 'در حال فرستادن...', summary: 'لطفاً این موارد را اصلاح کنید:',
     errName: 'لطفاً نام تان را بنویسید.', errContact: 'ایمیل معتبر یا شماره موبایل وارد کنید.',
     errService: 'یک خدمت را انتخاب کنید، یا «هنوز مطمئن نیستم».', errMessage: 'لطفاً پیام تان را بنویسید.',
@@ -34,7 +34,7 @@ const COPY = {
     privacy: 'Information in this form is used only to respond to your request. See our privacy page for details.',
     privacyHref: '/en/privacy/', channelLegend: 'Preferred reply channel (optional)',
     channels: [{ value: 'email', label: 'Email' }, { value: 'whatsapp', label: 'WhatsApp' }, { value: 'telegram', label: 'Telegram' }, { value: 'instagram', label: 'Instagram' }],
-    services: ['Website design', 'UI/UX', 'Online shop', 'App development', 'AI agent', 'Security', 'Maintenance', 'Not sure yet'],
+    services: ['Website design', 'UI/UX', 'Online shop', 'App development', 'AI agent', 'Security', 'SEO', 'Maintenance', 'Not sure yet'],
     submit: 'Send message', nextStep: 'The form is short. We reply within one working day and make the next step clear right there.', sending: 'Sending...', summary: 'Please fix the following:',
     errName: 'Please enter your name.', errContact: 'Enter a valid email address or mobile number.',
     errService: 'Choose a service, or "Not sure yet".', errMessage: 'Please write your message.',
@@ -142,19 +142,21 @@ export default function ContactForm({ lang }: { lang: Lang }) {
         <input id="cf-contact" name="contact" type="text" autoComplete="email" inputMode="email" dir="ltr" required aria-invalid={badContact || undefined} aria-describedby={badContact ? 'cf-errors' : 'cf-contact-hint'} value={contact} onChange={(e) => setContact(e.target.value)} />
         <p className="field-hint" id="cf-contact-hint">{T.contactHint}</p>
       </div>
-      <div className="field">
-        <label htmlFor="cf-service">{T.service}</label>
-        <select id="cf-service" name="service" required aria-invalid={badService || undefined} aria-describedby={badService ? 'cf-errors' : undefined} value={service} onChange={(e) => setService(e.target.value)}>
-          <option value="" disabled>{T.servicePlaceholder}</option>
-          {T.services.map((option) => <option key={option} value={option}>{option}</option>)}
-        </select>
-      </div>
-      <div className="field">
+      <fieldset className="field field-wide" aria-invalid={badService || undefined} aria-describedby={badService ? 'cf-errors' : undefined}>
+        <legend>{T.service}</legend>
+        <div className="chip-row">
+          {T.services.map((option) => <label key={option} className="chip">
+            <input type="radio" name="service" value={option} checked={service === option} onChange={() => setService(option)} />
+            <span>{option}</span>
+          </label>)}
+        </div>
+      </fieldset>
+      <div className="field field-wide">
         <label htmlFor="cf-message">{T.message}</label>
         <textarea id="cf-message" name="message" rows={6} required aria-invalid={badMessage || undefined} aria-describedby={badMessage ? 'cf-errors' : undefined} value={message} onChange={(e) => setMessage(e.target.value)} />
         <p className="field-hint">{T.messageHint}</p>
       </div>
-      <fieldset className="field">
+      <fieldset className="field field-wide">
         <legend>{T.channelLegend}</legend>
         {T.channels.map((option) => <label key={option.value} className="radio">
           <input type="radio" name="channel" value={option.value} checked={channel === option.value} onChange={() => setChannel(option.value)} />
