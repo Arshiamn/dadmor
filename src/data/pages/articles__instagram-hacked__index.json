@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/instagram-hacked/"
+      "mainEntityOfPage": "https://dadmor.com/articles/instagram-hacked/",
+      "citation": [
+        "https://help.instagram.com/iphone-app/149494825257596",
+        "https://help.instagram.com/",
+        "https://www.nist.gov/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,11 +194,11 @@
       "blocks": [
         {
           "t": "p",
-          "html": "پیام ها از مشتری ها شروع شد: «پیجتون هک شده؟» استوری ها داشت تبلیغ ارز دیجیتال می گذاشت، عکس پروفایل عوض شده بود و رمز دیگر کار نمی کرد. صاحب فروشگاه تا ظهر به چهار نفر که قول «بازیابی فوری» داده بودند پیام داد و نزدیک بود برای یکی شان پول بفرستد."
+          "html": "پیام ها از مشتری ها شروع شد: «پیجتون هک شده؟» استوری ها داشت تبلیغ ارز دیجیتال می گذاشت، عکس پروفایل عوض شده بود و <a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noreferrer noopener\">رمز</a> دیگر کار نمی کرد. صاحب فروشگاه تا ظهر به چهار نفر که قول «بازیابی فوری» داده بودند پیام داد و نزدیک بود برای یکی شان پول بفرستد."
         },
         {
           "t": "p",
-          "html": "این سناریو برای فروشگاه های اینستاگرامی آن قدر تکراری است که می شود برایش دستور پخت نوشت. خبر خوب این است که متا برای همین وضعیت یک مسیر رسمی دارد و خیلی از پیج ها از همان مسیر برمی گردند. خبر بد این است که بیشتر خراب کاری ها در همان ساعت اول و از روی دستپاچگی اتفاق می افتد."
+          "html": "این سناریو برای فروشگاه های <a href=\"https://help.instagram.com/iphone-app/149494825257596\" target=\"_blank\" rel=\"noreferrer noopener\">اینستاگرام</a>ی آن قدر تکراری است که می شود برایش دستور پخت نوشت. خبر خوب این است که متا برای همین وضعیت یک مسیر رسمی دارد و خیلی از پیج ها از همان مسیر برمی گردند. خبر بد این است که بیشتر خراب کاری ها در همان ساعت اول و از روی دستپاچگی اتفاق می افتد."
         },
         {
           "t": "p",
@@ -406,7 +411,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد، سایت چه مال شما می کند و چه زمانی پیج به تنهایی کافی است.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

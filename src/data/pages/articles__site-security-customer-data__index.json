@@ -75,11 +75,11 @@
   {
    "blocks": [
     {
-     "html": "فروشگاه های کوچک معمولا فکر می کنند امنیت فقط دغدغه سایت های بزرگ است: «ما که مشتری زیادی نداریم، کی به ما حمله می کند؟» جوابش این است که بیشتر حمله ها اصلا شما را هدف نگرفته اند. برنامه های خودکار اینترنت را می گردند و به هر سایتی که درش باز باشد سر می زنند؛ سایت کوچک و بزرگ برایشان فرقی ندارد.",
+     "html": "فروشگاه های کوچک معمولا فکر می کنند <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">امنیت</a> فقط دغدغه سایت های بزرگ است: «ما که مشتری زیادی نداریم، کی به ما حمله می کند؟» جوابش این است که بیشتر حمله ها اصلا شما را هدف نگرفته اند. برنامه های خودکار اینترنت را می گردند و به هر سایتی که درش باز باشد سر می زنند؛ سایت کوچک و بزرگ برایشان فرقی ندارد.",
      "t": "p"
     },
     {
-     "html": "خبر خوب این است که بیشتر کارهایی که اطلاعات مشتری را امن نگه می دارد، پیچیده نیستند. نه دانش فنی می خواهند، نه هزینه زیاد. بیشترشان چند تصمیم ساده اند که موقع سفارش و تحویل سایت گرفته می شوند و بعد دیگر لازم نیست به آن ها فکر کنید. این مقاله همان تصمیم ها را می گوید.",
+     "html": "خبر خوب این است که بیشتر کارهایی که اطلاعات مشتری را <a href=\"https://letsencrypt.org/\" target=\"_blank\" rel=\"noreferrer noopener\">امن</a> نگه می دارد، پیچیده نیستند. نه دانش فنی می خواهند، نه هزینه زیاد. بیشترشان چند تصمیم ساده اند که موقع سفارش و تحویل سایت گرفته می شوند و بعد دیگر لازم نیست به آن ها فکر کنید. این مقاله همان تصمیم ها را می گوید.",
      "t": "p"
     }
    ],
@@ -119,7 +119,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">رمز عبور و دسترسی: اولین خط دفاع</h2>",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\"><a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noreferrer noopener\">رمز عبور</a> و دسترسی: اولین خط دفاع</h2>",
      "t": "raw",
      "tag": "div"
     },
@@ -323,7 +323,7 @@
      "items": [
       {
        "href": "",
-       "html": "<a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-maintenance-support/\"><span class=\"art-card-media\"><img src=\"/covers/cover-support-card.webp\" alt=\"کاور مقاله: مغازه ای کوچک با آچار خندان و تخته چک لیستی که رویش تیک سبز خورده است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">بعد از تحویل سایت</span><h3 class=\"art-card-title\">پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده</h3><span class=\"art-card-excerpt\">سایت را تحویل گرفته اید و ماهانه برای پشتیبانی پول می دهید، ولی نمی دانید دقیقا چه کاری باید انجام شود. این مقاله فهرست کارهای ثابت پشتیبانی را می گوید، مرزش را با کارهای تازه روشن می کند و نشان می دهد با یک گزارش ساده چطور انجام شدنش را چک کنید.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>",
+       "html": "<a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-maintenance-support/\"><span class=\"art-card-media\"><img src=\"/covers/cover-support-card.webp\" alt=\"کاور مقاله: مغازه ای کوچک با آچار خندان و تخته چک لیستی که رویش تیک سبز خورده است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">بعد از تحویل سایت</span><h3 class=\"art-card-title\">پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده</h3><span class=\"art-card-excerpt\">سایت را تحویل گرفته اید و ماهانه برای پشتیبانی پول می دهید، ولی نمی دانید دقیقا چه کاری باید انجام شود. این مقاله فهرست کارهای ثابت پشتیبانی را می گوید، مرزش را با کارهای تازه روشن می کند و نشان می دهد با یک گزارش ساده چطور انجام شدنش را چک کنید.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>",
        "title": ""
       }
      ],
@@ -366,7 +366,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://owasp.org/",
+    "https://www.nist.gov/",
+    "https://letsencrypt.org/"
+   ]
   },
   {
    "@context": "https://schema.org",

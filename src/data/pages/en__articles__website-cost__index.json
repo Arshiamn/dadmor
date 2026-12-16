@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/website-cost/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-cost/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.enamad.ir",
+        "https://wordpress.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -317,8 +322,8 @@
           "ordered": false,
           "items": [
             "<strong>The scope:</strong> no written list gets signed, so the price can stay low. Then every “just add one page” and “I thought payment was included” becomes an argument and a separate charge. You start cheap and finish in instalments, paid in nerves.",
-            "<strong>The testing:</strong> the gateway gets connected, but a failed purchase, cancelling at the bank page and SMS errors are never tried. Your first real tester is your first real customer, and the test is paid for in lost sales and broken trust.",
-            "<strong>The handover:</strong> the domain and hosting stay in the builder’s name, no training is given and no documents arrive. To change one phone number you have to call and wait. This dependence is the hidden instalment plan of a cheap website, and it has no ceiling."
+            "<strong>The testing:</strong> the gateway gets connected, but a failed purchase, cancelling at the bank page and SMS errors are never tried. Your first real tester is your first real customer, and the test is paid for in lost sales and broken <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a>.",
+            "<strong>The handover:</strong> the <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">domain</a> and hosting stay in the builder’s name, no training is given and no documents arrive. To change one phone number you have to call and wait. This dependence is the hidden instalment plan of a cheap website, and it has no ceiling."
           ]
         },
         {
@@ -458,7 +463,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

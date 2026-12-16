@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/wordpress-or-custom-site/"
+      "mainEntityOfPage": "https://dadmor.com/articles/wordpress-or-custom-site/",
+      "citation": [
+        "https://wordpress.org/",
+        "https://owasp.org/",
+        "https://web.dev/articles/vitals"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">قبل از امضای قرارداد، تقریبا همه این سؤال را می پرسند: سایتم را با وردپرس بزنم یا اختصاصی؟ جوابش «وردپرس بهتر است» یا «اختصاصی بهتر است» نیست؛ جوابش بستگی به کار شما دارد و اشتباه در همین انتخاب، همان چیزی است که بعدا پول و وقت می خورد.</p>",
+          "html": "<p class=\"art-hook\">قبل از امضای قرارداد، تقریبا همه این سؤال را می پرسند: سایتم را با <a href=\"https://wordpress.org/\" target=\"_blank\" rel=\"noreferrer noopener\">وردپرس</a> بزنم یا اختصاصی؟ جوابش «وردپرس بهتر است» یا «اختصاصی بهتر است» نیست؛ جوابش بستگی به کار شما دارد و اشتباه در همین انتخاب، همان چیزی است که بعدا پول و وقت می خورد.</p>",
           "class": "",
           "tag": "div"
         },
@@ -232,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">شروع کار: سرعت، هزینه و دردسر اول</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">شروع کار: <a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">سرعت</a>، هزینه و دردسر اول</h2>",
           "class": "",
           "tag": "div"
         },
@@ -302,7 +307,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">امنیت و نگهداری: چه کسی مراقب سایت است</h2>",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\"><a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">امنیت</a> و نگهداری: چه کسی مراقب سایت است</h2>",
           "class": "",
           "tag": "div"
         },
@@ -420,7 +425,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟</h3><span class=\"art-card-excerpt\">تصمیم گرفته اید آنلاین بفروشید، ولی نمی دانید از کجا شروع کنید. این مقاله قدم های راه اندازی فروشگاه اینترنتی را به ترتیب درست می گوید: از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"کاور مقاله: مغازه کوچکی با سایبان راه راه، گوشی با صفحه فروشگاه، کیف خرید و چند جعبه\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟</h3><span class=\"art-card-excerpt\">تصمیم گرفته اید آنلاین بفروشید، ولی نمی دانید از کجا شروع کنید. این مقاله قدم های راه اندازی فروشگاه اینترنتی را به ترتیب درست می گوید: از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

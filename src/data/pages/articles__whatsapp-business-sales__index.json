@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/whatsapp-business-sales/"
+      "mainEntityOfPage": "https://dadmor.com/articles/whatsapp-business-sales/",
+      "citation": [
+        "https://business.whatsapp.com/",
+        "https://faq.whatsapp.com/",
+        "https://business.facebook.com/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -143,7 +148,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">واتساپ جای حرف زدن با مشتری است، اما بدون نظم، سفارش ها در چت <strong>گم می شوند</strong>. واتساپ بیزینس همان چت آشناست، با چند ابزار ساده که فروش را مرتب می کند.</p>",
+          "html": "<p class=\"art-hook\"><a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">واتساپ</a> جای حرف زدن با مشتری است، اما بدون نظم، سفارش ها در چت <strong>گم می شوند</strong>. <a href=\"https://business.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">واتساپ بیزینس</a> همان چت آشناست، با چند ابزار ساده که فروش را مرتب می کند.</p>",
           "class": "",
           "tag": "div"
         },
@@ -287,7 +292,7 @@
         },
         {
           "t": "p",
-          "html": "کاتالوگ را مرتب نگه دار. محصول تازه را اضافه کن، محصول تمام شده را بردار، قیمت عوض شده را همان روز درست کن. لینک کاتالوگ را در بیوی اینستاگرام هم بگذار تا کسی که از پیج می آید، مستقیم به ویترین برسد. درباره پیج و سایت و رابطه آن ها با فروش، در مقاله دیگری نوشته ایم: <a href=\"/articles/instagram-to-website/\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</a>"
+          "html": "کاتالوگ را مرتب نگه دار. محصول تازه را اضافه کن، محصول تمام شده را بردار، قیمت عوض شده را همان روز درست کن. لینک کاتالوگ را در بیوی <a href=\"https://business.facebook.com/\" target=\"_blank\" rel=\"noreferrer noopener\">اینستاگرام</a> هم بگذار تا کسی که از پیج می آید، مستقیم به ویترین برسد. درباره پیج و سایت و رابطه آن ها با فروش، در مقاله دیگری نوشته ایم: <a href=\"/articles/instagram-to-website/\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</a>"
         }
       ]
     },
@@ -480,7 +485,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"کاور مقاله: گوشی با نشان اینستاگرام و چرخ دستی با جعبه های اسباب کشی\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</h3><span class=\"art-card-excerpt\">پیج را ویترین نگه دار و فروش را به خانه خودت ببر. مهاجرت قدم به قدم: کاتالوگ، پرداخت، مشتری ها و نقش تازه پیج.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/first-customers-after-launch/\"><span class=\"art-card-media\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"کاور مقاله: درِ باز مغازه و مسیر نور به سمت آن\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">بعد از راه اندازی سایت</span><h3 class=\"art-card-title\">بعد از راه اندازی سایت، اولین مشتری ها را از کجا بیاورم؟</h3><span class=\"art-card-excerpt\">سایت آماده است ولی سفارشی نمی آید؟ اولین مشتری ها را از اینستاگرام، مشتری های قدیمی و جست وجو چطور بیاورید.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"کاور مقاله: گوشی با نشان اینستاگرام و چرخ دستی با جعبه های اسباب کشی\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟</h3><span class=\"art-card-excerpt\">پیج را ویترین نگه دار و فروش را به خانه خودت ببر. مهاجرت قدم به قدم: کاتالوگ، پرداخت، مشتری ها و نقش تازه پیج.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/first-customers-after-launch/\"><span class=\"art-card-media\"><img src=\"/covers/cover-first-customers-after-launch-card.webp\" alt=\"کاور مقاله: درِ باز مغازه و مسیر نور به سمت آن\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">بعد از راه اندازی سایت</span><h3 class=\"art-card-title\">بعد از راه اندازی سایت، اولین مشتری ها را از کجا بیاورم؟</h3><span class=\"art-card-excerpt\">سایت آماده است ولی سفارشی نمی آید؟ اولین مشتری ها را از اینستاگرام، مشتری های قدیمی و جست وجو چطور بیاورید.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

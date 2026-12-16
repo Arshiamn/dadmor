@@ -22,7 +22,7 @@
         },
         {
           "class": "",
-          "html": "<p class=\"art-hook\">مشتری پول را داده و حالا هر روز پیام می دهد: «سفارشم ارسال شد؟» شما هم وسط کارهای دیگر باید سفارشش را پیدا کنید، از انبار بپرسید و جواب بدهید. این رفت و برگشت هم وقت شما را می گیرد، هم مشتری را نگران می کند که نکند پولش رفته باشد. صفحه پیگیری سفارش برای این است که مشتری جواب سؤالش را خودش، هر ساعت از شبانه روز، در سایت ببیند.</p>",
+          "html": "<p class=\"art-hook\">مشتری پول را داده و حالا هر روز <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">پیام</a> می دهد: «سفارشم ارسال شد؟» شما هم وسط کارهای دیگر باید سفارشش را پیدا کنید، از انبار بپرسید و جواب بدهید. این رفت و برگشت هم وقت شما را می گیرد، هم مشتری را نگران می کند که نکند پولش رفته باشد. صفحه پیگیری سفارش برای این است که مشتری جواب سؤالش را خودش، هر ساعت از شبانه روز، در سایت ببیند.</p>",
           "t": "raw",
           "tag": "div"
         },
@@ -95,7 +95,7 @@
           "tag": "div"
         },
         {
-          "html": "مشتری آنلاین سه چیز را نمی بیند: انبار شما را، لحظه بسته بندی را و تحویل به پست را. برای او، بعد از پرداخت یک سکوت است. هر چه این سکوت طولانی تر شود، ذهنش بدترین حالت را می سازد: شاید سفارشم گم شده، شاید فروشگاه جواب نمی دهد، شاید پولم برگشت نمی خورد.",
+          "html": "مشتری آنلاین سه چیز را نمی بیند: انبار شما را، لحظه بسته بندی را و تحویل به <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">پست</a> را. برای او، بعد از پرداخت یک سکوت است. هر چه این سکوت طولانی تر شود، ذهنش بدترین حالت را می سازد: شاید سفارشم گم شده، شاید فروشگاه جواب نمی دهد، شاید پولم برگشت نمی خورد.",
           "t": "p"
         },
         {
@@ -316,7 +316,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/shop-shipping-setup/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"کاور مقاله: جعبه پستی و مسیر ارسال روی نقشه\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروشگاه اینترنتی</span><h3 class=\"art-card-title\">هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟</h3><span class=\"art-card-excerpt\">مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی، نمایش شفاف هزینه و زمان تحویل و تنظیم ارسال رایگان بالای یک مبلغ را قدم به قدم توضیح می دهد.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"کاور مقاله: جعبه برگشتی و مسیر بازگشت به فروشگاه\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش و اعتماد مشتری</span><h3 class=\"art-card-title\">شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد</h3><span class=\"art-card-excerpt\">صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد. این مقاله می گوید چه چیزهایی را شفاف بنویسید، کجا نمایشش بدهید و چطور شرط ها را طوری بچینید که هم منصفانه باشد هم سودتان نسوزد.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/shop-shipping-setup/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-shipping-setup-card.webp\" alt=\"کاور مقاله: جعبه پستی و مسیر ارسال روی نقشه\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروشگاه اینترنتی</span><h3 class=\"art-card-title\">هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟</h3><span class=\"art-card-excerpt\">مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی، نمایش شفاف هزینه و زمان تحویل و تنظیم ارسال رایگان بالای یک مبلغ را قدم به قدم توضیح می دهد.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"کاور مقاله: جعبه برگشتی و مسیر بازگشت به فروشگاه\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش و اعتماد مشتری</span><h3 class=\"art-card-title\">شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد</h3><span class=\"art-card-excerpt\">صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد. این مقاله می گوید چه چیزهایی را شفاف بنویسید، کجا نمایشش بدهید و چطور شرط ها را طوری بچینید که هم منصفانه باشد هم سودتان نسوزد.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ دقیقه خواندن</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -357,7 +357,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://post.ir/",
+        "https://faq.whatsapp.com/",
+        "https://schema.org/"
+      ]
     },
     {
       "@context": "https://schema.org",

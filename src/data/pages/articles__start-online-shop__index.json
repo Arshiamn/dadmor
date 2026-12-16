@@ -1,8 +1,8 @@
 {
   "path": "articles/start-online-shop/index.html",
   "lang": "fa",
-  "title": "می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟ | dadmor",
-  "description": "فروشگاه اینترنتی را از کجا شروع کنید؟ از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش؛ قدم های راه اندازی فروشگاه آنلاین، به ترتیب درست.",
+  "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
+  "description": "طراحی سایت فروشگاهی را از کجا شروع کنید؟ از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش؛ قدم های راه اندازی فروشگاه آنلاین، به ترتیب درست.",
   "canonical": "https://dadmor.com/articles/start-online-shop/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/start-online-shop/",
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "می خواهم فروشگاه اینترنتی بزنم، از کجا شروع کنم؟ | dadmor",
+    "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
     "description": "فروشگاه اینترنتی را از کجا شروع کنید؟ از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش؛ قدم های راه اندازی فروشگاه آنلاین، به ترتیب درست.",
     "url": "https://dadmor.com/articles/start-online-shop/",
     "image": "https://dadmor.com/covers/cover-start-online-shop.jpg",
@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/start-online-shop/"
+      "mainEntityOfPage": "https://dadmor.com/articles/start-online-shop/",
+      "citation": [
+        "https://www.enamad.ir",
+        "https://www.shaparak.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -135,7 +140,7 @@
         },
         {
           "t": "raw",
-          "html": "<p class=\"art-hook\">تصمیم را گرفته اید: می خواهید آنلاین بفروشید. ولی بین این تصمیم و اولین سفارش، یک مسیر است؛ دامنه، سایت، درگاه پرداخت، نماد اعتماد، محصول ها و ارسال. این مقاله همان مسیر را قدم به قدم و به ترتیب درست می گوید، تا وسط راه نفهمید یک قدم مهم را جا انداخته اید.</p>",
+          "html": "<p class=\"art-hook\">تصمیم را گرفته اید: می خواهید آنلاین بفروشید. ولی بین این تصمیم و اولین سفارش، یک مسیر است؛ دامنه، سایت، <a href=\"https://www.shaparak.ir\" target=\"_blank\" rel=\"noreferrer noopener\">درگاه پرداخت</a>، <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">نماد اعتماد</a>، محصول ها و ارسال. این مقاله همان مسیر را قدم به قدم و به ترتیب درست می گوید، تا وسط راه نفهمید یک قدم مهم را جا انداخته اید.</p>",
           "class": "",
           "tag": "div"
         },
@@ -367,7 +372,7 @@
         },
         {
           "t": "p",
-          "html": "راه اندازی فروشگاه اینترنتی شش قدم دارد: محصول و مشتری را مشخص کنید، اسم و دامنه و هاست را به نام خودتان بگیرید، سایت فروشگاهی را بسازید، درگاه پرداخت و نماد اعتماد را بگیرید، محصول ها را با عکس و قیمت روشن وارد کنید و قبل از باز شدن، یک سفارش آزمایشی کامل انجام بدهید. بعد از آن نوبت مشتری هاست: فروشگاهتان را به ترب وصل کنید تا مشتری هایی که قیمت مقایسه می کنند شما را ببینند و مشتری های اینستاگرامتان را کم کم به سایت بیاورید؛ پیج جای شروع است، خانه تان سایت است."
+          "html": "راه اندازی فروشگاه اینترنتی شش قدم دارد: محصول و مشتری را مشخص کنید، اسم و دامنه و هاست را به نام خودتان بگیرید، سایت فروشگاهی را بسازید، درگاه پرداخت و نماد اعتماد را بگیرید، محصول ها را با عکس و قیمت روشن وارد کنید و قبل از باز شدن، یک سفارش آزمایشی کامل انجام بدهید. بعد از آن نوبت مشتری هاست: فروشگاهتان را به <a href=\"https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/\" target=\"_blank\" rel=\"noreferrer noopener\">ترب</a> وصل کنید تا مشتری هایی که قیمت مقایسه می کنند شما را ببینند و مشتری های اینستاگرامتان را کم کم به سایت بیاورید؛ پیج جای شروع است، خانه تان سایت است."
         }
       ]
     },
@@ -420,7 +425,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/connect-shop-to-torob/\"><span class=\"art-card-media\"><img src=\"/covers/cover-torob-card.webp\" alt=\"کاور مقاله: چند مغازه کنار هم با برچسب قیمت و ذره بینی که روی یکی از مغازه ها گرفته شده است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور فروشگاهم را به ترب وصل کنم؟ از پیش نیاز تا نمایش محصول</h3><span class=\"art-card-excerpt\">مشتری اسم محصولتان را در ترب جستجو می کند، قیمت ها را کنار هم می بیند و روی فروشگاهی کلیک می کند که انتخابش کرده است. این مقاله قدم به قدم می گوید پیش نیازهای اتصال به ترب چیست، ثبت نام چطور انجام می شود، محصولات چطور وارد ترب می شوند و هزینه اش چطور حساب می شود.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"کاور مقاله: گوشی با صفحه محصول، برچسب قیمت و سبد خرید\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد</h3><span class=\"art-card-excerpt\">مشتری از اینستاگرام به سایتتان می آید، صفحه محصول را باز می کند، چند ثانیه نگاه می کند و می رود. این مقاله می گوید عکس، عنوان، توضیح، قیمت و دکمه خرید چطور باید کنار هم باشند تا همان چند ثانیه به خرید برسد.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/connect-shop-to-torob/\"><span class=\"art-card-media\"><img src=\"/covers/cover-torob-card.webp\" alt=\"کاور مقاله: چند مغازه کنار هم با برچسب قیمت و ذره بینی که روی یکی از مغازه ها گرفته شده است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">چطور فروشگاهم را به ترب وصل کنم؟ از پیش نیاز تا نمایش محصول</h3><span class=\"art-card-excerpt\">مشتری اسم محصولتان را در ترب جستجو می کند، قیمت ها را کنار هم می بیند و روی فروشگاهی کلیک می کند که انتخابش کرده است. این مقاله قدم به قدم می گوید پیش نیازهای اتصال به ترب چیست، ثبت نام چطور انجام می شود، محصولات چطور وارد ترب می شوند و هزینه اش چطور حساب می شود.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"کاور مقاله: گوشی با صفحه محصول، برچسب قیمت و سبد خرید\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد</h3><span class=\"art-card-excerpt\">مشتری از اینستاگرام به سایتتان می آید، صفحه محصول را باز می کند، چند ثانیه نگاه می کند و می رود. این مقاله می گوید عکس، عنوان، توضیح، قیمت و دکمه خرید چطور باید کنار هم باشند تا همان چند ثانیه به خرید برسد.</span><span class=\"art-card-meta\"><span>۱۳ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

@@ -1,7 +1,7 @@
 {
   "path": "tools/estimator/index.html",
   "lang": "fa",
-  "title": "برآوردگر پروژه: برگه نیازسنجی با باند L/M/S | dadmor",
+  "title": "برآورد هزینه و محدوده پروژه سایت | dadmor",
   "description": "چند سؤال درباره پروژه، و یک برگه نیازسنجی قابل چاپ با باند تلاش و دلیلش. قیمت و تاریخ تحویل نمی دهد و پاسخ ها از مرورگر شما بیرون نمی رود.",
   "canonical": "https://dadmor.com/tools/estimator/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "برآوردگر پروژه: برگه نیازسنجی با باند L/M/S | dadmor",
+    "title": "برآورد هزینه و محدوده پروژه سایت | dadmor",
     "description": "چند سؤال درباره پروژه، و یک برگه نیازسنجی قابل چاپ با باند تلاش و دلیلش. قیمت و تاریخ تحویل نمی دهد و پاسخ ها از مرورگر شما بیرون نمی رود.",
     "url": "https://dadmor.com/tools/estimator/",
     "image": "https://dadmor.com/og.png",

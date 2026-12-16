@@ -79,7 +79,7 @@
      "t": "p"
     },
     {
-     "html": "Setting up shipping is not only a technical task in the website panel. It is part of the customer's trust: how much do I pay, when does it reach me, and if it does not arrive, how do I follow it up. This article puts all three in order, step by step.",
+     "html": "Setting up shipping is not only a technical task in the website panel. It is part of the customer's <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a>: how much do I pay, when does it reach me, and if it does not arrive, how do I follow it up. This article puts all three in order, step by step.",
      "t": "p"
     }
    ],
@@ -95,7 +95,7 @@
      "tag": "div"
     },
     {
-     "html": "The customer has built a number in their mind: the product price. When they see a bigger number at the payment stage, their brain puts it down to the shop being expensive, even if the postal company takes the shipping cost and you do not take a single toman of it.",
+     "html": "The customer has built a number in their mind: the product price. When they see a bigger number at the payment stage, their brain puts it down to the shop being expensive, even if the <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">postal</a> company takes the shipping cost and you do not take a single toman of it.",
      "t": "p"
     },
     {
@@ -352,7 +352,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://post.ir/",
+    "https://support.google.com/merchants/",
+    "https://www.enamad.ir"
+   ]
   },
   {
    "@context": "https://schema.org",

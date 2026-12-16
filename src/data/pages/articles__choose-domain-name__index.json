@@ -22,7 +22,7 @@
     },
     {
      "class": "",
-     "html": "<p class=\"art-hook\">مشتری اسم فروشگاهتان را در اینستاگرام دیده، می خواهد سایتتان را باز کند، ولی آدرس را درست تایپ نمی کند و به جای شما سر از سایت کس دیگری درمی آورد. اسم دامنه همان چیزی است که مشتری باید به خاطر بسپارد و درست بنویسد؛ اگر این دو کار سخت باشد، هر روز دارید مشتری از دست می دهید.</p>",
+     "html": "<p class=\"art-hook\">مشتری اسم فروشگاهتان را در اینستاگرام دیده، می خواهد سایتتان را باز کند، ولی آدرس را درست تایپ نمی کند و به جای شما سر از سایت کس دیگری درمی آورد. اسم <a href=\"https://www.icann.org/\" target=\"_blank\" rel=\"noreferrer noopener\">دامنه</a> همان چیزی است که مشتری باید به خاطر بسپارد و درست بنویسد؛ اگر این دو کار سخت باشد، هر روز دارید مشتری از دست می دهید.</p>",
      "t": "raw",
      "tag": "div"
     },
@@ -135,7 +135,7 @@
     {
      "items": [
       "<strong>اسم فروشگاهتان خیلی طولانی است.</strong> اگر اسم برند سه کلمه است، دامنه اش طولانی و سخت می شود. در این حالت می توانید نسخه کوتاه شده اسم را برای دامنه بگیرید، به شرطی که مشتری راحت به آن برسد.",
-      "<strong>اسم دامنه تان قبلا گرفته شده است.</strong> اگر اسم برندتان را کس دیگری ثبت کرده، باید تصمیم بگیرید: اسم دیگری بگیرید یا پسوند دیگری. قبل از این تصمیم، مقاله دامنه ir بخرم یا com را بخوانید.",
+      "<strong>اسم دامنه تان قبلا گرفته شده است.</strong> اگر اسم برندتان را کس دیگری ثبت کرده، باید تصمیم بگیرید: اسم دیگری بگیرید یا پسوند دیگری. قبل از این تصمیم، مقاله <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">دامنه ir</a> بخرم یا com را بخوانید.",
       "<strong>اسم فروشگاه فارسی است و املایش چند شکل دارد.</strong> بعضی اسم های فارسی را می شود به چند شکل انگلیسی نوشت. در این حالت همان شکلی را انتخاب کنید که بیشتر مشتری ها همان طور می نویسند، و بقیه شکل ها را هم اگر مهم اند، ثبت کنید تا به دامنه اصلی برسند."
      ],
      "ordered": false,
@@ -233,7 +233,7 @@
      "items": [
       "<strong>آزاد بودن دامنه را چک کنید.</strong> در سایت شرکت ثبت کننده، اسم و پسوند دلخواهتان را جست وجو کنید. اگر گرفته شده، شرکت معمولا اسم های نزدیک را پیشنهاد می دهد؛ به آن پیشنهادها با همان قاعده های بخش اول نگاه کنید، نه با عجله.",
       "<strong>اسم را در شبکه های اجتماعی چک کنید.</strong> اگر اسم فروشگاهتان در اینستاگرام یک آیدی دارد و دامنه تان چیز دیگری است، مشتری سردرگم می شود. سعی کنید اسم دامنه و آیدی اینستاگرام یکی یا خیلی نزدیک باشند.",
-      "<strong>اسم را در گوگل جست وجو کنید.</strong> ببینید اسم دیگری با همان اسم یا اسمی خیلی نزدیک به آن کار می کند یا نه. اگر یک فروشگاه دیگر با اسمی تقریبا شبیه شما وجود دارد، مشتری ها قاطی می کنند و سفارش به اشتباه می رود.",
+      "<strong>اسم را در <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل</a> جست وجو کنید.</strong> ببینید اسم دیگری با همان اسم یا اسمی خیلی نزدیک به آن کار می کند یا نه. اگر یک فروشگاه دیگر با اسمی تقریبا شبیه شما وجود دارد، مشتری ها قاطی می کنند و سفارش به اشتباه می رود.",
       "<strong>مالکیت را از همان اول به نام خودتان ثبت کنید.</strong> دامنه را داخل حساب خودتان و با ایمیل خودتان ثبت کنید، نه داخل حساب سازنده سایت. در مقاله دامنه و هاست چیست، به تفصیل نوشته ایم که چرا مالکیت دامنه باید به نام شما باشد و موقع تحویل چه دسترسی هایی را باید بگیرید."
      ],
      "ordered": true,
@@ -320,7 +320,7 @@
      "items": [
       {
        "href": "",
-       "html": "<a class=\"art-card\" href=\"/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد</h3><span class=\"art-card-excerpt\">سازنده سایتتان دیگر جواب تلفن نمی دهد و دامنه به نام اوست. دامنه و هاست را با مثال مغازه یاد بگیرید و ببینید چرا مالکیت هر دو باید از روز اول به نام و حساب خودتان باشد و موقع تحویل چه دسترسی هایی را باید کامل بگیرید.</span><span class=\"art-card-meta\"><span>۱۲ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/ir-or-com-domain/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ir-or-com-domain-card.webp\" alt=\"تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید</h3><span class=\"art-card-excerpt\">دامنه ir برای فروشگاه ایرانی ارزان تر و آشناتر است؛ com برای مشتری خارجی شناخته شده تر است. این راهنما تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را مقایسه می کند تا پسوند مناسب بازار خودتان را انتخاب کنید.</span><span class=\"art-card-meta\"><span>۱۵ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>",
+       "html": "<a class=\"art-card\" href=\"/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد</h3><span class=\"art-card-excerpt\">سازنده سایتتان دیگر جواب تلفن نمی دهد و دامنه به نام اوست. دامنه و هاست را با مثال مغازه یاد بگیرید و ببینید چرا مالکیت هر دو باید از روز اول به نام و حساب خودتان باشد و موقع تحویل چه دسترسی هایی را باید کامل بگیرید.</span><span class=\"art-card-meta\"><span>۱۲ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/ir-or-com-domain/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ir-or-com-domain-card.webp\" alt=\"تصویر مقاله: دو مسیر جدا از یک نقطه، نمادی از انتخاب دامنه ir یا com\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید</h3><span class=\"art-card-excerpt\">دامنه ir برای فروشگاه ایرانی ارزان تر و آشناتر است؛ com برای مشتری خارجی شناخته شده تر است. این راهنما تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را مقایسه می کند تا پسوند مناسب بازار خودتان را انتخاب کنید.</span><span class=\"art-card-meta\"><span>۱۵ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>",
        "title": ""
       }
      ],
@@ -363,7 +363,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://www.icann.org/",
+    "https://faq.nic.ir/faq",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+   ]
   },
   {
    "@context": "https://schema.org",

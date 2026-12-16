@@ -22,7 +22,7 @@
         },
         {
           "class": "",
-          "html": "<p class=\"art-hook\">مشتری در محله خودش دنبال آرایشگاه، تعمیرکار یا فروشگاه می گردد و اول نقشه را باز می کند. اگر آن جا نیستید، برای آن مشتری اصلا وجود ندارید؛ حتی اگر پیج اینستاگرامتان هزاران فالوور داشته باشد.</p>",
+          "html": "<p class=\"art-hook\">مشتری در محله خودش دنبال آرایشگاه، تعمیرکار یا فروشگاه می گردد و اول <a href=\"https://neshan.org/\" target=\"_blank\" rel=\"noreferrer noopener\">نقشه</a> را باز می کند. اگر آن جا نیستید، برای آن مشتری اصلا وجود ندارید؛ حتی اگر پیج اینستاگرامتان هزاران فالوور داشته باشد.</p>",
           "t": "raw",
           "tag": "div"
         },
@@ -75,7 +75,7 @@
     {
       "blocks": [
         {
-          "html": "خیلی از صاحب های کسب وکار برای اینستاگرام ساعت ها وقت می گذارند، ولی اسم مغازه شان روی نقشه یا نیست، یا با تلفن و ساعت کاری اشتباه ثبت شده است. در حالی که مشتری محلی رفتارش فرق دارد: او دنبال سرگرمی نیست، دنبال نزدیک ترین گزینه مطمئن است. نقشه را باز می کند، چند گزینه را می بیند، عکس و نظرها را چک می کند و به یکی زنگ می زند. کل این تصمیم چند دقیقه طول می کشد.",
+          "html": "خیلی از صاحب های کسب وکار برای اینستاگرام ساعت ها وقت می گذارند، ولی اسم مغازه شان روی <a href=\"https://balad.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">نقشه</a> یا نیست، یا با تلفن و ساعت کاری اشتباه ثبت شده است. در حالی که مشتری محلی رفتارش فرق دارد: او دنبال سرگرمی نیست، دنبال نزدیک ترین گزینه مطمئن است. نقشه را باز می کند، چند گزینه را می بیند، عکس و نظرها را چک می کند و به یکی زنگ می زند. کل این تصمیم چند دقیقه طول می کشد.",
           "t": "p"
         },
         {
@@ -252,7 +252,7 @@
           "tag": "div"
         },
         {
-          "html": "مشتری نزدیک همین امروز تصمیم می گیرد و تصمیمش را روی نقشه می گیرد. در گوگل مپ و نقشه های ایرانی ثبت شوید، مالکیت پروفایل را دست خودتان نگه دارید، اطلاعات را کامل و یکسان نگه دارید، عکس واقعی و نظر تازه جمع کنید و سایتتان را به نقشه وصل کنید. این کار یک هفته هم طول نمی کشد، ولی ماه ها مشتری ای می آورد که دنبال شما می گشته و پیدایتان نمی کرده است.",
+          "html": "مشتری نزدیک همین امروز تصمیم می گیرد و تصمیمش را روی نقشه می گیرد. در <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل مپ</a> و نقشه های ایرانی ثبت شوید، مالکیت پروفایل را دست خودتان نگه دارید، اطلاعات را کامل و یکسان نگه دارید، عکس واقعی و نظر تازه جمع کنید و سایتتان را به نقشه وصل کنید. این کار یک هفته هم طول نمی کشد، ولی ماه ها مشتری ای می آورد که دنبال شما می گشته و پیدایتان نمی کرده است.",
           "t": "p"
         }
       ],
@@ -320,7 +320,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"کاور مقاله: ذره بین روی صفحه ای با نمودار و نوشته\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سئو و دیده شدن</span><h3 class=\"art-card-title\">سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک</h3><span class=\"art-card-excerpt\">مشتری بعدی شما همین حالا در گوگل دنبال چیزی می گردد که شما می فروشید. سئو یعنی وقتی سرچ می کند، مغازه شما را هم ببیند. این راهنما قدم های اول را می گوید و اول از همه مشخص می کند سئو چه چیزهایی نیست.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/customer-reviews-on-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"کاور مقاله: ستاره های طلایی و حباب های گفت وگو روی پس زمینه تیره\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش و اعتماد</span><h3 class=\"art-card-title\">نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟</h3><span class=\"art-card-excerpt\">مشتری قبل از خرید دنبال حرف مشتری های قبلی می گردد. این مقاله می گوید نظر واقعی را از کجا جمع کنید، کجای سایت بگذارید، نظر منفی را چطور مدیریت کنید و نظر جعلی چرا به فروشگاه ضرر می زند.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"کاور مقاله: ذره بین روی صفحه ای با نمودار و نوشته\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سئو و دیده شدن</span><h3 class=\"art-card-title\">سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک</h3><span class=\"art-card-excerpt\">مشتری بعدی شما همین حالا در گوگل دنبال چیزی می گردد که شما می فروشید. سئو یعنی وقتی سرچ می کند، مغازه شما را هم ببیند. این راهنما قدم های اول را می گوید و اول از همه مشخص می کند سئو چه چیزهایی نیست.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/customer-reviews-on-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"کاور مقاله: ستاره های طلایی و حباب های گفت وگو روی پس زمینه تیره\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش و اعتماد</span><h3 class=\"art-card-title\">نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟</h3><span class=\"art-card-excerpt\">مشتری قبل از خرید دنبال حرف مشتری های قبلی می گردد. این مقاله می گوید نظر واقعی را از کجا جمع کنید، کجای سایت بگذارید، نظر منفی را چطور مدیریت کنید و نظر جعلی چرا به فروشگاه ضرر می زند.</span><span class=\"art-card-meta\"><span>۱۸ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -361,7 +361,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://support.google.com/business/",
+        "https://neshan.org/",
+        "https://balad.ir/"
+      ]
     },
     {
       "@context": "https://schema.org",

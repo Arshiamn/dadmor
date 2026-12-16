@@ -22,7 +22,7 @@
         },
         {
           "class": "",
-          "html": "<p class=\"art-hook\">A customer looks for a hair salon, a repair service or a shop in their own neighbourhood, and the first thing they open is the map. If you are not there, you simply do not exist for that customer, even if your Instagram page has thousands of followers.</p>",
+          "html": "<p class=\"art-hook\">A customer looks for a hair salon, a repair service or a shop in their own neighbourhood, and the first thing they open is the <a href=\"https://neshan.org/\" target=\"_blank\" rel=\"noreferrer noopener\">map</a>. If you are not there, you simply do not exist for that customer, even if your Instagram page has thousands of followers.</p>",
           "t": "raw",
           "tag": "div"
         },
@@ -75,7 +75,7 @@
     {
       "blocks": [
         {
-          "html": "Many business owners spend hours on Instagram, yet their shop's name is either missing from the map or listed with the wrong phone number and opening hours. A local customer behaves differently: they are not looking for entertainment, they are looking for the nearest option they can trust. They open the map, see a few options, check the photos and reviews, and call one of them. The whole decision takes a few minutes.",
+          "html": "Many business owners spend hours on Instagram, yet their shop's name is either missing from the <a href=\"https://balad.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">map</a> or listed with the wrong phone number and opening hours. A local customer behaves differently: they are not looking for entertainment, they are looking for the nearest option they can trust. They open the map, see a few options, check the photos and reviews, and call one of them. The whole decision takes a few minutes.",
           "t": "p"
         },
         {
@@ -252,7 +252,7 @@
           "tag": "div"
         },
         {
-          "html": "A nearby customer decides today, and they make that decision on the map. List your business on Google Maps and Iranian maps, keep ownership of the profile in your own hands, keep your details complete and identical, collect real photos and recent reviews, and connect your website to the map. The job takes less than a week, but it brings in months of customers who were looking for you and could not find you.",
+          "html": "A nearby customer decides today, and they make that decision on the map. List your business on <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">Google Maps</a> and Iranian maps, keep ownership of the profile in your own hands, keep your details complete and identical, collect real photos and recent reviews, and connect your website to the map. The job takes less than a week, but it brings in months of customers who were looking for you and could not find you.",
           "t": "p"
         }
       ],
@@ -320,7 +320,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/customer-reviews-on-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"Article cover: gold stars and speech bubbles on a dark background\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and trust</span><h3 class=\"art-card-title\">Where and how should I show customer reviews on my site?</h3><span class=\"art-card-excerpt\">Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/customer-reviews-on-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-customer-reviews-on-site-card.webp\" alt=\"Article cover: gold stars and speech bubbles on a dark background\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and trust</span><h3 class=\"art-card-title\">Where and how should I show customer reviews on my site?</h3><span class=\"art-card-excerpt\">Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site, how to handle a negative review, and why fake reviews hurt a shop.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -361,7 +361,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://support.google.com/business/",
+        "https://neshan.org/",
+        "https://balad.ir/"
+      ]
     },
     {
       "@context": "https://schema.org",

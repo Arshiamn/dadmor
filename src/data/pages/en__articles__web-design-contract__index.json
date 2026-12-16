@@ -44,7 +44,12 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/web-design-contract/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/web-design-contract/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.enamad.ir",
+        "https://owasp.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -221,7 +226,7 @@
         },
         {
           "t": "p",
-          "html": "Do not read the contract alone; read it with the builder. In the meeting, go clause by clause, and ask wherever something is vague. A builder who welcomes questions is a builder who trusts their own contract. If someone says these clauses are only a form and do not matter, stop right there. Clauses that are only a form stop being a form when the argument starts."
+          "html": "Do not read the contract alone; read it with the builder. In the meeting, go clause by clause, and ask wherever something is vague. A builder who welcomes questions is a builder who <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a>s their own contract. If someone says these clauses are only a form and do not matter, stop right there. Clauses that are only a form stop being a form when the argument starts."
         }
       ]
     },
@@ -340,7 +345,7 @@
         },
         {
           "t": "p",
-          "html": "An important question few people ask before signing is: whose site is it? In whose name is the domain registered, in whose name is the hosting, who holds full access, and who owns the files and the design? If this clause is not in the contract, on delivery day you face a site that is yours but whose keys belong to someone else."
+          "html": "An important question few people ask before signing is: whose site is it? In whose name is the <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">domain</a> registered, in whose name is the hosting, who holds full access, and who owns the files and the design? If this clause is not in the contract, on delivery day you face a site that is yours but whose keys belong to someone else."
         },
         {
           "t": "list",
@@ -449,7 +454,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest, from scope to testing and handover.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest price anatomy</h3><span class=\"art-card-excerpt\">What a website price is made of, and why a five and a fifty million quote can both be honest, from scope to testing and handover.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }

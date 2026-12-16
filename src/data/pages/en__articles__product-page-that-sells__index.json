@@ -44,7 +44,12 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/product-page-that-sells/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/product-page-that-sells/",
+      "citation": [
+        "https://support.google.com/merchants/",
+        "https://schema.org/",
+        "https://www.nngroup.com/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -366,7 +371,7 @@
           "ordered": false,
           "items": [
             "<strong>The trust symbol and the secure payment gateway</strong> should be shown on the product page, next to the buy button, not only in the site footer where nobody sees them.",
-            "<strong>Reviews from previous customers</strong> belong under the product. A few real sentences from earlier buyers build more trust than any advertising slogan.",
+            "<strong>Reviews from previous <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a></strong> belong under the product. A few real sentences from earlier buyers build more trust than any advertising slogan.",
             "<strong>Return and exchange terms</strong> should be written briefly and clearly. A customer who knows there is a way back if the product has a problem buys more easily.",
             "<strong>Show real stock.</strong> If the product is finished, write “out of stock” instead of the buy button and add a notify option for when it returns. A buy button that leads to a dead end is worse than not having one."
           ]
@@ -442,7 +447,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
             }
           ]
         }

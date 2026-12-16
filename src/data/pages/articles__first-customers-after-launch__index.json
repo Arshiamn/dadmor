@@ -224,7 +224,7 @@
     },
     {
      "items": [
-      "<strong>سایتتان را به گوگل معرفی کنید.</strong> مطمئن شوید سایت در گوگل ثبت شده و صفحه های اصلی اش دیده می شوند. اگر سایتتان در جست وجو دیده نمی شود، در مقاله چرا سایتم در گوگل دیده نمی شود، علت های رایجش را نوشته ایم.",
+      "<strong>سایتتان را به <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل</a> معرفی کنید.</strong> مطمئن شوید سایت در <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">گوگل</a> ثبت شده و صفحه های اصلی اش دیده می شوند. اگر سایتتان در جست وجو دیده نمی شود، در مقاله چرا سایتم در گوگل دیده نمی شود، علت های رایجش را نوشته ایم.",
       "<strong>درباره سؤال های مشتری بنویسید.</strong> مشتری های شما در گوگل سؤال می پرسند، مثلا «چطور بفهمم سایتم هک شده» یا «هزینه طراحی سایت چقدر است». مقاله هایی که به همین سؤال ها جواب می دهند، کم کم مشتری هایی می آورند که دنبال جواب بوده اند و فروشگاه شما را پیدا کرده اند. این همان کاری است که ما در مجله دادمور انجام می دهیم.",
       "<strong>از مشتری بخواهید نظرش را بنویسد.</strong> نظری که مشتری واقعی در سایت یا در گوگل می نویسد، هم اعتماد می سازد و هم به دیده شدن کمک می کند. بعد از هر خرید موفق، یک پیام کوتاه بفرستید و از مشتری بخواهید تجربه اش را بنویسد؛ بیشتر مشتری های راضی اگر کسی ازشان بخواهد، این کار را می کنند."
      ],
@@ -316,7 +316,7 @@
      "items": [
       {
        "href": "",
-       "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست: سه سال محتوا، چند هزار مشتری و همه سفارش های باز، داخل حسابی که دست شما نیست. این مقاله از همان صبح شروع می شود و به یک سؤال جواب می دهد: کدام بخش کسب و کارتان روی زمین خودتان ایستاده است؟</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>",
+       "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست: سه سال محتوا، چند هزار مشتری و همه سفارش های باز، داخل حسابی که دست شما نیست. این مقاله از همان صبح شروع می شود و به یک سؤال جواب می دهد: کدام بخش کسب و کارتان روی زمین خودتان ایستاده است؟</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>",
        "title": ""
       }
      ],
@@ -359,7 +359,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/webmasters/",
+    "https://support.google.com/business/",
+    "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+   ]
   },
   {
    "@context": "https://schema.org",

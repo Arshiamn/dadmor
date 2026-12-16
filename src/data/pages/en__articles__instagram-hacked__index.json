@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-hacked/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-hacked/",
+      "citation": [
+        "https://help.instagram.com/iphone-app/149494825257596",
+        "https://help.instagram.com/",
+        "https://www.nist.gov/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,7 +194,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "The messages started from customers: “Has your page been hacked?” The stories were advertising cryptocurrency, the profile photo had changed, and the password no longer worked. By noon the shop owner had typed the password wrong three times, messaged four people who promised “instant recovery”, and was about to send money to one of them."
+          "html": "The messages started from customers: “Has your page been hacked?” The stories were advertising cryptocurrency, the profile photo had changed, and the <a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noreferrer noopener\">password</a> no longer worked. By noon the shop owner had typed the password wrong three times, messaged four people who promised “instant <a href=\"https://help.instagram.com/iphone-app/149494825257596\" target=\"_blank\" rel=\"noreferrer noopener\">recover</a>y”, and was about to send money to one of them."
         },
         {
           "t": "p",
@@ -406,7 +411,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

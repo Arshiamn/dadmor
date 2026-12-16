@@ -99,7 +99,7 @@
      "t": "p"
     },
     {
-     "html": "The important point is that most customers do not return the product. What they want is to know that if a problem comes up, they are not left alone. That knowing alone makes the first purchase easier, and a customer who has bought once without trouble comes back for the second purchase too. So do not see the return page as a cost: it is part of the price of trust.",
+     "html": "The important point is that most customers do not return the product. What they want is to know that if a problem comes up, they are not left alone. That knowing alone makes the first purchase easier, and a customer who has bought once without trouble comes back for the second purchase too. So do not see the return page as a cost: it is part of the price of <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a>.",
      "t": "p"
     }
    ],
@@ -353,7 +353,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://www.enamad.ir",
+    "https://support.google.com/merchants/",
+    "https://schema.org/"
+   ]
   },
   {
    "@context": "https://schema.org",

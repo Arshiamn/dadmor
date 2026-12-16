@@ -37,7 +37,7 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
             <a className="journey-start" href="#message-station"><span>{copy.start}</span><span aria-hidden="true">↙</span></a>
           </div>
           <div className="journey-scene">
-            <img className="journey-map" src="/img/contact-world.svg" alt={copy.mapLabel} />
+            <img className="journey-map" src="/img/contact-world.svg" alt={copy.mapLabel} width={960} height={640} loading="lazy" />
             <span className="scene-caption scene-caption-top" aria-hidden="true">DADMOR <b>✳</b> CONTACT WORLD</span>
             <span className="scene-caption scene-caption-bottom" aria-hidden="true">A PLACE TO BEGIN <b>↗</b></span>
           </div>

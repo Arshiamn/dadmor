@@ -224,7 +224,7 @@
     },
     {
      "items": [
-      "<strong>Introduce your site to Google.</strong> Make sure the site is registered with Google and its main pages are seen. If your site is not seen in search, we have written the common causes in the article on why my site is not seen on Google.",
+      "<strong>Introduce your site to <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">Google</a>.</strong> Make sure the site is registered with <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">Google</a> and its main pages are seen. If your site is not seen in search, we have written the common causes in the article on why my site is not seen on Google.",
       "<strong>Write about customers' questions.</strong> Your customers ask questions on Google, for example \"how do I know if my site has been hacked\" or \"how much does website design cost\". Articles that answer these same questions gradually bring in customers who were looking for an answer and found your shop. This is exactly what we do in the dadmor journal.",
       "<strong>Ask the customer to write their review.</strong> A review that a real customer writes on the site or on Google both builds trust and helps with being seen. After each successful purchase, send a short message and ask the customer to write their experience. Most satisfied customers do this if someone asks them."
      ],
@@ -359,7 +359,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/webmasters/",
+    "https://support.google.com/business/",
+    "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+   ]
   },
   {
    "@context": "https://schema.org",

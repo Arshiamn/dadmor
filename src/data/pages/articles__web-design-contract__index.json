@@ -44,7 +44,12 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/web-design-contract/"
+      "mainEntityOfPage": "https://dadmor.com/articles/web-design-contract/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.enamad.ir",
+        "https://owasp.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -221,7 +226,7 @@
         },
         {
           "t": "p",
-          "html": "قرارداد را تنها نخوانید؛ با سازنده بخوانید. در جلسه، بند به بند جلو بروید و هر جایی که مبهم بود، بپرسید. سازنده ای که از سؤال استقبال می کند، سازنده ای است که به قراردادش اعتماد دارد. اگر کسی گفت این بندها فقط فرم است و مهم نیست، همان جا بایستید. بندهای فرم هم وقتی دعوا شد، فرم نیستند."
+          "html": "قرارداد را تنها نخوانید؛ با سازنده بخوانید. در جلسه، بند به بند جلو بروید و هر جایی که مبهم بود، بپرسید. سازنده ای که از سؤال استقبال می کند، سازنده ای است که به قراردادش <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a> دارد. اگر کسی گفت این بندها فقط فرم است و مهم نیست، همان جا بایستید. بندهای فرم هم وقتی دعوا شد، فرم نیستند."
         }
       ]
     },
@@ -344,7 +349,7 @@
         },
         {
           "t": "p",
-          "html": "سؤال مهمی که کمتر کسی پیش از امضا می پرسد این است: سایت مال کیست؟ دامنه به نام چه کسی ثبت می شود، هاست به نام کیست، دسترسی کامل دست کیست و فایل ها و طراحی مال کیست؟ اگر این بند در قرارداد نیست، روز تحویل با سایتی رو به رو می شوید که مال شماست اما کلیدش دست دیگری است."
+          "html": "سؤال مهمی که کمتر کسی پیش از امضا می پرسد این است: سایت مال کیست؟ <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">دامنه</a> به نام چه کسی ثبت می شود، هاست به نام کیست، دسترسی کامل دست کیست و فایل ها و طراحی مال کیست؟ اگر این بند در قرارداد نیست، روز تحویل با سایتی رو به رو می شوید که مال شماست اما کلیدش دست دیگری است."
         },
         {
           "t": "list",
@@ -457,7 +462,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">قیمت سایت از چه ساخته می شود و چرا پیش فاکتور پنج میلیونی و پنجاه میلیونی هر دو می توانند صادقانه باشند؛ از محدوده کار تا تست و تحویل.</span><span class=\"art-card-meta\"><span>۱۹ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و قانونش را او می گذارد.</span><span class=\"art-card-meta\"><span>۱۹ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">قیمت سایت از چه ساخته می شود و چرا پیش فاکتور پنج میلیونی و پنجاه میلیونی هر دو می توانند صادقانه باشند؛ از محدوده کار تا تست و تحویل.</span><span class=\"art-card-meta\"><span>۱۹ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و قانونش را او می گذارد.</span><span class=\"art-card-meta\"><span>۱۹ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

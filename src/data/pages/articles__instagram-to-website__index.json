@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/instagram-to-website/"
+      "mainEntityOfPage": "https://dadmor.com/articles/instagram-to-website/",
+      "citation": [
+        "https://help.instagram.com/",
+        "https://www.enamad.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,7 +194,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "فروشگاه اینستاگرامی تو تا این جا خوب کار کرده است: عکس گذاشته ای، مشتری پیدا کرده ای و در دایرکت سفارش گرفته ای. اما حتما این حس را تجربه کرده ای که همه چیزت روی زمین دیگران ساخته شده است. یک روز دسترسی به پیج محدود می شود، یک روز پیام ها نمی رسند، یک روز مشتری می گوید قیمت را پیدا نکرده است و می رود. پیج جای خوبی برای دیده شدن است، اما جای بدی برای تکیه کردن است؛ چون قوانینش، دسترسی اش و حتی نمایش پست هایت، دست تو نیست."
+          "html": "فروشگاه <a href=\"https://help.instagram.com/\" target=\"_blank\" rel=\"noreferrer noopener\">اینستاگرام</a>ی تو تا این جا خوب کار کرده است: عکس گذاشته ای، مشتری پیدا کرده ای و در دایرکت سفارش گرفته ای. اما حتما این حس را تجربه کرده ای که همه چیزت روی زمین دیگران ساخته شده است. یک روز دسترسی به پیج محدود می شود، یک روز پیام ها نمی رسند، یک روز مشتری می گوید قیمت را پیدا نکرده است و می رود. پیج جای خوبی برای دیده شدن است، اما جای بدی برای تکیه کردن است؛ چون قوانینش، دسترسی اش و حتی نمایش پست هایت، دست تو نیست."
         },
         {
           "t": "p",
@@ -276,7 +281,7 @@
         },
         {
           "t": "p",
-          "html": "وقتی کاتالوگ روی سایت مرتب شد، نوبت قلب فروش است: پرداخت و سفارش. در پیج، پرداخت یعنی شماره کارت فرستادن و پیام «واریز کردم»؛ روشی که هم برای تو وقت می برد و هم برای مشتری اعتماد نمی سازد. در سایت، مشتری محصول را انتخاب می کند، درگاه پرداخت باز می شود، پول می دهد و پیامک تأیید می گیرد؛ همه چیز ثبت شده و قابل پیگیری است. همین تجربه راحت، دلیل اصلی خرید دوباره از سایت است."
+          "html": "وقتی کاتالوگ روی سایت مرتب شد، نوبت قلب فروش است: پرداخت و سفارش. در پیج، پرداخت یعنی شماره کارت فرستادن و پیام «واریز کردم»؛ روشی که هم برای تو وقت می برد و هم برای مشتری <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a> نمی سازد. در سایت، مشتری محصول را انتخاب می کند، درگاه پرداخت باز می شود، پول می دهد و پیامک تأیید می گیرد؛ همه چیز ثبت شده و قابل پیگیری است. همین تجربه راحت، دلیل اصلی خرید دوباره از سایت است."
         },
         {
           "t": "p",
@@ -432,7 +437,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد و سایت چه مال شما می کند.</span><span class=\"art-card-meta\"><span>۱۶ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و قانونش را او می گذارد.</span><span class=\"art-card-meta\"><span>۱۶ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"کاور مقاله: گوشی گلی با نشان واتساپ روی صفحه، کنار کیسه های خرید و بسته سفارش\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">واتساپ بیزینس برای فروشگاه و کسب وکار کوچک: از کاتالوگ تا سفارش</h3><span class=\"art-card-excerpt\">کاتالوگ، پیام خوش آمد، برچسب و ثبت سفارش در واتساپ بیزینس، قدم به قدم و بدون هزینه اضافه.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"کاور مقاله: گوشی قفل شده در کنار خانه ای که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت خودش نیاز دارد</h3><span class=\"art-card-excerpt\">ساعت هفت صبح است. اینستاگرام را باز می کنید و پیج فروشگاهتان نیست. این مقاله از همان صبح شروع می شود: پیج چه اجاره می دهد و سایت چه مال شما می کند.</span><span class=\"art-card-meta\"><span>۱۶ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد و قانونش را او می گذارد.</span><span class=\"art-card-meta\"><span>۱۶ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"کاور مقاله: گوشی گلی با نشان واتساپ روی صفحه، کنار کیسه های خرید و بسته سفارش\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">واتساپ بیزینس برای فروشگاه و کسب وکار کوچک: از کاتالوگ تا سفارش</h3><span class=\"art-card-excerpt\">کاتالوگ، پیام خوش آمد، برچسب و ثبت سفارش در واتساپ بیزینس، قدم به قدم و بدون هزینه اضافه.</span><span class=\"art-card-meta\"><span>۲۱ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۱۰ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

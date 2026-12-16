@@ -44,7 +44,12 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
       "inLanguage": "en-US",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/abandoned-cart/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/abandoned-cart/",
+      "citation": [
+        "https://support.google.com/analytics/",
+        "https://www.nngroup.com/",
+        "https://faq.whatsapp.com/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -183,7 +188,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "Every shop knows this scene: a visitor arrives, looks at the product, adds it to the cart, and then disappears. The cart stays full and no purchase happens. The usual first reaction is that “customers are not serious” or “they are only checking prices”. Some of them really are like that; but many of them were serious and gave up at one small obstacle. The difference between a shop that wins abandoned carts back and one that does not is exactly this: the second one calls everyone “not serious”, and the first one goes looking for the obstacle."
+          "html": "Every shop knows this scene: a visitor arrives, looks at the product, adds it to the cart, and then disappears. The cart stays full and no purchase happens. The usual first reaction is that “<a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a> are not serious” or “they are only checking prices”. Some of them really are like that; but many of them were serious and gave up at one small obstacle. The difference between a shop that wins abandoned carts back and one that does not is exactly this: the second one calls everyone “not serious”, and the first one goes looking for the obstacle."
         },
         {
           "t": "p",
@@ -270,7 +275,7 @@
         },
         {
           "t": "p",
-          "html": "The timing of the reminder matters more than how many you send. One reminder a few hours later, one the next day, and that is it. A third and fourth message usually stop helping; they only annoy, and the customer either turns notifications off or forgets the shop. The channel matters too: SMS is usually seen but costs money; email is cheap but may never be opened; browser notifications and WhatsApp sit between the two. Choose the channel your customers are genuinely comfortable with."
+          "html": "The timing of the reminder matters more than how many you send. One reminder a few hours later, one the next day, and that is it. A third and fourth message usually stop helping; they only annoy, and the customer either turns notifications off or forgets the shop. The channel matters too: SMS is usually seen but costs money; email is cheap but may never be opened; browser notifications and <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">WhatsApp</a> sit between the two. Choose the channel your customers are genuinely comfortable with."
         },
         {
           "t": "p",
@@ -407,7 +412,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, what a website owns, and when a page alone is enough.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

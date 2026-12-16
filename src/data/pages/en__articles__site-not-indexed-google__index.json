@@ -43,7 +43,11 @@
       "datePublished": "2026-12-06",
       "dateModified": "2026-12-06",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/site-not-indexed-google/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/site-not-indexed-google/",
+      "citation": [
+        "https://support.google.com/webmasters/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -216,12 +220,12 @@
           "items": [
             "<strong>A site: search:</strong> type site: into Google, then your site address. If your pages come up, Google has them and the problem is somewhere else.",
             "Search the page's full address: search the exact address of the page. If it comes up, the page is in Google's index.",
-            "The URL inspection tool in Search Console: type the address into the bar at the top of Search Console; Google says plainly whether the page is indexed or not."
+            "The URL inspection tool in <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">Search Console</a>: type the address into the bar at the top of Search Console; Google says plainly whether the page is indexed or not."
           ]
         },
         {
           "t": "p",
-          "html": "Get two things clear right here. First, a site: search does not show every indexed page, so its coming up empty is not a final verdict. Second, a page that is not indexed and a page that is indexed but not high in the results are two different problems; this article solves the first, and the second is the work of SEO and content and is not fixed by one technical change."
+          "html": "Get two things clear right here. First, a site: search does not show every indexed page, so its coming up empty is not a final verdict. Second, a page that is not indexed and a page that is indexed but not high in the results are two different problems; this article solves the first, and the second is the work of <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">SEO</a> and content and is not fixed by one technical change."
         }
       ]
     },
@@ -426,7 +430,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"Article cover: a speedometer with its needle high and a small clock\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Site speed</span><h3 class=\"art-card-title\">Why website speed matters for sales, and what makes your site slow</h3><span class=\"art-card-excerpt\">A customer taps your link and the page stays white; a few seconds later they are gone. This article says what makes a shop site slow, how to measure it with your own phone, and the order to fix it in.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
             }
           ]
         }

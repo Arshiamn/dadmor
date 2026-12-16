@@ -44,7 +44,12 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-11-21",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/instagram-vs-website/"
+      "mainEntityOfPage": "https://dadmor.com/articles/instagram-vs-website/",
+      "citation": [
+        "https://help.instagram.com/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://www.enamad.ir"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,7 +194,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "ساعت هفت صبح است. گوشی را برمی دارید که سفارش های دیشب را جواب بدهید. اینستاگرام را باز می کنید و به جای پیج فروشگاهتان یک پیام می بینید: این حساب در دسترس نیست."
+          "html": "ساعت هفت صبح است. گوشی را برمی دارید که سفارش های دیشب را جواب بدهید. <a href=\"https://help.instagram.com/\" target=\"_blank\" rel=\"noreferrer noopener\">اینستاگرام</a> را باز می کنید و به جای پیج فروشگاهتان یک پیام می بینید: این حساب در دسترس نیست."
         },
         {
           "t": "p",
@@ -305,7 +310,7 @@
         },
         {
           "t": "p",
-          "html": "در عمل، ترکیب برنده انتخاب یکی از این دو نیست. پیج هر روز دیده می شود، حرف می زند و اعتماد می سازد. لینک بیو مشتری گرم شده را به صفحه همان محصول در سایت می برد. خرید در سایت با درگاه پرداخت، فاکتور و شماره سفارش تمام می شود. دفعه بعد، خبر فروش ویژه را خودتان با پیامک یا ایمیل می فرستید، نه این که منتظر لطف الگوریتم بمانید."
+          "html": "در عمل، ترکیب برنده انتخاب یکی از این دو نیست. پیج هر روز دیده می شود، حرف می زند و <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a> می سازد. لینک بیو مشتری گرم شده را به صفحه همان محصول در سایت می برد. خرید در سایت با درگاه پرداخت، فاکتور و شماره سفارش تمام می شود. دفعه بعد، خبر فروش ویژه را خودتان با پیامک یا ایمیل می فرستید، نه این که منتظر لطف الگوریتم بمانید."
         },
         {
           "t": "p",
@@ -398,7 +403,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. هر دو می توانند صادقانه باشند. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"کاور مقاله: غرفه ای با سایبان راه راه در پاساژ در کنار مغازه ای با در سبز که مال خودتان است\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">فروشگاه ساز یا سایت خودت؟ اجاره نشینی در پاساژ دیگران یا مغازه خودت</h3><span class=\"art-card-excerpt\">با ماهی چند صد هزار تومان فروشگاهت باز می شود و همه چیز آماده است. ولی غرفه مال پاساژ است: اجاره اش تا ابد ادامه دارد، قانونش را او می گذارد و روزی که بیرون بروی، مشتری ها همان جا می مانند.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

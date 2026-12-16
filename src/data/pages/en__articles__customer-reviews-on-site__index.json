@@ -362,7 +362,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://support.google.com/business/",
+    "https://schema.org/",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+   ]
   },
   {
    "@context": "https://schema.org",

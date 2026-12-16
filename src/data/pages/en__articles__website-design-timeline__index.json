@@ -43,7 +43,12 @@
       "datePublished": "2026-12-06",
       "dateModified": "2026-12-06",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/website-design-timeline/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/website-design-timeline/",
+      "citation": [
+        "https://www.w3.org/",
+        "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -188,7 +193,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "The first question everyone asks when ordering a website is this: how long will it take? And the first answer they get is usually a number: two weeks, a month, three months. The problem with these numbers is that none of them is right on its own. A shop with ten products and a shop with five hundred products are both an 'online shop', but their timelines are worlds apart."
+          "html": "The first question everyone asks when ordering a <a href=\"https://www.w3.org/\" target=\"_blank\" rel=\"noreferrer noopener\">web</a>site is this: how long will it take? And the first answer they get is usually a number: two weeks, a month, three months. The problem with these numbers is that none of them is right on its own. A shop with ten products and a shop with five hundred products are both an 'online shop', but their timelines are worlds apart."
         },
         {
           "t": "p",
@@ -215,7 +220,7 @@
           "ordered": false,
           "items": [
             "<strong>Size and complexity.</strong> The number of pages, the number of products, and whether you need a special feature such as booking, multiple languages, or a connection to Torob and a payment gateway. Every extra feature brings an extra testing stage too.",
-            "<strong>How ready your content is.</strong> Whether the texts, product photos, prices and logo are ready or have to be prepared in the middle of the work. We explain this fully in section 3, because it is the most important factor.",
+            "<strong>How ready your content is.</strong> Whether the texts, product <a href=\"https://www.w3.org/WAI/standards-guidelines/wcag/\" target=\"_blank\" rel=\"noreferrer noopener\">photos</a>, prices and logo are ready or have to be prepared in the middle of the work. We explain this fully in section 3, because it is the most important factor.",
             "<strong>How fast decisions are made.</strong> Every stage needs your feedback. If your feedback arrives in a day, the project moves forward; if it takes two weeks, the project stands still for those two weeks."
           ]
         },
@@ -415,7 +420,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }

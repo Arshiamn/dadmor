@@ -75,7 +75,7 @@
   {
    "blocks": [
     {
-     "html": "Small shops often think security is only a concern for big websites: \"We do not have that many customers, who would attack us?\" The answer is that most attacks are not targeting you at all. Automated programs search the internet and visit any website whose door is open. A small website and a big one make no difference to them.",
+     "html": "Small shops often think <a href=\"https://owasp.org/\" target=\"_blank\" rel=\"noreferrer noopener\">security</a> is only a concern for big websites: \"We do not have that many customers, who would attack us?\" The answer is that most attacks are not targeting you at all. Automated programs search the internet and visit any website whose door is open. A small website and a big one make no difference to them.",
      "t": "p"
     },
     {
@@ -124,7 +124,7 @@
      "tag": "div"
     },
     {
-     "html": "Most unauthorised access to small websites happens through passwords. Not a complex hack, not a strange intrusion, just a simple password that was guessed or leaked somewhere. Take this part seriously:",
+     "html": "Most unauthorised access to small websites happens through <a href=\"https://www.nist.gov/\" target=\"_blank\" rel=\"noreferrer noopener\">password</a>s. Not a complex hack, not a strange intrusion, just a simple password that was guessed or leaked somewhere. Take this part seriously:",
      "t": "p"
     },
     {
@@ -149,7 +149,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">The security certificate and a secure connection</h2>",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">The security certificate and a <a href=\"https://letsencrypt.org/\" target=\"_blank\" rel=\"noreferrer noopener\">secure</a> connection</h2>",
      "t": "raw",
      "tag": "div"
     },
@@ -366,7 +366,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://owasp.org/",
+    "https://www.nist.gov/",
+    "https://letsencrypt.org/"
+   ]
   },
   {
    "@context": "https://schema.org",

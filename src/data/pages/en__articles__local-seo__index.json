@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/local-seo/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/local-seo/",
+      "citation": [
+        "https://support.google.com/business/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://neshan.org/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -193,7 +198,7 @@
         },
         {
           "t": "p",
-          "html": "Local SEO is built for exactly that moment. Instead of lifting you across the whole internet, it puts you in front of people who are near you and ready to buy right now. The good news is that you do not need a big advertising budget or a developer for this. Most of the work is tidying information you already have and stating it clearly and completely to search engines and to customers. In this article we do that work step by step."
+          "html": "Local <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">SEO</a> is built for exactly that moment. Instead of lifting you across the whole internet, it puts you in front of people who are near you and ready to buy right now. The good news is that you do not need a big advertising budget or a developer for this. Most of the work is tidying information you already have and stating it clearly and completely to search engines and to customers. In this article we do that work step by step."
         }
       ]
     },
@@ -238,7 +243,7 @@
         },
         {
           "t": "p",
-          "html": "The first place a customer sees you is usually not your website; it is your business profile in search and maps. The card that shows your address, phone number, opening hours, photos and reviews. If that card is empty or out of date, the customer assumes the shop is closed or does not exist at all. Filling this profile in completely is the cheapest and fastest step in local SEO, and most small businesses leave it half done."
+          "html": "The first place a customer sees you is usually not your website; it is your business profile in search and <a href=\"https://support.google.com/business/\" target=\"_blank\" rel=\"noreferrer noopener\">map</a>s. The card that shows your address, phone number, opening hours, photos and reviews. If that card is empty or out of date, the customer assumes the shop is closed or does not exist at all. Filling this profile in completely is the cheapest and fastest step in local SEO, and most small businesses leave it half done."
         },
         {
           "t": "p",
@@ -276,7 +281,7 @@
         },
         {
           "t": "p",
-          "html": "Imagine your name is “Café Aftab” on your website, “Café-ye Aftab” on the map and “Café Aftab Tehran” on a business directory. To a person, all three are the same; to a search engine, they are three different businesses and it is unclear which one is real. The result of this simple confusion is less trust and a lower ranking. The rule of local SEO is that your name, address and phone number must be identical, letter by letter, everywhere."
+          "html": "Imagine your name is “Café Aftab” on your website, “Café-ye Aftab” on the <a href=\"https://neshan.org/\" target=\"_blank\" rel=\"noreferrer noopener\">map</a> and “Café Aftab Tehran” on a business directory. To a person, all three are the same; to a search engine, they are three different businesses and it is unclear which one is real. The result of this simple confusion is less trust and a lower ranking. The rule of local SEO is that your name, address and phone number must be identical, letter by letter, everywhere."
         },
         {
           "t": "p",
@@ -453,7 +458,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank sheet and a pink shopping bag\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what should I write so it sells?</h3><span class=\"art-card-excerpt\">A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone beside a storefront website of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home: catalogue, payment and customers, step by step, without losing your audience.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-content-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-shop-content-card.webp\" alt=\"Article cover: a clay typewriter with a blank sheet and a pink shopping bag\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Content and sales</span><h3 class=\"art-card-title\">Content for a small shop: what should I write so it sells?</h3><span class=\"art-card-excerpt\">A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }

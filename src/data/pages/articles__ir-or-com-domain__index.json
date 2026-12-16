@@ -43,7 +43,12 @@
       "datePublished": "2026-12-06",
       "dateModified": "2026-12-06",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/ir-or-com-domain/"
+      "mainEntityOfPage": "https://dadmor.com/articles/ir-or-com-domain/",
+      "citation": [
+        "https://faq.nic.ir/faq",
+        "https://www.icann.org/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -192,7 +197,7 @@
         },
         {
           "t": "p",
-          "html": "قبل از مقایسه، یک نکته را روشن کنیم: پسوند دامنه را مشتری شما انتخاب می کند، نه شما. مشتری شما کجاست، به چه چیزی اعتماد می کند و آدرس شما را کجا می بیند؟ وقتی جواب این ها را بدانید، انتخاب پسوند خودش روشن می شود."
+          "html": "قبل از مقایسه، یک نکته را روشن کنیم: پسوند <a href=\"https://www.icann.org/\" target=\"_blank\" rel=\"noreferrer noopener\">دامنه</a> را مشتری شما انتخاب می کند، نه شما. مشتری شما کجاست، به چه چیزی اعتماد می کند و آدرس شما را کجا می بیند؟ وقتی جواب این ها را بدانید، انتخاب پسوند خودش روشن می شود."
         }
       ]
     },
@@ -241,7 +246,7 @@
         },
         {
           "t": "p",
-          "html": "دامنه ir دامنه ملی کشور است و ثبت آن از مرکز ثبت دامنه کشوری، ایرنیک، انجام می شود. برای گرفتنش باید شناسه ایرنیک داشته باشید، یعنی مدارک شناسایی تان را ثبت کنید و دامنه زیر شناسه خودتان باشد."
+          "html": "دامنه ir دامنه ملی کشور است و ثبت آن از مرکز ثبت دامنه کشوری، <a href=\"https://faq.nic.ir/faq\" target=\"_blank\" rel=\"noreferrer noopener\">ایرنیک</a>، انجام می شود. برای گرفتنش باید شناسه ایرنیک داشته باشید، یعنی مدارک شناسایی تان را ثبت کنید و دامنه زیر شناسه خودتان باشد."
         },
         {
           "t": "raw",
@@ -460,7 +465,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد</h3><span class=\"art-card-excerpt\">دامنه و هاست را با مثال مغازه یاد بگیرید، مالکیت هر دو را از روز اول به نام خودتان نگه دارید و موقع تحویل دسترسی های کامل را بگیرید.</span><span class=\"art-card-meta\"><span>۱۲ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/domain-and-hosting/\"><span class=\"art-card-media\"><img src=\"/covers/cover-domain-and-hosting-card.webp\" alt=\"کاور مقاله: مغازه ای با سایبان راه راه و کلید طلایی بزرگ\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">قبل از سفارش سایت</span><h3 class=\"art-card-title\">دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد</h3><span class=\"art-card-excerpt\">دامنه و هاست را با مثال مغازه یاد بگیرید، مالکیت هر دو را از روز اول به نام خودتان نگه دارید و موقع تحویل دسترسی های کامل را بگیرید.</span><span class=\"art-card-meta\"><span>۱۲ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"کاور مقاله: برچسب قیمت و سکه ها\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">هزینه و قیمت</span><h3 class=\"art-card-title\">هزینه طراحی سایت چقدر است؟ کالبدشکافی صادقانه قیمت</h3><span class=\"art-card-excerpt\">یک درخواست واحد، دو پیش فاکتور: پنج میلیون و پنجاه میلیون. این جا ساعت به ساعت باز می کنیم پول شما چه می خرد و قیمت ارزان از کجا کم می گذارد.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

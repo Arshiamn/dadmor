@@ -43,7 +43,11 @@
       "datePublished": "2026-12-06",
       "dateModified": "2026-12-06",
       "inLanguage": "fa-IR",
-      "mainEntityOfPage": "https://dadmor.com/articles/site-not-indexed-google/"
+      "mainEntityOfPage": "https://dadmor.com/articles/site-not-indexed-google/",
+      "citation": [
+        "https://support.google.com/webmasters/",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -216,12 +220,12 @@
           "items": [
             "<strong>جستجوی site:</strong> در گوگل بنویسید site: و بعد آدرس سایتتان را. اگر صفحه هایتان آمدند، گوگل آن ها را دارد و مشکل جای دیگری است.",
             "جستجوی آدرس کامل صفحه: آدرس دقیق صفحه را جستجو کنید. اگر آمد، صفحه در فهرست گوگل است.",
-            "ابزار بازرسی URL در Search Console: آدرس را در نوار بالای سرچ کنسول بنویسید؛ گوگل صریح می گوید صفحه ایندکس شده یا نه."
+            "ابزار بازرسی URL در Search Console: آدرس را در نوار بالای <a href=\"https://support.google.com/webmasters/\" target=\"_blank\" rel=\"noreferrer noopener\">سرچ کنسول</a> بنویسید؛ گوگل صریح می گوید صفحه ایندکس شده یا نه."
           ]
         },
         {
           "t": "p",
-          "html": "دو نکته را همین جا روشن کنید. اول این که جستجوی site: همه صفحه های ایندکس شده را نشان نمی دهد، پس نیامدنش حکم قطعی نیست. دوم این که صفحه ای که ایندکس نشده با صفحه ای که ایندکس شده ولی در نتیجه ها بالا نیست، دو مشکل متفاوت اند؛ اولی را این مقاله حل می کند و دومی کار سئو و محتواست و با یک تغییر فنی درست نمی شود."
+          "html": "دو نکته را همین جا روشن کنید. اول این که جستجوی site: همه صفحه های ایندکس شده را نشان نمی دهد، پس نیامدنش حکم قطعی نیست. دوم این که صفحه ای که ایندکس نشده با صفحه ای که ایندکس شده ولی در نتیجه ها بالا نیست، دو مشکل متفاوت اند؛ اولی را این مقاله حل می کند و دومی کار <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noreferrer noopener\">سئو</a> و محتواست و با یک تغییر فنی درست نمی شود."
         }
       ]
     },
@@ -426,7 +430,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"کاور مقاله: ذره بین روی صفحه ای با نمودار و نوشته\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سئو و دیده شدن</span><h3 class=\"art-card-title\">سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک</h3><span class=\"art-card-excerpt\">مشتری بعدی شما همین حالا در گوگل دنبال چیزی می گردد که شما می فروشید. سئو یعنی وقتی سرچ می کند، مغازه شما را هم ببیند.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"کاور مقاله: سرعت سنجی با عقربه بالا و یک ساعت کوچک\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سرعت سایت</span><h3 class=\"art-card-title\">سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند</h3><span class=\"art-card-excerpt\">این مقاله می گوید چه چیزهایی سایت فروشگاهی را کند می کند، چطور با موبایل خودتان بسنجیدش و به چه ترتیبی درستش کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"کاور مقاله: ذره بین روی صفحه ای با نمودار و نوشته\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سئو و دیده شدن</span><h3 class=\"art-card-title\">سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک</h3><span class=\"art-card-excerpt\">مشتری بعدی شما همین حالا در گوگل دنبال چیزی می گردد که شما می فروشید. سئو یعنی وقتی سرچ می کند، مغازه شما را هم ببیند.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/website-speed-and-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-speed-card.webp\" alt=\"کاور مقاله: سرعت سنجی با عقربه بالا و یک ساعت کوچک\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">سرعت سایت</span><h3 class=\"art-card-title\">سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند</h3><span class=\"art-card-excerpt\">این مقاله می گوید چه چیزهایی سایت فروشگاهی را کند می کند، چطور با موبایل خودتان بسنجیدش و به چه ترتیبی درستش کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ دقیقه خواندن</span></span></span></a>"
             }
           ]
         }

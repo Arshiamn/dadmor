@@ -79,7 +79,7 @@
      "t": "p"
     },
     {
-     "html": "تنظیم ارسال فقط یک کار فنی در پنل سایت نیست. بخشی از اعتماد مشتری است: چقدر می پردازم، کی به دستم می رسد و اگر نرسید چطور پیگیری کنم. این مقاله هر سه را قدم به قدم مرتب می کند.",
+     "html": "تنظیم ارسال فقط یک کار فنی در پنل سایت نیست. بخشی از <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">اعتماد</a> مشتری است: چقدر می پردازم، کی به دستم می رسد و اگر نرسید چطور پیگیری کنم. این مقاله هر سه را قدم به قدم مرتب می کند.",
      "t": "p"
     }
    ],
@@ -95,7 +95,7 @@
      "tag": "div"
     },
     {
-     "html": "مشتری در ذهنش یک عدد ساخته است: قیمت محصول. وقتی در مرحله پرداخت عدد بزرگ تری می بیند، مغزش آن را به حساب گرانی فروشگاه می گذارد، حتی اگر هزینه ارسال را شرکت پستی بگیرد و شما یک تومان هم از آن برندارید.",
+     "html": "مشتری در ذهنش یک عدد ساخته است: قیمت محصول. وقتی در مرحله پرداخت عدد بزرگ تری می بیند، مغزش آن را به حساب گرانی فروشگاه می گذارد، حتی اگر هزینه ارسال را <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">شرکت پست</a>ی بگیرد و شما یک تومان هم از آن برندارید.",
      "t": "p"
     },
     {
@@ -309,7 +309,7 @@
      "items": [
       {
        "href": "",
-       "html": "<a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>",
+       "html": "<a class=\"art-card\" href=\"/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"کاور مقاله: قیفی که بازدیدکننده ها واردش می شوند و سبد خریدی زیر ذره بین\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">فروش آنلاین</span><h3 class=\"art-card-title\">بازدید داری، فروش نداری؟ این هفت جا را چک کن</h3><span class=\"art-card-excerpt\">دیروز چهارصد نفر آمدند و هیچ کس نخرید. مشکل بیشتر فروشگاه ها آدم نیست؛ جایی بین در مغازه و صندوق است که مشتری برمی گردد و می رود. این هفت جا را به ترتیب چک کن.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a>",
        "title": ""
       }
      ],
@@ -352,7 +352,12 @@
      "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
     },
     "name": "dadmor"
-   }
+   },
+   "citation": [
+    "https://post.ir/",
+    "https://support.google.com/merchants/",
+    "https://www.enamad.ir"
+   ]
   },
   {
    "@context": "https://schema.org",

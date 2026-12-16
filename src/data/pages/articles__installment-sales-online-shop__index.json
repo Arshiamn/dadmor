@@ -22,7 +22,7 @@
         },
         {
           "class": "",
-          "html": "<p class=\"art-hook\">مشتری محصول را پسندیده، قیمت را دیده و سبد را رها کرده. نه چون محصول بد است؛ چون پولش را همین امروز یکجا ندارد. فروش اقساطی برای همین لحظه ساخته شده، ولی وصل کردنش به سایت فقط یک دکمه نیست.</p>",
+          "html": "<p class=\"art-hook\">مشتری محصول را پسندیده، قیمت را دیده و سبد را رها کرده. نه چون محصول بد است؛ چون پولش را همین امروز یکجا ندارد. فروش <a href=\"https://pay.snapp.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">اقساطی</a> برای همین لحظه ساخته شده، ولی وصل کردنش به سایت فقط یک دکمه نیست.</p>",
           "t": "raw",
           "tag": "div"
         },
@@ -75,7 +75,7 @@
     {
       "blocks": [
         {
-          "html": "در دایرکت اینستاگرام، سؤال «قسطی هم می دید؟» را تقریبا هر فروشنده ای شنیده. جواب سنتی اش چک و سفته و اعتماد شخصی بود؛ روشی که برای فروش به غریبه روی اینترنت کار نمی کند. شرکت های پرداخت اعتباری و اقساطی همین خلأ را پر کرده اند: مشتری اعتبار می گیرد، قسطی می خرد و فروشنده درگیر وصول قسط نمی شود.",
+          "html": "در دایرکت اینستاگرام، سؤال «قسطی هم می دید؟» را تقریبا هر فروشنده ای شنیده. جواب سنتی اش چک و سفته و اعتماد شخصی بود؛ روشی که برای فروش به غریبه روی اینترنت کار نمی کند. شرکت های پرداخت اعتباری و <a href=\"https://www.mydigipay.com/\" target=\"_blank\" rel=\"noreferrer noopener\">اقساطی</a> همین خلأ را پر کرده اند: مشتری اعتبار می گیرد، قسطی می خرد و فروشنده درگیر وصول قسط نمی شود.",
           "t": "p"
         },
         {
@@ -156,7 +156,7 @@
         },
         {
           "items": [
-            "<strong>درگاه پرداخت و نماد اعتماد فعال.</strong> بیشتر شرکت های اعتباری برای عقد قرارداد، فروشگاه ثبت شده با درگاه و نماد را می خواهند. اگر این دو را ندارید، اول همان ها را درست کنید؛ در مقاله درگاه پرداخت و نماد اعتماد ترتیبش را گفته ایم.",
+            "<strong>درگاه پرداخت و <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">نماد اعتماد</a> فعال.</strong> بیشتر شرکت های اعتباری برای عقد قرارداد، فروشگاه ثبت شده با درگاه و نماد را می خواهند. اگر این دو را ندارید، اول همان ها را درست کنید؛ در مقاله درگاه پرداخت و نماد اعتماد ترتیبش را گفته ایم.",
             "<strong>قیمت و موجودی دقیق در سایت.</strong> مبلغ قسط از روی قیمت نهایی سبد حساب می شود. اگر قیمت سایت با قیمت واقعی تان یکی نیست، قسط هم غلط درمی آید و مشتری همان جا اعتمادش را از دست می دهد.",
             "<strong>شرایط برگشت کالای نوشته شده.</strong> در خرید قسطی، برگشت کالا پای شرکت اعتبار را هم وسط می کشد. صفحه شرایط بازگشت تان باید قبل از اولین سفارش قسطی آماده و روشن باشد.",
             "<strong>قرارداد با شرکت ارائه دهنده.</strong> اتصال فنی بدون قرارداد و دسترسی های رسمی آن شرکت انجام نمی شود. زمان عقد قرارداد را جزو زمان پروژه حساب کنید، نه کاری که «بعدا انجام می شود»."
@@ -317,7 +317,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"کاور مقاله: کارت بانکی با تیک سبز در کنار نشان اعتماد\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">پرداخت و اعتماد</span><h3 class=\"art-card-title\">درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی</h3><span class=\"art-card-excerpt\">تا وقتی پول با کارت به کارت و رسید دستی می چرخد، هر سفارش یک چت است و هر پرداخت یک نگرانی. این مقاله قدم به قدم می گوید درگاه پرداخت و نماد اعتماد را از کجا بگیرید و قبلش چه چیزهایی را روی سایتتان کامل کنید.</span><span class=\"art-card-meta\"><span>۴ آذر ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۹ دقیقه خواندن</span></span></span></a><a class=\"art-card\" href=\"/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"کاور مقاله: سند امضاشده با مهر تایید\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">محدوده کار پروژه</span><h3 class=\"art-card-title\">محدوده کار پروژه سایت چیست؟ قالب واقعی دادمور را همین جا بردارید</h3><span class=\"art-card-excerpt\">ما قالب محدوده کار را که قبل از هر پروژه امضا می کنیم کامل منتشر کرده ایم: ده بخش، با مثال پرشده و دلیل وجود هر خط. بردارید و امشب محدوده کار پروژه تان را بنویسید.</span><span class=\"art-card-meta\"><span>۳۰ آبان ۱۴۰۵</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ دقیقه خواندن</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -358,7 +358,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://pay.snapp.ir/",
+        "https://www.mydigipay.com/",
+        "https://www.enamad.ir"
+      ]
     },
     {
       "@context": "https://schema.org",

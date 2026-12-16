@@ -95,7 +95,7 @@
           "tag": "div"
         },
         {
-          "html": "Inside the site, in the middle of reading a product page, the customer has a small question: does this model come in a larger size? How long does shipping to other cities take? How does its warranty work? For such a small question, few people call or leave the site to message on Instagram. They either get the answer right there, or they close the page.",
+          "html": "Inside the site, in the middle of reading a product page, the customer has a small question: does this model come in a larger size? How long does shipping to other cities take? How does its warranty work? For such a small question, few people call or leave the site to <a href=\"https://business.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">message</a> on Instagram. They either get the answer right there, or they close the page.",
           "t": "p"
         },
         {
@@ -137,7 +137,7 @@
         },
         {
           "items": [
-            "You have just started and site traffic is still low. First bring in customers, then buy tools to answer them.",
+            "You have just started and site traffic is still low. First bring in <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a>, then buy tools to answer them.",
             "Nobody can sit at answering during the day. An unanswered chat is worse than no chat, because you made a promise and did not keep it.",
             "Your product is simple and cheap, and all its questions fit on one FAQ page."
           ],
@@ -308,7 +308,7 @@
         },
         {
           "class": "",
-          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is it enough if I answer the online chat myself by phone?</h3><p>For the start, yes, provided the notifications really reach you and you answer during the announced hours. Most small shops start exactly like this. When conversation volume rises or your answering hours get longer, that is when a separate person or shift scheduling comes in.</p></div><div class=\"art-faq-item\"><h3>If nobody is there at night, should I turn the chat button off?</h3><p>Keep the button but change its behavior: outside answering hours, it should show a clear message that we are not here now, state the working hours, and offer leaving a message and a phone number. A customer who knows the answer comes tomorrow morning usually leaves their message; a customer kept waiting without news does not come back.</p></div><div class=\"art-faq-item\"><h3>Does online chat affect site speed?</h3><p>Chat tools usually add a script to the page, and if installed badly they can make page loading heavy, especially on mobile. At launch, ask the builder to check site speed before and after installing chat and show you the result. If a particular tool slows the site down, choose a different tool.</p></div><div class=\"art-faq-item\"><h3>Instead of online chat, should I add a WhatsApp or Telegram button?</h3><p>For many small shops, yes, this is the more practical choice; the customer knows the messenger, and you answer in the same place. Follow two points: the messenger number and account must be for work and separate from personal, and write the answering hours next to that button. Whatever contact route you choose, its promise of speed must be real.</p></div></div>",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is it enough if I answer the online chat myself by phone?</h3><p>For the start, yes, provided the notifications really reach you and you answer during the announced hours. Most small shops start exactly like this. When conversation volume rises or your answering hours get longer, that is when a separate person or shift scheduling comes in.</p></div><div class=\"art-faq-item\"><h3>If nobody is there at night, should I turn the chat button off?</h3><p>Keep the button but change its behavior: outside answering hours, it should show a clear message that we are not here now, state the working hours, and offer leaving a message and a phone number. A customer who knows the answer comes tomorrow morning usually leaves their message; a customer kept waiting without news does not come back.</p></div><div class=\"art-faq-item\"><h3>Does online chat affect site speed?</h3><p>Chat tools usually add a script to the page, and if installed badly they can make page loading heavy, especially on mobile. At launch, ask the builder to check site speed before and after installing chat and show you the result. If a particular tool slows the site down, choose a different tool.</p></div><div class=\"art-faq-item\"><h3>Instead of online chat, should I add a <a href=\"https://faq.whatsapp.com/\" target=\"_blank\" rel=\"noreferrer noopener\">WhatsApp</a> or Telegram button?</h3><p>For many small shops, yes, this is the more practical choice; the customer knows the messenger, and you answer in the same place. Follow two points: the messenger number and account must be for work and separate from personal, and write the answering hours next to that button. Whatever contact route you choose, its promise of speed must be real.</p></div></div>",
           "t": "raw",
           "tag": "div"
         }
@@ -327,7 +327,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/traffic-but-no-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-nosales-card.webp\" alt=\"Article cover: a funnel visitors enter and a shopping cart under a magnifier\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Traffic but no sales? Check these seven places</h3><span class=\"art-card-excerpt\">Yesterday four hundred people came and nobody bought. Most shops do not have a people problem; somewhere between the door and the till the customer turns around and leaves. Check these seven places, in order.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -368,7 +368,12 @@
           "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
         },
         "name": "dadmor"
-      }
+      },
+      "citation": [
+        "https://faq.whatsapp.com/",
+        "https://business.whatsapp.com/",
+        "https://www.nngroup.com/"
+      ]
     },
     {
       "@context": "https://schema.org",

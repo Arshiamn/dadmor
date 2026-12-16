@@ -44,7 +44,12 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "inLanguage": "en",
-      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-to-website/"
+      "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-to-website/",
+      "citation": [
+        "https://help.instagram.com/",
+        "https://www.enamad.ir",
+        "https://sellers.torob.com/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%86%d8%ad%d9%88%d9%87-%d8%ab%d8%a8%d8%aa-%d9%86%d8%a7%d9%85-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d8%aa%d8%b1%d8%a8/"
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -189,7 +194,7 @@
       "blocks": [
         {
           "t": "p",
-          "html": "Your Instagram shop has worked well so far: you posted photos, found customers and took orders in DMs. But you have surely felt that everything you have is built on someone else's land. One day access to the page is limited, one day messages do not arrive, one day a customer says they could not find the price and leaves. A page is a good place to be seen, but a bad place to lean on, because its rules, its access and even which of your posts get shown are not in your hands."
+          "html": "Your <a href=\"https://help.instagram.com/\" target=\"_blank\" rel=\"noreferrer noopener\">Instagram</a> shop has worked well so far: you posted photos, found customers and took orders in DMs. But you have surely felt that everything you have is built on someone else's land. One day access to the page is limited, one day messages do not arrive, one day a customer says they could not find the price and leaves. A page is a good place to be seen, but a bad place to lean on, because its rules, its access and even which of your posts get shown are not in your hands."
         },
         {
           "t": "p",
@@ -276,7 +281,7 @@
         },
         {
           "t": "p",
-          "html": "Once the catalogue is tidy on the site, it is time for the heart of the selling: payment and ordering. On a page, payment means sending a card number and a message saying “I transferred it”, a method that takes your time and builds no trust for the customer. On a site, the customer picks the product, the payment gateway opens, they pay and get a confirmation text; everything is recorded and trackable. That easy experience is the main reason for buying from the site again."
+          "html": "Once the catalogue is tidy on the site, it is time for the heart of the selling: payment and ordering. On a page, payment means sending a card number and a message saying “I transferred it”, a method that takes your time and builds no <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a> for the customer. On a site, the customer picks the product, the payment gateway opens, they pay and get a confirmation text; everything is recorded and trackable. That easy experience is the main reason for buying from the site again."
         },
         {
           "t": "p",
@@ -432,7 +437,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, and what a website owns.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel\" loading=\"lazy\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">WhatsApp Business for shops and small businesses: from catalogue to order</h3><span class=\"art-card-excerpt\">The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, and what a website owns.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">WhatsApp Business for shops and small businesses: from catalogue to order</h3><span class=\"art-card-excerpt\">The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }
