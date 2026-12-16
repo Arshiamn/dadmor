@@ -4703,3 +4703,13 @@ main p a:hover,
 .dissolve-accordion-content a:hover {
   text-decoration-thickness: 2.5px;
 }
+
+/* Mobile speed fix 2026-12-16: infinite animations pause while their
+   section is offscreen (class toggled by IntersectionObserver in
+   scroll-story.ts). Visible rendering is unchanged. */
+.anim-paused,
+.anim-paused *,
+.anim-paused *::before,
+.anim-paused *::after {
+  animation-play-state: paused !important;
+}
