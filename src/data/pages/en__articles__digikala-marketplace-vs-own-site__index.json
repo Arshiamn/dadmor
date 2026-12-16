@@ -1,0 +1,585 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Selling on Digikala or your own site</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Selling online</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>Selling on Digikala or your own site? The real account</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\"></p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>16 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-digikala-marketplace-vs-own-site-card.webp\" alt=\"Article cover: a clay marketplace gate and a standalone clay shop with order parcels\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Selling on Digikala or your own website: decide with three numbers</a></li><li><a href=\"#sec-2\">What Digikala gives you and what it takes</a></li><li><a href=\"#sec-3\">What your own site gives you and what it asks</a></li><li><a href=\"#sec-4\">A worked account of one sample order on both routes</a></li><li><a href=\"#sec-5\">Comparison table: cost, ownership and settlement</a></li><li><a href=\"#sec-6\">The hybrid model, step by step</a></li><li><a href=\"#sec-7\">Who should choose which route</a></li><li><a href=\"#sec-8\">The next step</a></li><li><a href=\"#sec-9\">Sources</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Selling on Digikala or your own website is a choice between being seen fast and owning the customer.</li><li>Digikala brings ready buyers and the trust of the platform, and in return it takes a commission from every sale and keeps the customer relationship.</li><li>Your own site has no sales commission and the customer data is yours, but bringing in visitors and building trust is your job.</li><li>For many shops the right answer is the hybrid model: Digikala for discovery and the first sale, your site for repeat orders and the brand.</li></ol></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": ""
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Selling on Digikala or your own website: decide with three numbers</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Most arguments about this choice turn on one number: the commission percentage. Commission matters, but it does not make the decision on its own. Three numbers together complete the picture."
+        },
+        {
+          "t": "p",
+          "html": "The first number is the cost of each order. On Digikala that cost is the commission plus the side costs of selling. On your own site it is the payment gateway fee plus the cost of bringing the customer in. Many sellers count their advertising, content and time on their own site as zero. The site then always looks cheaper on paper, while no visitor arrives."
+        },
+        {
+          "t": "p",
+          "html": "The second number is the value of the repeat order. If your customer comes back every few months, owning that customer data matters more than the commission itself. On your site, the purchase history of the customer stays with you, and with their consent you can send a new product or a reorder reminder. On a marketplace, the customer enters the same platform again for the next purchase, and your competitor sits right beside your product."
+        },
+        {
+          "t": "p",
+          "html": "The third number is how fast the money reaches you. On Digikala, the buyer money first goes into the platform account, and after commission and costs are deducted, you are settled on the platform schedule. On your own site, settlement timing follows your contract with the payment gateway provider. Check both in your own panel and contract before you start."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What Digikala gives you and what it takes</h2>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>What it gives you</h3>"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Ready customers:</strong> People enter with the intent to buy, search, compare prices and pay in the same place. For a new brand, that means a first sale without an advertising budget.",
+            "<strong>Ready trust:</strong> The buyer does not know you, but they know the platform and its payment and returns path, and that lowers the hesitation of buying from an unknown name.",
+            "<strong>Ready infrastructure:</strong> The shop window, basket, payment and part of the shipping and support path are already built.",
+            "<strong>A fast market test:</strong> The real reaction of buyers to your product and price is cheaper than guessing. It is not free, and its price is the commission and the costs of selling."
+          ]
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>What it takes</h3>"
+        },
+        {
+          "t": "p",
+          "html": "In return, Digikala takes a share of every sale. Under the seller cooperation terms published in the Digikala Seller Center, the commission is a percentage of the sale price of the goods, and the percentage is shown in the commission table in the seller panel. The same document says that side costs such as advertising services, content production and photography, return costs, packaging, sending goods to the warehouse, warehousing and shipping to the customer, together with the related value added tax, are on the seller. Commission, costs and penalties can also change in the panel, and changes are announced to the seller before they apply."
+        },
+        {
+          "t": "p",
+          "html": "The practical result is simple: look at the exact percentage for your product category only in the seller panel, because rates differ by category and change over time. No figure in this article is an official Digikala rate."
+        },
+        {
+          "t": "p",
+          "html": "The second thing you give up is the direct relationship with the customer. You see the information needed to fulfil the order, but the customer is the platform customer. You cannot use their data for selling again, and their next purchase passes through the search of the same platform. Every time, you sit beside your competitors again and pay commission again."
+        },
+        {
+          "t": "p",
+          "html": "The third cost is price pressure. When similar products are lined up side by side, the difference in your quality and service is harder to see, and discounts to stay in the competition come straight out of your margin."
+        },
+        {
+          "t": "p",
+          "html": "The fourth cost is dependence on the rules of the platform. The rules for listing goods, dispatch time, returns and penalties are set by the platform and can change. If all your sales sit on one platform, one rule change or one restricted account can stop your sales the same day."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What your own site gives you and what it asks</h2>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>What it gives you</h3>"
+        },
+        {
+          "t": "p",
+          "html": "On your own site you pay no sales commission to a platform. The cost of each order is limited to the payment gateway fee and the shipping and packaging costs you accept yourself. The more you sell, the more the fixed costs of the site are divided across orders, and the clearer this difference becomes."
+        },
+        {
+          "t": "p",
+          "html": "The customer data is yours. Purchase history and the timing of the next purchase stay with you, and with the customer consent you can send a message and an offer, remind them about an abandoned basket and build a separate programme for loyal customers. That asset is not built on a marketplace."
+        },
+        {
+          "t": "p",
+          "html": "The brand, the buying experience and pricing are also in your hands. You arrange the photos, description, product story and packaging yourself, and the customer remembers your name. You do not have to compete on price alone beside ten other sellers. You can design bundles and extra services and set the price on the value you give."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>What it asks</h3>"
+        },
+        {
+          "t": "p",
+          "html": "Your site has no ready visitors. Bringing people in is your job: advertising, useful content, social media, being found in search and word of mouth. That cost is either money or time, and in the first months it is usually both. A site with no entry path for customers makes no sales."
+        },
+        {
+          "t": "p",
+          "html": "You also build the trust yourself. A new buyer on an unknown site looks more carefully at your address, phone number, return terms and payment security. Clear pages on sale terms, privacy and returns, and fast answers, are part of the work, not decoration."
+        },
+        {
+          "t": "p",
+          "html": "Maintaining the site is also yours: domain, hosting, updates, security and backups. A ready shop builder lightens part of that load, but control and data ownership must be checked in the contract of that service. We compare those routes separately in the article on <a href=\"/en/articles/shop-builder-vs-own-site/\">a ready shop builder or a custom site</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">A worked account of one sample order on both routes</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Now let us work one sample order with numbers. This is a sample calculation with stated assumptions, not the official rate of any platform. The percentages are hypothetical and only show the method. The real rate for your category is shown in the Digikala seller panel, and the settlement timing must also be checked in your own panel and contract."
+        },
+        {
+          "t": "p",
+          "html": "Sample assumptions:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Order amount: 1,000,000 toman",
+            "Product cost: 600,000 toman on both routes",
+            "Hypothetical marketplace commission: 15 percent, that is 150,000 toman",
+            "Hypothetical seller share of packaging and shipping on both routes: 50,000 toman",
+            "Hypothetical payment gateway fee on the site: 1 percent, that is 10,000 toman",
+            "Hypothetical cost of bringing a new customer to the site: 180,000 toman for the first order",
+            "Hypothetical cost of bringing the same customer back with a reminder: 10,000 toman",
+            "Share of the monthly fixed costs of the site per order: 30,000 toman"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Value added tax on commission and service costs, returns, penalties and campaign discounts are not in this account. In real work, take all of them from your panel and statement and add them."
+        },
+        {
+          "t": "p",
+          "html": "<strong>The order on Digikala:</strong> From 1,000,000 toman, the hypothetical commission of 150,000 toman and the packaging and shipping share of 50,000 toman are deducted, and 800,000 toman remains. After the product cost, 200,000 toman remains for you, before fixed business costs, tax and returns. That 800,000 toman is not in your account at that moment. The buyer money goes into the platform account, and the balance reaches you after deductions, on the settlement schedule of the platform."
+        },
+        {
+          "t": "p",
+          "html": "<strong>The first order on your site:</strong> From 1,000,000 toman, the hypothetical gateway fee of 10,000 toman, the packaging and shipping share of 50,000 toman, the customer acquisition cost of 180,000 toman and the fixed cost share of 30,000 toman are deducted, and 730,000 toman remains. After the product cost, 130,000 toman remains for you. On the first order the site leaves less, and the reason is not commission. It is the cost of bringing the customer in."
+        },
+        {
+          "t": "p",
+          "html": "<strong>The second order from the same customer on your site:</strong> Bringing them back does not cost 180,000 toman this time. A simple reminder is assumed at 10,000 toman. Deductions total 100,000 toman, 900,000 toman remains, and after the product cost 300,000 toman remains for you. On the marketplace, the second order from the same customer is charged commission again and, with these assumptions, leaves 200,000 toman again."
+        },
+        {
+          "t": "p",
+          "html": "This is where the picture changes. If the product is bought repeatedly, the difference on the second order matters more across a year than the commission percentage itself. The result is sensitive to the assumptions, of course. If the customer arrives from your own social media, the site moves ahead sooner. If the commission in your category is lower, or the product has no repeat purchase, the marketplace stays more economical for longer. Keep the method and put your own numbers in place of the assumptions."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Comparison table: cost, ownership and settlement</h2>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Topic</th><th>Digikala</th><th>Your own site</th></tr></thead><tbody><tr><td>Customers</td><td>Ready platform customers</td><td>Bringing visitors is your job</td></tr><tr><td>Cost of each order</td><td>Commission and side costs</td><td>Gateway fee and acquisition cost</td></tr><tr><td>Cost of starting</td><td>Low</td><td>Build, domain, hosting, maintenance</td></tr><tr><td>Customer data</td><td>With the platform</td><td>With you, with purchase history</td></tr><tr><td>Repeat orders</td><td>Through the platform, commission again</td><td>Direct, no sales commission</td></tr><tr><td>Brand and price</td><td>Platform template, comparison pressure</td><td>Design and price in your hands</td></tr><tr><td>Settlement</td><td>After deductions, on the platform schedule</td><td>Under your gateway contract</td></tr><tr><td>Rules and risk</td><td>Platform rules, can change</td><td>Your rules within the law</td></tr><tr><td>First sale</td><td>Usually faster</td><td>Slower until trust is built</td></tr></tbody></table>"
+        },
+        {
+          "t": "p",
+          "html": "The right choice depends on which cost is heavier in your business."
+        },
+        {
+          "t": "p",
+          "html": "If you sell only on Instagram today, read the comparison of <a href=\"/en/articles/instagram-vs-website/\">Instagram or a website</a>, and if you have not started yet, see the steps for <a href=\"/en/articles/start-online-shop/\">starting an online shop</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">The hybrid model, step by step</h2>"
+        },
+        {
+          "t": "p",
+          "html": "For most small shops, the hybrid model is more logical than choosing one route, provided you define a clear role for each channel. Otherwise two channels only double your work."
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "<strong>Write down the role of each channel.</strong> For example, Digikala for discovery and high demand products, the site for bundles and repeat orders.",
+            "<strong>Start with a limited set of products.</strong> Choose a few products with a sound margin and reliable stock, close the account of each order with real numbers from your panel and gateway, then expand.",
+            "<strong>Set the price of each channel deliberately.</strong> Do not leave the price difference to chance, and read the platform rules on pricing and steering customers in the contract and panel first. Putting a site discount code inside the parcel or messaging a marketplace customer can break platform rules and put your account at risk.",
+            "<strong>Manage stock in one place.</strong> Selling the same stock on two channels without coordination means cancelled orders, penalties and an unhappy customer. Keep channel stock separate or use a sync tool.",
+            "<strong>Build an entry path for the site.</strong> Put the site address on your social media, packaging and invoices, and give site customers a reason to come back.",
+            "<strong>Decide every month with numbers.</strong> Work out what each order leaves after commission, advertising, shipping, returns and fixed costs. The channel with more sales is not always the channel that leaves more money."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Who should choose which route</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Digikala suits you better if you have just started and are unsure about demand, your product is general and buyers find it through search and price comparison, you have no advertising budget and no time for content, and your margin stays healthy after commission and side costs. The marketplace is like renting a stall in a busy bazaar: customers come, but the rent is deducted from every sale."
+        },
+        {
+          "t": "p",
+          "html": "Your own site suits you better if your brand is the reason for the purchase, the product is bought repeatedly, you have a ready social media audience and do not want to turn it into platform customers, and you want customer data to be an asset of your business. The site is like your own shop: the sign and the rules are in your hands, but bringing people to the door is also your job."
+        },
+        {
+          "t": "p",
+          "html": "The hybrid model suits you if you want both sales volume and a brand, part of your range is general and part is exclusive, and you can manage two channels."
+        },
+        {
+          "t": "p",
+          "html": "Neither route guarantees sales. A good decision lowers risk. It does not remove it."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">The next step</h2>"
+        },
+        {
+          "t": "p",
+          "html": "If you are torn between selling on Digikala and your own site, first close the account of each order with the real numbers of your business: the exact commission of your category from the panel, the side costs, the cost of bringing a customer to the site and the repeat order rate. If the result favours the site or the hybrid model, clear the scope of the site work. Start a dedicated estimate of that scope with the dadmor estimator and see the service details on the <a href=\"/en/services/website-building/\">website building</a> page. The output of the estimator is a needs sheet, and after that a specific proposal and a specific price are given on the basis of that same scope."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-9\">Sources</h2>"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Digikala seller cooperation terms, Seller Center: <a href=\"https://seller.digikala.com/registration/termsconditions/\" target=\"_blank\" rel=\"noreferrer noopener\">https://seller.digikala.com/registration/termsconditions/</a>",
+            "Marketplace vs your own online store: which to choose? <a href=\"https://www.ticilio.com/en/blog/marketplace-vs-own-online-store\" target=\"_blank\" rel=\"noreferrer noopener\">https://www.ticilio.com/en/blog/marketplace-vs-own-online-store</a>",
+            "Marketplace or Your Own Online Store: <a href=\"https://cruslar.com/blog/marketplace-or-your-own-online-store\" target=\"_blank\" rel=\"noreferrer noopener\">https://cruslar.com/blog/marketplace-or-your-own-online-store</a>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Close your route account with real numbers"
+        },
+        {
+          "t": "p",
+          "html": "Use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> for a tailored estimate. Its output is a needs sheet, and after that a specific proposal and a specific price are given on the basis of that scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clear the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone: three years of content, thousands of customers and every open order, inside an account that is not in your hands. This article starts on that morning and answers one question: which part of your business stands on your own land?</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Exactly what percentage is the Digikala commission?</h3><p>There is no single percentage for all goods. Under the seller cooperation terms, the commission is a percentage of the sale price, it is shown in the commission table in the seller panel, and it can change. Check the exact rate for your category in the panel before pricing, and add the side costs and the related value added tax.</p></div><div class=\"art-faq-item\"><h3>When does the sales money reach the seller on Digikala?</h3><p>The buyer money first goes into the platform account, and the balance is paid after commission and costs are deducted, on the settlement schedule of the platform. The exact timing depends on your contract and account status and is checked in the seller panel and its finance section. Put that gap into your cash flow account from the start.</p></div><div class=\"art-faq-item\"><h3>Can I sell on Digikala and have my own site at the same time?</h3><p>Yes, and for many shops that hybrid model is the right answer. The conditions are a clear role for each channel, stock management and following the platform rules on pricing and customer contact. Read the seller cooperation terms in full so your account is not restricted.</p></div><div class=\"art-faq-item\"><h3>From what point does my own site become more profitable than Digikala?</h3><p>From the point where acquisition cost and the fixed costs of the site are divided across enough orders and repeat buying takes shape. In the sample account here, the first site order left less than the marketplace and the second order from the same customer left more. Your real figure depends on margin, advertising cost and how often customers return.</p></div><div class=\"art-faq-item\"><h3>If I have no advertising budget, is building a site worth it?</h3><p>A site with no entry path for customers makes no sales. The entry path can be a social media audience and useful content, but those take time. If you have neither budget nor time nor a ready audience, sell on the marketplace first and plan the site later with real income.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/",
+  "description": "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/",
+    "fa": "https://dadmor.com/articles/digikala-marketplace-vs-own-site/",
+    "x-default": "https://dadmor.com/articles/digikala-marketplace-vs-own-site/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Selling on Digikala or your own site? The real account",
+      "image": "https://dadmor.com/covers/cover-digikala-marketplace-vs-own-site.png",
+      "description": "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/",
+      "citation": [
+        "https://seller.digikala.com/registration/termsconditions/",
+        "https://www.ticilio.com/en/blog/marketplace-vs-own-online-store",
+        "https://cruslar.com/blog/marketplace-or-your-own-online-store"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Exactly what percentage is the Digikala commission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single percentage for all goods. Under the seller cooperation terms, the commission is a percentage of the sale price, it is shown in the commission table in the seller panel, and it can change. Check the exact rate for your category in the panel before pricing, and add the side costs and the related value added tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does the sales money reach the seller on Digikala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The buyer money first goes into the platform account, and the balance is paid after commission and costs are deducted, on the settlement schedule of the platform. The exact timing depends on your contract and account status and is checked in the seller panel and its finance section. Put that gap into your cash flow account from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I sell on Digikala and have my own site at the same time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and for many shops that hybrid model is the right answer. The conditions are a clear role for each channel, stock management and following the platform rules on pricing and customer contact. Read the seller cooperation terms in full so your account is not restricted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "From what point does my own site become more profitable than Digikala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From the point where acquisition cost and the fixed costs of the site are divided across enough orders and repeat buying takes shape. In the sample account here, the first site order left less than the marketplace and the second order from the same customer left more. Your real figure depends on margin, advertising cost and how often customers return."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I have no advertising budget, is building a site worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A site with no entry path for customers makes no sales. The entry path can be a social media audience and useful content, but those take time. If you have neither budget nor time nor a ready audience, sell on the marketplace first and plan the site later with real income."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Selling on Digikala or your own site? The real account",
+          "item": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+    "image": "https://dadmor.com/covers/cover-digikala-marketplace-vs-own-site.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Selling on Digikala or your own site? The real account",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/"
+  },
+  "path": "en/articles/digikala-marketplace-vs-own-site/index.html",
+  "title": "Selling on Digikala or your own site? The real account"
+}
