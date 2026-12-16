@@ -27,31 +27,37 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
   ]
   return (
     <main className="contact-world" id="contact-journey">
-      <section className="journey-hero" aria-labelledby="journey-title">
-        <div className="journey-hero-inner">
-          <div className="journey-intro">
-            <RouteMark number="01" label={copy.eyebrow} />
-            <div className="journey-status"><i aria-hidden="true" />{copy.status}</div>
-            <h1 id="journey-title">{copy.title}</h1>
-            <p>{copy.intro}</p>
-            <a className="journey-start" href="#message-station"><span>{copy.start}</span><span aria-hidden="true">↙</span></a>
-          </div>
-          <div className="journey-scene">
-            <img className="journey-map" src="/img/contact-world.svg" alt={copy.mapLabel} width={960} height={640} loading="lazy" />
-            <span className="scene-caption scene-caption-top" aria-hidden="true">DADMOR <b>✳</b> CONTACT WORLD</span>
-            <span className="scene-caption scene-caption-bottom" aria-hidden="true">A PLACE TO BEGIN <b>↗</b></span>
-          </div>
-        </div>
-        <nav className="journey-trail" aria-label={copy.mapLabel}>
-          <span className="journey-trail-label">{copy.explore} <span aria-hidden="true">↓</span></span>
-          <ol>
-            {copy.waypoints.map((waypoint, index) => <li key={waypoint}><a href={['#contact-journey', '#message-station', '#ways-to-connect', '#next-steps'][index]}><span className="trail-dot" /><span>{waypoint}</span></a></li>)}
-          </ol>
-        </nav>
+      <nav className="breadcrumb container" aria-label={lang === 'fa' ? 'مسیر صفحه' : 'Breadcrumb'}>
+        <ol>
+          <li><a href={lang === 'fa' ? '/' : '/en/'}>{lang === 'fa' ? 'خانه' : 'Home'}</a></li>
+          <li aria-current="page">{lang === 'fa' ? 'تماس' : 'Contact'}</li>
+        </ol>
+      </nav>
+
+      <section className="page-head container journey-head" aria-labelledby="journey-title">
+        <p className="dot-tag"><span className="dot-ring" />{copy.status}</p>
+        <h1 id="journey-title">{copy.title}</h1>
+        <p className="lead">{copy.intro}</p>
+        <p className="journey-head-action">
+          <a className="btn btn-primary" href="#message-station"><span>{copy.start}</span><span aria-hidden="true">↙</span></a>
+        </p>
       </section>
 
-      <div className="journey-body">
-        <svg className="journey-route-art" aria-hidden="true" viewBox="0 0 1440 2400" preserveAspectRatio="none"><path d="M290 0 C290 210 1130 180 1130 415 S410 630 410 880 S1160 1130 1160 1390 S300 1610 300 1840 S780 2150 780 2400" /><path className="route-inner" d="M290 0 C290 210 1130 180 1130 415 S410 630 410 880 S1160 1130 1160 1390 S300 1610 300 1840 S780 2150 780 2400" /></svg>
+      <section className="container journey-hero" aria-label={copy.mapLabel}>
+        <div className="journey-scene">
+          <RouteMark number="01" label={copy.eyebrow} />
+          <img className="journey-map" src="/img/contact-world.svg" alt={copy.mapLabel} width={960} height={640} loading="lazy" />
+          <nav className="journey-trail" aria-label={copy.mapLabel}>
+            <span className="journey-trail-label">{copy.explore} <span aria-hidden="true">↓</span></span>
+            <ol>
+              {copy.waypoints.map((waypoint, index) => <li key={waypoint}><a href={['#contact-journey', '#message-station', '#ways-to-connect', '#next-steps'][index]}><span className="trail-dot" /><span>{waypoint}</span></a></li>)}
+            </ol>
+          </nav>
+        </div>
+      </section>
+
+      <div className="journey-body container">
+        <svg className="journey-route-art" aria-hidden="true" viewBox="0 0 1120 2400" preserveAspectRatio="none"><path d="M220 0 C220 210 900 180 900 415 S330 630 330 880 S930 1130 930 1390 S240 1610 240 1840 S620 2150 620 2400" /><path className="route-inner" d="M220 0 C220 210 900 180 900 415 S330 630 330 880 S930 1130 930 1390 S240 1610 240 1840 S620 2150 620 2400" /></svg>
         <section className="journey-stop message-stop" id="message-station" aria-labelledby="station-title">
           <div className="stop-intro">
             <RouteMark number="02" label={copy.stationLabel} />
@@ -61,11 +67,11 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
             <p className="security-note"><span aria-hidden="true">✳</span>{copy.privacyReminder}</p>
           </div>
           <div className="message-station-building">
-            <div className="station-topline"><span>CONTACT / DADMOR</span><span aria-hidden="true">✳</span><span>MESSAGE STATION</span></div>
             <div className="station-form"><ContactForm lang={lang} /></div>
-            <div className="station-bottomline" aria-hidden="true"><span>●</span><span>YOUR IDEA STARTS HERE</span><span>↗</span></div>
           </div>
         </section>
+
+        <div className="dot-divider" aria-hidden="true" />
 
         <section className="journey-stop channels-stop" id="ways-to-connect" aria-labelledby="channels-title">
           <div className="channels-heading">
@@ -74,7 +80,6 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
             <p>{copy.channelsIntro}</p>
           </div>
           <div className="channel-landscape">
-            <div className="channel-landscape-lines" aria-hidden="true"><span/><span/><span/></div>
             {channels.map((channel, index) => <a key={channel.name} className="channel-sign" href={channel.href} target={index ? '_blank' : undefined} rel={index ? 'noreferrer noopener' : undefined}>
               <span className="channel-sign-top"><span className="channel-sign-index">0{index + 1}</span><span aria-hidden="true">{channel.symbol}</span></span>
               <span className="channel-name" dir="ltr">{channel.name}</span>
@@ -83,6 +88,8 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
             </a>)}
           </div>
         </section>
+
+        <div className="dot-divider" aria-hidden="true" />
 
         <section className="journey-stop next-stop" id="next-steps" aria-labelledby="next-title">
           <div className="next-heading">
