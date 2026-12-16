@@ -631,6 +631,20 @@
       "hero": false
     },
     {
+      "path": "articles/digikala-marketplace-vs-own-site/index.html",
+      "lang": "fa",
+      "title": "فروش در دیجی کالا یا سایت خودتان؟ حساب واقعی هر دو مسیر",
+      "blocks": 18,
+      "hero": false
+    },
+    {
+      "path": "articles/online-shop-website-backup/index.html",
+      "lang": "fa",
+      "title": "بکاپ سایت فروشگاه اینترنتی: چه چیزی، هر چند وقت، کجا نگه دارید",
+      "blocks": 17,
+      "hero": false
+    },
+    {
       "path": "articles/whatsapp-business-sales/index.html",
       "lang": "fa",
       "title": "واتساپ بیزینس برای فروشگاه کوچک: کاتالوگ، پیام خودکار و سفارش | dadmor",
@@ -901,6 +915,20 @@
       "lang": "en",
       "title": "Articles | dadmor",
       "blocks": 3,
+      "hero": false
+    },
+    {
+      "path": "en/articles/digikala-marketplace-vs-own-site/index.html",
+      "lang": "en",
+      "title": "Selling on Digikala or your own site? The real account",
+      "blocks": 18,
+      "hero": false
+    },
+    {
+      "path": "en/articles/online-shop-website-backup/index.html",
+      "lang": "en",
+      "title": "Online shop website backup: what to copy, how often, and where to keep it",
+      "blocks": 17,
       "hero": false
     },
     {
