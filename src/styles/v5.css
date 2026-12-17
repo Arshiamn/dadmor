@@ -4383,8 +4383,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 
 /* Normal site footer (owner order 2026-12-11): same colors, fonts,
    sizes and spacing as the header and the rest of the site. One
-   coherent 760px shell: columns, dotted divider and bottom row all
-   share the same width and edges (2026-12-17 proportion fix).
+   site container shell: columns, dotted divider and bottom row all
+   share the 1120px container width and edges (2026-12-17 proportion
+   fix v2: narrow floating block read lost and unbalanced).
    No logo, no brand element, no violet surface. */
 .site-footer {
   padding-block: 0;
@@ -4394,15 +4395,14 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   color: var(--color-foreground);
 }
 .footer-shell {
-  max-width: 760px;
+  max-width: var(--container);
   margin-inline: auto;
   padding-inline: var(--gutter);
   padding-block: var(--space-4) var(--space-3);
 }
 .footer-link-columns {
   display: grid;
-  grid-template-columns: repeat(3, auto);
-  justify-content: space-between;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: var(--space-5) var(--space-6);
 }
@@ -4428,9 +4428,9 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-link-group a {
   color: var(--color-muted-foreground);
-  font-size: var(--text-small);
+  font-size: 0.9375rem;
   font-weight: var(--weight-body);
-  line-height: var(--leading-body);
+  line-height: 1.6;
   text-decoration: none;
   text-underline-offset: 3px;
 }
