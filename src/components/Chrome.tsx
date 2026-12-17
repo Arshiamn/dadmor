@@ -789,6 +789,21 @@ export function Footer({ lang }: { lang: Lang }) {
     <footer className="site-footer">
       <div className="footer-shell" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
         <div className="footer-top">
+          <div className="footer-brand">
+            <Link
+              className="footer-brand-mark"
+              to={lang === 'fa' ? '/' : '/en/'}
+              aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}
+            >
+              <LionIcon breathing={false} />
+              <LionWordmark />
+            </Link>
+            <p className="footer-brand-line">
+              {lang === 'fa'
+                ? 'وب‌سایت، محصول و امنیت. اول Scope را روشن می‌کنیم.'
+                : 'Websites, products and security. Scope first, always.'}
+            </p>
+          </div>
           <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
             {footerColumns.map((col, index) => (
               <section className={`footer-link-group footer-link-group-${index + 1}`} key={col.heading}>
@@ -810,21 +825,6 @@ export function Footer({ lang }: { lang: Lang }) {
               </section>
             ))}
           </nav>
-          <div className="footer-brand">
-            <Link
-              className="footer-brand-mark"
-              to={lang === 'fa' ? '/' : '/en/'}
-              aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}
-            >
-              <LionIcon breathing={false} />
-              <LionWordmark />
-            </Link>
-            <p className="footer-brand-line">
-              {lang === 'fa'
-                ? 'وب‌سایت، محصول و امنیت. اول Scope را روشن می‌کنیم.'
-                : 'Websites, products and security. Scope first, always.'}
-            </p>
-          </div>
         </div>
 
         <div className="footer-divider" aria-hidden="true" />
