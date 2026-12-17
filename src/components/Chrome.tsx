@@ -810,6 +810,21 @@ export function Footer({ lang }: { lang: Lang }) {
               </section>
             ))}
           </nav>
+          <div className="footer-brand">
+            <Link
+              className="footer-brand-mark"
+              to={lang === 'fa' ? '/' : '/en/'}
+              aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}
+            >
+              <LionIcon breathing={false} />
+              <LionWordmark />
+            </Link>
+            <p className="footer-brand-line">
+              {lang === 'fa'
+                ? 'وب‌سایت، محصول و امنیت. اول Scope را روشن می‌کنیم.'
+                : 'Websites, products and security. Scope first, always.'}
+            </p>
+          </div>
         </div>
 
         <div className="footer-divider" aria-hidden="true" />
