@@ -3541,7 +3541,8 @@ html[lang="en"] .art-summary li::before {
    while it rings only scaleY animates, never the `d`. Driven by the
    data-plucked / data-ringing attributes the element sets, never
    by :hover. ==== */
-.nav-links {
+.nav-links,
+.site-footer {
   --pluck-open: 140ms;
   --pluck-close: 110ms;
   --pluck-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -3561,7 +3562,7 @@ plucked-underline {
   display: contents;
 }
 
-.nav-links a[data-pluck] {
+a[data-pluck] {
   --pluck-x: 50%;
   --pluck-duration: 720ms;
   -webkit-tap-highlight-color: transparent;
@@ -3606,32 +3607,32 @@ plucked-underline {
 }
 
 /* The -1px sides keep the round caps. */
-.nav-links a[data-plucked] .pluck-string {
+a[data-plucked] .pluck-string {
   clip-path: inset(-4px -1px);
   transition-duration: var(--pluck-open);
 }
 
 /* Flattening the bend with scaleY keeps the path data fixed;
    scaleY(0) would leave nothing to stroke. */
-.nav-links a[data-ringing] .pluck-string path {
+a[data-ringing] .pluck-string path {
   transform: scaleY(0.001);
   transition: transform var(--pluck-duration) var(--pluck-ease);
 }
 
 /* Keyboard focus shows the flat string at once (the site's global
    :focus-visible rule already draws the focus ring). */
-.nav-links a[data-pluck]:focus-visible .pluck-string {
+a[data-pluck]:focus-visible .pluck-string {
   clip-path: inset(-4px -1px);
   transition: none;
 }
-.nav-links a[data-pluck]:focus-visible .pluck-string path {
+a[data-pluck]:focus-visible .pluck-string path {
   transform: scaleY(0.001);
   transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .nav-links a[data-pluck] .pluck-string,
-  .nav-links a[data-pluck] .pluck-string path {
+  a[data-pluck] .pluck-string,
+  a[data-pluck] .pluck-string path {
     transition: none;
   }
 }
@@ -4385,6 +4386,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
    narrower 860px shell centered with equal margins. No logo,
    no brand element, no violet surface. */
 .site-footer {
+  padding-block: 0;
   margin-block-start: var(--space-7);
   border-top: var(--border-width) solid var(--glass-border);
   background: var(--glass-bg);
@@ -4394,7 +4396,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   max-width: 860px;
   margin-inline: auto;
   padding-inline: var(--gutter);
-  padding-block: var(--space-7) var(--space-5);
+  padding-block: var(--space-4) var(--space-3);
 }
 .footer-link-columns {
   display: grid;
@@ -4406,7 +4408,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   min-width: 0;
 }
 .footer-group-title {
-  margin: 0 0 var(--space-3);
+  margin: 0 0 var(--space-2);
   color: var(--color-foreground);
   font-size: var(--text-small);
   font-weight: var(--weight-heading);
@@ -4414,7 +4416,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-link-group ul {
   display: grid;
-  gap: var(--space-2);
+  gap: var(--space-1);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -4432,11 +4434,12 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-link-group a:hover {
   color: var(--color-primary);
-  text-decoration: underline;
 }
 .footer-divider {
+  width: min(1120px, calc(100vw - 2 * var(--gutter)));
+  margin-inline: calc((100% - min(1120px, calc(100vw - 2 * var(--gutter)))) / 2);
   height: 4px;
-  margin-block: var(--space-6) var(--space-4);
+  margin-block: var(--space-3) var(--space-2);
   background-image: radial-gradient(circle, var(--color-dot) 1px, transparent 1.4px);
   background-position: center;
   background-size: 9px 4px;
@@ -4444,6 +4447,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   opacity: 0.55;
 }
 .footer-bottom {
+  direction: ltr;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -4466,8 +4470,6 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
 }
 .footer-legal a:hover {
   color: var(--color-primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 .footer-copyright {
   unicode-bidi: isolate;
@@ -4488,7 +4490,7 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   border-radius: var(--radius-button);
   color: var(--color-muted-foreground);
   text-decoration: none;
-  transition: color var(--duration-micro) var(--ease-out);
+  transition: color var(--duration-micro) var(--ease-out), transform var(--duration-micro) var(--ease-out), filter var(--duration-micro) var(--ease-out);
 }
 .footer-social-icon {
   display: inline-flex;
@@ -4502,27 +4504,38 @@ main:not(:has(.hero)) > .home-services .service-row:has(> .row-icon) > .row-icon
   width: 20px;
   height: 20px;
 }
-.footer-social-link:hover {
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
   color: var(--color-primary);
+  transform: translateY(-2px);
+  filter: drop-shadow(0 0 6px rgba(140, 128, 255, 0.55));
+}
+.footer-social-link:active {
+  transform: translateY(0) scale(0.96);
 }
 @media (max-width: 699.98px) {
   .site-footer {
     margin-block-start: var(--space-6);
   }
   .footer-shell {
-    padding-block: var(--space-6) var(--space-4);
+    padding-block: var(--space-4) var(--space-3);
   }
   .footer-link-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-5) var(--space-4);
+    gap: var(--space-4) var(--space-4);
   }
   .footer-divider {
-    margin-block: var(--space-5) var(--space-3);
+    margin-block: var(--space-3) var(--space-2);
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .footer-social-link {
     transition: none;
+  }
+  .footer-social-link:hover,
+  .footer-social-link:focus-visible,
+  .footer-social-link:active {
+    transform: none;
   }
 }
 
@@ -4713,3 +4726,9 @@ main p a:hover,
 .anim-paused *::after {
   animation-play-state: paused !important;
 }
+
+/* Footer pluck string needs a real box; nav spans get one from flex. */
+.site-footer .nav-link-text { display: inline-block; }
+/* Process icon: dots beside the lines sit on the right in Persian,
+   on the left in English (owner order 2026-12-17). */
+[dir="rtl"] .nav-ico-process svg { transform: scaleX(-1); }

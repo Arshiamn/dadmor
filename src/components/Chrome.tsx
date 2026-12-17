@@ -105,7 +105,7 @@ function NavIcon({ href }: { href: string }) {
     ),
   }
   return (
-    <span className="nav-ico" aria-hidden="true">
+    <span className={`nav-ico${key === 'process' ? ' nav-ico-process' : ''}`} aria-hidden="true">
       <svg {...ICON_PROPS}>{paths[key]}</svg>
     </span>
   )
@@ -796,7 +796,14 @@ export function Footer({ lang }: { lang: Lang }) {
                 <ul>
                   {col.links.map((link) => (
                     <li key={link.href}>
-                      <Link to={link.href}>{link.text}</Link>
+                      <plucked-underline>
+                        <Link to={link.href} data-pluck="">
+                          <span className="nav-link-text">
+                            {link.text}
+                            <PluckString />
+                          </span>
+                        </Link>
+                      </plucked-underline>
                     </li>
                   ))}
                 </ul>
@@ -809,12 +816,19 @@ export function Footer({ lang }: { lang: Lang }) {
 
         <div className="footer-bottom">
           <div className="footer-legal">
-            {hasPrivacy && (
-              <Link to={privacyHref}>{lang === 'fa' ? 'حریم خصوصی' : 'Privacy Policy'}</Link>
-            )}
             <span className="footer-copyright" dir="ltr">
               © dadmor {COPYRIGHT_YEAR}
             </span>
+            {hasPrivacy && (
+              <plucked-underline>
+                <Link to={privacyHref} data-pluck="">
+                  <span className="nav-link-text">
+                    {lang === 'fa' ? 'حریم خصوصی' : 'Privacy Policy'}
+                    <PluckString />
+                  </span>
+                </Link>
+              </plucked-underline>
+            )}
           </div>
           <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه های ارتباطی' : 'Social channels'}>
             {links.map((link) => (
