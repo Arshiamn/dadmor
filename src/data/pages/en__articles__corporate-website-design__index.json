@@ -1,0 +1,556 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate website design: pages, cost and Scope</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Before you order a website</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>Corporate website design: pages, cost and Scope</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\"></p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>21 December 2026</span><span aria-hidden=\"true\">·</span><span>13 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-design-card.webp\" alt=\"Article cover: a clay office building with lit windows, a stone path to the entrance and three clay trees\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Which pages a corporate website needs</a></li><li><a href=\"#sec-2\">What the cost of corporate website design depends on</a></li><li><a href=\"#sec-3\">Three Scope levels</a></li><li><a href=\"#sec-4\">What you should prepare yourself before ordering</a></li><li><a href=\"#sec-5\">How to compare two proposals with one table</a></li><li><a href=\"#sec-6\">What must happen after the request form</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>A corporate website exists to win cooperation requests, not to sell products. The right starting point is one separate page for each service, real work samples and a short, clear request form. Page count does not set the cost. The Scope sets the cost: how many service pages, how many languages, which connections, how much the admin panel must do, and whether text and photos are ready. Close those items in writing before you sign, and compare two proposals with one identical table.</p></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "A corporate website is not there to sell goods. It is there to convince a manager, a buyer or a possible partner, within a few minutes, to send a cooperation request or pick up the phone. Corporate website design is done right when every service has its own page, real work is visible, and the request form is short and clear. The cost comes from the same place: from the Scope, from content readiness and from the connections you want, not from page count alone."
+        },
+        {
+          "t": "p",
+          "html": "This article does not sell a price. It gives you a method. At the end you will have a blank table to fill in for each vendor, so two different proposals can sit side by side under identical questions and you can see exactly what your money buys."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Which pages a corporate website needs</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The common mistake is listing every service on one page. A visitor who came looking for one specific service must get three answers on that page: what exactly this service is, who it is for, and what the next step is. When five services are mixed on one page, none of them gets a complete answer."
+        },
+        {
+          "t": "p",
+          "html": "The base pages of a corporate website are these:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Home page:</strong> says within seconds what the company does, who it does it for and where to start. The home page is for giving direction, not for listing everything.",
+            "<strong>One page per service:</strong> the most important pages on the site. Each service page has one clear problem, one clear audience and one clear call to action.",
+            "<strong>Work samples:</strong> real projects with a short note on what the problem was and what was delivered. Samples without explanation are just a photo gallery.",
+            "<strong>About us:</strong> who you are, since when, and why you should be trusted. For an organizational buyer this page matters more than most companies think.",
+            "<strong>Contact and request form:</strong> address, phone, email and a short form. The request form is not the same as the contact form, and the difference is explained below.",
+            "<strong>Articles:</strong> answers to the questions customers ask before they call. A good article is a salesperson who also works at night."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Settle two points from the start. First, each service page should be written for one specific search, because an organizational customer also starts on Google. Second, a page without ready text is not a page. It is an empty frame that either gets filled late or gets filled with generic, empty words."
+        },
+        {
+          "t": "p",
+          "html": "If you do not yet know which texts and photos you need at the start, the article <a href=\"/en/articles/content-needed-before-website/\">What text and photos should I prepare to order a website</a> has the checklist."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What the cost of corporate website design depends on</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Two vendors quote two very different numbers for one corporate website, and both may be telling the truth, because they priced two different Scopes. A number without a Scope carries no information. These five factors move the cost:"
+        },
+        {
+          "t": "p",
+          "html": "<strong>1. Number and depth of service pages.</strong> A service page with ready text and three work samples is not the same job as a page that needs research, interviews and writing from zero. Ask who writes the text."
+        },
+        {
+          "t": "p",
+          "html": "<strong>2. A second language.</strong> A bilingual site means twice the content, twice the review, and one important decision: full translation or summary. If you have no foreign customers, move the second language to a later phase and keep the money."
+        },
+        {
+          "t": "p",
+          "html": "<strong>3. Forms and connections.</strong> A simple request form is cheap. A form connected to a customer management system, sending a confirmation SMS and routing each request to the right person by service type, is a separate project. Every connection has its own testing and maintenance."
+        },
+        {
+          "t": "p",
+          "html": "<strong>4. The admin panel.</strong> If you want to change text and work samples yourselves, you need a panel, and training on it is part of the job. If you change things twice a year, handing changes to the vendor may cost less. Make this decision before signing, not after delivery."
+        },
+        {
+          "t": "p",
+          "html": "<strong>5. Content readiness.</strong> This factor matters most and gets noticed least. A project with ready text and photos finishes on schedule. A project waiting for text stretches for months, and during that time both the money and the website are stuck."
+        },
+        {
+          "t": "p",
+          "html": "For the full anatomy of cost, read <a href=\"/en/articles/website-cost/\">How much does a website cost</a>. The point of this article is only one thing: before comparing numbers, make the Scopes identical."
+        },
+        {
+          "t": "p",
+          "html": "There is one more hidden cost that appears on no pro forma invoice: ownership. The domain, hosting and side accounts must be registered in the company name, not the vendor name. If the domain sits with the vendor, on the day you part ways the website goes with them. Write this into the contract, not into a chat message."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three Scope levels</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Instead of asking what a corporate website costs, ask which level you need. The three levels below are defined by inputs and outputs, not by price numbers, because each vendor has their own number but the level definitions must be identical for everyone so comparison becomes possible."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level one: basic introduction</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a company that only wants to be found in search and have its credibility checked. Home page, service pages with ready text, work samples, about us and contact. A simple contact form, no special connections, and an admin panel that is minimal or absent. The output of this level is a credible address that goes on business cards and into proposals."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level two: lead generation</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a company that treats the website as a customer channel. On top of level one, each service page has a clear call to action, the request form is separate from the contact form and asks the questions needed for an estimate, articles answer pre purchase questions, and measurement exists so you know which page brought each request. The output of this level is a trackable lead, not just a visit."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level three: connected</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a company whose website must work with the rest of its tools. The form connects to the customer management system, requests are categorized and routed automatically, the second language is complete, an admin panel is built for the internal team, and there may be a client area or document downloads. The output of this level is less manual work for the sales team."
+        },
+        {
+          "t": "p",
+          "html": "The expensive mistake is buying level three while not having level one content ready. The reverse also happens: a company whose customers come from the website buys level one, loses requests every month and does not know why. Choose the level by your goal, not by budget alone."
+        },
+        {
+          "t": "p",
+          "html": "The <a href=\"/en/services/website-building/\">website design and development</a> service at dadmor is defined with the same logic: first a written Scope, then a clear price for that Scope."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What you should prepare yourself before ordering</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Even a good vendor cannot build your company content out of nothing. Prepare these five items before signing so the project moves from day one:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>One page of text per service:</strong> the customer problem, what you do, the delivered output and the rough timeline. It does not need to be literary, it needs to be exact.",
+            "<strong>Real work samples:</strong> project name, problem and a result you can state. If you cannot name a customer, say so at the start so a different display format gets designed.",
+            "<strong>Licenses and documents:</strong> every document shown on the site must be real and checkable. A fake or expired document is worse than none.",
+            "<strong>Answers to repeated questions:</strong> the same questions every customer asks on the first call. These become both article topics and request form questions.",
+            "<strong>One responsible person on your side:</strong> someone who approves text and answers the vendor within the same week. A project without an owner sits in a queue."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "One technical item is also part of preparation: your official company information for Organization structured data. Google explains in its documentation that Organization structured data helps Google understand the administrative details of a company, such as name, address, phone and logo, and show them correctly in results. Sources: <a href=\"https://developers.google.com/search/docs/appearance/structured-data/organization\" target=\"_blank\" rel=\"noreferrer noopener\">Google documentation on Organization structured data</a> and the type definition at <a href=\"https://schema.org/Organization\" target=\"_blank\" rel=\"noreferrer noopener\">schema.org</a>. Prepare this information once, exactly, so it stays consistent on the site, on the map and everywhere else."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to compare two proposals with one table</h2>"
+        },
+        {
+          "t": "p",
+          "html": "When two proposals are on the table, look at the final number last. First fill in this table for each vendor. Every empty cell means that item is not in the proposal, and later it will either cost extra or not happen at all."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Question</th><th>Vendor one</th><th>Vendor two</th></tr></thead><tbody><tr><td>How many service pages, and at what depth</td><td></td><td></td></tr><tr><td>Who prepares text and photos</td><td></td><td></td></tr><tr><td>Second language or not, full or summary</td><td></td><td></td></tr><tr><td>What questions does the request form ask</td><td></td><td></td></tr><tr><td>Connection to a customer system or SMS, yes or no</td><td></td><td></td></tr><tr><td>Admin panel and training included or not</td><td></td><td></td></tr><tr><td>Domain and hosting registered in whose name</td><td></td><td></td></tr><tr><td>After delivery, what does support cover and until when</td><td></td><td></td></tr><tr><td>How are changes after delivery charged</td><td></td><td></td></tr><tr><td>Delivery time counted from when, signing or content readiness</td><td></td><td></td></tr><tr><td>If cooperation ends, who holds files and access</td><td></td><td></td></tr></tbody></table>"
+        },
+        {
+          "t": "p",
+          "html": "Three questions in this table matter more than the rest. Domain ownership, because it is a company asset. Support after delivery, because a website without maintenance becomes slow or unsafe within months. And delivery time, because most disputes start there: the vendor counted from content readiness and you counted from the signing date."
+        },
+        {
+          "t": "p",
+          "html": "Read the contract with the same eyes. The article <a href=\"/en/articles/web-design-contract/\">How do I read a web design contract before signing</a> opens the important clauses one by one. The simple rule is this: whatever answer you got in the table must have the same answer in the contract. A verbal promise in a meeting is useless in a dispute."
+        },
+        {
+          "t": "p",
+          "html": "One note about vendor work samples. Do not just look at them, open them. Loading speed, readability on mobile and whether their own request form actually works say more about quality than color and effects. A vendor whose own form is broken will build the same for you."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">What must happen after the request form</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Most corporate websites lose money at exactly this point. The form gets filled, one email lands in a crowded inbox, and someone replies three days later. In those three days the organizational customer has already talked to two other companies."
+        },
+        {
+          "t": "p",
+          "html": "A good request form does three things. First, it asks only the questions needed for the next step: service type, rough size of the job and a contact route. A long form reduces requests. Second, it gives a receipt immediately: a message on the page and, if you have an SMS connection, a short text confirming the request and saying by when you will reply. Third, it records and categorizes the request so nothing gets lost and you know which page it came from."
+        },
+        {
+          "t": "p",
+          "html": "Set a response speed rule for yourselves from the start. You do not need a magic number, you need a clear commitment you actually keep. A company that replies the same working day, even briefly, is ahead of a company that stays silent for three days."
+        },
+        {
+          "t": "p",
+          "html": "Do not forget measurement. If you do not know which service page brings requests, you do not know where to add content and where to stop. This measurement belongs to level two of the Scope and must be written explicitly in the vendor proposal, not remembered after delivery."
+        },
+        {
+          "t": "p",
+          "html": "At dadmor, estimating starts exactly there: the <a href=\"/en/tools/estimator/\">project estimator</a> defines the Scope step by step and its output is a needs sheet you can take to get a clear proposal, not a guessed number."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Conclusion</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Corporate website design starts with a separate page per service, real work samples and a short request form. The Scope builds the cost: page depth, second language, connections, the admin panel and content readiness. Measure the three levels, basic introduction, lead generation and connected, against your goal, prepare your content before signing, and compare two proposals with one identical table. After delivery, the request form must give a receipt, get recorded and get a fast reply, or even the best website loses leads."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Google documentation, Organization structured data: <a href=\"https://developers.google.com/search/docs/appearance/structured-data/organization\" target=\"_blank\" rel=\"noreferrer noopener\">https://developers.google.com/search/docs/appearance/structured-data/organization</a>",
+            "Organization definition at schema.org: <a href=\"https://schema.org/Organization\" target=\"_blank\" rel=\"noreferrer noopener\">https://schema.org/Organization</a>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Take the next step with a clear Scope"
+        },
+        {
+          "t": "p",
+          "html": "If you want to clarify the Scope for your company first and then get a clear proposal, start with the estimator."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clear the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Website building service",
+              "href": "/en/services/website-building/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/web-design-contract/\"><span class=\"art-card-media\"><img src=\"/covers/cover-contract-card.webp\" alt=\"Article cover: a contract and pen with a magnifying glass\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Contracts and working together</span><h3 class=\"art-card-title\">How do I read a web design contract before signing?</h3><span class=\"art-card-excerpt\">How do I read a web design contract before signing? Scope, timeline, staged payment, ownership and support after delivery, a general guide, not legal advice.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/content-needed-before-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-content-needed-before-website-card.webp\" alt=\"Article cover: a checklist and prepared photos before a project starts\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a website</span><h3 class=\"art-card-title\">What text and photos should I prepare to order a website? A checklist before the project starts</h3><span class=\"art-card-excerpt\">Most website projects stall midway because the text and photos are not ready, not because of the code. This checklist explains exactly what to prepare before ordering a website, what the builder should provide, and how to fix content delivery in the Scope.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How many pages should a corporate website have?</h3><p>There is no correct number. The rule is: home page, one page per service, work samples, about us, contact and a request form. A company with three services and a company with twelve services need two different websites. An extra page without ready text only adds maintenance cost.</p></div><div class=\"art-faq-item\"><h3>Is WordPress enough, or is a custom website necessary?</h3><p>For most corporate websites, a ready system with the right theme and setup is enough, provided speed, security and support are taken seriously. Custom development pays off when you need a special connection, a special panel or special performance that ready systems lack or maintain at higher cost. This decision belongs to the Scope and should be made with a written reason, not vendor taste.</p></div><div class=\"art-faq-item\"><h3>How long does building a corporate website take?</h3><p>It depends on content readiness more than on the design itself. When text and photos are ready, the technical work can be scheduled. When content is not ready, no date is trustworthy. Write into the contract from which day time is counted and what deadline your own content delivery has.</p></div><div class=\"art-faq-item\"><h3>Who prepares the text and photos?</h3><p>The raw material comes from you, because only you know your work. The vendor can edit and structure text and guide photography, but if they are expected to write from zero, that is a separate service and must appear explicitly in the Scope and its cost.</p></div><div class=\"art-faq-item\"><h3>In whose name should the domain and hosting be?</h3><p>In the company name, always. The domain is a company asset and its main access must stay with you. The vendor may hold technical access, but ownership and the main account must not sit with them. The same rule applies to side accounts such as analytics and maps.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/corporate-website-design/",
+  "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/corporate-website-design/",
+    "fa": "https://dadmor.com/articles/corporate-website-design/",
+    "x-default": "https://dadmor.com/articles/corporate-website-design/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Corporate website design: pages, cost and Scope",
+      "image": "https://dadmor.com/covers/cover-corporate-website-design.png",
+      "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/corporate-website-design/",
+      "citation": [
+        "https://developers.google.com/search/docs/appearance/structured-data/organization",
+        "https://schema.org/Organization"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many pages should a corporate website have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no correct number. The rule is: home page, one page per service, work samples, about us, contact and a request form. A company with three services and a company with twelve services need two different websites. An extra page without ready text only adds maintenance cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is WordPress enough, or is a custom website necessary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most corporate websites, a ready system with the right theme and setup is enough, provided speed, security and support are taken seriously. Custom development pays off when you need a special connection, a special panel or special performance that ready systems lack or maintain at higher cost. This decision belongs to the Scope and should be made with a written reason, not vendor taste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does building a corporate website take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on content readiness more than on the design itself. When text and photos are ready, the technical work can be scheduled. When content is not ready, no date is trustworthy. Write into the contract from which day time is counted and what deadline your own content delivery has."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who prepares the text and photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The raw material comes from you, because only you know your work. The vendor can edit and structure text and guide photography, but if they are expected to write from zero, that is a separate service and must appear explicitly in the Scope and its cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In whose name should the domain and hosting be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the company name, always. The domain is a company asset and its main access must stay with you. The vendor may hold technical access, but ownership and the main account must not sit with them. The same rule applies to side accounts such as analytics and maps."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Corporate website design: pages, cost and Scope",
+          "item": "https://dadmor.com/en/articles/corporate-website-design/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+    "image": "https://dadmor.com/covers/cover-corporate-website-design.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Corporate website design: pages, cost and Scope",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/corporate-website-design/"
+  },
+  "path": "en/articles/corporate-website-design/index.html",
+  "title": "Corporate website design: pages, cost and Scope"
+}

@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/corporate-website-design/",
+      cover: "/covers/cover-corporate-website-design-card.webp",
+      alt: "کاور مقاله: ساختمان اداری گلی با پنجره های روشن و مسیر سنگی تا در ورودی و سه درخت گلی",
+      category: "قبل از سفارش سایت",
+      title: "طراحی سایت شرکتی: صفحه ها، هزینه و محدوده کار",
+      excerpt: "طراحی سایت شرکتی با صفحه خدمت جدا، نمونه کار و فرم درخواست شروع می شود. هزینه به محدوده کار، محتوا و اتصال ها بستگی دارد، نه فقط تعداد صفحه.",
+      date: "۳۰ آذر ۱۴۰۵",
+      read: "۱۴ دقیقه خواندن",
+    },
+    {
+      href: "/articles/ai-support-agent-online-shop/",
+      cover: "/covers/cover-ai-support-agent-online-shop-card.webp",
+      alt: "کاور مقاله: هدست گلی بزرگ روی پایه کنار بسته پستی و سه حباب گفتگوی خالی گلی",
+      category: "هوش مصنوعی",
+      title: "چت بات فروشگاه اینترنتی: کی لازم است و کی پول هدر می رود",
+      excerpt: "چت بات فروشگاه اینترنتی وقتی جواب می دهد که داده محصول و سیاست های فروش مرتب باشد. شرط ها، تحویل به انسان و حساب هزینه را اینجا ببینید.",
+      date: "۳۰ آذر ۱۴۰۵",
+      read: "۱۳ دقیقه خواندن",
+    },
+    {
       href: "/articles/digikala-marketplace-vs-own-site/",
       cover: "/covers/cover-digikala-marketplace-vs-own-site-card.webp",
       alt: "کاور مقاله: دروازه بازارگاه گلی و مغازه مستقل گلی با بسته های سفارش",
@@ -576,6 +596,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/corporate-website-design/",
+      cover: "/covers/cover-corporate-website-design-card.webp",
+      alt: "Article cover: a clay office building with lit windows, a stone path to the entrance and three clay trees",
+      category: "Before you order a website",
+      title: "Corporate website design: pages, cost and Scope",
+      excerpt: "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+      date: "21 December 2026",
+      read: "13 min read",
+    },
+    {
+      href: "/en/articles/ai-support-agent-online-shop/",
+      cover: "/covers/cover-ai-support-agent-online-shop-card.webp",
+      alt: "Article cover: a large clay headset on a stand beside a parcel and three empty clay speech bubbles",
+      category: "Artificial intelligence",
+      title: "Online shop chatbot: when you need one and when money is wasted",
+      excerpt: "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
+      date: "21 December 2026",
+      read: "12 min read",
+    },
     {
       href: "/en/articles/digikala-marketplace-vs-own-site/",
       cover: "/covers/cover-digikala-marketplace-vs-own-site-card.webp",
