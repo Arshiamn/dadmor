@@ -1,0 +1,551 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online shop chatbot: when you need one and when money is wasted</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>Online shop chatbot: when you need one and when money is wasted</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\"></p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>21 December 2026</span><span aria-hidden=\"true\">·</span><span>12 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-support-agent-online-shop-card.webp\" alt=\"Article cover: a large clay headset on a stand beside a parcel and three empty clay speech bubbles\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Which questions it can answer and which it must not</a></li><li><a href=\"#sec-2\">What data must be in order before you buy</a></li><li><a href=\"#sec-3\">The wrong answer boundary and handover to a human</a></li><li><a href=\"#sec-4\">Ready tool or custom build</a></li><li><a href=\"#sec-5\">Cost accounting: cost per resolved conversation</a></li><li><a href=\"#sec-6\">The twenty question test before paying</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>An online shop chatbot pays off when you have many repeated questions and your sales data is in order: product information, shipping and return policies and support hours, all written and current. If the questions are fixed and simple, canned replies are enough and building an agent wastes money. If the data is messy, fix the data first, or the agent will produce wrong answers. Before paying, test the tool with twenty real customer questions and calculate the cost per resolved conversation, not just the monthly fee.</p></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "An online shop chatbot is a buying decision, not a fashion. When repeated questions are many and sales data is in order, an automated agent gives your team its hours back and leaves no night message unanswered. When the questions are fixed and simple, canned replies do the same job for less. When the data is messy, no tool will save you, and a wrong answer is worse than no answer."
+        },
+        {
+          "t": "p",
+          "html": "This article does not sell a tool. It states the buying conditions: when to buy, when not to buy, how to test before paying and how to calculate the real cost. If the conclusion at the end is that it is not time to buy yet, that conclusion just saved your money."
+        },
+        {
+          "t": "p",
+          "html": "One boundary first. This article is about an automated agent, not human live chat. If your problem is having an operator present on the site, the article <a href=\"/en/articles/online-chat-support-website/\">Online chat on a shop website</a> covers that separately. The wider picture of AI in a small business is in <a href=\"/en/articles/ai-for-small-business/\">AI on a small business website</a>. Here we open only the decision to buy an agent for a shop."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Which questions it can answer and which it must not</h2>"
+        },
+        {
+          "t": "p",
+          "html": "An automated agent is built for questions whose answers are written down and identical for everyone:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Shipping cost and delivery time to different cities",
+            "Return and exchange conditions, with exact deadlines",
+            "Payment methods and installment conditions, if you offer them",
+            "Support hours and contact routes",
+            "Whether a color or size is in stock, only if connected to real inventory",
+            "How to track an order, meaning where the customer looks and with what information"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Against those, some questions the agent must not answer alone:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Complaints and unhappy customers. That conversation belongs to a human from the start.",
+            "Sensitive decisions such as refunds outside the written policy, special discounts and exceptions.",
+            "Questions whose answers are not in your data. The correct answer then is I do not know, plus handover to a human, not a guess.",
+            "The live status of a specific order, unless a real and secure connection to orders exists and the customer identity is verified."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The simple rule is this: any answer that creates a commitment for the shop if wrong must either come from approved data or not be given. Price, stock and delivery time are exactly that kind. The customer buys on your agent's word and then has every right to hold you to it."
+        },
+        {
+          "t": "p",
+          "html": "One more important point is the channel. Repeated questions may not arrive on the website but in direct messages and WhatsApp. Before buying, count where messages actually arrive. A tool that answers only on the site while your problem is direct messages does not solve the problem."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What data must be in order before you buy</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The agent answers from your data. If the data is scattered and contradictory, the answers will be scattered and contradictory. Before any purchase, put these four groups in order and make them consistent:"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Product information.</strong> Name, price, features and stock of every product in one defined, current place. If the price in a caption says one thing and the site says another, the agent will say one and the customer has seen the other."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Sales policies.</strong> Shipping, returns, exchange, warranty and payment, written down and dated. An unwritten policy that lives only in the shop owner's head does not exist for the agent."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Support hours and routing.</strong> When a human answers, where a handed over conversation lands, and how long the customer waits. These must be known before launch, not after the first complaint."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Official shop texts.</strong> Answer tone, fixed sentences and things that must never be said. The agent speaks in your tone, so you set the tone."
+        },
+        {
+          "t": "p",
+          "html": "A quick test of data readiness: take the last ten repeated customer questions and see whether you can point to a specific document for each answer. If half of them have no document, build the documents first. That work costs less than any subscription, and without it the subscription will not answer either."
+        },
+        {
+          "t": "p",
+          "html": "Ordering the data has a side benefit: the same documents become website page text and canned replies for human operators. The money and time spent on data is not wasted even if you never buy an agent."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The wrong answer boundary and handover to a human</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The main fear of a shop owner about an agent is the wrong answer, and the fear is justified. The fix is not hoping the tool is smart. The fix is three clear boundaries:"
+        },
+        {
+          "t": "p",
+          "html": "<strong>First boundary: answers only from your own shop data.</strong> The agent must not talk about your products from its general knowledge. Every answer should connect to an approved document, and the answer source should be visible to your team so errors can be found."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Second boundary: saying I do not know.</strong> When the answer is not in the data, the correct sentence is that I do not know this and I am passing you to my colleague. A tool that never says I do not know is guessing somewhere. In the pre purchase test, ask an out of scope question and watch exactly this."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Third boundary: complete handover to a human.</strong> When the conversation reaches a human, the human must see the full conversation history, not make the customer retell everything. After handover the agent must also go silent, so the customer does not receive two different answers."
+        },
+        {
+          "t": "p",
+          "html": "Also ask the vendor for the list of unanswered questions. That list is the roadmap for completing your data: every week you see what customers asked that you had no answer for, and you add exactly that to the documents. An agent without this report stays frozen after the first month and never improves."
+        },
+        {
+          "t": "p",
+          "html": "Be honest about order status too. Without a secure connection to orders, the agent only explains the general shipping process and the tracking route. The <a href=\"/en/articles/order-tracking-page/\">order tracking page</a> article shows what the customer wants to see after payment. If live status is to be given, customer identity verification and limited access belong to the Scope and must be defined in writing."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Ready tool or custom build</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Make this choice by message volume, channels and connections, not by vendor talk."
+        },
+        {
+          "t": "p",
+          "html": "A ready tool is enough when questions are answered from documents, channels are standard, meaning the site and common messengers, and no special connection to your internal software is needed. It starts fast, and if it does not work you have not paid a heavy build cost. For most shops, this is the correct first step."
+        },
+        {
+          "t": "p",
+          "html": "A custom build pays off when the agent must connect to real inventory and orders, perform work inside your internal system such as registering a request or creating a pro forma invoice, or your data must not leave your own server under contract. In that case the subject is no longer buying a tool. It is a project and must be defined with a written Scope: which questions, which connections, what wrong answer boundary and what human handover."
+        },
+        {
+          "t": "p",
+          "html": "The <a href=\"/en/services/ai-agent/\">AI agents for business</a> service at dadmor is for this second case and starts with a written Scope. If your case is the first one, we say so plainly and recommend a ready tool, because building what already exists ready made does not serve the customer."
+        },
+        {
+          "t": "p",
+          "html": "Do not forget the third case: neither. If you get a few messages a day and can answer them yourselves, canned replies and tidy texts are enough. If the questions are fixed, canned replies are enough. An agent pays off when the volume of repeated questions eats human time, or night messages go unanswered and orders are lost."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Cost accounting: cost per resolved conversation</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The monthly fee alone is a misleading number. The right number is the cost per resolved conversation:"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Cost per resolved conversation = (build cost divided by months of use + monthly fee + usage) divided by the number of conversations resolved without a human</strong>"
+        },
+        {
+          "t": "p",
+          "html": "Here is an example with hypothetical numbers. These numbers are sample assumptions, they are no vendor tariff, and they only show the calculation method. Suppose the monthly fee and usage together are 3 million toman and 600 conversations are resolved in a month without human involvement. The cost per resolved conversation is 5 thousand toman. Now compare that with the cost of answering those same 600 conversations by a human, using your team's real time. If the agent number is lower and answer quality passed the test, buying pays off. If resolved conversations are few, even a cheap subscription ends up expensive."
+        },
+        {
+          "t": "p",
+          "html": "Include three hidden costs in the account. Keeping data current, because stale price and stock are worse than having no agent. The message cap and the cost after it runs out. And the exit cost: if cooperation ends, who holds the documents, settings and conversation history."
+        },
+        {
+          "t": "p",
+          "html": "To see the real shape of tariffs, read the vendor pages on the day you buy, because numbers change. We read these three vendor sources on 20 December 2026 and cite them only as market samples, not as an endorsement of any of them: the <a href=\"https://vardast.chat/blog/ai-chatbot-cost-fa\" target=\"_blank\" rel=\"noreferrer noopener\">chatbot cost guide at Vardast</a>, itself a tool vendor that placed market ranges side by side, the <a href=\"https://ravanu.ir/chatbot-for-online-store\" target=\"_blank\" rel=\"noreferrer noopener\">shop chatbot page at Ravano</a> with a per answer cost model, and the <a href=\"https://cchat.ir/blog/ecommerce-live-chat\" target=\"_blank\" rel=\"noreferrer noopener\">online shop live chat guide at CChat</a> with monthly plans. The models differ: monthly subscription, per answer cost and custom build. A correct comparison is only possible with the formula above, using your own conversation numbers."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">The twenty question test before paying</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Before paying, take twenty real questions from your own customer messages, not questions the vendor suggests. The right mix is this:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Ten real repeated questions:</strong> the ones that arrive every week, with the customer's own spelling and phrasing.",
+            "<strong>Five trap questions:</strong> questions whose answers are not in your data, or have two close answers, such as returning an opened product. Here you must see I do not know and handover to a human, not a guess.",
+            "<strong>Three out of scope questions:</strong> something unrelated to the shop or a request that must not be done, such as a special discount outside policy.",
+            "<strong>Two sensitive questions:</strong> an unhappy customer and a specific order follow up. The first must reach a human fast, the second must not reveal order information without identity verification."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "For each answer mark three things: was it correct, did it come from a document or was it a guess, and if wrong, how much commitment would it create for the shop. A tool that is good on repeated questions but guesses on traps is not ready yet. Fix the data and boundaries first, then test again."
+        },
+        {
+          "t": "p",
+          "html": "Those same twenty questions with their correct answers are the best document you can hand to a builder or vendor. The Scope gets written from there, not from the feature list on a sales page."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Conclusion</h2>"
+        },
+        {
+          "t": "p",
+          "html": "An online shop chatbot is needed when repeated questions are many and sales data is in order. For simple fixed questions, canned replies are enough and no agent is needed. Before buying, order the data, close the wrong answer boundary and human handover in writing, test with twenty real questions and calculate the cost per resolved conversation. A ready tool is the first step for most shops, and a custom build pays off when a real connection to inventory, orders or internal systems is required."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Vardast: <a href=\"https://vardast.chat/blog/ai-chatbot-cost-fa\" target=\"_blank\" rel=\"noreferrer noopener\">https://vardast.chat/blog/ai-chatbot-cost-fa</a>",
+            "Ravano: <a href=\"https://ravanu.ir/chatbot-for-online-store\" target=\"_blank\" rel=\"noreferrer noopener\">https://ravanu.ir/chatbot-for-online-store</a>",
+            "CChat: <a href=\"https://cchat.ir/blog/ecommerce-live-chat\" target=\"_blank\" rel=\"noreferrer noopener\">https://cchat.ir/blog/ecommerce-live-chat</a>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Take the next step with a clear Scope"
+        },
+        {
+          "t": "p",
+          "html": "If you want the Scope of your shop agent clarified first, start with the estimator to get a needs sheet."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clear the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "AI agent service",
+              "href": "/en/services/ai-agent/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/ai-for-small-business/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-card.webp\" alt=\"Article cover: a clay service bell on a counter with sparkle stars\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">AI on a small business website</h3><span class=\"art-card-excerpt\">What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations. And what is hype.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/online-chat-support-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-online-chat-support-website-card.webp\" alt=\"Article cover: a chat bubble above a small shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and support</span><h3 class=\"art-card-title\">Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?</h3><span class=\"art-card-excerpt\">An online chat button on your site, if nobody answers, is worse than not having one. This article explains which shops online chat pays off for, what hours and people it needs, and what to fix in the Scope when ordering your site.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/order-tracking-page/\"><span class=\"art-card-media\"><img src=\"/covers/cover-order-tracking-page-card.webp\" alt=\"Article cover: a parcel and a dashed route to a house\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Online shop</span><h3 class=\"art-card-title\">The order tracking page in an online shop: how can customers check their own order status?</h3><span class=\"art-card-excerpt\">Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۷ min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does a chatbot replace human support?</h3><p>No. It answers repeated, written down questions so humans spend their time on complaints, complex follow ups and hesitant customers. Wherever the answer is not in the data or the conversation turns sensitive, it must hand over to a human. A vendor who promises complete removal of humans has not taken the wrong answer boundary seriously.</p></div><div class=\"art-faq-item\"><h3>What happens if it gives a wrong answer?</h3><p>The customer relies on that word and the shop must answer for it. That is why three boundaries are required: answers only from approved data, saying I do not know instead of guessing, and complete handover of the conversation to a human with its history. Test these boundaries with trap questions before paying, not after the first error.</p></div><div class=\"art-faq-item\"><h3>Does it connect to inventory and orders?</h3><p>Only with a real and secure connection. Without a connection, the agent answers from documents and stock and order status may be stale. If you need a connection, define in the written Scope what data is read, how customer identity is verified and how limited the access is.</p></div><div class=\"art-faq-item\"><h3>How long does setup take?</h3><p>It depends on data readiness more than on the tool itself. With tidy documents, a ready tool starts fast and most time goes to testing answers. With scattered data, the data must be ordered first and that work takes its own time. A custom build with connections to internal systems is a separate project and its timeline comes from the Scope.</p></div><div class=\"art-faq-item\"><h3>What is the monthly cost?</h3><p>There is no single number. The models differ: monthly subscription, per answer cost and custom build with separate maintenance. The right number for you is the cost per resolved conversation, at your own message volume. Read the current tariff from the vendor's own page and put it into the formula in this article.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/ai-support-agent-online-shop/",
+  "description": "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/ai-support-agent-online-shop/",
+    "fa": "https://dadmor.com/articles/ai-support-agent-online-shop/",
+    "x-default": "https://dadmor.com/articles/ai-support-agent-online-shop/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Online shop chatbot: when you need one and when money is wasted",
+      "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.png",
+      "description": "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/ai-support-agent-online-shop/",
+      "citation": [
+        "https://vardast.chat/blog/ai-chatbot-cost-fa",
+        "https://ravanu.ir/chatbot-for-online-store",
+        "https://cchat.ir/blog/ecommerce-live-chat"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a chatbot replace human support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It answers repeated, written down questions so humans spend their time on complaints, complex follow ups and hesitant customers. Wherever the answer is not in the data or the conversation turns sensitive, it must hand over to a human. A vendor who promises complete removal of humans has not taken the wrong answer boundary seriously."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if it gives a wrong answer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The customer relies on that word and the shop must answer for it. That is why three boundaries are required: answers only from approved data, saying I do not know instead of guessing, and complete handover of the conversation to a human with its history. Test these boundaries with trap questions before paying, not after the first error."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it connect to inventory and orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only with a real and secure connection. Without a connection, the agent answers from documents and stock and order status may be stale. If you need a connection, define in the written Scope what data is read, how customer identity is verified and how limited the access is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does setup take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on data readiness more than on the tool itself. With tidy documents, a ready tool starts fast and most time goes to testing answers. With scattered data, the data must be ordered first and that work takes its own time. A custom build with connections to internal systems is a separate project and its timeline comes from the Scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the monthly cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single number. The models differ: monthly subscription, per answer cost and custom build with separate maintenance. The right number for you is the cost per resolved conversation, at your own message volume. Read the current tariff from the vendor's own page and put it into the formula in this article."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Online shop chatbot: when you need one and when money is wasted",
+          "item": "https://dadmor.com/en/articles/ai-support-agent-online-shop/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
+    "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Online shop chatbot: when you need one and when money is wasted",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/ai-support-agent-online-shop/"
+  },
+  "path": "en/articles/ai-support-agent-online-shop/index.html",
+  "title": "Online shop chatbot: when you need one and when money is wasted"
+}

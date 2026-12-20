@@ -1378,6 +1378,34 @@
       "title": "How do I bring my Instagram customers to my website? | dadmor",
       "blocks": 16,
       "hero": false
+    },
+    {
+      "path": "articles/corporate-website-design/index.html",
+      "lang": "fa",
+      "title": "طراحی سایت شرکتی: صفحه ها، هزینه و محدوده کار",
+      "blocks": 17,
+      "hero": false
+    },
+    {
+      "path": "en/articles/corporate-website-design/index.html",
+      "lang": "en",
+      "title": "Corporate website design: pages, cost and Scope",
+      "blocks": 17,
+      "hero": false
+    },
+    {
+      "path": "articles/ai-support-agent-online-shop/index.html",
+      "lang": "fa",
+      "title": "چت بات فروشگاه اینترنتی: کی لازم است و کی پول هدر می رود",
+      "blocks": 17,
+      "hero": false
+    },
+    {
+      "path": "en/articles/ai-support-agent-online-shop/index.html",
+      "lang": "en",
+      "title": "Online shop chatbot: when you need one and when money is wasted",
+      "blocks": 17,
+      "hero": false
     }
   ],
   "chrome": {
