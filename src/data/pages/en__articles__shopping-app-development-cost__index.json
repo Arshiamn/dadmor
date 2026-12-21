@@ -1,0 +1,560 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What shopping app development cost depends on</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Cost and pricing</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>What shopping app development cost depends on</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\"></p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>21 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shopping-app-development-cost-card.webp\" alt=\"Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the output tray and three round buttons\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Short answer: where the cost is built</a></li><li><a href=\"#sec-2\">What a shopping app is made of</a></li><li><a href=\"#sec-3\">Three Scope levels: app on an existing shop, app with its own panel, multi vendor marketplace</a></li><li><a href=\"#sec-4\">Android, iOS, both, or an installable web version</a></li><li><a href=\"#sec-5\">Monthly costs after launch</a></li><li><a href=\"#sec-6\">Ownership and delivery: code, store account, domain and customer data</a></li><li><a href=\"#sec-7\">How to compare two proposals with one table</a></li><li><a href=\"#sec-8\">External sources</a></li><li><a href=\"#faq\">Frequently asked questions</a></li><li><a href=\"#sec-9\">Conclusion and next step</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Shopping app development cost is not built by screen count. It is built by the number of roles, the depth of the admin panel and connections such as payment, SMS, inventory and accounting. An app on top of an existing shop is one job, an app with its own admin panel is another, and a multi vendor marketplace is a different job entirely. Before comparing two numbers, make the Scope level identical, look at monthly post launch costs separately, and write ownership of code, store account, domain and customer data into the contract.</p></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Shopping app development cost depends on the number of roles, the admin panel and the connections, not on the number of screens counted in the first meeting. If your shop already works and the app only has to show the same products and take the same orders on a phone, you have one Scope. If you want a separate admin panel, a seller role and settlement between several sellers, you have a different Scope, and its number comes from a different place."
+        },
+        {
+          "t": "p",
+          "html": "One clear boundary first. The article <a href=\"https://dadmor.com/en/articles/app-or-website-for-shop/\">App or website for a shop</a> is for the decision itself: do you need an app at all, or is a website enough. This article starts after that decision. We assume you have chosen the app and now want to know how its cost is built, how to close the Scope, and what you will pay every month after launch. If you are still deciding, read that article first and come back here."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Short answer: where shopping app development cost is built</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Three things build the cost. First, the number of roles: the customer alone is one role, but when seller, warehouse staff, support and manager join, each role has its own screens, access and rules. Second, the admin panel: a panel that only shows orders is not the same job as a panel that runs inventory, discounts, sales reports and staff access. Third, the connections: payment gateway, SMS, maps, inventory, accounting and customer systems each need their own analysis, build and testing, and each one can break and need maintenance."
+        },
+        {
+          "t": "p",
+          "html": "Screen count alone says almost nothing. Two apps with similar screens can have completely different work behind them: one reads products from the existing shop, the other holds stock in several warehouses and settles several sellers."
+        },
+        {
+          "t": "p",
+          "html": "For the method of closing a Scope, read <a href=\"https://dadmor.com/en/articles/project-scope/\">Project Scope</a>, and for website cost, <a href=\"https://dadmor.com/en/articles/website-cost/\">How much does a website cost</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What a shopping app is made of</h2>"
+        },
+        {
+          "t": "p",
+          "html": "A shopping app is not a product page. It is a complete buying path that runs from seeing a product to the order reaching the customer. The main parts are these, and each part must be written separately in the Scope:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Buying path:</strong> product list, categories, search and filters, product page, cart and checkout. The cost question is where price and stock come from and how fresh they are, how discounts are calculated, and whether products have options such as color and size.",
+            "<strong>Customer account:</strong> sign in by SMS or email, addresses, past orders and favorites. SMS sign in means an SMS service connection and a cost per message. Guest checkout is also a decision that must be written down.",
+            "<strong>Payment:</strong> gateway connection, return from the gateway, failed payment, cancellation and refund. The broken states of payment matter more than the successful one, because the customer money sits inside them. An internal wallet and installment payment are each a separate project.",
+            "<strong>Order tracking:</strong> order status for the customer, an SMS or notification at each status change, and a connection to the shipping company if one exists. The customer should understand where the order is without calling support.",
+            "<strong>Admin panel:</strong> viewing and changing order status, managing products and stock, discounts, sales reports and staff access. The customer never sees this part, but your team lives with it every day. A weak panel means more manual work on every order.",
+            "<strong>Notifications:</strong> phone notifications and SMS for new orders, status changes and bringing customers back. Notifications need their own account and setup, and SMS has a usage cost."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The <a href=\"https://dadmor.com/en/services/app-development/\">app development</a> service at dadmor is defined with the same logic: first a written Scope based on roles, panel and connections, then a clear price for that Scope."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three Scope levels</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Instead of asking what a shopping app costs, ask which level you need. The three levels below are defined by roles and connections, not by price numbers, because each vendor has their own number but the level definitions must be identical for everyone so comparison becomes possible."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level one: app on top of an existing shop</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a shop whose website and sales system already work and whose app must continue the same system on a phone. Products, prices, stock and orders are read from the existing shop and recorded there. The admin panel is the current shop panel and no separate panel is built. The roles are the current roles, usually customer and shop manager."
+        },
+        {
+          "t": "p",
+          "html": "Inputs: an active shop with clear technical access, an active gateway and ready products. Output: an app that runs buying on the phone and delivers orders into the same system. If technical access is not ready, even this level becomes extra work."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level two: app with its own admin panel</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a business whose sales system either does not exist or is not enough for the team daily work. At this level, the server side and the admin panel are built for the app itself: product and stock management, orders and their status, discounts, sales reports and access for several staff members at different levels. The roles grow: customer, manager, order operator and maybe warehouse staff."
+        },
+        {
+          "t": "p",
+          "html": "Inputs: products and sales rules such as shipping and discounts, plus one person on your side to approve the rules. Output: a complete sales system under the app. Cost here comes from panel and rules, not screens."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Level three: multi vendor marketplace</h3>"
+        },
+        {
+          "t": "p",
+          "html": "For a model where several independent sellers sell products in one app. Here each seller has their own panel, their own products and their own reports. The customer buys from several sellers in one cart, the order is split between sellers, and money must be settled by a clear rule. The roles are complete: customer, seller, marketplace manager, support and sometimes courier."
+        },
+        {
+          "t": "p",
+          "html": "Inputs: written marketplace rules for commission, settlement timing and shipping and returns responsibility. Output: a marketplace with seller panel, manager panel and settlement path. Most work sits in rules and panels."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Android, iOS, both, or an installable web version</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Platform affects cost, but the large part sits in roles, panel and connections and is shared between platforms. Platform changes output building, testing and publishing."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Android only:</strong> when most of your customers use Android and you want to start fast. You have one output, one publishing path and one testing path.",
+            "<strong>iOS only:</strong> when your customer clearly uses an iPhone. The store account and review rules of iOS have their own requirements and must be in the plan from the start.",
+            "<strong>Both platforms:</strong> when both customer groups matter. Shared code between the two platforms controls build cost, but testing, publishing and updates still happen separately for each output.",
+            "<strong>Installable web version, or PWA:</strong> a version of the shop website that installs on the phone home screen and opens like an app, without store publishing. When the buying path is simple, you do not need complex notifications and starting fast matters, this version can be enough, and you can reach a full app later if needed."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Monthly costs after launch</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Build cost is not first year cost. After launch, the app costs money every month, and those costs must be on paper before signing, not discovered after delivery. The main rows are these:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Hosting and server:</strong> where the server side and the data live. As orders and users grow, this row grows.",
+            "<strong>SMS:</strong> SMS sign in and order status messages cost per message. As orders grow, this row grows too.",
+            "<strong>Store account and publishing:</strong> the developer account for publishing in stores has its own cost, and some stores renew yearly.",
+            "<strong>Updates:</strong> new phone operating system versions, changed store rules, and fixing faults found after launch.",
+            "<strong>Support:</strong> answering technical problems, checking a stuck order and small changes. Support needs a definition: what it covers, at what hours and until when."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "To make the shape of these costs clear, here is a hypothetical example. Every number in the table below is hypothetical, only to show the rows and the monthly total, and is not a market rate or any vendor proposal:"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Monthly cost row</th><th>Hypothetical number per month</th></tr></thead><tbody><tr><td>Hosting and server</td><td>1 million tomans, hypothetical</td></tr><tr><td>Sign in and order status SMS</td><td>500 thousand tomans, hypothetical</td></tr><tr><td>Monthly share of store account and publishing</td><td>200 thousand tomans, hypothetical</td></tr><tr><td>Updates and fault fixing</td><td>800 thousand tomans, hypothetical</td></tr><tr><td>Monthly support</td><td>1.5 million tomans, hypothetical</td></tr><tr><td>Hypothetical example total</td><td>4 million tomans per month, hypothetical</td></tr></tbody></table>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Ownership and delivery: code, store account, domain and customer data</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The cheapest proposal, if ownership is not yours, is the most expensive proposal. Four assets must be in your name from day one:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Source code:</strong> the contract must say under what conditions the code built for your project is delivered, where it is kept and who holds the right to develop it. If a vendor does not deliver the code, know that before signing and decide with open eyes.",
+            "<strong>Store account:</strong> the app must be published in an account you own, not the vendor account. If the app sits in the vendor account, on the day you part ways the app page and its users go with them.",
+            "<strong>Domain:</strong> the shop domain and the technical addresses of the app must be registered in your name, with main access in your hands.",
+            "<strong>Customer and order data:</strong> the customer list, orders and purchase history are assets of your business. The contract must say where this data is kept, how you export it and how it is returned to you when cooperation ends."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Write explicitly in the contract: Scope, delivery time and its starting point, code ownership and delivery, store account and domain owner, customer data export, support definition and how changes are charged. A verbal promise is useless in a dispute."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">How to compare two proposals with one table</h2>"
+        },
+        {
+          "t": "p",
+          "html": "When two proposals are on the table, look at the final number last. First fill in this table for each vendor. Every empty cell means that item is not in the proposal, and later it will either cost extra or not happen at all."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Question</th><th>Vendor one</th><th>Vendor two</th></tr></thead><tbody><tr><td>Which Scope level: app on existing shop, own panel, or marketplace</td><td></td><td></td></tr><tr><td>How many roles, and what access does each role have</td><td></td><td></td></tr><tr><td>How are buying path, customer account and order tracking defined</td><td></td><td></td></tr><tr><td>What does the admin panel do, and is training included</td><td></td><td></td></tr><tr><td>Which connections: payment, SMS, inventory, accounting</td><td></td><td></td></tr><tr><td>Which platform: Android, iOS, both, or installable web version</td><td></td><td></td></tr><tr><td>Monthly post launch cost of each row, and who owns it</td><td></td><td></td></tr><tr><td>How and under what conditions is the source code delivered</td><td></td><td></td></tr><tr><td>Store account and domain in whose name</td><td></td><td></td></tr><tr><td>Who holds customer and order data, and how do you export it</td><td></td><td></td></tr><tr><td>What does support cover, and until when</td><td></td><td></td></tr><tr><td>How are changes after delivery charged</td><td></td><td></td></tr><tr><td>Delivery time counted from when</td><td></td><td></td></tr><tr><td>If cooperation ends, who holds files and access</td><td></td><td></td></tr></tbody></table>"
+        },
+        {
+          "t": "p",
+          "html": "Three questions matter most: ownership of code and store account, monthly post launch cost, and the admin panel definition. Weakness in any of them gets expensive later."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">External sources</h2>"
+        },
+        {
+          "t": "p",
+          "html": "We read three vendor sources on 2026-12-21. All three are vendor pages selling their own service, not a neutral market reference. We do not copy their numbers, because each is tied to that vendor Scope. Their shared model breaks cost down by project type, roles, panel and connections."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Vendor source: <a href=\"https://hivadit.com/%d9%82%db%8c%d9%85%d8%aa-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%a7%d9%be%d9%84%db%8c%da%a9%db%8c%d8%b4%d9%86-%d8%af%d8%b1-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b5-%da%86%d9%82%d8%af%d8%b1-%d8%a7%d8%b3%d8%aa/\">Hivad, app development price in 1405</a> read on 2026-12-21. Its model is based on scenario and the Scope of each row, and it says the rows must not be added together without seeing the overlap.",
+            "Vendor source: <a href=\"https://orod.co/blog/android-app-design-cost\">Orod, Android app design and development cost</a> read on 2026-12-21. Its model is based on app type and complexity, and it lists hidden costs such as publishing, server and support separately.",
+            "Vendor source: <a href=\"https://www.parsnest.com/articles/mobile-app-development-cost-1405\">Parsnest, mobile app development cost in 1405</a> read on 2026-12-21. Its model is based on a first limited version, a medium commercial project and a multi role system, and it treats roles, panel and connections as the main cost factors."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-9\">Conclusion and next step</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Shopping app development cost is built by roles, the admin panel and connections, not by screen count. First set the Scope level: app on top of an existing shop, app with its own panel, or multi vendor marketplace. Then choose the platform by the customer phone, look at monthly post launch costs separately, and close ownership of code, store account, domain and customer data in the contract. Then compare two proposals with one identical table and look at the final number last."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Take the next step with a clear Scope"
+        },
+        {
+          "t": "p",
+          "html": "If you want to clarify the Scope for your own shop before asking for a number, start with the estimator needs sheet. Its output is a needs sheet you can take to any vendor to get a clear proposal for one identical Scope."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clarify the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "App development service",
+              "href": "/en/services/app-development/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/app-or-website-for-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-app-or-website-card.webp\" alt=\"Article cover: a purple balance scale between a green phone and a pink shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Does my shop need an app, or is a website enough?</h3><span class=\"art-card-excerpt\">Many shops turn to an app before their website has even taken off. This article shows how a website and an app differ, when an app is genuinely needed, and why for most small shops a good website is enough to start with.</span><span class=\"art-card-meta\"><span>8 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does screen count set shopping app development cost?</h3><p>No. Screen count is the surface of the job. Cost is set by the number of roles, the depth of the admin panel and connections such as payment, SMS and inventory. Two apps with similar screens can have completely different work behind them. That is why roles, panel and connections come in writing before the number.</p></div><div class=\"art-faq-item\"><h3>If I already have an online shop, is the app cheaper?</h3><p>Usually yes, if the existing shop has clear technical access and the app sits on the same products and the same orders. That is level one. But if the technical access is not ready or the current panel is not enough for your team, the job moves toward level two and the cost comes from the panel and the rules.</p></div><div class=\"art-faq-item\"><h3>When is an installable web version enough?</h3><p>When the buying path is simple, customers arrive from links and search, and no special phone capability is needed for your sales. In that case the installable web version starts faster and has no store publishing and update cost. If complex notifications or store presence become necessary later, you take the next step with real data.</p></div><div class=\"art-faq-item\"><h3>What monthly costs do I have after launch?</h3><p>Hosting and server, SMS, store account and publishing, updates and support. The size of each row depends on order count and support level. Ask the vendor about these rows before signing and write in the contract who owns each row and how it is charged.</p></div><div class=\"art-faq-item\"><h3>Who should hold the source code and the store account?</h3><p>You should. The contract must state code ownership and delivery conditions, owner of the store account and domain, and ownership of customer and order data explicitly. If a vendor does not deliver the code or the account, know that before signing, because getting them back after launch is hard and expensive.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/shopping-app-development-cost/",
+  "description": "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/shopping-app-development-cost/",
+    "fa": "https://dadmor.com/articles/shopping-app-development-cost/",
+    "x-default": "https://dadmor.com/articles/shopping-app-development-cost/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "What shopping app development cost depends on",
+      "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.png",
+      "description": "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/shopping-app-development-cost/",
+      "citation": [
+        "https://hivadit.com/%d9%82%db%8c%d9%85%d8%aa-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%a7%d9%be%d9%84%db%8c%da%a9%db%8c%d8%b4%d9%86-%d8%af%d8%b1-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b5-%da%86%d9%82%d8%af%d8%b1-%d8%a7%d8%b3%d8%aa/",
+        "https://orod.co/blog/android-app-design-cost",
+        "https://www.parsnest.com/articles/mobile-app-development-cost-1405"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does screen count set shopping app development cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Screen count is the surface of the job. Cost is set by the number of roles, the depth of the admin panel and connections such as payment, SMS and inventory. Two apps with similar screens can have completely different work behind them. That is why roles, panel and connections come in writing before the number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I already have an online shop, is the app cheaper?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes, if the existing shop has clear technical access and the app sits on the same products and the same orders. That is level one. But if the technical access is not ready or the current panel is not enough for your team, the job moves toward level two and the cost comes from the panel and the rules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is an installable web version enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When the buying path is simple, customers arrive from links and search, and no special phone capability is needed for your sales. In that case the installable web version starts faster and has no store publishing and update cost. If complex notifications or store presence become necessary later, you take the next step with real data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What monthly costs do I have after launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hosting and server, SMS, store account and publishing, updates and support. The size of each row depends on order count and support level. Ask the vendor about these rows before signing and write in the contract who owns each row and how it is charged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should hold the source code and the store account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You should. The contract must state code ownership and delivery conditions, owner of the store account and domain, and ownership of customer and order data explicitly. If a vendor does not deliver the code or the account, know that before signing, because getting them back after launch is hard and expensive."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What shopping app development cost depends on",
+          "item": "https://dadmor.com/en/articles/shopping-app-development-cost/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
+    "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "What shopping app development cost depends on",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/shopping-app-development-cost/"
+  },
+  "path": "en/articles/shopping-app-development-cost/index.html",
+  "title": "What shopping app development cost depends on"
+}

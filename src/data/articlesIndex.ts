@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/shopping-app-development-cost/",
+      cover: "/covers/cover-shopping-app-development-cost-card.webp",
+      alt: "کاور مقاله: ماشین فروش خودکار گلی با بسته های رنگی پشت شیشه و یک بسته در خروجی و سه دکمه گرد",
+      category: "هزینه و قیمت",
+      title: "هزینه ساخت اپلیکیشن فروشگاهی به چه چیزهایی بستگی دارد",
+      excerpt: "هزینه ساخت اپلیکیشن فروشگاهی به تعداد نقش، پنل مدیریت و اتصال ها بستگی دارد. سه سطح محدوده کار و هزینه بعد از انتشار را اینجا ببینید.",
+      date: "۳۰ آذر ۱۴۰۵",
+      read: "۱۴ دقیقه خواندن",
+    },
+    {
+      href: "/articles/connect-online-shop-accounting-software/",
+      cover: "/covers/cover-connect-online-shop-accounting-software-card.webp",
+      alt: "کاور مقاله: چرتکه گلی بزرگ با مهره های نعنایی و بنفش و صورتی کنار بسته پستی و سه کارت سفارش خالی",
+      category: "فروش و مدیریت فروشگاه",
+      title: "اتصال فروشگاه اینترنتی به نرم افزار حسابداری: از کجا شروع کنیم",
+      excerpt: "اتصال فروشگاه اینترنتی به حسابداری یعنی موجودی و قیمت از حسابداری بیاید و سفارش برگردد. روش ها، خطاهای رایج و آزمون پذیرش را اینجا ببینید.",
+      date: "۳۰ آذر ۱۴۰۵",
+      read: "۱۴ دقیقه خواندن",
+    },
+    {
       href: "/articles/corporate-website-design/",
       cover: "/covers/cover-corporate-website-design-card.webp",
       alt: "کاور مقاله: ساختمان اداری گلی با پنجره های روشن و مسیر سنگی تا در ورودی و سه درخت گلی",
@@ -596,6 +616,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/shopping-app-development-cost/",
+      cover: "/covers/cover-shopping-app-development-cost-card.webp",
+      alt: "Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the output tray and three round buttons",
+      category: "Cost and pricing",
+      title: "What shopping app development cost depends on",
+      excerpt: "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
+      date: "21 December 2026",
+      read: "14 min read",
+    },
+    {
+      href: "/en/articles/connect-online-shop-accounting-software/",
+      cover: "/covers/cover-connect-online-shop-accounting-software-card.webp",
+      alt: "Article cover: a large clay abacus with mint, violet and pink beads beside a parcel and three blank order cards",
+      category: "Sales and shop management",
+      title: "Connecting Your Online Shop to Accounting Software: Where to Start",
+      excerpt: "Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.",
+      date: "21 December 2026",
+      read: "14 min read",
+    },
     {
       href: "/en/articles/corporate-website-design/",
       cover: "/covers/cover-corporate-website-design-card.webp",
