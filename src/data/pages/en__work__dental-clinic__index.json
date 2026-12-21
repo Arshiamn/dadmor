@@ -45,7 +45,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/work/dental-clinic/",
-  "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor, a day and a time in a few steps and receive a tracking code. Everything is built for trust: a bright setting, transparent information, and an appointment booked without a phone call.",
+  "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/work/dental-clinic/",
@@ -57,7 +57,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Labkhand",
-      "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor, a day and a time in a few steps and receive a tracking code. Everything is built for trust: a bright setting, transparent information, and an appointment booked without a phone call.",
+      "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor.",
       "url": "https://dadmor.com/en/work/dental-clinic/",
       "inLanguage": "en-US",
       "author": {
@@ -94,7 +94,7 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor, a day and a time in a few steps and receive a tracking code. Everything is built for trust: a bright setting, transparent information, and an appointment booked without a phone call.",
+    "description": "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor.",
     "image": "https://dadmor.com/og.png",
     "image:height": "630",
     "image:width": "1200",

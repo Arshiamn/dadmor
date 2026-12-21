@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>When is a website redesign necessary? Signs your current website is reducing sales</h1>",
+     "html": "<h1>When is a website redesign necessary?</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -323,7 +323,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/website-redesign-signs/",
- "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
+ "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/website-redesign-signs/",
@@ -341,8 +341,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
-   "headline": "When is a website redesign necessary? Signs your current website is reducing sales",
+   "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign.",
+   "headline": "When is a website redesign necessary?",
    "image": "https://dadmor.com/covers/cover-website-redesign-signs.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/website-redesign-signs/",
@@ -417,7 +417,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/website-redesign-signs/",
-     "name": "When is a website redesign necessary? Signs your current website is reducing sales",
+     "name": "When is a website redesign necessary?",
      "position": 3
     }
    ]
@@ -425,17 +425,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.",
+  "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign.",
   "image": "https://dadmor.com/covers/cover-website-redesign-signs.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor",
+  "title": "When is a website redesign necessary? | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/website-redesign-signs/"
  },
  "path": "en/articles/website-redesign-signs/index.html",
- "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor"
+ "title": "When is a website redesign necessary? | dadmor"
 }

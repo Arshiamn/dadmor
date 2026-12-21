@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟</h1>",
+          "html": "<h1>فروش اقساطی در <a href=\"/articles/start-online-shop/\">فروشگاه اینترنتی</a></h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -328,7 +328,7 @@
     }
   ],
   "canonical": "https://dadmor.com/articles/installment-sales-online-shop/",
-  "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد، هزینه اش از کجا می آید و موقع سفارش سایت چه چیزهایی را باید در Scope ثابت کنید.",
+  "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/installment-sales-online-shop/",
@@ -346,8 +346,8 @@
       },
       "dateModified": "2026-12-11",
       "datePublished": "2026-12-11",
-      "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد، هزینه اش از کجا می آید و موقع سفارش سایت چه چیزهایی را باید در Scope ثابت کنید.",
-      "headline": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟",
+      "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد.",
+      "headline": "فروش اقساطی در فروشگاه اینترنتی",
       "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
       "inLanguage": "fa-IR",
       "mainEntityOfPage": "https://dadmor.com/articles/installment-sales-online-shop/",
@@ -406,17 +406,17 @@
   ],
   "lang": "fa",
   "og": {
-    "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد، هزینه اش از کجا می آید و موقع سفارش سایت چه چیزهایی را باید در Scope ثابت کنید.",
+    "description": "مشتری محصول را می خواهد ولی پولش را یکجا ندارد. این مقاله می گوید فروش اقساطی در سایت چطور کار می کند، چه پیش نیازهایی دارد.",
     "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "fa_IR",
     "locale:alternate": "en_US",
     "site_name": "dadmor",
-    "title": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟ | dadmor",
+    "title": "فروش اقساطی در فروشگاه اینترنتی | dadmor",
     "type": "article",
     "url": "https://dadmor.com/articles/installment-sales-online-shop/"
   },
   "path": "articles/installment-sales-online-shop/index.html",
-  "title": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟ | dadmor"
+  "title": "فروش اقساطی در فروشگاه اینترنتی | dadmor"
 }

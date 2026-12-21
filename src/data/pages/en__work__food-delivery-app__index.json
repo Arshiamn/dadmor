@@ -2,7 +2,7 @@
   "path": "en/work/food-delivery-app/index.html",
   "lang": "en",
   "title": "Food delivery app | dadmor",
-  "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time; the dish screen handles size and extras with a running cart total; and checkout on mobile runs through address, delivery time and payment method in one short flow. This is a design sample, not a client project.",
+  "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time.",
   "canonical": "https://dadmor.com/en/work/food-delivery-app/",
   "hreflang": {
     "fa": "https://dadmor.com/work/food-delivery-app/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Food delivery app | dadmor",
-    "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time; the dish screen handles size and extras with a running cart total; and checkout on mobile runs through address, delivery time and payment method in one short flow. This is a design sample, not a client project.",
+    "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time.",
     "url": "https://dadmor.com/en/work/food-delivery-app/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Food delivery app",
-      "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time; the dish screen handles size and extras with a running cart total; and checkout on mobile runs through address, delivery time and payment method in one short flow. This is a design sample, not a client project.",
+      "description": "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time.",
       "url": "https://dadmor.com/en/work/food-delivery-app/",
       "inLanguage": "en",
       "author": {

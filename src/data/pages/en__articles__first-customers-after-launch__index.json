@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>After launching my site, where do I get the first customers from?</h1>",
+     "html": "<h1>First customers after launching your site</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -329,7 +329,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/first-customers-after-launch/",
- "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
+ "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/first-customers-after-launch/",
@@ -347,8 +347,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
-   "headline": "After launching my site, where do I get the first customers from?",
+   "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search.",
+   "headline": "First customers after launching your site",
    "image": "https://dadmor.com/covers/cover-first-customers-after-launch.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/first-customers-after-launch/",
@@ -423,7 +423,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/first-customers-after-launch/",
-     "name": "After launching my site, where do I get the first customers from?",
+     "name": "First customers after launching your site",
      "position": 3
     }
    ]
@@ -431,17 +431,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search, and why the first weeks after launching a site are the most important weeks.",
+  "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search.",
   "image": "https://dadmor.com/covers/cover-first-customers-after-launch.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "After launching my site, where do I get the first customers from? | dadmor",
+  "title": "First customers after launching your site | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/first-customers-after-launch/"
  },
  "path": "en/articles/first-customers-after-launch/index.html",
- "title": "After launching my site, where do I get the first customers from? | dadmor"
+ "title": "First customers after launching your site | dadmor"
 }

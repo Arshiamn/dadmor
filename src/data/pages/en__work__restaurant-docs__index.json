@@ -2,7 +2,7 @@
   "path": "en/work/restaurant-docs/index.html",
   "lang": "en",
   "title": "Sofreh restaurant business plan | dadmor",
-  "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
+  "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs.",
   "canonical": "https://dadmor.com/en/work/restaurant-docs/",
   "hreflang": {
     "fa": "https://dadmor.com/work/restaurant-docs/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Sofreh restaurant business plan | dadmor",
-    "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
+    "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs.",
     "url": "https://dadmor.com/en/work/restaurant-docs/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Sofreh restaurant business plan",
-      "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
+      "description": "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs.",
       "url": "https://dadmor.com/en/work/restaurant-docs/",
       "inLanguage": "en",
       "author": {

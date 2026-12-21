@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers</h1>",
+          "html": "<h1>Moving your shop to your own website</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -339,7 +339,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
-  "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
+  "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
@@ -357,8 +357,8 @@
       },
       "dateModified": "2026-12-11",
       "datePublished": "2026-12-11",
-      "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
-      "headline": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+      "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move.",
+      "headline": "Moving your shop to your own website",
       "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.jpg",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
@@ -433,7 +433,7 @@
         {
           "@type": "ListItem",
           "item": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
-          "name": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+          "name": "Moving your shop to your own website",
           "position": 3
         }
       ]
@@ -441,17 +441,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move, how to keep your old addresses working, and what to check on moving day so no customer or order gets lost.",
+    "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move.",
     "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers | dadmor",
+    "title": "Moving your shop to your own website | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/"
   },
   "path": "en/articles/migrate-shop-builder-to-own-site/index.html",
-  "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers | dadmor"
+  "title": "Moving your shop to your own website | dadmor"
 }

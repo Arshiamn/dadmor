@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website</h1>",
+          "html": "<h1>Installment Sales in an Online Shop</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -328,7 +328,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/installment-sales-online-shop/",
-  "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+  "description": "The customer wants the product but does not have the full amount at once.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/installment-sales-online-shop/",
@@ -346,8 +346,8 @@
       },
       "dateModified": "2026-12-11",
       "datePublished": "2026-12-11",
-      "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
-      "headline": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
+      "description": "The customer wants the product but does not have the full amount at once.",
+      "headline": "Installment Sales in an Online Shop",
       "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
       "inLanguage": "en-US",
       "mainEntityOfPage": "https://dadmor.com/en/articles/installment-sales-online-shop/",
@@ -406,17 +406,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "The customer wants the product but does not have the full amount at once. This article explains how installment sales work on a website, what prerequisites they need, where the cost comes from, and what to fix in the Scope when ordering your site.",
+    "description": "The customer wants the product but does not have the full amount at once.",
     "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website | dadmor",
+    "title": "Installment Sales in an Online Shop | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/installment-sales-online-shop/"
   },
   "path": "en/articles/installment-sales-online-shop/index.html",
-  "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website | dadmor"
+  "title": "Installment Sales in an Online Shop | dadmor"
 }

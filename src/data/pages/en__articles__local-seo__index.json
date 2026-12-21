@@ -1,8 +1,8 @@
 {
   "path": "en/articles/local-seo/index.html",
   "lang": "en",
-  "title": "Local SEO: how do customers in your own city find you? | dadmor",
-  "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+  "title": "Local SEO: customers in your own city | dadmor",
+  "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile.",
   "canonical": "https://dadmor.com/en/articles/local-seo/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/local-seo/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Local SEO: how do customers in your own city find you? | dadmor",
-    "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+    "title": "Local SEO: customers in your own city | dadmor",
+    "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile.",
     "url": "https://dadmor.com/en/articles/local-seo/",
     "image": "https://dadmor.com/covers/cover-local-seo.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Local SEO: how do customers in your own city find you?",
+      "headline": "Local SEO: customers in your own city",
       "image": "https://dadmor.com/covers/cover-local-seo.jpg",
-      "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.",
+      "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Local SEO: how do customers in your own city find you?",
+          "name": "Local SEO: customers in your own city",
           "item": "https://dadmor.com/en/articles/local-seo/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>Local SEO: how do customers in your own city find you?</h1>",
+          "html": "<h1>Local SEO: customers in your own city</h1>",
           "class": "",
           "tag": "h1"
         },

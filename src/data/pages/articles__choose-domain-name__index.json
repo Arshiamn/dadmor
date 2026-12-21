@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه</h1>",
+     "html": "<h1>اسم دامنه را چطور انتخاب کنم؟</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -333,7 +333,7 @@
   }
  ],
  "canonical": "https://dadmor.com/articles/choose-domain-name/",
- "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند. این مقاله می گوید اسم خوب چه ویژگی هایی دارد، چه اشتباه هایی را تکرار نکنید و قبل از ثبت دامنه چه چیزهایی را چک کنید.",
+ "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/choose-domain-name/",
@@ -351,8 +351,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند. این مقاله می گوید اسم خوب چه ویژگی هایی دارد، چه اشتباه هایی را تکرار نکنید و قبل از ثبت دامنه چه چیزهایی را چک کنید.",
-   "headline": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه",
+   "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند.",
+   "headline": "اسم دامنه را چطور انتخاب کنم؟",
    "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
    "inLanguage": "fa-IR",
    "mainEntityOfPage": "https://dadmor.com/articles/choose-domain-name/",
@@ -427,7 +427,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/articles/choose-domain-name/",
-     "name": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه",
+     "name": "اسم دامنه را چطور انتخاب کنم؟",
      "position": 3
     }
    ]
@@ -435,17 +435,17 @@
  ],
  "lang": "fa",
  "og": {
-  "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند. این مقاله می گوید اسم خوب چه ویژگی هایی دارد، چه اشتباه هایی را تکرار نکنید و قبل از ثبت دامنه چه چیزهایی را چک کنید.",
+  "description": "اسم دامنه اولین چیزی است که مشتری از فروشگاه شما می بیند و سال ها با شما می ماند.",
   "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه | dadmor",
+  "title": "اسم دامنه را چطور انتخاب کنم؟ | dadmor",
   "type": "article",
   "url": "https://dadmor.com/articles/choose-domain-name/"
  },
  "path": "articles/choose-domain-name/index.html",
- "title": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه | dadmor"
+ "title": "اسم دامنه را چطور انتخاب کنم؟ | dadmor"
 }

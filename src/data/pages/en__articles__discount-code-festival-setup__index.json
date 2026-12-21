@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>How do I set up discount codes and a sales festival on my website so my profit does not burn?</h1>",
+     "html": "<h1>How do I set up discount codes</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -315,7 +315,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/discount-code-festival-setup/",
- "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
+ "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/discount-code-festival-setup/",
@@ -333,8 +333,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
-   "headline": "How do I set up discount codes and a sales festival on my website so my profit does not burn?",
+   "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount.",
+   "headline": "How do I set up discount codes",
    "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/discount-code-festival-setup/",
@@ -409,7 +409,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/discount-code-festival-setup/",
-     "name": "How do I set up discount codes and a sales festival on my website so my profit does not burn?",
+     "name": "How do I set up discount codes",
      "position": 3
     }
    ]
@@ -417,17 +417,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount. This article explains setting up discounts properly in an online shop, step by step.",
+  "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount.",
   "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor",
+  "title": "How do I set up discount codes | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/discount-code-festival-setup/"
  },
  "path": "en/articles/discount-code-festival-setup/index.html",
- "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor"
+ "title": "How do I set up discount codes | dadmor"
 }

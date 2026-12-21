@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>How should I choose a domain name? A guide to choosing a domain name for a shop</h1>",
+     "html": "<h1>How should I choose a domain name?</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -333,7 +333,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/choose-domain-name/",
- "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
+ "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/choose-domain-name/",
@@ -351,8 +351,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
-   "headline": "How should I choose a domain name? A guide to choosing a domain name for a shop",
+   "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years.",
+   "headline": "How should I choose a domain name?",
    "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/choose-domain-name/",
@@ -427,7 +427,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/choose-domain-name/",
-     "name": "How should I choose a domain name? A guide to choosing a domain name for a shop",
+     "name": "How should I choose a domain name?",
      "position": 3
     }
    ]
@@ -435,17 +435,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years. This article explains what qualities a good name has, which mistakes not to repeat, and what to check before registering a domain.",
+  "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years.",
   "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor",
+  "title": "How should I choose a domain name? | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/choose-domain-name/"
  },
  "path": "en/articles/choose-domain-name/index.html",
- "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor"
+ "title": "How should I choose a domain name? | dadmor"
 }

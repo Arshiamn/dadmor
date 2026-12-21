@@ -1,8 +1,8 @@
 {
   "path": "articles/ir-or-com-domain/index.html",
   "lang": "fa",
-  "title": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
-  "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید؛ همراه با نکته هایی برای ثبت دامنه به نام خودتان.",
+  "title": "دامنه ir بخرم یا com؟ | dadmor",
+  "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید.",
   "canonical": "https://dadmor.com/articles/ir-or-com-domain/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/ir-or-com-domain/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
-    "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید؛ همراه با نکته هایی برای ثبت دامنه به نام خودتان.",
+    "title": "دامنه ir بخرم یا com؟ | dadmor",
+    "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید.",
     "url": "https://dadmor.com/articles/ir-or-com-domain/",
     "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
     "image:width": "1200",
@@ -24,9 +24,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+      "headline": "دامنه ir بخرم یا com؟",
       "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
-      "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید؛ همراه با نکته هایی برای ثبت دامنه به نام خودتان.",
+      "description": "دامنه ir بخرم یا com؟ تفاوت هزینه، ثبت، مالکیت و اعتماد مشتری را ببینید و با توجه به بازار هدف فروشگاهتان انتخاب کنید.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -107,7 +107,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
+          "name": "دامنه ir بخرم یا com؟",
           "item": "https://dadmor.com/articles/ir-or-com-domain/"
         }
       ]
@@ -133,7 +133,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید</h1>",
+          "html": "<h1>دامنه ir بخرم یا com؟</h1>",
           "class": "",
           "tag": "h1"
         },

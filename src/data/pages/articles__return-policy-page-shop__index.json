@@ -2,7 +2,7 @@
  "blocks": [
   {
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم</li></ol></nav>",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">شرایط بازگشت کالا در <a href=\"/articles/start-online-shop/\">فروشگاه اینترنتی</a> را چطور بنویسم</li></ol></nav>",
    "t": "raw",
    "tag": "nav"
   },
@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد</h1>",
+     "html": "<h1>شرایط بازگشت کالا در فروشگاه اینترنتی صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -323,7 +323,7 @@
   }
  ],
  "canonical": "https://dadmor.com/articles/return-policy-page-shop/",
- "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد. این مقاله می گوید چه چیزهایی را شفاف بنویسید، کجا نمایشش بدهید و چطور شرط ها را طوری بچینید که هم منصفانه باشد هم سودتان نسوزد.",
+ "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/return-policy-page-shop/",
@@ -341,8 +341,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد. این مقاله می گوید چه چیزهایی را شفاف بنویسید، کجا نمایشش بدهید و چطور شرط ها را طوری بچینید که هم منصفانه باشد هم سودتان نسوزد.",
-   "headline": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد",
+   "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد.",
+   "headline": "شرایط بازگشت کالا در فروشگاه اینترنتی صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد",
    "image": "https://dadmor.com/covers/cover-return-policy-page-shop.jpg",
    "inLanguage": "fa-IR",
    "mainEntityOfPage": "https://dadmor.com/articles/return-policy-page-shop/",
@@ -417,7 +417,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/articles/return-policy-page-shop/",
-     "name": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد",
+     "name": "شرایط بازگشت کالا در فروشگاه اینترنتی صفحه ای که اعتماد می سازد و جلوی ضرر را می گیرد",
      "position": 3
     }
    ]
@@ -425,17 +425,17 @@
  ],
  "lang": "fa",
  "og": {
-  "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد. این مقاله می گوید چه چیزهایی را شفاف بنویسید، کجا نمایشش بدهید و چطور شرط ها را طوری بچینید که هم منصفانه باشد هم سودتان نسوزد.",
+  "description": "صفحه شرایط بازگشت کالا هم اعتماد مشتری را می سازد، هم جلوی ضرر و دعوای بعد از خرید را می گیرد.",
   "image": "https://dadmor.com/covers/cover-return-policy-page-shop.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ | dadmor",
+  "title": "شرایط بازگشت کالا در فروشگاه اینترنتی | dadmor",
   "type": "article",
   "url": "https://dadmor.com/articles/return-policy-page-shop/"
  },
  "path": "articles/return-policy-page-shop/index.html",
- "title": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ | dadmor"
+ "title": "شرایط بازگشت کالا در فروشگاه اینترنتی | dadmor"
 }

@@ -1,8 +1,8 @@
 {
   "path": "en/articles/wordpress-or-custom-site/index.html",
   "lang": "en",
-  "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
-  "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+  "title": "WordPress or a custom site? | dadmor",
+  "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you.",
   "canonical": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/wordpress-or-custom-site/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
-    "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+    "title": "WordPress or a custom site? | dadmor",
+    "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you.",
     "url": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
     "image": "https://dadmor.com/covers/cover-wordpress-or-custom.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "WordPress or a custom site? How to choose so you do not regret it later",
+      "headline": "WordPress or a custom site?",
       "image": "https://dadmor.com/covers/cover-wordpress-or-custom.jpg",
-      "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you. This article says when each one works, when each one becomes trouble, and which questions to ask when ordering.",
+      "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "WordPress or a custom site? How to choose so you do not regret it later",
+          "name": "WordPress or a custom site?",
           "item": "https://dadmor.com/en/articles/wordpress-or-custom-site/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>WordPress or a custom site? How to choose so you do not regret it later</h1>",
+          "html": "<h1>WordPress or a custom site?</h1>",
           "class": "",
           "tag": "div"
         },

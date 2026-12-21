@@ -1,8 +1,8 @@
 {
   "path": "en/articles/admin-panel-without-developer/index.html",
   "lang": "en",
-  "title": "The admin panel: run your shop yourself, without a developer | dadmor",
-  "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+  "title": "The admin panel: run your shop yourself | dadmor",
+  "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer.",
   "canonical": "https://dadmor.com/en/articles/admin-panel-without-developer/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/admin-panel-without-developer/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "The admin panel: run your shop yourself, without a developer | dadmor",
-    "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+    "title": "The admin panel: run your shop yourself | dadmor",
+    "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer.",
     "url": "https://dadmor.com/en/articles/admin-panel-without-developer/",
     "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "The admin panel: run your shop yourself, without a developer",
+      "headline": "The admin panel: run your shop yourself",
       "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
-      "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.",
+      "description": "A good admin panel means you change prices, products, photos and orders yourself, without calling a developer.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "The admin panel: run your shop yourself, without a developer",
+          "name": "The admin panel: run your shop yourself",
           "item": "https://dadmor.com/en/articles/admin-panel-without-developer/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>The admin panel: run your shop yourself, without a developer</h1>",
+          "html": "<h1>The admin panel: run your shop yourself</h1>",
           "class": "",
           "tag": "h1"
         },

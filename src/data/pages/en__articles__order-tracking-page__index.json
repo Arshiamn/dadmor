@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>The order tracking page in an online shop: how can customers check their own order status?</h1>",
+          "html": "<h1>The order tracking page in an online shop</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -327,7 +327,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/order-tracking-page/",
-  "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
+  "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/order-tracking-page/",
@@ -345,8 +345,8 @@
       },
       "dateModified": "2026-12-10",
       "datePublished": "2026-12-10",
-      "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
-      "headline": "The order tracking page in an online shop: how can customers check their own order status?",
+      "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show.",
+      "headline": "The order tracking page in an online shop",
       "image": "https://dadmor.com/covers/cover-order-tracking-page.jpg",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/order-tracking-page/",
@@ -421,7 +421,7 @@
         {
           "@type": "ListItem",
           "item": "https://dadmor.com/en/articles/order-tracking-page/",
-          "name": "The order tracking page in an online shop: how can customers check their own order status?",
+          "name": "The order tracking page in an online shop",
           "position": 3
         }
       ]
@@ -429,17 +429,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show, how SMS and the postal tracking code work alongside it, and how to write this feature into the Scope when ordering your site.",
+    "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show.",
     "image": "https://dadmor.com/covers/cover-order-tracking-page.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "The order tracking page in an online shop: how can customers check their own order status? | dadmor",
+    "title": "The order tracking page in an online shop | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/order-tracking-page/"
   },
   "path": "en/articles/order-tracking-page/index.html",
-  "title": "The order tracking page in an online shop: how can customers check their own order status? | dadmor"
+  "title": "The order tracking page in an online shop | dadmor"
 }

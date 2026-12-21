@@ -67,7 +67,15 @@ function preloadsFor(route, jsonFile, isCms = false) {
         : 'src/pages/Page.tsx'
   const dataKey = `${isCms ? 'src/data/articles-cms' : 'src/data/pages'}/${jsonFile}`
   const files = new Set([...chunkFiles(kindKey), ...chunkFiles(dataKey)])
-  return [...files].map((f) => `<link rel="modulepreload" href="/${f}" />`).join('\n    ')
+  /* LCP (2026-12-20): pages are prerendered, so no JS chunk is
+     needed for first paint. Default modulepreload priority competes
+     with the render-blocking CSS and hero fonts for bandwidth on
+     slow links and delays the LCP text paint (homepage mobile LCP
+     4.5s). Low priority keeps the parallel download for hydration
+     while CSS and fonts win the pipe first. No visual change. */
+  return [...files]
+    .map((f) => `<link rel="modulepreload" fetchpriority="low" href="/${f}" />`)
+    .join('\n    ')
 }
 
 function esc(s) {
@@ -144,7 +152,7 @@ for (const p of pages) {
   const dropFonts =
     head.lang === 'fa' ? ['inter-latin-var', 'lalezar-latin'] : ['vazirmatn-arabic-var', 'lalezar-arabic']
   for (const f of dropFonts) {
-    out = out.replace(new RegExp(` *<link rel="preload" href="/fonts/${f}\\.woff2"[^>]*>\\n?`), '')
+    out = out.replace(new RegExp(` *<link rel="preload"[^>]*href="/fonts/${f}\\.woff2"[^>]*>\\n?`), '')
   }
   out = out.replace('<html lang="fa" dir="rtl" data-theme="dark">', `<html lang="${head.lang}" dir="${head.dir}" data-theme="dark">`)
   out = out.replace(

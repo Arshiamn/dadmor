@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>How is a booking site for a salon and clinic different from a shop?</h1>",
+     "html": "<h1>Booking site for salons and clinics vs a shop</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -326,7 +326,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
- "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
+ "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
@@ -344,8 +344,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
-   "headline": "How is a booking site for a salon and clinic different from a shop?",
+   "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection.",
+   "headline": "Booking site for salons and clinics vs a shop",
    "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
@@ -420,7 +420,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
-     "name": "How is a booking site for a salon and clinic different from a shop?",
+     "name": "Booking site for salons and clinics vs a shop",
      "position": 3
     }
    ]
@@ -428,17 +428,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.",
+  "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection.",
   "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "How is a booking site for a salon and clinic different from a shop? | dadmor",
+  "title": "Booking site for salons and clinics vs a shop | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/booking-site-salon-clinic/"
  },
  "path": "en/articles/booking-site-salon-clinic/index.html",
- "title": "How is a booking site for a salon and clinic different from a shop? | dadmor"
+ "title": "Booking site for salons and clinics vs a shop | dadmor"
 }

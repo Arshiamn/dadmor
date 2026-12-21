@@ -2,7 +2,7 @@
   "path": "en/work/restaurant-cafe/index.html",
   "lang": "en",
   "title": "Sofreh, restaurant and cafe website sample | dadmor",
-  "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
+  "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour.",
   "canonical": "https://dadmor.com/en/work/restaurant-cafe/",
   "hreflang": {
     "fa": "https://dadmor.com/work/restaurant-cafe/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Sofreh, restaurant and cafe website sample | dadmor",
-    "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
+    "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour.",
     "url": "https://dadmor.com/en/work/restaurant-cafe/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Sofreh",
-      "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
+      "description": "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour.",
       "url": "https://dadmor.com/en/work/restaurant-cafe/",
       "inLanguage": "en-US",
       "author": {

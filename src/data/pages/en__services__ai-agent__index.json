@@ -1,8 +1,8 @@
 {
   "path": "en/services/ai-agent/index.html",
   "lang": "en",
-  "title": "AI agents and business automation, scoped in writing | dadmor",
-  "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time. An AI agent answers those repetitive questions on your own channels, tracks orders and moves bookings forward, with a written Scope that says what it does and what it does not do.",
+  "title": "AI agents and business automation | dadmor",
+  "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time.",
   "canonical": "https://dadmor.com/en/services/ai-agent/",
   "hreflang": {
     "fa": "https://dadmor.com/services/ai-agent/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "AI agents and business automation, scoped in writing | dadmor",
-    "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time. An AI agent answers those repetitive questions on your own channels, tracks orders and moves bookings forward, with a written Scope that says what it does and what it does not do.",
+    "title": "AI agents and business automation | dadmor",
+    "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time.",
     "url": "https://dadmor.com/en/services/ai-agent/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -27,7 +27,7 @@
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "AI agents and business automation",
-        "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time. An AI agent answers those repetitive questions on your own channels, tracks orders and moves bookings forward, with a written Scope that says what it does and what it does not do.",
+        "description": "\"How much is it?\" lands in your DMs several times a day, and every answer costs you time.",
         "provider": {
           "@type": "Organization",
           "name": "dadmor",

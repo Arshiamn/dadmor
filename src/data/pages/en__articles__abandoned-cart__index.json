@@ -2,7 +2,7 @@
   "path": "en/articles/abandoned-cart/index.html",
   "lang": "en",
   "title": "How do I win back abandoned carts?",
-  "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+  "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
   "canonical": "https://dadmor.com/en/articles/abandoned-cart/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/abandoned-cart/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "How do I win back abandoned carts?",
-    "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+    "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
     "url": "https://dadmor.com/en/articles/abandoned-cart/",
     "image": "https://dadmor.com/covers/cover-cart.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How do I win back abandoned carts?",
       "image": "https://dadmor.com/covers/cover-cart.jpg",
-      "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout, trust and guest checkout: tactics that genuinely turn abandoned carts into sales.",
+      "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
