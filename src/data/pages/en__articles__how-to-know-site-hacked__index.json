@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>How do I know if my site has been hacked? The signs and the first steps</h1>",
+          "html": "<h1>How do I know if my site has been hacked?</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -337,7 +337,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
-  "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+  "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
@@ -355,8 +355,8 @@
       },
       "dateModified": "2026-12-09",
       "datePublished": "2026-12-09",
-      "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
-      "headline": "How do I know if my site has been hacked? The signs and the first steps",
+      "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs.",
+      "headline": "How do I know if my site has been hacked?",
       "image": "https://dadmor.com/covers/cover-how-to-know-site-hacked.jpg",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
@@ -431,7 +431,7 @@
         {
           "@type": "ListItem",
           "item": "https://dadmor.com/en/articles/how-to-know-site-hacked/",
-          "name": "How do I know if my site has been hacked? The signs and the first steps",
+          "name": "How do I know if my site has been hacked?",
           "position": 3
         }
       ]
@@ -439,17 +439,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.",
+    "description": "Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs.",
     "image": "https://dadmor.com/covers/cover-how-to-know-site-hacked.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor",
+    "title": "How do I know if my site has been hacked? | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/how-to-know-site-hacked/"
   },
   "path": "en/articles/how-to-know-site-hacked/index.html",
-  "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor"
+  "title": "How do I know if my site has been hacked? | dadmor"
 }

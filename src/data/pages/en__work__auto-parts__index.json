@@ -45,7 +45,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/work/auto-parts/",
-  "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make, model and year and only see parts compatible with that exact vehicle. A full catalog with brand and compatibility filters, cart and checkout, and order tracking, all in a dark industrial store with orange accents.",
+  "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/work/auto-parts/",
@@ -57,7 +57,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Yadak",
-      "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make, model and year and only see parts compatible with that exact vehicle. A full catalog with brand and compatibility filters, cart and checkout, and order tracking, all in a dark industrial store with orange accents.",
+      "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make.",
       "url": "https://dadmor.com/en/work/auto-parts/",
       "inLanguage": "en-US",
       "author": {
@@ -94,7 +94,7 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make, model and year and only see parts compatible with that exact vehicle. A full catalog with brand and compatibility filters, cart and checkout, and order tracking, all in a dark industrial store with orange accents.",
+    "description": "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make.",
     "image": "https://dadmor.com/og.png",
     "image:height": "630",
     "image:width": "1200",

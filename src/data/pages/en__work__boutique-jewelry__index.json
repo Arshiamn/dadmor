@@ -45,7 +45,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/work/boutique-jewelry/",
-  "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout, and order tracking. Shoppers can search by piece type, material and price range, and inspect every product's details before buying.",
+  "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/work/boutique-jewelry/",
@@ -57,7 +57,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Gohar",
-      "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout, and order tracking. Shoppers can search by piece type, material and price range, and inspect every product's details before buying.",
+      "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout.",
       "url": "https://dadmor.com/en/work/boutique-jewelry/",
       "inLanguage": "en-US",
       "author": {
@@ -94,7 +94,7 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout, and order tracking. Shoppers can search by piece type, material and price range, and inspect every product's details before buying.",
+    "description": "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout.",
     "image": "https://dadmor.com/og.png",
     "image:height": "630",
     "image:width": "1200",

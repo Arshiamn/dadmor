@@ -1,8 +1,8 @@
 {
   "path": "en/articles/ir-or-com-domain/index.html",
   "lang": "en",
-  "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
-  "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+  "title": "Should I buy an ir or a com domain? | dadmor",
+  "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market.",
   "canonical": "https://dadmor.com/en/articles/ir-or-com-domain/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/ir-or-com-domain/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
-    "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+    "title": "Should I buy an ir or a com domain? | dadmor",
+    "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market.",
     "url": "https://dadmor.com/en/articles/ir-or-com-domain/",
     "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
     "image:width": "1200",
@@ -24,9 +24,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
+      "headline": "Should I buy an ir or a com domain?",
       "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
-      "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market; with tips for registering the domain in your own name.",
+      "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -107,7 +107,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Should I buy an ir or a com domain? How to choose so you do not regret it later",
+          "name": "Should I buy an ir or a com domain?",
           "item": "https://dadmor.com/en/articles/ir-or-com-domain/"
         }
       ]
@@ -133,7 +133,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>Should I buy an ir or a com domain? How to choose so you do not regret it later</h1>",
+          "html": "<h1>Should I buy an ir or a com domain?</h1>",
           "class": "",
           "tag": "h1"
         },

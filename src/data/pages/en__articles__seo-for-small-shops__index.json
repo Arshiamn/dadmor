@@ -2,7 +2,7 @@
   "path": "en/articles/seo-for-small-shops/index.html",
   "lang": "en",
   "title": "What is SEO? A starter guide for small shops | dadmor",
-  "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
+  "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search.",
   "canonical": "https://dadmor.com/en/articles/seo-for-small-shops/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/seo-for-small-shops/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "article",
     "title": "What is SEO? A starter guide for small shops | dadmor",
-    "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
+    "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search.",
     "url": "https://dadmor.com/en/articles/seo-for-small-shops/",
     "image": "https://dadmor.com/covers/cover-seo.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "What is SEO? A starter guide for small shops",
       "image": "https://dadmor.com/covers/cover-seo.jpg",
-      "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search, product pages that answer questions, Google Search Console, and the first steps that matter.",
+      "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",

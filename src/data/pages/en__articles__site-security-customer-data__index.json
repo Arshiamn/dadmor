@@ -336,7 +336,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/site-security-customer-data/",
- "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+ "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/site-security-customer-data/",
@@ -354,7 +354,7 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+   "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place.",
    "headline": "How does customer data stay safe on your website?",
    "image": "https://dadmor.com/covers/cover-site-security-customer-data.jpg",
    "inLanguage": "en-US",
@@ -438,17 +438,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.",
+  "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place.",
   "image": "https://dadmor.com/covers/cover-site-security-customer-data.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor",
+  "title": "How does customer data stay safe on your website? | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/site-security-customer-data/"
  },
  "path": "en/articles/site-security-customer-data/index.html",
- "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor"
+ "title": "How does customer data stay safe on your website? | dadmor"
 }

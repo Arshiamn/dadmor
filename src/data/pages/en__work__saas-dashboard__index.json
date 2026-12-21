@@ -2,7 +2,7 @@
   "path": "en/work/saas-dashboard/index.html",
   "lang": "en",
   "title": "SaaS dashboard, SaaS dashboard design sample | dadmor",
-  "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users, traffic sources and conversion rate on the analytics page, and manages team members by role and status in a single table. This is a design sample, not a client project.",
+  "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users.",
   "canonical": "https://dadmor.com/en/work/saas-dashboard/",
   "hreflang": {
     "fa": "https://dadmor.com/work/saas-dashboard/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "SaaS dashboard, SaaS dashboard design sample | dadmor",
-    "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users, traffic sources and conversion rate on the analytics page, and manages team members by role and status in a single table. This is a design sample, not a client project.",
+    "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users.",
     "url": "https://dadmor.com/en/work/saas-dashboard/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "SaaS dashboard",
-      "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users, traffic sources and conversion rate on the analytics page, and manages team members by role and status in a single table. This is a design sample, not a client project.",
+      "description": "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users.",
       "url": "https://dadmor.com/en/work/saas-dashboard/",
       "inLanguage": "en",
       "author": {

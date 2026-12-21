@@ -2,7 +2,7 @@
   "path": "en/work/obscura/index.html",
   "lang": "en",
   "title": "OBSCURA, fashion e-commerce design sample | dadmor",
-  "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
+  "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero.",
   "canonical": "https://dadmor.com/en/work/obscura/",
   "hreflang": {
     "fa": "https://dadmor.com/work/obscura/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "OBSCURA, fashion e-commerce design sample | dadmor",
-    "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
+    "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero.",
     "url": "https://dadmor.com/en/work/obscura/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "OBSCURA",
-      "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
+      "description": "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero.",
       "url": "https://dadmor.com/en/work/obscura/",
       "inLanguage": "en-US",
       "author": {

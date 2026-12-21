@@ -2,7 +2,7 @@
   "path": "privacy/index.html",
   "lang": "fa",
   "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
-  "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند. فرم فقط با ارسال خود شما داده می فرستد.",
+  "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند.",
   "canonical": "https://dadmor.com/privacy/",
   "hreflang": {
     "fa": "https://dadmor.com/privacy/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
-    "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند. فرم فقط با ارسال خود شما داده می فرستد.",
+    "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند.",
     "url": "https://dadmor.com/privacy/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه",
-      "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند. فرم فقط با ارسال خود شما داده می فرستد.",
+      "description": "این سایت برای اندازه گیری بازدید از Google Analytics 4 و Microsoft Clarity و Cloudflare Web Analytics استفاده می کند.",
       "url": "https://dadmor.com/privacy/",
       "inLanguage": "fa-IR",
       "author": {

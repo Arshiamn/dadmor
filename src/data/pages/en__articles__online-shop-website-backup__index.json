@@ -20,7 +20,7 @@
           "t": "raw",
           "tag": "h1",
           "class": "",
-          "html": "<h1>Online shop website backup: what to copy, how often, and where to keep it</h1>"
+          "html": "<h1>Online shop website backup</h1>"
         },
         {
           "t": "raw",
@@ -455,7 +455,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Online shop website backup: what to copy, how often, and where to keep it",
+      "headline": "Online shop website backup",
       "image": "https://dadmor.com/covers/cover-online-shop-website-backup.png",
       "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
       "author": {
@@ -546,7 +546,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Online shop website backup: what to copy, how often, and where to keep it",
+          "name": "Online shop website backup",
           "item": "https://dadmor.com/en/articles/online-shop-website-backup/"
         }
       ]
@@ -561,10 +561,10 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "Online shop website backup: what to copy, how often, and where to keep it",
+    "title": "Online shop website backup",
     "type": "article",
     "url": "https://dadmor.com/en/articles/online-shop-website-backup/"
   },
   "path": "en/articles/online-shop-website-backup/index.html",
-  "title": "Online shop website backup: what to copy, how often, and where to keep it"
+  "title": "Online shop website backup"
 }

@@ -2,7 +2,7 @@
  "blocks": [
   {
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Product photos for your website: how to take photos with your phone that customers trust</li></ol></nav>",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Product photos for your website</li></ol></nav>",
    "t": "raw",
    "tag": "nav"
   },
@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>Product photos for your website: how to take photos with your phone that customers trust</h1>",
+     "html": "<h1>Product photos for your website</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -318,7 +318,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/product-photos-for-website/",
- "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
+ "description": "You do not need to hire a professional photographer from the start for your website product photos.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/product-photos-for-website/",
@@ -336,8 +336,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
-   "headline": "Product photos for your website: how to take photos with your phone that customers trust",
+   "description": "You do not need to hire a professional photographer from the start for your website product photos.",
+   "headline": "Product photos for your website",
    "image": "https://dadmor.com/covers/cover-product-photos-for-website.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/product-photos-for-website/",
@@ -412,7 +412,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/product-photos-for-website/",
-     "name": "Product photos for your website: how to take photos with your phone that customers trust",
+     "name": "Product photos for your website",
      "position": 3
     }
    ]
@@ -420,17 +420,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "You do not need to hire a professional photographer from the start for your website product photos. This article explains how to take clean, trustworthy photos with your phone and the light at home, and which mistakes put customers off buying.",
+  "description": "You do not need to hire a professional photographer from the start for your website product photos.",
   "image": "https://dadmor.com/covers/cover-product-photos-for-website.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor",
+  "title": "Product photos for your website | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/product-photos-for-website/"
  },
  "path": "en/articles/product-photos-for-website/index.html",
- "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor"
+ "title": "Product photos for your website | dadmor"
 }

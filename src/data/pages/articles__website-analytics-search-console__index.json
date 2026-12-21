@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه</h1>",
+          "html": "<h1>از کجا بفهمم سایتم چقدر بازدید دارد؟</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -331,7 +331,7 @@
     }
   ],
   "canonical": "https://dadmor.com/articles/website-analytics-search-console/",
-  "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟ این مقاله با زبان ساده می گوید گوگل آنالیتیکس و سرچ کنسول چه فرقی دارند، مالکیتشان چرا باید دست خودتان باشد و هر هفته کدام سه عدد را نگاه کنید.",
+  "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/website-analytics-search-console/",
@@ -349,8 +349,8 @@
       },
       "dateModified": "2026-12-10",
       "datePublished": "2026-12-10",
-      "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟ این مقاله با زبان ساده می گوید گوگل آنالیتیکس و سرچ کنسول چه فرقی دارند، مالکیتشان چرا باید دست خودتان باشد و هر هفته کدام سه عدد را نگاه کنید.",
-      "headline": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه",
+      "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟",
+      "headline": "از کجا بفهمم سایتم چقدر بازدید دارد؟",
       "image": "https://dadmor.com/covers/cover-website-analytics-search-console.jpg",
       "inLanguage": "fa-IR",
       "mainEntityOfPage": "https://dadmor.com/articles/website-analytics-search-console/",
@@ -424,7 +424,7 @@
         {
           "@type": "ListItem",
           "item": "https://dadmor.com/articles/website-analytics-search-console/",
-          "name": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه",
+          "name": "از کجا بفهمم سایتم چقدر بازدید دارد؟",
           "position": 3
         }
       ]
@@ -432,17 +432,17 @@
   ],
   "lang": "fa",
   "og": {
-    "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟ این مقاله با زبان ساده می گوید گوگل آنالیتیکس و سرچ کنسول چه فرقی دارند، مالکیتشان چرا باید دست خودتان باشد و هر هفته کدام سه عدد را نگاه کنید.",
+    "description": "سایت دارید ولی نمی دانید چند نفر می آیند، از کجا می آیند و چرا نمی خرند؟",
     "image": "https://dadmor.com/covers/cover-website-analytics-search-console.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "fa_IR",
     "locale:alternate": "en_US",
     "site_name": "dadmor",
-    "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه | dadmor",
+    "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ | dadmor",
     "type": "article",
     "url": "https://dadmor.com/articles/website-analytics-search-console/"
   },
   "path": "articles/website-analytics-search-console/index.html",
-  "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه | dadmor"
+  "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ | dadmor"
 }

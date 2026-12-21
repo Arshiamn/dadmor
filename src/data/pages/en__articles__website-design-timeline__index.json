@@ -1,8 +1,8 @@
 {
   "path": "en/articles/website-design-timeline/index.html",
   "lang": "en",
-  "title": "How long does a website take? From Brief to handover | dadmor",
-  "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+  "title": "How long does a website take? | dadmor",
+  "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds.",
   "canonical": "https://dadmor.com/en/articles/website-design-timeline/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/website-design-timeline/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "How long does a website take? From Brief to handover | dadmor",
-    "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+    "title": "How long does a website take? | dadmor",
+    "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds.",
     "url": "https://dadmor.com/en/articles/website-design-timeline/",
     "image": "https://dadmor.com/covers/cover-website-design-timeline.webp",
     "image:width": "1200",
@@ -24,9 +24,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "How long does a website take? From Brief to handover",
+      "headline": "How long does a website take?",
       "image": "https://dadmor.com/covers/cover-website-design-timeline.webp",
-      "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds a project back.",
+      "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -107,7 +107,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "How long does a website take? From Brief to handover",
+          "name": "How long does a website take?",
           "item": "https://dadmor.com/en/articles/website-design-timeline/"
         }
       ]
@@ -133,7 +133,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>How long does a website take? From Brief to handover</h1>",
+          "html": "<h1>How long does a website take?</h1>",
           "class": "",
           "tag": "h1"
         },

@@ -1,8 +1,8 @@
 {
   "path": "articles/admin-panel-without-developer/index.html",
   "lang": "fa",
-  "title": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن | dadmor",
-  "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس. چه چیزی باید دست تو باشد، چه چیزی پیش استودیو بماند و نشانه های قفل شدن کجاست.",
+  "title": "پنل مدیریت سایت: بدون برنامه نویس | dadmor",
+  "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس.",
   "canonical": "https://dadmor.com/articles/admin-panel-without-developer/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/admin-panel-without-developer/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن | dadmor",
-    "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس. چه چیزی باید دست تو باشد، چه چیزی پیش استودیو بماند و نشانه های قفل شدن کجاست.",
+    "title": "پنل مدیریت سایت: بدون برنامه نویس | dadmor",
+    "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس.",
     "url": "https://dadmor.com/articles/admin-panel-without-developer/",
     "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن",
+      "headline": "پنل مدیریت سایت: بدون برنامه نویس",
       "image": "https://dadmor.com/covers/cover-admin-panel-without-developer.jpg",
-      "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس. چه چیزی باید دست تو باشد، چه چیزی پیش استودیو بماند و نشانه های قفل شدن کجاست.",
+      "description": "پنل مدیریت خوب یعنی قیمت، محصول، عکس و سفارش را خودت عوض کنی، بدون تلفن به برنامه نویس.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن",
+          "name": "پنل مدیریت سایت: بدون برنامه نویس",
           "item": "https://dadmor.com/articles/admin-panel-without-developer/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن</h1>",
+          "html": "<h1>پنل مدیریت سایت: بدون برنامه نویس</h1>",
           "class": "",
           "tag": "h1"
         },
