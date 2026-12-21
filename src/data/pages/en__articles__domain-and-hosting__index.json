@@ -1,8 +1,8 @@
 {
   "path": "en/articles/domain-and-hosting/index.html",
   "lang": "en",
-  "title": "What are a domain and hosting? And why both must be in your name",
-  "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+  "title": "What are a domain and hosting?",
+  "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself.",
   "canonical": "https://dadmor.com/en/articles/domain-and-hosting/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/domain-and-hosting/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "What are a domain and hosting? And why both must be in your name",
-    "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+    "title": "What are a domain and hosting?",
+    "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself.",
     "url": "https://dadmor.com/en/articles/domain-and-hosting/",
     "image": "https://dadmor.com/covers/cover-domain-and-hosting.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "What are a domain and hosting? And why both must be in your name",
+      "headline": "What are a domain and hosting?",
       "image": "https://dadmor.com/covers/cover-domain-and-hosting.jpg",
-      "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself. This article explains why ownership of both must be in your name, what to check when buying and at handover, and what to do if they are currently in your builder's name.",
+      "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "What are a domain and hosting? And why both must be in your name",
+          "name": "What are a domain and hosting?",
           "item": "https://dadmor.com/en/articles/domain-and-hosting/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>What are a domain and hosting? And why both must be in your name</h1>",
+          "html": "<h1>What are a domain and hosting?</h1>",
           "class": "",
           "tag": "h1"
         },

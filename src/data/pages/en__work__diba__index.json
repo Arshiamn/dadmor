@@ -2,7 +2,7 @@
   "path": "en/work/diba/index.html",
   "lang": "en",
   "title": "Diba, bridal atelier website sample | dadmor",
-  "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+  "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings.",
   "canonical": "https://dadmor.com/en/work/diba/",
   "hreflang": {
     "fa": "https://dadmor.com/work/diba/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Diba, bridal atelier website sample | dadmor",
-    "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+    "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings.",
     "url": "https://dadmor.com/en/work/diba/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Diba",
-      "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to…",
+      "description": "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings.",
       "url": "https://dadmor.com/en/work/diba/",
       "inLanguage": "en-US",
       "author": {

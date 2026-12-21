@@ -2,7 +2,7 @@
   "path": "en/work/gym-fitness/index.html",
   "lang": "en",
   "title": "Tavan, gym website sample with online booking | dadmor",
-  "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
+  "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality.",
   "canonical": "https://dadmor.com/en/work/gym-fitness/",
   "hreflang": {
     "fa": "https://dadmor.com/work/gym-fitness/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Tavan, gym website sample with online booking | dadmor",
-    "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
+    "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality.",
     "url": "https://dadmor.com/en/work/gym-fitness/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Tavan",
-      "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
+      "description": "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality.",
       "url": "https://dadmor.com/en/work/gym-fitness/",
       "inLanguage": "en-US",
       "author": {

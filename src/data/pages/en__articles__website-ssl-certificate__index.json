@@ -16,7 +16,7 @@
         },
         {
           "class": "",
-          "html": "<h1>What is an SSL certificate, and why does the browser say your site is not secure?</h1>",
+          "html": "<h1>What is an SSL certificate</h1>",
           "t": "raw",
           "tag": "div"
         },
@@ -330,7 +330,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/website-ssl-certificate/",
-  "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
+  "description": "The “this site is not secure” warning drives the customer away before they buy.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/website-ssl-certificate/",
@@ -348,8 +348,8 @@
       },
       "dateModified": "2026-12-10",
       "datePublished": "2026-12-10",
-      "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
-      "headline": "What is an SSL certificate, and why does the browser say your site is not secure?",
+      "description": "The “this site is not secure” warning drives the customer away before they buy.",
+      "headline": "What is an SSL certificate",
       "image": "https://dadmor.com/covers/cover-website-ssl-certificate.jpg",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/website-ssl-certificate/",
@@ -424,7 +424,7 @@
         {
           "@type": "ListItem",
           "item": "https://dadmor.com/en/articles/website-ssl-certificate/",
-          "name": "What is an SSL certificate, and why does the browser say your site is not secure?",
+          "name": "What is an SSL certificate",
           "position": 3
         }
       ]
@@ -432,17 +432,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "The “this site is not secure” warning drives the customer away before they buy. This article explains in plain language what an SSL certificate is, why it is needed, how it is activated and renewed, and what to check first when you see the warning.",
+    "description": "The “this site is not secure” warning drives the customer away before they buy.",
     "image": "https://dadmor.com/covers/cover-website-ssl-certificate.jpg",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "What is an SSL certificate, and why does the browser say your site is not secure? | dadmor",
+    "title": "What is an SSL certificate | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/website-ssl-certificate/"
   },
   "path": "en/articles/website-ssl-certificate/index.html",
-  "title": "What is an SSL certificate, and why does the browser say your site is not secure? | dadmor"
+  "title": "What is an SSL certificate | dadmor"
 }

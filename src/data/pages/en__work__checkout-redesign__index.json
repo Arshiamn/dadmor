@@ -1,8 +1,8 @@
 {
   "path": "en/work/checkout-redesign/index.html",
   "lang": "en",
-  "title": "Checkout redesign, online shop checkout redesign sample | dadmor",
-  "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart, a simple three-step checkout and an order confirmation page that makes completing a purchase easier. This is a design sample, not a client project.",
+  "title": "Checkout redesign, online shop checkout redesign | dadmor",
+  "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart.",
   "canonical": "https://dadmor.com/en/work/checkout-redesign/",
   "hreflang": {
     "fa": "https://dadmor.com/work/checkout-redesign/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Checkout redesign, online shop checkout redesign sample | dadmor",
-    "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart, a simple three-step checkout and an order confirmation page that makes completing a purchase easier. This is a design sample, not a client project.",
+    "title": "Checkout redesign, online shop checkout redesign | dadmor",
+    "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart.",
     "url": "https://dadmor.com/en/work/checkout-redesign/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Checkout redesign",
-      "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart, a simple three-step checkout and an order confirmation page that makes completing a purchase easier. This is a design sample, not a client project.",
+      "description": "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart.",
       "url": "https://dadmor.com/en/work/checkout-redesign/",
       "inLanguage": "en-US",
       "author": {

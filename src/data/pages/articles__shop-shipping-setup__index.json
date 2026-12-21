@@ -2,7 +2,7 @@
  "blocks": [
   {
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند</li></ol></nav>",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">هزینه و روش ارسال در <a href=\"/articles/start-online-shop/\">فروشگاه اینترنتی</a> را چطور تنظیم کنم که مشتری در پرداخت رها نکند</li></ol></nav>",
    "t": "raw",
    "tag": "nav"
   },
@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟</h1>",
+     "html": "<h1>هزینه و روش ارسال در فروشگاه اینترنتی</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -322,7 +322,7 @@
   }
  ],
  "canonical": "https://dadmor.com/articles/shop-shipping-setup/",
- "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی، نمایش شفاف هزینه و زمان تحویل و تنظیم ارسال رایگان بالای یک مبلغ را قدم به قدم توضیح می دهد.",
+ "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/shop-shipping-setup/",
@@ -340,8 +340,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی، نمایش شفاف هزینه و زمان تحویل و تنظیم ارسال رایگان بالای یک مبلغ را قدم به قدم توضیح می دهد.",
-   "headline": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟",
+   "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی.",
+   "headline": "هزینه و روش ارسال در فروشگاه اینترنتی",
    "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
    "inLanguage": "fa-IR",
    "mainEntityOfPage": "https://dadmor.com/articles/shop-shipping-setup/",
@@ -416,7 +416,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/articles/shop-shipping-setup/",
-     "name": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟",
+     "name": "هزینه و روش ارسال در فروشگاه اینترنتی",
      "position": 3
     }
    ]
@@ -424,17 +424,17 @@
  ],
  "lang": "fa",
  "og": {
-  "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی، نمایش شفاف هزینه و زمان تحویل و تنظیم ارسال رایگان بالای یک مبلغ را قدم به قدم توضیح می دهد.",
+  "description": "مشتری تا مرحله پرداخت می آید و با دیدن هزینه ارسال برمی گردد؟ این مقاله روش های ارسال فروشگاه اینترنتی.",
   "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟ | dadmor",
+  "title": "هزینه و روش ارسال در فروشگاه اینترنتی | dadmor",
   "type": "article",
   "url": "https://dadmor.com/articles/shop-shipping-setup/"
  },
  "path": "articles/shop-shipping-setup/index.html",
- "title": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟ | dadmor"
+ "title": "هزینه و روش ارسال در فروشگاه اینترنتی | dadmor"
 }

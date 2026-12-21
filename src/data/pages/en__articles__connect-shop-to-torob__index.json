@@ -1,8 +1,8 @@
 {
   "path": "en/articles/connect-shop-to-torob/index.html",
   "lang": "en",
-  "title": "Connect your shop to Torob: requirements to live products | dadmor",
-  "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+  "title": "Connect your shop to Torob | dadmor",
+  "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
   "canonical": "https://dadmor.com/en/articles/connect-shop-to-torob/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/connect-shop-to-torob/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Connect your shop to Torob: requirements to live products | dadmor",
-    "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+    "title": "Connect your shop to Torob | dadmor",
+    "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
     "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
     "image": "https://dadmor.com/covers/cover-torob.jpg",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How do I connect my shop to Torob? From requirements to live products",
       "image": "https://dadmor.com/covers/cover-torob.jpg",
-      "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob, how registration works, how your products get listed, and how the cost is calculated.",
+      "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",

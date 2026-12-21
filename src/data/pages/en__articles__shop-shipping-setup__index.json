@@ -16,7 +16,7 @@
     },
     {
      "class": "",
-     "html": "<h1>How do I set shipping cost and methods in an online shop so customers do not abandon at payment?</h1>",
+     "html": "<h1>Setting shipping cost in an online shop</h1>",
      "t": "raw",
      "tag": "div"
     },
@@ -322,7 +322,7 @@
   }
  ],
  "canonical": "https://dadmor.com/en/articles/shop-shipping-setup/",
- "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
+ "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods.",
  "hero": null,
  "hreflang": {
   "en": "https://dadmor.com/en/articles/shop-shipping-setup/",
@@ -340,8 +340,8 @@
    },
    "dateModified": "2026-12-09",
    "datePublished": "2026-12-09",
-   "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
-   "headline": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment?",
+   "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods.",
+   "headline": "Setting shipping cost in an online shop",
    "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/shop-shipping-setup/",
@@ -416,7 +416,7 @@
     {
      "@type": "ListItem",
      "item": "https://dadmor.com/en/articles/shop-shipping-setup/",
-     "name": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment?",
+     "name": "Setting shipping cost in an online shop",
      "position": 3
     }
    ]
@@ -424,17 +424,17 @@
  ],
  "lang": "en",
  "og": {
-  "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods, showing cost and delivery time transparently, and setting free shipping above an amount, step by step.",
+  "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods.",
   "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor",
+  "title": "Setting shipping cost in an online shop | dadmor",
   "type": "article",
   "url": "https://dadmor.com/en/articles/shop-shipping-setup/"
  },
  "path": "en/articles/shop-shipping-setup/index.html",
- "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor"
+ "title": "Setting shipping cost in an online shop | dadmor"
 }

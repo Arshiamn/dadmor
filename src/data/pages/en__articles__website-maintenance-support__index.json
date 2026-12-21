@@ -1,8 +1,8 @@
 {
   "path": "en/articles/website-maintenance-support/index.html",
   "lang": "en",
-  "title": "What does website support include? And how do you know it got done | dadmor",
-  "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+  "title": "What does website support include? | dadmor",
+  "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors.",
   "canonical": "https://dadmor.com/en/articles/website-maintenance-support/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/website-maintenance-support/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "What does website support include? And how do you know it got done | dadmor",
-    "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+    "title": "What does website support include? | dadmor",
+    "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors.",
     "url": "https://dadmor.com/en/articles/website-maintenance-support/",
     "image": "https://dadmor.com/covers/cover-support.jpg",
     "image:width": "1200",
@@ -25,9 +25,9 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "What does website support include? And how do you know it got done",
+      "headline": "What does website support include?",
       "image": "https://dadmor.com/covers/cover-support.jpg",
-      "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors. This article says what counts as support, what does not, and how a simple report lets you check that the work you pay for actually got done.",
+      "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -108,7 +108,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "What does website support include? And how do you know it got done",
+          "name": "What does website support include?",
           "item": "https://dadmor.com/en/articles/website-maintenance-support/"
         }
       ]
@@ -134,7 +134,7 @@
         },
         {
           "t": "raw",
-          "html": "<h1>What does website support include? And how do you know it got done</h1>",
+          "html": "<h1>What does website support include?</h1>",
           "class": "",
           "tag": "div"
         },
