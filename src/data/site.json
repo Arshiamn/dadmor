@@ -1406,6 +1406,34 @@
       "title": "Online shop chatbot: when you need one and when money is wasted",
       "blocks": 17,
       "hero": false
+    },
+    {
+      "path": "articles/shopping-app-development-cost/index.html",
+      "lang": "fa",
+      "title": "هزینه ساخت اپلیکیشن فروشگاهی به چه چیزهایی بستگی دارد",
+      "blocks": 18,
+      "hero": false
+    },
+    {
+      "path": "en/articles/shopping-app-development-cost/index.html",
+      "lang": "en",
+      "title": "What shopping app development cost depends on",
+      "blocks": 18,
+      "hero": false
+    },
+    {
+      "path": "articles/connect-online-shop-accounting-software/index.html",
+      "lang": "fa",
+      "title": "اتصال فروشگاه اینترنتی به نرم افزار حسابداری: از کجا شروع کنیم",
+      "blocks": 18,
+      "hero": false
+    },
+    {
+      "path": "en/articles/connect-online-shop-accounting-software/index.html",
+      "lang": "en",
+      "title": "Connecting Your Online Shop to Accounting Software: Where to Start",
+      "blocks": 18,
+      "hero": false
     }
   ],
   "chrome": {

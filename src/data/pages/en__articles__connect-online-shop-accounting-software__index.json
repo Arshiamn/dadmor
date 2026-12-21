@@ -1,0 +1,661 @@
+{
+  "blocks": [
+    {
+      "t": "raw",
+      "tag": "nav",
+      "class": "breadcrumb container",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Connecting Your Online Shop to Accounting Software: Where to Start</li></ol></nav>"
+    },
+    {
+      "t": "group",
+      "class": "page-head container art-head",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-cat\">Sales and shop management</p>"
+        },
+        {
+          "t": "raw",
+          "tag": "h1",
+          "class": "",
+          "html": "<h1>Connecting Your Online Shop to Accounting Software: Where to Start</h1>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-hook\"></p>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<p class=\"art-meta-row\"><span>21 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-connect-online-shop-accounting-software-card.webp\" alt=\"Article cover: a large clay abacus with mint, violet and pink beads beside a parcel and three blank order cards\" width=\"600\" height=\"400\"></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The short answer: which data flows which way</a></li><li><a href=\"#sec-2\">The master data table: one source of truth per data type</a></li><li><a href=\"#sec-3\">Three connection methods and how to choose</a></li><li><a href=\"#sec-4\">Failure points: product codes, partner pricing, multiple warehouses, cancellations and returns, duplicate orders</a></li><li><a href=\"#sec-5\">Preparation before you start</a></li><li><a href=\"#sec-6\">The acceptance test with sample orders</a></li><li><a href=\"#sec-7\">Cost and time factors</a></li><li><a href=\"#faq\">Frequently asked questions</a></li></ol></nav>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>To connect your online shop to accounting software means stock and price come from accounting to the site, and orders go back to accounting, with no manual re-entry. Give every kind of data one single source of truth. You have three routes: a ready plugin, an API connection, or an intermediate file. Before final delivery, run a sample-order acceptance test on whichever vendor you choose: a normal purchase, a discount, a cancellation, a return, and a temporary disconnect, then reconcile both systems.</p></aside>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-lede",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "To connect an online shop to accounting software is one simple sentence: stock and price come from accounting to the site, and orders go back from the site to accounting. If those two directions work with no manual re-entry, the main job is done. The rest of this article covers where they break and how to test them before delivery."
+        },
+        {
+          "t": "p",
+          "html": "This article does not sell accounting software. At dadmor we are not a vendor of any accounting package. What we give you is an acceptance test: sample orders you run yourself, before final delivery, on whichever vendor and method you choose, checking the result in both systems."
+        },
+        {
+          "t": "p",
+          "html": "One boundary first. Our article on <a href=\"https://dadmor.com/en/articles/online-shop-inventory-sync/\">online shop inventory sync</a> is about inventory management and not selling out-of-stock items. This article is about the accounting connection itself: where the single source of truth sits and how you accept the finished connection. If your problem is manual order entry and mismatched numbers, you are in the right place."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What it means to connect an online shop to accounting software</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The short answer is the one in the introduction, but it has three parts, and all three must be clear."
+        },
+        {
+          "t": "p",
+          "html": "The first part is the outward direction. Stock and price move from accounting to the site. The site must not change them separately, or you get two numbers for one product."
+        },
+        {
+          "t": "p",
+          "html": "The second part is the return direction. A paid order moves to accounting: items, quantities, discount, shipping, and customer details, in the shape your accountant wants for a sales document."
+        },
+        {
+          "t": "p",
+          "html": "The third part is the source of truth. For each kind of data, only one system may change it and the other only reads. Otherwise one overwrites the other&#x27;s correct number."
+        },
+        {
+          "t": "p",
+          "html": "Financial and tax rules are decided by the accountant, not the programmer. How a sales document is recorded, where discount and shipping sit, and what a return produces are your accountant&#x27;s decisions. The programmer does not replace the accountant. If a vendor starts without your accountant&#x27;s view, pause right there."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The master data table</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Before any technical work, fill in this table with your accountant and sales lead."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<table><thead><tr><th>Data</th><th>Source of truth</th><th>Direction</th><th>Note</th></tr></thead><tbody><tr><td>Product stock</td><td>Accounting or warehouse</td><td>Accounting to site</td><td>Site only displays it</td></tr><tr><td>Selling price</td><td>Accounting</td><td>Accounting to site</td><td>Changes only in accounting</td></tr><tr><td>Order and payment</td><td>The site</td><td>Site to accounting</td><td>Site order number visible</td></tr><tr><td>Customer details</td><td>The site</td><td>Site to accounting</td><td>Repeat customer rule needed</td></tr><tr><td>Order cancellation</td><td>The site</td><td>Site to accounting</td><td>Reversal automatic or approved</td></tr><tr><td>Product return</td><td>The site and warehouse</td><td>Site to accounting</td><td>Stock returns after item arrives</td></tr><tr><td>Product photos and text</td><td>The site</td><td>Does not move</td><td>Not synced</td></tr><tr><td>Product code</td><td>Both, one shared code</td><td>The matching key</td><td>Without it, fragile</td></tr></tbody></table>"
+        },
+        {
+          "t": "p",
+          "html": "Take two rows more seriously. The product code, because the whole connection rides on it: different codes in the two systems mean a product is not found, or attaches to the wrong product. And returns, because the return path is built later than the sales path and mismatches start there."
+        },
+        {
+          "t": "p",
+          "html": "Settle the currency unit too. If the site and accounting use different units, conversion happens in one place, once, and is seen with real numbers in the test. A missing zero means a tenfold amount."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three connection methods and how to choose</h2>"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Method one: a ready plugin</h3>"
+        },
+        {
+          "t": "p",
+          "html": "Some accounting packages offer ready plugins for common shop platforms. If both your accounting software and your site are supported, this is the fastest way to start, and you avoid paying for a build from zero."
+        },
+        {
+          "t": "p",
+          "html": "Before buying a plugin, ask these questions and get the answers in writing:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Is your exact accounting software version supported, or only newer versions",
+            "How often does sync run, and is near real-time sync possible",
+            "What does it do with products that have color, size, and other variants",
+            "Does it send back cancellations and returns, or only new orders",
+            "When the connection drops, where does the error show and who gets notified",
+            "Will an update to the site or the accounting software break the plugin"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A ready plugin is right when you have no special rules: one warehouse, one price for everyone, no partner pricing, no reserved stock. For every special rule you do have, ask first whether the plugin supports it."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Method two: an API connection</h3>"
+        },
+        {
+          "t": "p",
+          "html": "An API is how two programs talk to each other directly, under defined rules. With this method the connection is built around your own rules. For example, always keep a few units of stock for in-person sales, or hold orders above a set amount for approval before they become accounting documents."
+        },
+        {
+          "t": "p",
+          "html": "This method needs three things: your accounting software must have an official API or web service, its documentation must be available, and the programmer must have access to a test environment. Without those three, talk of an API is only talk."
+        },
+        {
+          "t": "p",
+          "html": "An API connection is the right choice when you have special rules, when order volume is high, or when your site is custom built and no ready plugin exists for it. Building such a connection is part of <a href=\"https://dadmor.com/en/services/app-development/\">app and product development</a> and systems integration work, and like any technical work it needs a written scope."
+        },
+        {
+          "t": "p",
+          "html": "Do not choose direct, uncoordinated access to the accounting database. It can break with the first update, bypass internal controls, create broken documents, or cost you vendor support. The right route is the software&#x27;s own official route."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Method three: an intermediate file</h3>"
+        },
+        {
+          "t": "p",
+          "html": "If your software has no API and no ready plugin exists for your site, the intermediate file is the third route. At set intervals, a file of stock and prices is produced and the site reads it, or a file of orders is produced and accounting reads it."
+        },
+        {
+          "t": "p",
+          "html": "A file is not real-time. Between runs, site stock can be ahead of or behind real stock. For slow-selling products and few orders it is enough. For fast sellers and campaigns, that gap means selling items already gone."
+        },
+        {
+          "t": "p",
+          "html": "The choice is three questions: is there an official route, do you have special rules, and how much stock delay can you accept. The answers choose the method."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Failure points</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Connections break in special cases, not on day one. Know these five points."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Mismatched product codes</h3>"
+        },
+        {
+          "t": "p",
+          "html": "Matching by product name is fragile. Names change and similar products get mixed up. Every product and variant needs one shared, unique code in both systems. If your product list has no unique codes, fix that first."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Partner pricing and multiple prices</h3>"
+        },
+        {
+          "t": "p",
+          "html": "If partners and regular customers pay different prices, the source of truth for price is no longer one simple number. It must be clear where the partner price is defined, how the site knows the buyer is a partner, and at what price a partner order is recorded in accounting. Write this rule before the build, not after the first wrong order."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Multiple warehouses</h3>"
+        },
+        {
+          "t": "p",
+          "html": "With several warehouses, the question is whether site stock is the sum of all warehouses or only the online sales warehouse. If it is the sum, which warehouse does an order deduct from. If it is one warehouse, how do transfers between warehouses show up on the site. These are your operational decisions, not the programmer&#x27;s."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Cancellations and returns</h3>"
+        },
+        {
+          "t": "p",
+          "html": "The return path matters as much as the sales path, and it is often forgotten. A cancelled order must also reverse in accounting, and its stock must be released. A returned item must go back into stock after it arrives and is checked, with its document recorded correctly. If this path stays manual, know that from the start and give it a named owner and a set time."
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h3>Duplicate orders and dropped connections</h3>"
+        },
+        {
+          "t": "p",
+          "html": "If the connection drops mid-send and the system retries, the retry must not create two invoices. Every order has its own unique number, accepted once by accounting. If sync stops, someone must be notified. A silent error is the worst kind."
+        },
+        {
+          "t": "p",
+          "html": "Decide shipping cost and discount in advance too: which line or account each is recorded in. That is the accountant&#x27;s decision. Payment has its own side, covered in <a href=\"https://dadmor.com/en/articles/payment-gateway-trust-symbol/\">payment gateways and trust symbols</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Preparation before you start</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Before talking to any vendor, prepare these items. A vendor who prices without asking is guessing."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "The exact name and version of your accounting software, and whether it runs on a server or on one office computer",
+            "The official written answer from the software&#x27;s support about an API, web service, or official plugin, naming your version",
+            "The full product list with unique codes and variants, in one tidy file",
+            "Approximate product count and daily order count, on a normal day and on a campaign day",
+            "Your special rules: partner pricing, multiple warehouses, stock reservation, minimum stock for display on the site",
+            "Your accountant&#x27;s view on how online sales documents, discounts, shipping, and returns should be recorded",
+            "Who owns the connection day to day, and who receives error notifications"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Do not underestimate the last item. The connection is built once but runs every day. With no owner, the first silent error continues for weeks."
+        },
+        {
+          "t": "p",
+          "html": "All of this is, in practice, the <a href=\"https://dadmor.com/en/articles/project-scope/\">project scope</a>: written and clear before work starts. Without it, every mid-project disagreement becomes an argument and extra cost."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-6\">The acceptance test with sample orders</h2>"
+        },
+        {
+          "t": "p",
+          "html": "This section is the heart of the article. Do not accept a connection on words. Accept it on sample orders. Run the test before final delivery and final payment, on whichever vendor you chose. Start on a test environment or a limited product set, and back up both systems before the final connection."
+        },
+        {
+          "t": "p",
+          "html": "The test scenario has five steps:"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "Normal purchase: place an ordinary order with successful payment. Check that the order appears in accounting with the same items, the same amount, and the same order number, and that stock went down.",
+            "Purchase with discount: place an order with a discount code and a shipping cost. Check that discount and shipping sit in accounting exactly where the accountant said, and that the final amount matches the site.",
+            "Cancellation: cancel a paid order. Check that the reversal document is recorded in accounting and the stock is released on the site.",
+            "Return: return one item. Check that after the return is recorded, both stock and the financial document are correctly reversed, and the refunded amount matches what was paid.",
+            "Temporary disconnect: cut the connection between site and accounting, place an order, then restore the connection. Check that the order is not lost, is not recorded twice, and that the error notified the connection owner."
+          ]
+        },
+        {
+          "t": "p",
+          "html": "After all five steps, reconcile both systems: order count, sales amount, stock of sample products, discount and shipping amounts. Any difference gets explained on the spot. Reconcile with your accountant present, because the accountant can say whether documents were recorded correctly."
+        },
+        {
+          "t": "p",
+          "html": "Write down the result: what happened at each step, where a difference appeared, and who fixed it. That record is your delivery document. If a vendor says accept first and test later, do not reverse the order."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Cost and time factors</h2>"
+        },
+        {
+          "t": "p",
+          "html": "We give no ready number, because cost depends on your situation. The cost and time factors are:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Whether an official connection route exists: ready plugin, documented API, or neither",
+            "How clean your product data is: unique codes already in place, or a product list to tidy first",
+            "Special rules: partner pricing, multiple warehouses, stock reservation, manual order approval",
+            "The return path: automatic cancellations and returns, or a manual process that stays",
+            "Software version: an update is required, or the current version works",
+            "A test environment, and your accountant&#x27;s time for the acceptance test"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Whichever of these is unclear, cost and time are unclear too. That is why the needs assessment form and the scope come first, and the number after. If you want a first picture of your project cost before talking to any vendor, start with the <a href=\"https://dadmor.com/en/tools/estimator/\">cost estimator tool</a>."
+        },
+        {
+          "t": "p",
+          "html": "Whichever factor is unclear, cost and time are unclear too. That is why the needs assessment form and scope come first, and the number after. For a first cost picture, start with the <a href=\"https://dadmor.com/en/tools/estimator/\">cost estimator tool</a>."
+        },
+        {
+          "t": "p",
+          "html": "Do not launch the connection mid-campaign. Let it run stable at normal volume first, then campaign."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+        },
+        {
+          "t": "p",
+          "html": "The sources below are written by software and connection service vendors, and were read to see the common methods and each package&#x27;s prerequisites. No vendor price or claim from them is presented as fact in this article."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Vendor source: <a href=\"https://softinoco.ir/blog/connect-website-to-accounting\">Connecting a website to accounting software, Softino</a>, read on 2026-12-21",
+            "Vendor source: <a href=\"https://sepidsystemtehran.com/sepidar-webservis\">Connecting an online shop to Sepidar and Dasht, Sepid System Tehran</a>, read on 2026-12-21",
+            "Vendor source: <a href=\"https://razsystem.com/ecommerce-accounting-software-integration/\">Connecting an online shop to accounting software, Raz System</a>, read on 2026-12-21"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<h2 class=\"art-h2\" id=\"sec-9\">Summary and next step</h2>"
+        },
+        {
+          "t": "p",
+          "html": "Connecting your online shop to accounting software means stock and price come from accounting, orders go back to accounting, and every kind of data has exactly one source of truth. The method is chosen by your software and selling rules. Financial and tax rules are decided by the accountant. Correct delivery is proven by the five sample-order test and reconciled numbers, not by promises."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Take the next step with a clear Scope"
+        },
+        {
+          "t": "p",
+          "html": "If you want to start this connection for your own shop, fill in the needs assessment form first, so your software name and version, order volume, and special rules are clear. Then the scope is written, and only then do cost and time mean anything."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Let us clarify the Scope first",
+              "href": "/en/tools/estimator/",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "App development service",
+              "href": "/en/services/app-development/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "container art-related",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "More articles"
+        },
+        {
+          "t": "cards",
+          "kind": "work",
+          "items": [
+            {
+              "title": "",
+              "href": "",
+              "html": "<a class=\"art-card\" href=\"/en/articles/online-shop-inventory-sync/\"><span class=\"art-card-media\"><img src=\"/covers/cover-online-shop-inventory-sync-card.webp\" alt=\"Article cover: a warehouse shelf with neat boxes and a shop phone\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and shop management</span><h3 class=\"art-card-title\">Online shop inventory management: how do you stop selling items that are out of stock?</h3><span class=\"art-card-excerpt\">The customer has paid, but the item is out of stock. This article explains how to keep stock for your website, direct messages and in-person sales in one place, so you neither lose sales nor have to apologise and refund the money.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/payment-gateway-trust-symbol/\"><span class=\"art-card-media\"><img src=\"/covers/cover-payment-card.webp\" alt=\"Article cover: a bank card with a green check beside a trust badge\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Payments and trust</span><h3 class=\"art-card-title\">Payment gateway and trust symbol: how to connect your shop to real money</h3><span class=\"art-card-excerpt\">As long as money moves by manual card transfers and screenshot receipts, every order is a chat and every payment is a worry. This article walks through getting a payment gateway and the trust symbol, step by step, and what your site must have ready first.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container art-section art-faq faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Frequently asked questions"
+        },
+        {
+          "t": "raw",
+          "tag": "div",
+          "class": "",
+          "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What if our accounting software has no API</h3><p>First get the official written answer from the software&#x27;s support, because sometimes an API exists but is not active in your version or purchase level. If there really is no official route, the intermediate file is the practical option, with a set interval and a named owner. Do not choose direct database access without coordinating with the software&#x27;s support.</p></div><div class=\"art-faq-item\"><h3>Does site stock update in real time or with a delay</h3><p>It depends on the method. With an API it can be near real-time. With an intermediate file it depends on the interval between file runs. The right question is how much delay your business can accept. For slow-selling products, a delay of hours is no issue. For fast-selling products, that same delay means selling items that are already gone.</p></div><div class=\"art-faq-item\"><h3>Should a site order be recorded as a proforma or a final invoice</h3><p>That is your accountant&#x27;s decision, not the programmer&#x27;s and not the plugin vendor&#x27;s. It depends on how you work, when goods ship, and your tax rules. Have the accountant answer before the build, and check that answer in the acceptance test.</p></div><div class=\"art-faq-item\"><h3>Will a repeat customer be created twice in accounting</h3><p>Yes, if you have no customer matching rule. The usual rule is that a customer is identified by one fixed identifier, such as a mobile number, and the second order from that customer attaches to the same record. Write this rule into the scope and test it in the acceptance test with a repeat customer.</p></div><div class=\"art-faq-item\"><h3>How do we know the connection was delivered correctly</h3><p>From the acceptance test. Run the five sample orders in this article, reconcile the numbers in both systems with your accountant, and write down the result. If all five steps pass and the disconnect error was seen and notified, the connection is ready to accept. If the steps are half done, the delivery is half done.</p></div></div>"
+        }
+      ]
+    }
+  ],
+  "canonical": "https://dadmor.com/en/articles/connect-online-shop-accounting-software/",
+  "description": "Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.",
+  "hero": null,
+  "hreflang": {
+    "en": "https://dadmor.com/en/articles/connect-online-shop-accounting-software/",
+    "fa": "https://dadmor.com/articles/connect-online-shop-accounting-software/",
+    "x-default": "https://dadmor.com/articles/connect-online-shop-accounting-software/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Connecting Your Online Shop to Accounting Software: Where to Start",
+      "image": "https://dadmor.com/covers/cover-connect-online-shop-accounting-software.png",
+      "description": "Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.",
+      "author": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "url": "https://dadmor.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dadmor",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+        }
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://dadmor.com/en/articles/connect-online-shop-accounting-software/",
+      "citation": [
+        "https://softinoco.ir/blog/connect-website-to-accounting",
+        "https://sepidsystemtehran.com/sepidar-webservis",
+        "https://razsystem.com/ecommerce-accounting-software-integration/"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What if our accounting software has no API",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First get the official written answer from the software's support, because sometimes an API exists but is not active in your version or purchase level. If there really is no official route, the intermediate file is the practical option, with a set interval and a named owner. Do not choose direct database access without coordinating with the software's support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does site stock update in real time or with a delay",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the method. With an API it can be near real-time. With an intermediate file it depends on the interval between file runs. The right question is how much delay your business can accept. For slow-selling products, a delay of hours is no issue. For fast-selling products, that same delay means selling items that are already gone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should a site order be recorded as a proforma or a final invoice",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is your accountant's decision, not the programmer's and not the plugin vendor's. It depends on how you work, when goods ship, and your tax rules. Have the accountant answer before the build, and check that answer in the acceptance test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a repeat customer be created twice in accounting",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you have no customer matching rule. The usual rule is that a customer is identified by one fixed identifier, such as a mobile number, and the second order from that customer attaches to the same record. Write this rule into the scope and test it in the acceptance test with a repeat customer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we know the connection was delivered correctly",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From the acceptance test. Run the five sample orders in this article, reconcile the numbers in both systems with your accountant, and write down the result. If all five steps pass and the disconnect error was seen and notified, the connection is ready to accept. If the steps are half done, the delivery is half done."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dadmor.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://dadmor.com/en/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Connecting Your Online Shop to Accounting Software: Where to Start",
+          "item": "https://dadmor.com/en/articles/connect-online-shop-accounting-software/"
+        }
+      ]
+    }
+  ],
+  "lang": "en",
+  "og": {
+    "description": "Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.",
+    "image": "https://dadmor.com/covers/cover-connect-online-shop-accounting-software.png",
+    "image:height": "630",
+    "image:width": "1200",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR",
+    "site_name": "dadmor",
+    "title": "Connecting Your Online Shop to Accounting Software: Where to Start",
+    "type": "article",
+    "url": "https://dadmor.com/en/articles/connect-online-shop-accounting-software/"
+  },
+  "path": "en/articles/connect-online-shop-accounting-software/index.html",
+  "title": "Connecting Your Online Shop to Accounting Software: Where to Start"
+}
