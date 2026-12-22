@@ -130,6 +130,25 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "کدام سایت را می خواهید؟"
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/services/website-building/online-shop/\">طراحی سایت فروشگاهی</a>: برای آنلاین شاپ و فروشگاه اینترنتی، با درگاه پرداخت، پنل سفارش و اتصال به ترب."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/services/website-building/corporate/\">طراحی سایت شرکتی</a>: برای شرکت و کسب و کار خدماتی، با معرفی روشن، صفحه جدا برای هر خدمت و فرم تماس."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "مسئله"
         },
         {

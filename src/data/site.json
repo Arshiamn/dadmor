@@ -1434,6 +1434,34 @@
       "title": "Connecting Your Online Shop to Accounting Software: Where to Start",
       "blocks": 18,
       "hero": false
+    },
+    {
+      "path": "services/website-building/online-shop/index.html",
+      "lang": "fa",
+      "title": "طراحی سایت فروشگاهی با درگاه پرداخت و اتصال ترب | dadmor",
+      "blocks": 9,
+      "hero": false
+    },
+    {
+      "path": "services/website-building/corporate/index.html",
+      "lang": "fa",
+      "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
+      "blocks": 9,
+      "hero": false
+    },
+    {
+      "path": "en/services/website-building/online-shop/index.html",
+      "lang": "en",
+      "title": "Ecommerce website design with payments and order panel | dadmor",
+      "blocks": 9,
+      "hero": false
+    },
+    {
+      "path": "en/services/website-building/corporate/index.html",
+      "lang": "en",
+      "title": "Corporate website design with clear services and contact | dadmor",
+      "blocks": 9,
+      "hero": false
     }
   ],
   "chrome": {

@@ -1,0 +1,355 @@
+{
+  "path": "en/services/website-building/online-shop/index.html",
+  "lang": "en",
+  "title": "Ecommerce website design with payments and order panel | dadmor",
+  "description": "Ecommerce website design for online shops: payment gateway, order panel, stock management and Torob integration, with a written scope and fixed price.",
+  "canonical": "https://dadmor.com/en/services/website-building/online-shop/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/online-shop/",
+    "en": "https://dadmor.com/en/services/website-building/online-shop/",
+    "x-default": "https://dadmor.com/services/website-building/online-shop/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Ecommerce website design with payments and order panel | dadmor",
+    "description": "Ecommerce website design for online shops: payment gateway, order panel, stock management and Torob integration, with a written scope and fixed price.",
+    "url": "https://dadmor.com/en/services/website-building/online-shop/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Ecommerce website design",
+        "description": "Ecommerce website design for online shops: payment gateway, order panel, stock management and Torob integration, with a written scope and fixed price.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/en/services/website-building/online-shop/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does an ecommerce website cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A fixed number without knowing product count, features and integrations is a guess. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you connect the shop to Torob?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Torob integration is included in the written scope and tested."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add products myself after handover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The panel and handover documentation exist for that, with 3 months of free support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you guarantee first place on Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/services/\">Services</a></li><li><a href=\"/en/services/website-building/\">Website building</a></li><li aria-current=\"page\">Ecommerce website</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>Ecommerce website design</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "For online shops: products, payment, orders and tracking in one clear path. Customers buy on their own and you see everything in the order panel, not in scattered direct messages."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Benefits"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Sales without lost orders: orders, payments and shipping status are recorded in the panel.",
+            "Trust for buyers: a payment gateway and clear policy and returns pages reduce purchase hesitation.",
+            "Visibility on Torob: your products reach buyers who intend to buy right now."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Features"
+        },
+        {
+          "t": "p",
+          "html": "Final items are settled in the written scope so there are no surprises mid-project."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Online payment gateway with clear receipts and order status.",
+            "Torob integration with product and price sync, no repeated manual entry.",
+            "Order panel: view orders, change status and track shipping in one place.",
+            "Products and stock: categories, variants, inventory and low-stock alerts.",
+            "Mobile-first checkout, because most buyers arrive on phones."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Process"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: we settle the goal, customers, pages and required features together.",
+            "Written scope: deliverables, timeline, fixed price and exclusions are put in writing.",
+            "Build, test and handover: tested on mobile and desktop, delivered with documentation and 3 months of free support."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Work"
+        },
+        {
+          "t": "p",
+          "html": "Our real work is published on the <a href=\"/en/work/\">work page</a>. For a company site, see <a href=\"/en/services/website-building/corporate/\">corporate website design</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Ecommerce website price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">Price is given after the written scope, not by guessing. It depends on pages, features and ready content. Installment payment is available and its terms are written into the scope. Domain and accounts stay in your name.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Start your project with a clear Brief"
+        },
+        {
+          "t": "p",
+          "html": "Send a few lines about your business. We settle the scope first, then give a fixed price."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Estimate the scope for an online shop",
+              "href": "/en/tools/estimator/?service=website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact dadmor",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Ecommerce website questions"
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "How much does an ecommerce website cost?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "A fixed number without knowing product count, features and integrations is a guess. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Do you connect the shop to Torob?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. Torob integration is included in the written scope and tested."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Can I add products myself after handover?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. The panel and handover documentation exist for that, with 3 months of free support."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Do you guarantee first place on Google?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

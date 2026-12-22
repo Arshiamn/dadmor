@@ -1,0 +1,355 @@
+{
+  "path": "en/services/website-building/corporate/index.html",
+  "lang": "en",
+  "title": "Corporate website design with clear services and contact | dadmor",
+  "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+  "canonical": "https://dadmor.com/en/services/website-building/corporate/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/corporate/",
+    "en": "https://dadmor.com/en/services/website-building/corporate/",
+    "x-default": "https://dadmor.com/services/website-building/corporate/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Corporate website design with clear services and contact | dadmor",
+    "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+    "url": "https://dadmor.com/en/services/website-building/corporate/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Corporate website design",
+        "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/en/services/website-building/corporate/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does a corporate website cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who prepares the company text and photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The substance comes from your company; we structure and edit it. The Brief settles what is ready."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you redesign our current site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We first check what can be kept and write the result into the scope."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you guarantee first place on Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/services/\">Services</a></li><li><a href=\"/en/services/website-building/\">Website building</a></li><li aria-current=\"page\">Corporate website</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>Corporate website design</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "For companies and service businesses: a clear introduction, understandable services, real work and a short contact path. Customers get answers to their main questions before they call."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Benefits"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Trust before contact: a clear company introduction reduces a new customer’s hesitation.",
+            "Findable services: each service has its own page so customers and Google can find it.",
+            "Frictionless contact: the consultation form and contact details are reachable on every page."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Features"
+        },
+        {
+          "t": "p",
+          "html": "Final items are settled in the written scope so there are no surprises mid-project."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Company introduction: about you and what sets you apart, without clichés.",
+            "Service pages: a separate page per service with explanation, process and its own FAQ.",
+            "Work and clients: real examples with live links, only with client permission.",
+            "Contact and consultation form: requests go straight to your email.",
+            "Light, fast pages on mobile, ready for Google indexing."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Process"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: we settle the goal, customers, pages and ready content together.",
+            "Written scope: deliverables, timeline, fixed price and exclusions are put in writing.",
+            "Build, test and handover: tested on mobile and desktop, delivered with documentation and 3 months of free support."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Work"
+        },
+        {
+          "t": "p",
+          "html": "Our real work is published on the <a href=\"/en/work/\">work page</a>. For an online shop, see <a href=\"/en/services/website-building/online-shop/\">ecommerce website design</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Corporate website price"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">Price is given after the written scope, not by guessing. It depends on pages, services and ready content. Installment payment is available and its terms are written into the scope. Domain and accounts stay in your name.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Start your project with a clear Brief"
+        },
+        {
+          "t": "p",
+          "html": "Send a few lines about your business. We settle the scope first, then give a fixed price."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Estimate the scope for a corporate site",
+              "href": "/en/tools/estimator/?service=website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact dadmor",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Corporate website questions"
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "How much does a corporate website cost?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Who prepares the company text and photos?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "The substance comes from your company; we structure and edit it. The Brief settles what is ready."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Do you redesign our current site?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. We first check what can be kept and write the result into the scope."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Do you guarantee first place on Google?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
