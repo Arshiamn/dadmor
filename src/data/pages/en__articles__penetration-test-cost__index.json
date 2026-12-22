@@ -1,0 +1,563 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Penetration Test Cost: What Your Quote Actually Buys</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Penetration Test Cost: What Your Quote Actually Buys</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>22 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-penetration-test-cost-card.webp\" alt=\"Article cover: clay lighthouse with soft light over three parcels and a stone path to its door\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Automated scan versus manual test</a></li><li><a href=\"#sec-2\">Penetration test cost at three levels of test scope</a></li><li><a href=\"#sec-3\">What drives the cost up and down</a></li><li><a href=\"#sec-4\">What to prepare before the test</a></li><li><a href=\"#sec-5\">What a good report delivers</a></li><li><a href=\"#sec-6\">How to compare two proposals</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Penetration test cost is made by the test scope, not by the package name. An automated scan shows known signs and misses business logic flaws in selling. A manual test of the purchase path and the panel proves weaknesses with a real account for every role and delivers evidence. A retest shows whether the fix actually worked. Before comparing numbers, fill in the comparison table, prepare written authorization and a test account for every role, and ask every vendor to write down what is outside the test scope. The cheapest package is usually an automated scan only, and no test promises complete security.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Penetration test cost starts with test scope, not with a number. An automated scan gives you a list of warnings. A manual test of the shop purchase path and the admin panel means a specialist logs in with test accounts and tries to do the things that should not be possible. A retest means the same findings are checked again after your team fixes them. The cheapest package is usually an automated scan only. No test runs without written authorization from the owner, and no test promises complete security."
+    },
+    {
+     "t": "p",
+     "html": "This article is about cost, test scope and deliverables. The companion article &quot;What Is a Penetration Test and When Do You Need One&quot;, slug penetration-test-explained, answers a different question: what a penetration test is and when it is needed. Here you already know you need one and want to compare two proposals. We do not copy a market price table or publish dadmor prices. We open up three levels of test scope, their deliverables, and a blank vendor table."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Automated scan versus manual test</h2>"
+    },
+    {
+     "t": "p",
+     "html": "An automated scan means a tool looks at your site from the outside and matches known signs against a database of known weaknesses: an old plugin version, a wrong security header, an expired certificate or a predictable login page. The output is a warning list with page addresses and a tool suggested risk level. Before ordering anything, you can also run an initial self check: <a href=\"https://dadmor.com/en/tools/security-check/\">website security self check</a>"
+    },
+    {
+     "t": "p",
+     "html": "But a scan does not understand your business logic. The tool does not know that customer A must not see the order of customer B, that a discount code was meant to work only once, or that a shopper must not be able to change the cart total at payment time. Those weaknesses live in your custom code and your sales rules, not in a plugin version. A scan also produces false warnings that cannot be used in practice. Without a manual review, you cannot tell which row matters."
+    },
+    {
+     "t": "p",
+     "html": "A manual test means a specialist, with your written authorization and a test account for each role, logs in and tries the real paths: registration, login, password recovery, cart, payment, order view, profile editing, file upload and the main panel tasks. The specialist proves the weakness: logged in as the first customer, they try to view the second customer order, or with a seller role they try to reach the admin area. Every finding comes with evidence. Manual testing takes human time, and that time is the cost. Every extra role, path and subdomain means more hours."
+    },
+    {
+     "t": "p",
+     "html": "The right question is not which one is better. The right question is what you are buying and what you are not buying. A scan sees known signs and misses business logic flaws in selling. A manual test proves weaknesses on real paths and does not see anything outside the test scope. A proposal that carries only a number, without saying what is inside the test scope, cannot be compared with any other proposal."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Penetration test cost at three levels of test scope</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Every proposal should make clear which level it is close to and what exactly it delivers. These levels are not one company package names."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level one: automated scan</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A tool runs against the main domain and perhaps a few named subdomains. The input is small: the site address and written authorization. The concrete deliverables of this level are:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "A scan report with the warning list, the address of each warning and the risk level suggested by the tool",
+      "Old versions and known wrong settings, named one by one",
+      "A short summary of the most important warnings, if the proposal says so in writing"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "At this level nobody logs in as a customer and walks the purchase path, access control between roles is not proven, and false warnings are not separated from real ones, unless a manual review of warnings is written into the proposal. Assume the cheapest number is this level and ask the vendor to show the opposite in writing. A scan is a start, not a complete penetration test."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level two: manual test of the purchase path and the panel</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A specialist logs in with a test account for each role and manually tries the paths that money and customer data pass through. The test scope must name the paths: registration and login, password recovery, cart and payment, order view and edit, profile, file upload and the main parts of the admin panel. The concrete deliverables of this level are:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "An executive summary for the business owner, without extra jargon",
+      "Every finding with evidence: where it was seen, with which role, and what access an attacker needs",
+      "The risk level of every finding and its effect on customer data or order money",
+      "Fix guidance for the technical team, clear enough that a developer knows where to start",
+      "A list of the parts that were not tested, with the reason"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Here you know which weakness is proven, which is only a sign, and which part was never looked at. On customer data, see also: <a href=\"https://dadmor.com/en/articles/site-security-customer-data/\">how customer data stays safe on your website</a>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level three: manual test with retest after fixes</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level three is the manual test of level two with one added step that often disappears from proposals: after your team fixes the findings, the specialist comes back and tries the same findings again. The added deliverables are:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "A retest result for every finding: fixed, partly fixed or still open",
+      "Fresh evidence for findings that are still open",
+      "An updated executive summary with the final status of every finding",
+      "A retest deadline, for example a set number of days after the first report"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Without a retest you do not know whether the problem is really closed. Incomplete fixes are common. If the budget is tight, shrink the test scope and keep the retest. The proposal should state how many findings the retest covers, until what date it is valid, and how a second check of a still open finding is charged."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What drives the cost up and down</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Most of the price difference comes from these drivers, not from the company name."
+    },
+    {
+     "t": "p",
+     "html": "<strong>User roles.</strong> A site with one simple customer role is not the same job as a site with customer, seller, support and admin roles. Every role means a test account, paths and access control questions."
+    },
+    {
+     "t": "p",
+     "html": "<strong>APIs.</strong> If your site has an API for a mobile app or for accounting and inventory software, that API is a separate door to the same data. A test that only walks the website pages does not see the API door. The test scope must say whether the API is inside the work and which of its paths are tested."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Payment and orders.</strong> Payment, discount codes, shipping cost calculation, refunds and order status changes are the places where a logic flaw turns directly into money. Installment sales, an internal wallet and loyalty points each add a new rule and new test time."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Subdomains.</strong> The seller panel, the blog, a staging copy and an advertising landing page can each live on a separate subdomain. Every subdomain is either inside the test scope or outside it. The phrase &quot;the whole site&quot; without a list of addresses means nothing is actually defined."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Sensitive data.</strong> A simple brochure site and a site that stores names, mobile numbers, addresses, order history and uploaded customer documents do not carry the same risk level. Data sensitivity changes both the depth of the test and the strictness of the report. If health data, identity documents or financial information are involved, say so at the start so the test scope is drawn correctly."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to prepare before the test</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Four things are needed."
+    },
+    {
+     "t": "p",
+     "html": "First, written authorization from the owner. No test runs without written authorization from the site owner. The authorization names the domains and subdomains inside the test scope, the allowed test window, the forbidden methods and the responsible person on your side. Testing another site without permission is not authorized work."
+    },
+    {
+     "t": "p",
+     "html": "Second, a test account for every role. Create separate accounts for customer, seller, support and admin, and keep real customer data off them. You also need a test product and a test payment or test order."
+    },
+    {
+     "t": "p",
+     "html": "Third, an allowed test window. Decide whether testing happens in working hours or outside them, which days are forbidden, for example a sales festival day, and what the request rate limit is. If you have a staging copy of the site, choose whether the test runs there or on the live site, and write the choice into the test scope."
+    },
+    {
+     "t": "p",
+     "html": "Fourth, an emergency contact. One person on your team stays reachable and can stop the work. This name and number belong in the authorization document."
+    },
+    {
+     "t": "p",
+     "html": "Will the test take the site down? A well designed test is not meant to, but nobody can promise zero disruption. A heavy scan can pressure weak hosting and repeated login attempts can lock a test account. The allowed window, request limit, test accounts and emergency contact lower the risk and stop the work fast if needed. A vendor who promises complete security after the test is promising something not in their hands. If you already see signs of a hack, look at that situation separately first: <a href=\"https://dadmor.com/en/articles/how-to-know-site-hacked/\">how to know if your site has been hacked</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">What a good report delivers</h2>"
+    },
+    {
+     "t": "p",
+     "html": "The report is the product and has five parts."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Executive summary.</strong> One or two pages: what was tested, the key findings, their risk, and the order of next steps."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Finding with evidence.</strong> Every finding says where it was seen, with which role, what access an attacker needs and what the evidence is: a screenshot, a recorded request and response, or the steps to repeat it, without spreading real customer data through the report. A finding without evidence is a claim."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Risk level.</strong> Every finding carries a risk level and its reason: data at risk, ease of access, and effect on orders and trust."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Fix guidance.</strong> The technical team must know where the fix starts: access control on the server side, input validation, limits on uploaded file types, or closing an API path. The guidance does not need to be ready code, but a developer should not have to guess."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Retest result.</strong> At level three, the final status of every finding after the fix is updated in the report. If there is no retest, the report says in plain words that the fixes were not checked again. That one sentence prevents a large misunderstanding."
+    },
+    {
+     "t": "p",
+     "html": "The report also states the performed test scope and the parts not tested."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">How to compare two proposals</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Look at the final number last. First fill in the table below for every vendor. An empty cell is your next question, and until it is filled the comparison is not complete."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<table><thead><tr><th>Question</th><th>Vendor one</th><th>Vendor two</th></tr></thead><tbody><tr><td>Level of work: scan, manual test, or manual test with retest</td><td></td><td></td></tr><tr><td>Addresses and subdomains inside the test scope</td><td></td><td></td></tr><tr><td>Roles tested with a test account</td><td></td><td></td></tr><tr><td>Purchase path and payment inside the work or not</td><td></td><td></td></tr><tr><td>API inside the work or not, and which paths</td><td></td><td></td></tr><tr><td>Scan warnings reviewed by hand or not</td><td></td><td></td></tr><tr><td>Report deliverables: executive summary, evidence, risk level, fix guidance</td><td></td><td></td></tr><tr><td>Retest included or charged separately, valid until when</td><td></td><td></td></tr><tr><td>Test window and request rate limit</td><td></td><td></td></tr><tr><td>Written authorization and test scope document signed before the start or not</td><td></td><td></td></tr><tr><td>What is explicitly outside the test scope</td><td></td><td></td></tr><tr><td>Report delivery time and a session to walk through it</td><td></td><td></td></tr><tr><td>Final number and payment terms</td><td></td><td></td></tr></tbody></table>"
+    },
+    {
+     "t": "p",
+     "html": "Three warning signs: a promise of complete security, a start without written authorization and a test scope document, and a number where you cannot tell scan from manual test. A good proposal may cost more, but its lines are clear."
+    },
+    {
+     "t": "p",
+     "html": "Keep your needs assessment sheet and send the same text to every vendor: <a href=\"https://dadmor.com/en/tools/estimator/\">project estimator</a> The dadmor penetration testing service is here: <a href=\"https://dadmor.com/en/services/penetration-testing/\">penetration testing service</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-7\">Sources</h2>"
+    },
+    {
+     "t": "p",
+     "html": "These two vendor sources were read on 22 December 2026 and were used to check the scan versus manual test distinction and the cost drivers. Their numbers are not quoted here, because their test scope and their market are not your site."
+    },
+    {
+     "t": "list",
+     "items": [
+      "WZ-IT, penetration test cost guide, read on 22 December 2026: <a href=\"https://wz-it.com/en/knowledge/security/penetration-test-cost/\">https://wz-it.com/en/knowledge/security/penetration-test-cost/</a>",
+      "MrElectro Iran, WordPress penetration testing guide, read on 22 December 2026: <a href=\"https://mrelectroiran.ir/blog/wordpress-penetration-testing\">https://mrelectroiran.ir/blog/wordpress-penetration-testing</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "To define the test scope for your own site, first build your needs assessment sheet with the estimator, so your request to every vendor is the same text. Then use that sheet as the basis for comparing proposals."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Penetration testing service",
+       "href": "/en/services/penetration-testing/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/site-security-customer-data/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How does customer data stay safe on your website?</h3><span class=\"art-card-excerpt\">Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/how-to-know-site-hacked/\"><span class=\"art-card-media\"><img src=\"/covers/cover-how-to-know-site-hacked-card.webp\" alt=\"Article cover: a small shop with a half-open door, a broken padlock and footprints\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How do I know if my site has been hacked? The signs and the first steps</h3><span class=\"art-card-excerpt\">Is your site behaving strangely? Traffic is up but sales are not, unfamiliar pages appear, or Google shows a warning? This article lists the signs of a hacked site and the first things to do that same day.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/admin-password-two-factor/\"><span class=\"art-card-media\"><img src=\"/covers/cover-admin-password-two-factor-card.webp\" alt=\"Article cover: a big padlock beside a laptop and a phone\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Shop security</span><h3 class=\"art-card-title\">How Do I Keep My Website Admin Password Safe? Two-Factor Authentication for Shop Owners</h3><span class=\"art-card-excerpt\">Most break-ins at small shops start with a simple or reused password, not a complex attack. This article explains how to choose your admin panel password, turn on two-factor authentication, and keep employee and builder access separate.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is the cheapest penetration test package, usually?</h3><p>Usually it is an automated scan: a tool looks at the site and returns a warning list. Nobody logs in as a customer, walks the purchase path, or proves access control between roles. A scan is not a bad start, but comparing it with a manual test means comparing two different products.</p></div><div class=\"art-faq-item\"><h3>Will a penetration test take my site down?</h3><p>A well designed test is not meant to take your site down, but a promise of zero disruption is not honest. A heavy scan pressures weak hosting and repeated login attempts can lock an account. The allowed test window, the request limit, test accounts and the emergency contact lower the risk, and if a disruption happens the work stops at once.</p></div><div class=\"art-faq-item\"><h3>Can the test start without written authorization?</h3><p>No. No test runs without written authorization from the owner. The authorization defines the domains and subdomains inside the test scope, the test window, the forbidden methods and the responsible person on your side. If part of the site belongs to another company, permission for that part must be clear too.</p></div><div class=\"art-faq-item\"><h3>Why does the retest matter, and what happens without it?</h3><p>A retest means that after the fix, the same findings are tried again and the result of each one is updated in the report. Without it you only know where the problem was, not whether it is really closed. Incomplete fixes are common: one path closes and a second path leaves the same access open.</p></div><div class=\"art-faq-item\"><h3>After the test, can we say the site is completely secure?</h3><p>No. No test promises complete security. A test finds the weaknesses inside the test scope at the time of the test. The site changes, a new plugin arrives and a new sales rule is built, so the security picture changes too. An honest report says what was tested, what was found and what was not tested.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/penetration-test-cost/",
+ "description": "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/penetration-test-cost/",
+  "fa": "https://dadmor.com/articles/penetration-test-cost/",
+  "x-default": "https://dadmor.com/articles/penetration-test-cost/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Penetration Test Cost: What Your Quote Actually Buys",
+   "image": "https://dadmor.com/covers/cover-penetration-test-cost.png",
+   "description": "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/penetration-test-cost/",
+   "citation": [
+    "https://wz-it.com/en/knowledge/security/penetration-test-cost/",
+    "https://mrelectroiran.ir/blog/wordpress-penetration-testing"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the cheapest penetration test package, usually?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually it is an automated scan: a tool looks at the site and returns a warning list. Nobody logs in as a customer, walks the purchase path, or proves access control between roles. A scan is not a bad start, but comparing it with a manual test means comparing two different products."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will a penetration test take my site down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A well designed test is not meant to take your site down, but a promise of zero disruption is not honest. A heavy scan pressures weak hosting and repeated login attempts can lock an account. The allowed test window, the request limit, test accounts and the emergency contact lower the risk, and if a disruption happens the work stops at once."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the test start without written authorization?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No test runs without written authorization from the owner. The authorization defines the domains and subdomains inside the test scope, the test window, the forbidden methods and the responsible person on your side. If part of the site belongs to another company, permission for that part must be clear too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does the retest matter, and what happens without it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A retest means that after the fix, the same findings are tried again and the result of each one is updated in the report. Without it you only know where the problem was, not whether it is really closed. Incomplete fixes are common: one path closes and a second path leaves the same access open."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "After the test, can we say the site is completely secure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No test promises complete security. A test finds the weaknesses inside the test scope at the time of the test. The site changes, a new plugin arrives and a new sales rule is built, so the security picture changes too. An honest report says what was tested, what was found and what was not tested."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Penetration Test Cost: What Your Quote Actually Buys",
+     "item": "https://dadmor.com/en/articles/penetration-test-cost/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
+  "image": "https://dadmor.com/covers/cover-penetration-test-cost.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Penetration Test Cost: What Your Quote Actually Buys",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/penetration-test-cost/"
+ },
+ "path": "en/articles/penetration-test-cost/index.html",
+ "title": "Penetration Test Cost: What Your Quote Actually Buys"
+}
