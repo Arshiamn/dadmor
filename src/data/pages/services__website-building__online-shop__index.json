@@ -1,0 +1,389 @@
+{
+  "path": "services/website-building/online-shop/index.html",
+  "lang": "fa",
+  "title": "طراحی سایت فروشگاهی با درگاه پرداخت و اتصال ترب | dadmor",
+  "description": "طراحی سایت فروشگاهی برای آنلاین شاپ و فروشگاه اینترنتی: درگاه پرداخت، پنل سفارش، موجودی کالا و اتصال به ترب، با محدوده کار مکتوب و قیمت ثابت.",
+  "canonical": "https://dadmor.com/services/website-building/online-shop/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/online-shop/",
+    "en": "https://dadmor.com/en/services/website-building/online-shop/",
+    "x-default": "https://dadmor.com/services/website-building/online-shop/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "طراحی سایت فروشگاهی با درگاه پرداخت و اتصال ترب | dadmor",
+    "description": "طراحی سایت فروشگاهی برای آنلاین شاپ و فروشگاه اینترنتی: درگاه پرداخت، پنل سفارش، موجودی کالا و اتصال به ترب، با محدوده کار مکتوب و قیمت ثابت.",
+    "url": "https://dadmor.com/services/website-building/online-shop/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "طراحی سایت فروشگاهی",
+        "description": "طراحی سایت فروشگاهی برای آنلاین شاپ و فروشگاه اینترنتی: درگاه پرداخت، پنل سفارش، موجودی کالا و اتصال به ترب، با محدوده کار مکتوب و قیمت ثابت.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/services/website-building/online-shop/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "قیمت طراحی سایت فروشگاهی چقدر است؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "عدد ثابت بدون دانستن تعداد محصول، امکان ها و اتصال ها حدس است. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود و پرداخت اقساطی هم با توافق مکتوب ممکن است."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "اتصال به ترب هم انجام می دهید؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. اتصال فروشگاه به ترب جزو امکان هایی است که در محدوده کار می آید و تست می شود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "برای آنلاین شاپ اینستاگرام هم مناسب است؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. محصول ها و مسیر خرید از دایرکت به سایت منتقل می شود تا سفارش گم نشود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "بعد از تحویل خودم محصول اضافه می کنم؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. پنل و مستند تحویل برای همین است و سه ماه پشتیبانی رایگان هم دارید."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "رتبه اول گوگل را تضمین می کنید؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li aria-current=\"page\">طراحی سایت فروشگاهی</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>طراحی سایت فروشگاهی</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "برای آنلاین شاپ و فروشگاه اینترنتی: محصول، پرداخت، سفارش و پیگیری در یک مسیر روشن. مشتری خودش خرید می کند و شما در پنل سفارش همه چیز را می بینید، نه در پیام های پراکنده دایرکت."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "مزیت ها"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "فروش بدون گم شدن سفارش: سفارش، پرداخت و وضعیت ارسال در پنل ثبت می شود.",
+            "اعتماد برای خریدار: درگاه پرداخت و صفحه های روشن قوانین و بازگشت کالا تردید خرید را کم می کند.",
+            "دیده شدن در ترب: محصول هایتان جلوی خریداری می رود که همان لحظه قصد خرید دارد."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "امکان ها"
+        },
+        {
+          "t": "p",
+          "html": "موارد نهایی در محدوده کار مکتوب روشن می شود تا وسط پروژه غافلگیری نباشد. برای شروع فروش آنلاین، مقاله <a href=\"/articles/start-online-shop/\">شروع فروش آنلاین</a> و برای جزئیات ترب، مقاله <a href=\"/articles/connect-shop-to-torob/\">اتصال سایت به ترب</a> را ببینید."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "درگاه پرداخت آنلاین با رسید و وضعیت سفارش روشن برای خریدار و فروشنده.",
+            "اتصال به ترب و همگام سازی محصول و قیمت، بدون وارد کردن دستی تکراری.",
+            "پنل سفارش: مشاهده سفارش ها، تغییر وضعیت و پیگیری ارسال از یک پنل ساده.",
+            "محصول و موجودی: دسته بندی، تنوع محصول، موجودی انبار و هشدار اتمام کالا.",
+            "مسیر خرید موبایل اول، چون بیشتر خریدارها با موبایل می آیند."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "فرایند کار"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: هدف، مشتری، صفحه ها و امکان های لازم را با هم روشن می کنیم.",
+            "محدوده کار مکتوب: خروجی، زمان، قیمت ثابت و چیزهایی که جزو پروژه نیست کتبی می شود.",
+            "ساخت، تست و تحویل: سایت روی موبایل و دسکتاپ تست می شود و با مستند تحویل داده می شود. سه ماه پشتیبانی رایگان هم دارید."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "p",
+          "html": "نمونه کارهای واقعی ما در صفحه <a href=\"/work/\">نمونه کار</a> منتشر است. اگر سایت شرکتی می خواهید، صفحه <a href=\"/services/website-building/corporate/\">طراحی سایت شرکتی</a> را ببینید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "قیمت طراحی سایت فروشگاهی"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">قیمت بعد از محدوده مکتوب اعلام می شود، نه با حدس. عدد نهایی به صفحه ها، امکان ها و محتوای آماده بستگی دارد. پرداخت اقساطی ممکن است و شرایطش در همان محدوده کار نوشته می شود. دامنه و حساب ها به نام خودتان است.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "پروژه تان را با یک Brief روشن شروع کنید"
+        },
+        {
+          "t": "p",
+          "html": "چند خط درباره کسب و کارتان بفرستید. اول محدوده کار را روشن می کنیم، بعد قیمت ثابت می دهیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد محدوده کار برای سایت فروشگاهی",
+              "href": "/tools/estimator/?service=website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس با دادمور",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "پرسش های طراحی سایت فروشگاهی"
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "قیمت طراحی سایت فروشگاهی چقدر است؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "عدد ثابت بدون دانستن تعداد محصول، امکان ها و اتصال ها حدس است. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود و پرداخت اقساطی هم با توافق مکتوب ممکن است."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "اتصال به ترب هم انجام می دهید؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. اتصال فروشگاه به ترب جزو امکان هایی است که در محدوده کار می آید و تست می شود."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "برای آنلاین شاپ اینستاگرام هم مناسب است؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. محصول ها و مسیر خرید از دایرکت به سایت منتقل می شود تا سفارش گم نشود."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "بعد از تحویل خودم محصول اضافه می کنم؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. پنل و مستند تحویل برای همین است و سه ماه پشتیبانی رایگان هم دارید."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "رتبه اول گوگل را تضمین می کنید؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

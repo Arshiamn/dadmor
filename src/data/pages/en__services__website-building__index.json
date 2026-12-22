@@ -130,6 +130,25 @@
         {
           "t": "heading",
           "level": 2,
+          "html": "Which website do you need?"
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/en/services/website-building/online-shop/\">Ecommerce website design</a>: for online shops, with payment gateway, order panel and Torob integration."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/en/services/website-building/corporate/\">Corporate website design</a>: for companies and service businesses, with a clear introduction, a page per service and a contact form."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
           "html": "Problem"
         },
         {

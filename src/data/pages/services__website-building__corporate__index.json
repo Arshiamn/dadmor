@@ -1,0 +1,389 @@
+{
+  "path": "services/website-building/corporate/index.html",
+  "lang": "fa",
+  "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
+  "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+  "canonical": "https://dadmor.com/services/website-building/corporate/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/corporate/",
+    "en": "https://dadmor.com/en/services/website-building/corporate/",
+    "x-default": "https://dadmor.com/services/website-building/corporate/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
+    "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+    "url": "https://dadmor.com/services/website-building/corporate/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "طراحی سایت شرکتی",
+        "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/services/website-building/corporate/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "قیمت طراحی سایت شرکتی چقدر است؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "به تعداد صفحه ها، خدمات و محتوای آماده بستگی دارد. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود و پرداخت اقساطی هم با توافق مکتوب ممکن است."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "متن و عکس شرکت را چه کسی آماده می کند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "اصل مطلب از خود شرکت می آید، ما ساختار و ویرایشش می کنیم. در Brief مشخص می شود چه چیزی آماده است."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "سایت فعلی مان را بازطراحی می کنید؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. اول بررسی می کنیم چه بخشی قابل نگه داشتن است و نتیجه در محدوده کار نوشته می شود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "بعد از تحویل خودمان متن عوض می کنیم؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. مستند تحویل مسیر دقیق تغییر هر بخش را نشان می دهد و سه ماه پشتیبانی رایگان دارید."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "رتبه اول گوگل را تضمین می کنید؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li aria-current=\"page\">طراحی سایت شرکتی</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>طراحی سایت شرکتی</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "برای شرکت و کسب و کار خدماتی: معرفی روشن، خدمات قابل فهم، نمونه کار واقعی و مسیر تماس کوتاه. مشتری قبل از زنگ زدن، جواب سوال های اصلی اش را می گیرد."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "مزیت ها"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "اعتماد قبل از تماس: معرفی شرکت و سابقه در یک صفحه روشن تردید مشتری تازه را کم می کند.",
+            "خدمات قابل پیدا کردن: هر خدمت صفحه خودش را دارد تا مشتری و گوگل هر دو راحت پیدایش کنند.",
+            "تماس بدون اصطکاک: فرم درخواست مشاوره و راه های تماس در همه صفحه ها در دسترس است."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "امکان ها"
+        },
+        {
+          "t": "p",
+          "html": "موارد نهایی در محدوده کار مکتوب روشن می شود. برای آماده سازی قبل از سفارش، مقاله <a href=\"/articles/corporate-website-design/\">طراحی سایت شرکتی</a> را ببینید."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "معرفی شرکت: درباره ما و چیزی که شما را از رقیب جدا می کند، بدون متن های کلیشه ای.",
+            "صفحه خدمات: برای هر خدمت یک صفحه جدا با توضیح، فرایند و سوال های متداول همان خدمت.",
+            "نمونه کار و مشتری ها: نمونه های واقعی با لینک زنده، فقط با اجازه مشتری.",
+            "فرم تماس و مشاوره: درخواست ها مستقیم به ایمیل شما می رسد.",
+            "صفحه های سبک و سریع روی موبایل، آماده ایندکس گوگل."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "فرایند کار"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: هدف، مشتری، صفحه ها و محتوای آماده را با هم روشن می کنیم.",
+            "محدوده کار مکتوب: خروجی، زمان، قیمت ثابت و چیزهایی که جزو پروژه نیست کتبی می شود.",
+            "ساخت، تست و تحویل: سایت روی موبایل و دسکتاپ تست می شود و با مستند تحویل داده می شود. سه ماه پشتیبانی رایگان هم دارید."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "نمونه کار"
+        },
+        {
+          "t": "p",
+          "html": "نمونه کارهای واقعی ما در صفحه <a href=\"/work/\">نمونه کار</a> منتشر است. اگر فروشگاه اینترنتی می خواهید، صفحه <a href=\"/services/website-building/online-shop/\">طراحی سایت فروشگاهی</a> را ببینید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "قیمت طراحی سایت شرکتی"
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">قیمت بعد از محدوده مکتوب اعلام می شود، نه با حدس. عدد نهایی به صفحه ها، خدمات و محتوای آماده بستگی دارد. پرداخت اقساطی ممکن است و شرایطش در همان محدوده کار نوشته می شود. دامنه و حساب ها به نام خودتان است.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "پروژه تان را با یک Brief روشن شروع کنید"
+        },
+        {
+          "t": "p",
+          "html": "چند خط درباره کسب و کارتان بفرستید. اول محدوده کار را روشن می کنیم، بعد قیمت ثابت می دهیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد محدوده کار برای سایت شرکتی",
+              "href": "/tools/estimator/?service=website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس با دادمور",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "پرسش های طراحی سایت شرکتی"
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "قیمت طراحی سایت شرکتی چقدر است؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "به تعداد صفحه ها، خدمات و محتوای آماده بستگی دارد. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود و پرداخت اقساطی هم با توافق مکتوب ممکن است."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "متن و عکس شرکت را چه کسی آماده می کند؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "اصل مطلب از خود شرکت می آید، ما ساختار و ویرایشش می کنیم. در Brief مشخص می شود چه چیزی آماده است."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "سایت فعلی مان را بازطراحی می کنید؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. اول بررسی می کنیم چه بخشی قابل نگه داشتن است و نتیجه در محدوده کار نوشته می شود."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "بعد از تحویل خودمان متن عوض می کنیم؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. مستند تحویل مسیر دقیق تغییر هر بخش را نشان می دهد و سه ماه پشتیبانی رایگان دارید."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "رتبه اول گوگل را تضمین می کنید؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
