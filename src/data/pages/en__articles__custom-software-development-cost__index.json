@@ -1,0 +1,512 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What custom software development cost depends on</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Cost and pricing</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>What custom software development cost depends on</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>22 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-custom-software-development-cost-card.webp\" alt=\"Article cover: clay conveyor belt with three parcels and three blank form cards beside a large clay gear\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Short answer: where custom software development cost comes from</a></li><li><a href=\"#sec-2\">When ready-made software is enough and when custom is needed</a></li><li><a href=\"#sec-3\">Three Scope levels: from one process to an integrated system</a></li><li><a href=\"#sec-4\">Keeping the first version small</a></li><li><a href=\"#sec-5\">Costs after delivery</a></li><li><a href=\"#sec-6\">Ownership and handover: what must be in your hands</a></li><li><a href=\"#sec-7\">Comparing two proposals with a blank table</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Summary: run the decision test first. If ready-made software runs your process without workarounds, buy it. If it does not, define the Scope level by process, role and connection, limit the first version to one closed process, count post-delivery costs separately, write ownership of code, data, domain and documentation into the contract and compare two proposals only on the same Scope. A vendor number means something only with a source, a date and a scope.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Custom software development cost does not come from the name of the software. It comes from the roles that use it, the processes that must run correctly and the connections to other systems. If ready-made software runs your process without workarounds and without extra manual work, buy that instead and do not build at all. Custom building makes sense when your core process does not fit a ready product. Stop the wrong build first, then talk about a number. A number without a clear Scope is only a guess that turns into a dispute in the contract."
+    },
+    {
+     "t": "p",
+     "html": "This article is about internal business software: an operational panel, process automation, request intake and tracking, assigning work to staff and management reporting. It is not about a customer-facing shopping app. That is a separate topic, and shopping app development cost has its own logic: the customer installs it, sees products, pays and tracks an order. Here the main user is your own team and the main problem is the order of internal work, not selling on the customer phone. Mix the two and both the Scope and the comparison of proposals become meaningless."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Short answer: where custom software development cost comes from</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Three things make the cost. First, the process: how many steps it has, who approves, what happens when a request is rejected and which exceptions exist. Second, the roles: manager, specialist, operator and customer or agent, and what each one may see and do. Third, the connections: whether the new software must connect to accounting, inventory, SMS, the website or a payment gateway, and how ready that other system is to connect."
+    },
+    {
+     "t": "p",
+     "html": "Read vendor numbers only with a source, a date and a scope. Arrcotech, a custom software vendor, wrote on its cost page, read on 22 December 2026, a first version range of 80 to 200 million toman for automating one process, 200 to 500 million toman for a multi-role operational panel and 500 million to 1.5 billion toman for an integrated system. Those figures are that vendor claim for those scopes on that date, not a dadmor price and not an official market average. Source: <a href=\"https://arrcotech.ir/blog/custom-software-development-cost-1405\">Arrcotech, custom software development cost</a> (vendor source, read on 22 December 2026)."
+    },
+    {
+     "t": "p",
+     "html": "The same logic appears in another market. The Maurice Vogel site, on its custom software cost page for small businesses read on 22 December 2026, cited providers for a simple web tool at 5,000 to 15,000 euros and a mid-sized web application at 15,000 to 50,000 euros, and stated itself that the figures come from providers and are not neutral market statistics. That page scope is small businesses in German-speaking countries, and its euro figures cannot be converted into toman or into your project. Its value here is one point: cost comes from scope, roles and interfaces. Source: <a href=\"https://mauricevogel.de/en/insights/what-does-custom-software-cost-for-small-businesses-the-cost-drivers/\">Maurice Vogel, what custom software costs for small businesses</a> (vendor and consultant source, read on 22 December 2026)."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">When ready-made software is enough and when custom is needed</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Stop the wrong build first. The wrong build means building software that a ready product already does more cheaply and faster, or building software that does not solve the core process and only puts new pages on top of the same disorder. Both mistakes are expensive, because you pay for building and the manual work stays."
+    },
+    {
+     "t": "p",
+     "html": "The decision test is simple. Pick one core process, from start to finish, with the people who do it today. Then test the ready-made software with that same process, not with the vendor demo. If the process runs without workarounds, without a spreadsheet beside it, without entering data twice and without messages in a messenger to compensate for software gaps, buy the ready-made software. In that case custom building is extra cost with no merit."
+    },
+    {
+     "t": "p",
+     "html": "Custom building becomes necessary when your core process, the thing that sets you apart from competitors, does not fit a ready product. Staff move between several tools, spreadsheets and messengers for one simple task and enter data twice. The manager report is built by hand every week and nobody fully trusts its numbers. Subscriptions for several ready products plus the manual work beside them cost more over a few years than building and maintaining one integrated system. Or you must connect to accounting, inventory, the website and SMS, and the ready product has no such connection."
+    },
+    {
+     "t": "p",
+     "html": "Arrcotech stated the same boundary from the vendor side in its custom software design guide, read on 22 December 2026: if the need is covered by ready-made software with some configuration, building from zero is extra cost. That page repeated the same ranges, 80 to 200 million toman for a single-process tool and 200 to 500 million toman for a multi-role system. That is also a vendor claim with the same date and scope. Source: <a href=\"https://arrcotech.ir/blog/custom-software-design\">Arrcotech, custom software design</a> (vendor source, read on 22 December 2026)."
+    },
+    {
+     "t": "p",
+     "html": "The related dadmor service for this kind of work is on the <a href=\"https://dadmor.com/en/services/app-development/\">app and software development</a> page. Read that page after the decision test, not before it. First decide whether ready-made is enough, then go to a builder."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three Scope levels: from one process to an integrated system</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Define the levels by process and role, not by price. Price is the result of the level. If you define the level by price, every vendor gives a different number and you cannot tell what is inside it. The three levels below are for ordering your thinking. Your real project may sit between them, but it must be clear which level it is closer to and why."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level one: automate one process</h3>"
+    },
+    {
+     "t": "p",
+     "html": "One repetitive process leaves spreadsheets and messengers. Hypothetical example: a service request is recorded, routed to the right specialist, its status is visible and the manager gets a basic report. Roles are few, usually the person who records, the person who does the work and the manager. Connections are limited, perhaps only SMS or a website form. Old data is small or not migrated at all."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level two: multi-role operational panel</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Several roles each have their own panel and reports. Hypothetical example: an operator records the request, a specialist does it, a branch manager approves it and the general manager sees performance reports. Each role has its own access and every important action is recorded, so it is clear who did what and when. Reports stop being manual and have defined filters and exports."
+    },
+    {
+     "t": "p",
+     "html": "The cost of this level comes from roles and rules. Every new role means new pages, new permissions and new tests. Every new rule, such as automatic routing by city or a response deadline by request type, means separate design and testing. If roles are not written on paper, a new role appears in the middle of the project and the first number loses its meaning. A good panel means running daily work without depending on the builder for every small change, the same point made in the article on <a href=\"https://dadmor.com/en/articles/admin-panel-without-developer/\">the admin panel without a developer</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level three: integrated system with connections</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Sales, inventory, finance and the website connect to each other. Hypothetical example: an agent order is recorded, inventory drops at the same moment, a pro forma invoice is created and the data goes to the accounting software. Here the connections are the heart of the project, and the quality of the other system connection decides how hard the work is. If the accounting software has no clear way to connect, part of the project is spent working around that limit."
+    },
+    {
+     "t": "p",
+     "html": "At this level, migrating old data also becomes serious. Years of data in spreadsheets and different tools, with duplicate names and inconsistent numbers, is a small project of its own. Do not underestimate data cleaning. Bring it into the Scope with two clear questions: who cleans the data and what counts as correct. Do not start level three without a small connection test. First prove with a real sample that the two systems can talk to each other, then sign the large contract."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Keeping the first version small</h2>"
+    },
+    {
+     "t": "p",
+     "html": "The first version, the MVP, must close one process from end to end. A real user must finish the core work without help from a spreadsheet or a messenger. The first version is not a wish list. Extra reports, secondary connections, multi-branch support and artificial intelligence, if the core process works without them, belong to later phases. Each later phase has its own Scope and its own estimate, decided after real use of the first version."
+    },
+    {
+     "t": "p",
+     "html": "A written Scope holds these decisions. The article on <a href=\"https://dadmor.com/en/articles/project-scope/\">project Scope</a> explains what a Scope is and is not, and how to take its template for your own project. Internal software needs the same document: roles, processes, connections, acceptance criteria for each feature and the list of things not built in this phase."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Costs after delivery</h2>"
+    },
+    {
+     "t": "p",
+     "html": "The build price is not the end of the cost. Ask about four post-delivery items separately before signing and see them separately in the proposal. The table below is a hypothetical example and its amounts are shown with letters so the calculation method is clear. Every row is a hypothetical example and no row is a dadmor price or a market price."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<table><thead><tr><th>Cost item</th><th>Hypothetical example of the calculation</th><th>What to ask</th></tr></thead><tbody><tr><td>Hosting and server</td><td>Hypothetical example: if monthly hosting is amount A, the yearly cost is A multiplied by twelve, with domain and backups counted separately</td><td>Whose name is the server in, where are backups kept and who restores them</td></tr><tr><td>SMS and external services</td><td>Hypothetical example: if you send B messages per month, the cost is B multiplied by that service tariff in that month</td><td>Whose name are the SMS and external service accounts in and who tops them up</td></tr><tr><td>Support</td><td>Hypothetical example: if monthly support is amount C, put C multiplied by twelve beside the build cost for the first year</td><td>How much bug fixing, security updating and response time is included</td></tr><tr><td>Next phase</td><td>Hypothetical example: if the next phase is one new connection, get a separate Scope and estimate for it and do not guess it inside the first version number</td><td>With what document does the next phase start and what are its acceptance criteria</td></tr></tbody></table>"
+    },
+    {
+     "t": "p",
+     "html": "Fixing a defect in the delivered version differs from building a new feature. A defect means something inside the Scope does not work correctly. A new feature means something that was not in the Scope. Write that boundary in the contract, with the defect period and the way to record and track it. Without a clear boundary, every new request becomes an argument and the relationship with the builder breaks in the first month."
+    },
+    {
+     "t": "p",
+     "html": "Do not mix the customer website side with the internal panel. That side is explained separately in <a href=\"https://dadmor.com/en/articles/website-cost/\">website cost</a> and should be written separately in the proposal."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Ownership and handover: what must be in your hands</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Settle ownership in the contract before starting, not on the day you want to change builders. Four things must be in your hands. The source code, in a repository in your name or your company name, kept there from the start of the project and not as a compressed file on the last day. The data, with an export in a usable format, without depending on the builder for every export. The domain and service accounts, in your name, from domain and server to SMS and external services. And setup documentation, writing that lets another developer bring the software up on a fresh server and understand what each part does."
+    },
+    {
+     "t": "p",
+     "html": "Write these explicitly in the contract: source code delivery and its timing, data ownership and export, the owner name on the domain and accounts, setup documentation and training for key users, the defect period, and what happens to access at the end of the work together. If the builder gives a vague answer on any of these, resolve that vagueness before signing. Ownership vagueness is not resolved on the day of a dispute."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-7\">Comparing two proposals with a blank table</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Two proposals can be compared only when their Scope is the same. The table below is left blank so you can fill it for two real proposals. Get a written answer from both vendors for every row, and if a row stays empty, that emptiness is information."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<table><thead><tr><th>Comparison criterion</th><th>First proposal</th><th>Second proposal</th></tr></thead><tbody><tr><td>Processes closed in the first version</td><td></td><td></td></tr><tr><td>Roles and access for each role</td><td></td><td></td></tr><tr><td>Connections and the other system for each</td><td></td><td></td></tr><tr><td>Old data migration and who cleans it</td><td></td><td></td></tr><tr><td>Things not built in this phase</td><td></td><td></td></tr><tr><td>Acceptance criteria for each feature</td><td></td><td></td></tr><tr><td>Source code and whose name the repository is in</td><td></td><td></td></tr><tr><td>Data and export in whose hands</td><td></td><td></td></tr><tr><td>Domain and service accounts in whose name</td><td></td><td></td></tr><tr><td>Setup documentation and training</td><td></td><td></td></tr><tr><td>Defect period and support response time</td><td></td><td></td></tr><tr><td>Hosting and external services in the first year</td><td></td><td></td></tr><tr><td>Next phase document and estimate</td><td></td><td></td></tr><tr><td>First version amount and payment terms</td><td></td><td></td></tr></tbody></table>"
+    },
+    {
+     "t": "p",
+     "html": "Before meeting any builder, prepare your own needs assessment sheet: the problem in one sentence, the list of roles, one complete process from start to finish, the software that must stay and connect, and the essential and later lists. The dadmor estimator output is a needs assessment sheet, built to order that thinking before the meeting. It does not give a certain price and it is not meant to. Its job is to start the first meeting with a clear problem, not a guess."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Arrcotech, custom software development cost, vendor source, read on 22 December 2026: <a href=\"https://arrcotech.ir/blog/custom-software-development-cost-1405\">https://arrcotech.ir/blog/custom-software-development-cost-1405</a>",
+      "Arrcotech, custom software design, vendor source, read on 22 December 2026: <a href=\"https://arrcotech.ir/blog/custom-software-design\">https://arrcotech.ir/blog/custom-software-design</a>",
+      "Maurice Vogel, what custom software costs for small businesses, vendor and consultant source, read on 22 December 2026: <a href=\"https://mauricevogel.de/en/insights/what-does-custom-software-cost-for-small-businesses-the-cost-drivers/\">https://mauricevogel.de/en/insights/what-does-custom-software-cost-for-small-businesses-the-cost-drivers/</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "If you want the Scope of your project clear before any number, start with the needs assessment sheet and put the problem, roles and process on paper. Then take that sheet to a builder."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "App and software development service",
+       "href": "/en/services/app-development/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/admin-panel-without-developer/\"><span class=\"art-card-media\"><img src=\"/covers/cover-admin-panel-without-developer-card.webp\" alt=\"Article cover: a clay control panel with big violet and pink switches and a hand adjusting a switch\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and shop management</span><h3 class=\"art-card-title\">The admin panel: run your shop yourself, without a developer</h3><span class=\"art-card-excerpt\">A good admin panel means you change prices, products, photos and orders yourself, without calling a developer. What should stay in your hands, what stays with the studio, and the warning signs of being locked in.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I know ready-made software is enough for us?</h3><p>Test the core process with that software and with the real people on the team. If the process finishes without a spreadsheet beside it, without entering data twice and without compensating messages in a messenger, ready-made software is enough and you should buy it. If you do manual work every day to work around its gaps, count that manual work. That count is your answer.</p></div><div class=\"art-faq-item\"><h3>Why do two proposals for one system differ so much?</h3><p>Because their Scope is usually not the same. One counted roles, connections and data migration and the other did not. One includes testing, documentation and training and the other does not. Fill the comparison table first and make the Scopes the same, then put the numbers beside each other. A number without a Scope cannot be compared.</p></div><div class=\"art-faq-item\"><h3>How small should the first version be?</h3><p>Small enough to close one process from end to end with the real team using it every day, and complete enough that finishing that process does not send you back to spreadsheets and messengers. Every feature whose absence does not stop the core process belongs to a later phase, and a later phase has its own Scope.</p></div><div class=\"art-faq-item\"><h3>How do I make sure of code and data ownership?</h3><p>Write in the contract that the source code is delivered in a repository in your name, the data and its export are in your hands, the domain and service accounts are in your name and setup documentation is delivered. Settle these four items before signing and tie the delivery of each one to a defined stage.</p></div><div class=\"art-faq-item\"><h3>Which costs remain after delivery?</h3><p>Hosting and server, SMS and external services by usage, support and defect fixing, and later phases with their own Scope. See these four items separately in the proposal before signing and count them beside the build cost for the first year, so you know the real cost of owning the software.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/custom-software-development-cost/",
+ "description": "Custom software development cost depends on roles, processes and connections. See three Scope levels and post-delivery costs before you build.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/custom-software-development-cost/",
+  "fa": "https://dadmor.com/articles/custom-software-development-cost/",
+  "x-default": "https://dadmor.com/articles/custom-software-development-cost/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "What custom software development cost depends on",
+   "image": "https://dadmor.com/covers/cover-custom-software-development-cost.png",
+   "description": "Custom software development cost depends on roles, processes and connections. See three Scope levels and post-delivery costs before you build.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/custom-software-development-cost/",
+   "citation": [
+    "https://arrcotech.ir/blog/custom-software-development-cost-1405",
+    "https://arrcotech.ir/blog/custom-software-design",
+    "https://mauricevogel.de/en/insights/what-does-custom-software-cost-for-small-businesses-the-cost-drivers/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I know ready-made software is enough for us?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Test the core process with that software and with the real people on the team. If the process finishes without a spreadsheet beside it, without entering data twice and without compensating messages in a messenger, ready-made software is enough and you should buy it. If you do manual work every day to work around its gaps, count that manual work. That count is your answer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do two proposals for one system differ so much?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because their Scope is usually not the same. One counted roles, connections and data migration and the other did not. One includes testing, documentation and training and the other does not. Fill the comparison table first and make the Scopes the same, then put the numbers beside each other. A number without a Scope cannot be compared."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How small should the first version be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Small enough to close one process from end to end with the real team using it every day, and complete enough that finishing that process does not send you back to spreadsheets and messengers. Every feature whose absence does not stop the core process belongs to a later phase, and a later phase has its own Scope."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I make sure of code and data ownership?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Write in the contract that the source code is delivered in a repository in your name, the data and its export are in your hands, the domain and service accounts are in your name and setup documentation is delivered. Settle these four items before signing and tie the delivery of each one to a defined stage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which costs remain after delivery?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hosting and server, SMS and external services by usage, support and defect fixing, and later phases with their own Scope. See these four items separately in the proposal before signing and count them beside the build cost for the first year, so you know the real cost of owning the software."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What custom software development cost depends on",
+     "item": "https://dadmor.com/en/articles/custom-software-development-cost/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Custom software development cost depends on roles, processes and connections. See three Scope levels and post-delivery costs before you build.",
+  "image": "https://dadmor.com/covers/cover-custom-software-development-cost.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "What custom software development cost depends on",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/custom-software-development-cost/"
+ },
+ "path": "en/articles/custom-software-development-cost/index.html",
+ "title": "What custom software development cost depends on"
+}

@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/penetration-test-cost/",
+      cover: "/covers/cover-penetration-test-cost-card.webp",
+      alt: "کاور مقاله: فانوس دریایی گلی با نور نرم روی سه بسته پستی و مسیر سنگی تا در ورودی",
+      category: "امنیت سایت",
+      title: "هزینه تست نفوذ سایت به چه چیزهایی بستگی دارد",
+      excerpt: "هزینه تست نفوذ سایت به محدوده آزمون، نقش های کاربری و آزمون مجدد بستگی دارد. تفاوت اسکن خودکار و تست دستی را اینجا ببینید.",
+      date: "۱ دی ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
+      href: "/articles/custom-software-development-cost/",
+      cover: "/covers/cover-custom-software-development-cost-card.webp",
+      alt: "کاور مقاله: نوار نقاله گلی با سه بسته پستی و سه کارت فرم خالی کنار چرخ دنده گلی بزرگ",
+      category: "هزینه و قیمت",
+      title: "هزینه ساخت نرم افزار اختصاصی به چه چیزهایی بستگی دارد",
+      excerpt: "هزینه ساخت نرم افزار اختصاصی به تعداد نقش، فرایند و اتصال ها بستگی دارد. سه سطح محدوده کار و هزینه بعد از تحویل را اینجا ببینید.",
+      date: "۱ دی ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
       href: "/articles/shopping-app-development-cost/",
       cover: "/covers/cover-shopping-app-development-cost-card.webp",
       alt: "کاور مقاله: ماشین فروش خودکار گلی با بسته های رنگی پشت شیشه و یک بسته در خروجی و سه دکمه گرد",
@@ -616,6 +636,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/penetration-test-cost/",
+      cover: "/covers/cover-penetration-test-cost-card.webp",
+      alt: "Article cover: clay lighthouse with soft light over three parcels and a stone path to its door",
+      category: "Website security",
+      title: "Penetration Test Cost: What Your Quote Actually Buys",
+      excerpt: "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
+      date: "22 December 2026",
+      read: "14 min read",
+    },
+    {
+      href: "/en/articles/custom-software-development-cost/",
+      cover: "/covers/cover-custom-software-development-cost-card.webp",
+      alt: "Article cover: clay conveyor belt with three parcels and three blank form cards beside a large clay gear",
+      category: "Cost and pricing",
+      title: "What custom software development cost depends on",
+      excerpt: "Custom software development cost depends on roles, processes and connections. See three Scope levels and post-delivery costs before you build.",
+      date: "22 December 2026",
+      read: "15 min read",
+    },
     {
       href: "/en/articles/shopping-app-development-cost/",
       cover: "/covers/cover-shopping-app-development-cost-card.webp",

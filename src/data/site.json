@@ -1,1477 +1,1505 @@
 {
-  "pages": [
-    {
-      "path": "404.html",
-      "lang": "fa",
-      "title": "صفحه پیدا نشد · Page not found | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "about/index.html",
-      "lang": "fa",
-      "title": "درباره dadmor: استودیوی مستقل و فنی | dadmor",
-      "blocks": 7,
-      "hero": false
-    },
-    {
-      "path": "contact/index.html",
-      "lang": "fa",
-      "title": "سفارش طراحی سایت و تماس با دادمور | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/about/index.html",
-      "lang": "en",
-      "title": "About dadmor: an independent, technical studio | dadmor",
-      "blocks": 7,
-      "hero": false
-    },
-    {
-      "path": "en/contact/index.html",
-      "lang": "en",
-      "title": "Order a website, contact dadmor | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/faq/index.html",
-      "lang": "en",
-      "title": "FAQ: price, time, ownership and security | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "en/index.html",
-      "lang": "en",
-      "title": "dadmor | A small technical studio for websites, products and security",
-      "blocks": 12,
-      "hero": true
-    },
-    {
-      "path": "en/journal/index.html",
-      "lang": "en",
-      "title": "dadmor journal moved to articles | dadmor",
-      "blocks": 2,
-      "hero": false
-    },
-    {
-      "path": "en/privacy/index.html",
-      "lang": "en",
-      "title": "Privacy: what is collected and what is not | dadmor",
-      "blocks": 7,
-      "hero": false
-    },
-    {
-      "path": "en/process/index.html",
-      "lang": "en",
-      "title": "Website design process in five steps | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "en/services/ai-agent/index.html",
-      "lang": "en",
-      "title": "AI agents and business automation, scoped in writing | dadmor",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "en/services/app-development/index.html",
-      "lang": "en",
-      "title": "App and software development, scoped in writing before we start | dadmor",
-      "blocks": 14,
-      "hero": false
-    },
-    {
-      "path": "en/services/business-model/index.html",
-      "lang": "en",
-      "title": "Business model design you can test | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "en/services/documentation/index.html",
-      "lang": "en",
-      "title": "Product, API and handover documentation | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "en/services/index.html",
-      "lang": "en",
-      "title": "Services | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "en/services/marketing-content/index.html",
-      "lang": "en",
-      "title": "Content, video and SEO built from your product's structure | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "en/services/penetration-testing/index.html",
-      "lang": "en",
-      "title": "Manual penetration testing with a signed scope and retest | dadmor",
-      "blocks": 14,
-      "hero": false
-    },
-    {
-      "path": "en/services/ui-ux-design/index.html",
-      "lang": "en",
-      "title": "UI/UX design based on user tasks | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "en/services/website-building/index.html",
-      "lang": "en",
-      "title": "Website building with a written scope and handover | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "en/tools/estimator/index.html",
-      "lang": "en",
-      "title": "Website cost and scope estimator | dadmor",
-      "blocks": 5,
-      "hero": false
-    },
-    {
-      "path": "en/tools/security-check/index.html",
-      "lang": "en",
-      "title": "Security self-check: twelve plain questions | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "en/work/index.html",
-      "lang": "en",
-      "title": "Web design portfolio | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "en/work/ghazalalidoost/index.html",
-      "lang": "en",
-      "title": "Ghazal Alidoust's portfolio website | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/mahoor/index.html",
-      "lang": "en",
-      "title": "Mahoor, beauty salon website sample with booking | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/liana/index.html",
-      "lang": "en",
-      "title": "Liana, cosmetics shop website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/shokoufeh/index.html",
-      "lang": "en",
-      "title": "Shokoufeh, flower boutique website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/diba/index.html",
-      "lang": "en",
-      "title": "Diba, bridal atelier website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/coffee-shop/index.html",
-      "lang": "en",
-      "title": "Nakafi, coffee shop website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/tehran-poster-biennale/index.html",
-      "lang": "en",
-      "title": "Tehran Poster Biennale | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/obscura/index.html",
-      "lang": "en",
-      "title": "OBSCURA, fashion e-commerce design sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/clinic/index.html",
-      "lang": "en",
-      "title": "Labkhand Dental Clinic | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/honey-shop/index.html",
-      "lang": "en",
-      "title": "Kandoo Honey and Dry Fruits Shop | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/salon/index.html",
-      "lang": "en",
-      "title": "Morvarid Beauty Salon | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/language-institute/index.html",
-      "lang": "en",
-      "title": "Goyesh Language Institute | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/restaurant-cafe/index.html",
-      "lang": "en",
-      "title": "Sofreh, restaurant and cafe website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/real-estate/index.html",
-      "lang": "en",
-      "title": "Ashiane, real estate website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/gym-fitness/index.html",
-      "lang": "en",
-      "title": "Tavan, gym website sample with online booking | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/boutique-jewelry/index.html",
-      "lang": "en",
-      "title": "Gohar, jewelry boutique website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/dental-clinic/index.html",
-      "lang": "en",
-      "title": "Labkhand, dental clinic website sample with booking | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/auto-parts/index.html",
-      "lang": "en",
-      "title": "Yadak, auto parts shop website sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/food-delivery-app/index.html",
-      "lang": "en",
-      "title": "Food delivery app | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/saas-dashboard/index.html",
-      "lang": "en",
-      "title": "SaaS dashboard, SaaS dashboard design sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/checkout-redesign/index.html",
-      "lang": "en",
-      "title": "Checkout redesign, online shop checkout redesign sample | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/restaurant-docs/index.html",
-      "lang": "en",
-      "title": "Sofreh restaurant business plan | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/real-estate-docs/index.html",
-      "lang": "en",
-      "title": "Ashiane real-estate agency business plan | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/gym-docs/index.html",
-      "lang": "en",
-      "title": "Tavan gym business plan | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/work/online-shop-docs/index.html",
-      "lang": "en",
-      "title": "Liana online shop business plan | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "faq/index.html",
-      "lang": "fa",
-      "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "index.html",
-      "lang": "fa",
-      "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
-      "blocks": 12,
-      "hero": true
-    },
-    {
-      "path": "journal/index.html",
-      "lang": "fa",
-      "title": "مجله دادمور به مقالات منتقل شد | dadmor",
-      "blocks": 2,
-      "hero": false
-    },
-    {
-      "path": "privacy/index.html",
-      "lang": "fa",
-      "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
-      "blocks": 7,
-      "hero": false
-    },
-    {
-      "path": "process/index.html",
-      "lang": "fa",
-      "title": "فرایند طراحی سایت در پنج مرحله | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "services/ai-agent/index.html",
-      "lang": "fa",
-      "title": "ایجنت هوشمند و هوشمندسازی کسب وکار با محدوده کار کتبی | dadmor",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "services/app-development/index.html",
-      "lang": "fa",
-      "title": "ساخت اپلیکیشن و نرم افزار با محدوده کار کتبی و مستند تحویل | dadmor",
-      "blocks": 14,
-      "hero": false
-    },
-    {
-      "path": "services/business-model/index.html",
-      "lang": "fa",
-      "title": "طراحی و آزمایش مدل کسب وکار | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "services/documentation/index.html",
-      "lang": "fa",
-      "title": "مستندسازی محصول، API و تحویل | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "services/index.html",
-      "lang": "fa",
-      "title": "خدمت ها | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "services/marketing-content/index.html",
-      "lang": "fa",
-      "title": "تولید محتوا، ویدیو و سئو از روی ساختار محصول | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "services/penetration-testing/index.html",
-      "lang": "fa",
-      "title": "تست نفوذ دستی با محدوده آزمون امضاشده و بازتست | dadmor",
-      "blocks": 14,
-      "hero": false
-    },
-    {
-      "path": "services/ui-ux-design/index.html",
-      "lang": "fa",
-      "title": "طراحی رابط و تجربه کاربری بر اساس وظیفه کاربر | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "services/website-building/index.html",
-      "lang": "fa",
-      "title": "ساخت وب سایت با محدوده کار و مستند تحویل | dadmor",
-      "blocks": 13,
-      "hero": false
-    },
-    {
-      "path": "tools/estimator/index.html",
-      "lang": "fa",
-      "title": "برآورد هزینه و محدوده پروژه سایت | dadmor",
-      "blocks": 5,
-      "hero": false
-    },
-    {
-      "path": "tools/security-check/index.html",
-      "lang": "fa",
-      "title": "خودارزیابی امنیت: دوازده سؤال ساده | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "work/index.html",
-      "lang": "fa",
-      "title": "نمونه کار طراحی سایت | dadmor",
-      "blocks": 4,
-      "hero": false
-    },
-    {
-      "path": "work/ghazalalidoost/index.html",
-      "lang": "fa",
-      "title": "وب سایت پورتفولیوی غزل علی دوست | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/mahoor/index.html",
-      "lang": "fa",
-      "title": "ماهور، نمونه سایت سالن زیبایی با رزرو نوبت | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/liana/index.html",
-      "lang": "fa",
-      "title": "لیانا، نمونه سایت فروشگاه آرایشی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/shokoufeh/index.html",
-      "lang": "fa",
-      "title": "شکوفه، نمونه سایت بوتیک گل فروشی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/diba/index.html",
-      "lang": "fa",
-      "title": "دیبا، نمونه سایت آتلیه عروسی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/coffee-shop/index.html",
-      "lang": "fa",
-      "title": "ناکافی، نمونه سایت فروشگاه قهوه | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/tehran-poster-biennale/index.html",
-      "lang": "fa",
-      "title": "دوسالانه ی پوستر تهران | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/obscura/index.html",
-      "lang": "fa",
-      "title": "ابسکورا، نمونه طراحی فروشگاه اینترنتی لباس | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/clinic/index.html",
-      "lang": "fa",
-      "title": "کلینیک دندان پزشکی لبخند | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/honey-shop/index.html",
-      "lang": "fa",
-      "title": "فروشگاه عسل و خشکبار کندو | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/salon/index.html",
-      "lang": "fa",
-      "title": "سالن زیبایی مروارید | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/language-institute/index.html",
-      "lang": "fa",
-      "title": "آموزشگاه زبان گویش | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/restaurant-cafe/index.html",
-      "lang": "fa",
-      "title": "سفره، نمونه سایت رستوران و کافه | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/real-estate/index.html",
-      "lang": "fa",
-      "title": "آشیانه، نمونه سایت مشاور املاک | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/gym-fitness/index.html",
-      "lang": "fa",
-      "title": "توان، نمونه سایت باشگاه ورزشی با رزرو آنلاین | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/boutique-jewelry/index.html",
-      "lang": "fa",
-      "title": "گوهر، نمونه سایت بوتیک جواهر | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/dental-clinic/index.html",
-      "lang": "fa",
-      "title": "لبخند، نمونه سایت کلینیک دندانپزشکی با نوبت دهی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/auto-parts/index.html",
-      "lang": "fa",
-      "title": "یدک، نمونه سایت فروشگاه لوازم یدکی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/food-delivery-app/index.html",
-      "lang": "fa",
-      "title": "اپ سفارش غذا | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/saas-dashboard/index.html",
-      "lang": "fa",
-      "title": "داشبورد ساس، نمونه طراحی داشبورد نرم افزار | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/checkout-redesign/index.html",
-      "lang": "fa",
-      "title": "بازطراحی تسویه، نمونه بازطراحی تسویه فروشگاه اینترنتی | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/restaurant-docs/index.html",
-      "lang": "fa",
-      "title": "برنامه تجاری رستوران سفره | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/real-estate-docs/index.html",
-      "lang": "fa",
-      "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/gym-docs/index.html",
-      "lang": "fa",
-      "title": "برنامه تجاری باشگاه توان | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "work/online-shop-docs/index.html",
-      "lang": "fa",
-      "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "articles/index.html",
-      "lang": "fa",
-      "title": "مقالات | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "articles/digikala-marketplace-vs-own-site/index.html",
-      "lang": "fa",
-      "title": "فروش در دیجی کالا یا سایت خودتان؟ حساب واقعی هر دو مسیر",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "articles/online-shop-website-backup/index.html",
-      "lang": "fa",
-      "title": "بکاپ سایت فروشگاه اینترنتی: چه چیزی، هر چند وقت، کجا نگه دارید",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "articles/whatsapp-business-sales/index.html",
-      "lang": "fa",
-      "title": "واتساپ بیزینس برای فروشگاه کوچک: کاتالوگ، پیام خودکار و سفارش | dadmor",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "articles/instagram-to-website/index.html",
-      "lang": "fa",
-      "title": "چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟ | dadmor",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "articles/shop-content-that-sells/index.html",
-      "lang": "fa",
-      "title": "محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟ | dadmor",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "articles/local-seo/index.html",
-      "lang": "fa",
-      "title": "سئوی محلی: چطور مشتری های شهر خودت پیدات کنن؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/ai-for-small-business/index.html",
-      "lang": "fa",
-      "title": "هوش مصنوعی در سایت کسب و کارهای کوچک | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/admin-panel-without-developer/index.html",
-      "lang": "fa",
-      "title": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/abandoned-cart/index.html",
-      "lang": "fa",
-      "title": "سبد خرید رهاشده را چطور برگردانم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/web-design-contract/index.html",
-      "lang": "fa",
-      "title": "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/online-chat-support-website/index.html",
-      "lang": "fa",
-      "title": "چت آنلاین در سایت فروشگاه: لازم است یا مشتری را فراری می دهد؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/installment-sales-online-shop/index.html",
-      "lang": "fa",
-      "title": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/essential-pages-online-shop/index.html",
-      "lang": "fa",
-      "title": "فروشگاه اینترنتی چه صفحه هایی لازم دارد؟ چک لیست قبل از سفارش سایت | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/admin-password-two-factor/index.html",
-      "lang": "fa",
-      "title": "رمز پنل مدیریت سایت را چطور امن نگه دارم؟ ورود دو مرحله ای برای صاحب فروشگاه | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/google-maps-business-listing/index.html",
-      "lang": "fa",
-      "title": "ثبت کسب وکار در گوگل مپ و نقشه های ایرانی: مشتری نزدیک را چطور پیدا کنیم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/migrate-shop-builder-to-own-site/index.html",
-      "lang": "fa",
-      "title": "انتقال فروشگاه از سایت ساز به سایت اختصاصی بدون از دست دادن مشتری | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/order-tracking-page/index.html",
-      "lang": "fa",
-      "title": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/website-analytics-search-console/index.html",
-      "lang": "fa",
-      "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/website-ssl-certificate/index.html",
-      "lang": "fa",
-      "title": "گواهی SSL چیست و چرا مرورگر می گوید سایتتان امن نیست؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/online-shop-inventory-sync/index.html",
-      "lang": "fa",
-      "title": "مدیریت موجودی انبار فروشگاه اینترنتی: چطور جلوی فروش کالای تمام شده را بگیریم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/instagram-vs-website/index.html",
-      "lang": "fa",
-      "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت نیاز دارد | dadmor",
-      "blocks": 10,
-      "hero": false
-    },
-    {
-      "path": "articles/website-cost/index.html",
-      "lang": "fa",
-      "title": "هزینه طراحی سایت چقدر است و قیمت به چه چیزهایی بستگی دارد | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "articles/domain-and-hosting/index.html",
-      "lang": "fa",
-      "title": "دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/product-page-that-sells/index.html",
-      "lang": "fa",
-      "title": "صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/connect-shop-to-torob/index.html",
-      "lang": "fa",
-      "title": "اتصال سایت به ترب: از پیش نیاز تا نمایش محصول | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/start-online-shop/index.html",
-      "lang": "fa",
-      "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/wordpress-or-custom-site/index.html",
-      "lang": "fa",
-      "title": "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/website-maintenance-support/index.html",
-      "lang": "fa",
-      "title": "پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/project-scope/index.html",
-      "lang": "fa",
-      "title": "محدوده کار پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
-      "blocks": 10,
-      "hero": false
-    },
-    {
-      "path": "articles/shop-builder-vs-own-site/index.html",
-      "lang": "fa",
-      "title": "فروشگاه ساز یا سایت خودت؟ فرق غرفه اجاره ای با مغازه خودت | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/instagram-hacked/index.html",
-      "lang": "fa",
-      "title": "پیج فروشگاهت هک شد؟ اول این کارها را بکن | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/traffic-but-no-sales/index.html",
-      "lang": "fa",
-      "title": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن | dadmor",
-      "blocks": 19,
-      "hero": false
-    },
-    {
-      "path": "articles/payment-gateway-trust-symbol/index.html",
-      "lang": "fa",
-      "title": "درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/seo-for-small-shops/index.html",
-      "lang": "fa",
-      "title": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک | dadmor",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "articles/website-speed-and-sales/index.html",
-      "lang": "fa",
-      "title": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/site-not-indexed-google/index.html",
-      "lang": "fa",
-      "title": "چرا سایتم در گوگل دیده نمی شود؟ از بررسی تا درخواست ایندکس | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/ir-or-com-domain/index.html",
-      "lang": "fa",
-      "title": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/website-design-timeline/index.html",
-      "lang": "fa",
-      "title": "طراحی سایت چقدر طول می کشد؟ از Brief تا تحویل | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/hosting-iran-or-abroad/index.html",
-      "lang": "fa",
-      "title": "هاست ایران بگیرم یا خارج؟ چطور انتخاب کنید که سایتتان هم سریع باشد هم در دسترس | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/app-or-website-for-shop/index.html",
-      "lang": "fa",
-      "title": "برای فروشگاهم اپلیکیشن لازم است یا سایت کافی است؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/index.html",
-      "lang": "en",
-      "title": "Articles | dadmor",
-      "blocks": 3,
-      "hero": false
-    },
-    {
-      "path": "en/articles/digikala-marketplace-vs-own-site/index.html",
-      "lang": "en",
-      "title": "Selling on Digikala or your own site? The real account",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "en/articles/online-shop-website-backup/index.html",
-      "lang": "en",
-      "title": "Online shop website backup: what to copy, how often, and where to keep it",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "en/articles/whatsapp-business-sales/index.html",
-      "lang": "en",
-      "title": "WhatsApp Business for a small shop: catalogue, automatic messages and orders | dadmor",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "en/articles/instagram-to-website/index.html",
-      "lang": "en",
-      "title": "How do I move from an Instagram shop to my own website?",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "en/articles/shop-content-that-sells/index.html",
-      "lang": "en",
-      "title": "Content for a small shop: what should I write so it sells?",
-      "blocks": 15,
-      "hero": false
-    },
-    {
-      "path": "en/articles/local-seo/index.html",
-      "lang": "en",
-      "title": "Local SEO: how do customers in your own city find you? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/ai-for-small-business/index.html",
-      "lang": "en",
-      "title": "AI on a small business website",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/admin-panel-without-developer/index.html",
-      "lang": "en",
-      "title": "The admin panel: run your shop yourself, without a developer | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/abandoned-cart/index.html",
-      "lang": "en",
-      "title": "How do I win back abandoned carts?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/web-design-contract/index.html",
-      "lang": "en",
-      "title": "How do I read a web design contract before signing?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/online-chat-support-website/index.html",
-      "lang": "en",
-      "title": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/installment-sales-online-shop/index.html",
-      "lang": "en",
-      "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/essential-pages-online-shop/index.html",
-      "lang": "en",
-      "title": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/admin-password-two-factor/index.html",
-      "lang": "en",
-      "title": "How Do I Keep My Website Admin Password Safe? Two-Factor Authentication for Shop Owners",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/google-maps-business-listing/index.html",
-      "lang": "en",
-      "title": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/migrate-shop-builder-to-own-site/index.html",
-      "lang": "en",
-      "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/order-tracking-page/index.html",
-      "lang": "en",
-      "title": "The order tracking page in an online shop: how can customers check their own order status?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-analytics-search-console/index.html",
-      "lang": "en",
-      "title": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-ssl-certificate/index.html",
-      "lang": "en",
-      "title": "What is an SSL certificate, and why does the browser say your site is not secure?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/online-shop-inventory-sync/index.html",
-      "lang": "en",
-      "title": "Online shop inventory management: how do you stop selling items that are out of stock?",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/instagram-vs-website/index.html",
-      "lang": "en",
-      "title": "Instagram page or website? Why your Instagram shop needs a website | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-cost/index.html",
-      "lang": "en",
-      "title": "How much does a website cost, and what does the price depend on? | dadmor",
-      "blocks": 8,
-      "hero": false
-    },
-    {
-      "path": "en/articles/domain-and-hosting/index.html",
-      "lang": "en",
-      "title": "What are a domain and hosting? And why both must be in your name | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/product-page-that-sells/index.html",
-      "lang": "en",
-      "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/connect-shop-to-torob/index.html",
-      "lang": "en",
-      "title": "Connect your shop to Torob: requirements to live products | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/start-online-shop/index.html",
-      "lang": "en",
-      "title": "Online shop website design: where do I start? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/wordpress-or-custom-site/index.html",
-      "lang": "en",
-      "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-maintenance-support/index.html",
-      "lang": "en",
-      "title": "What does website support include? And how do you know it got done | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/project-scope/index.html",
-      "lang": "en",
-      "title": "What is a website project scope, and how do you write one properly? | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "en/articles/shop-builder-vs-own-site/index.html",
-      "lang": "en",
-      "title": "Shop builder or your own website, and where the switching point is | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/instagram-hacked/index.html",
-      "lang": "en",
-      "title": "Your shop page got hacked? Do these things first | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/traffic-but-no-sales/index.html",
-      "lang": "en",
-      "title": "Traffic but no sales? Check these seven places | dadmor",
-      "blocks": 19,
-      "hero": false
-    },
-    {
-      "path": "en/articles/payment-gateway-trust-symbol/index.html",
-      "lang": "en",
-      "title": "Payment gateway and trust symbol: how to connect your shop to real money | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/seo-for-small-shops/index.html",
-      "lang": "en",
-      "title": "What is SEO? A starter guide for small shops | dadmor",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-speed-and-sales/index.html",
-      "lang": "en",
-      "title": "Why website speed matters for sales, and what makes your site slow | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/site-not-indexed-google/index.html",
-      "lang": "en",
-      "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/ir-or-com-domain/index.html",
-      "lang": "en",
-      "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-design-timeline/index.html",
-      "lang": "en",
-      "title": "How long does a website take? From Brief to handover | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/hosting-iran-or-abroad/index.html",
-      "lang": "en",
-      "title": "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/app-or-website-for-shop/index.html",
-      "lang": "en",
-      "title": "Does my shop need an app, or is a website enough? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/customer-reviews-on-site/index.html",
-      "lang": "fa",
-      "title": "نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟ راهنمای اعتمادسازی برای فروشگاه | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/choose-domain-name/index.html",
-      "lang": "fa",
-      "title": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/first-customers-after-launch/index.html",
-      "lang": "fa",
-      "title": "بعد از راه اندازی سایت، اولین مشتری ها را از کجا بیاورم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/booking-site-salon-clinic/index.html",
-      "lang": "fa",
-      "title": "سایت نوبت دهی برای سالن و کلینیک چه فرقی با فروشگاه دارد؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/site-security-customer-data/index.html",
-      "lang": "fa",
-      "title": "اطلاعات مشتری ها در سایت چطور امن می ماند؟ راهنمای صاحب فروشگاه | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/website-redesign-signs/index.html",
-      "lang": "fa",
-      "title": "بازطراحی سایت کی لازم است؟ نشانه هایی که سایت فعلی دارد فروش را کم می کند | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/shop-shipping-setup/index.html",
-      "lang": "fa",
-      "title": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/discount-code-festival-setup/index.html",
-      "lang": "fa",
-      "title": "کد تخفیف و جشنواره فروش در سایت را چطور تنظیم کنم که سودم نسوزد؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/product-photos-for-website/index.html",
-      "lang": "fa",
-      "title": "عکس محصول برای سایت: با موبایل چطور عکسی بگیریم که مشتری اعتماد کند؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/content-needed-before-website/index.html",
-      "lang": "fa",
-      "title": "برای سفارش سایت چه متن و عکس هایی باید آماده کنم؟ چک لیست قبل از شروع | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/return-policy-page-shop/index.html",
-      "lang": "fa",
-      "title": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/how-to-know-site-hacked/index.html",
-      "lang": "fa",
-      "title": "از کجا بفهمم سایتم هک شده؟ نشانه ها و اولین کارها | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/instagram-customers-to-website/index.html",
-      "lang": "fa",
-      "title": "مشتری های اینستاگرامم را چطور به سایت بیاورم؟ | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/customer-reviews-on-site/index.html",
-      "lang": "en",
-      "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/choose-domain-name/index.html",
-      "lang": "en",
-      "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/first-customers-after-launch/index.html",
-      "lang": "en",
-      "title": "After launching my site, where do I get the first customers from? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/booking-site-salon-clinic/index.html",
-      "lang": "en",
-      "title": "How is a booking site for a salon and clinic different from a shop? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/site-security-customer-data/index.html",
-      "lang": "en",
-      "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/website-redesign-signs/index.html",
-      "lang": "en",
-      "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/shop-shipping-setup/index.html",
-      "lang": "en",
-      "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/discount-code-festival-setup/index.html",
-      "lang": "en",
-      "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/product-photos-for-website/index.html",
-      "lang": "en",
-      "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/content-needed-before-website/index.html",
-      "lang": "en",
-      "title": "What text and photos should I prepare to order a website? A checklist before you start | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/return-policy-page-shop/index.html",
-      "lang": "en",
-      "title": "How should I write the return policy for an online shop? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/how-to-know-site-hacked/index.html",
-      "lang": "en",
-      "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "en/articles/instagram-customers-to-website/index.html",
-      "lang": "en",
-      "title": "How do I bring my Instagram customers to my website? | dadmor",
-      "blocks": 16,
-      "hero": false
-    },
-    {
-      "path": "articles/corporate-website-design/index.html",
-      "lang": "fa",
-      "title": "طراحی سایت شرکتی: صفحه ها، هزینه و محدوده کار",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "en/articles/corporate-website-design/index.html",
-      "lang": "en",
-      "title": "Corporate website design: pages, cost and Scope",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "articles/ai-support-agent-online-shop/index.html",
-      "lang": "fa",
-      "title": "چت بات فروشگاه اینترنتی: کی لازم است و کی پول هدر می رود",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "en/articles/ai-support-agent-online-shop/index.html",
-      "lang": "en",
-      "title": "Online shop chatbot: when you need one and when money is wasted",
-      "blocks": 17,
-      "hero": false
-    },
-    {
-      "path": "articles/shopping-app-development-cost/index.html",
-      "lang": "fa",
-      "title": "هزینه ساخت اپلیکیشن فروشگاهی به چه چیزهایی بستگی دارد",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "en/articles/shopping-app-development-cost/index.html",
-      "lang": "en",
-      "title": "What shopping app development cost depends on",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "articles/connect-online-shop-accounting-software/index.html",
-      "lang": "fa",
-      "title": "اتصال فروشگاه اینترنتی به نرم افزار حسابداری: از کجا شروع کنیم",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "en/articles/connect-online-shop-accounting-software/index.html",
-      "lang": "en",
-      "title": "Connecting Your Online Shop to Accounting Software: Where to Start",
-      "blocks": 18,
-      "hero": false
-    },
-    {
-      "path": "services/website-building/online-shop/index.html",
-      "lang": "fa",
-      "title": "طراحی سایت فروشگاهی با درگاه پرداخت و اتصال ترب | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "services/website-building/corporate/index.html",
-      "lang": "fa",
-      "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "en/services/website-building/online-shop/index.html",
-      "lang": "en",
-      "title": "Ecommerce website design with payments and order panel | dadmor",
-      "blocks": 9,
-      "hero": false
-    },
-    {
-      "path": "en/services/website-building/corporate/index.html",
-      "lang": "en",
-      "title": "Corporate website design with clear services and contact | dadmor",
-      "blocks": 9,
-      "hero": false
-    }
-  ],
-  "chrome": {
-    "en": {
-      "header_html": "<nav class=\"nav container\" aria-label=\"Main menu\"> <a class=\"brand\" href=\"/en/\" aria-label=\"dadmor, home\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/en/services/\">Services</a></li><li><a href=\"/en/process/\">Process</a></li><li><a href=\"/en/work/\">Work</a></li><li><a href=\"/en/about/\">About</a></li><li><a href=\"/en/faq/\">FAQ</a></li><li><a href=\"/en/contact/\">Contact</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/en/tools/estimator/\">Project estimator</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"Language\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\" aria-current=\"true\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"Switch to dark mode\" data-to-dark-label=\"Switch to dark mode\" data-to-light-label=\"Switch to light mode\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"Open menu\" data-close-label=\"Close menu\"><span data-menu-label=\"None\">Open menu</span></button> </div> </nav>",
-      "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">A structure that lasts.</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">Services</h2> <ul><li><a href=\"/en/services/website-building/\">Website building</a></li><li><a href=\"/en/services/ui-ux-design/\">UI/UX design</a></li><li><a href=\"/en/services/business-model/\">Business model design</a></li><li><a href=\"/en/services/documentation/\">Documentation</a></li><li><a href=\"/en/services/penetration-testing/\">Penetration testing</a></li><li><a href=\"/en/services/marketing-content/\">Marketing and content</a></li></ul> </div> <div> <h2 class=\"footer-h\">Tools</h2> <ul> <li><a href=\"/en/tools/estimator/\">Project estimator</a></li> <li><a href=\"/en/tools/security-check/\">Security self-check</a></li> </ul> </div> <div> <h2 class=\"footer-h\">Studio</h2> <ul> <li><a href=\"/en/process/\">Process</a></li> <li><a href=\"/en/work/\">Work</a></li> <li><a href=\"/en/about/\">About</a></li> <li><a href=\"/en/faq/\">FAQ</a></li> <li><a href=\"/en/contact/\">Contact</a></li> <li><a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">By default this site collects no data about you and uses no cookies or trackers. <a href=\"/en/privacy/\">Privacy</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
-    },
-    "fa": {
-      "header_html": "<nav class=\"nav container\" aria-label=\"منوی اصلی\"> <a class=\"brand\" href=\"/\" aria-label=\"dadmor، صفحه اصلی\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/process/\">فرایند کار</a></li><li><a href=\"/work/\">نمونه کار</a></li><li><a href=\"/about/\">درباره ما</a></li><li><a href=\"/faq/\">پرسش ها</a></li><li><a href=\"/contact/\">تماس</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/tools/estimator/\">برآوردگر پروژه</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"زبان\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\" aria-current=\"true\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"تغییر به حالت تاریک\" data-to-dark-label=\"تغییر به حالت تاریک\" data-to-light-label=\"تغییر به حالت روشن\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"باز کردن منو\" data-close-label=\"بستن منو\"><span data-menu-label=\"None\">باز کردن منو</span></button> </div> </nav>",
-      "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">ساختاری که می ماند</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">خدمت ها</h2> <ul><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li><a href=\"/services/ui-ux-design/\">طراحی رابط و تجربه کاربری</a></li><li><a href=\"/services/business-model/\">طراحی مدل کسب وکار</a></li><li><a href=\"/services/documentation/\">مستندسازی</a></li><li><a href=\"/services/penetration-testing/\">تست نفوذ</a></li><li><a href=\"/services/marketing-content/\">بازاریابی و تولید محتوا</a></li></ul> </div> <div> <h2 class=\"footer-h\">ابزارها</h2> <ul> <li><a href=\"/tools/estimator/\">برآوردگر پروژه</a></li> <li><a href=\"/tools/security-check/\">خودارزیابی امنیت</a></li> </ul> </div> <div> <h2 class=\"footer-h\">استودیو</h2> <ul> <li><a href=\"/process/\">فرایند کار</a></li> <li><a href=\"/work/\">نمونه کار</a></li> <li><a href=\"/about/\">درباره ما</a></li> <li><a href=\"/faq/\">پرسش ها</a></li> <li><a href=\"/contact/\">تماس</a></li> <li><a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">این سایت به طور پیش فرض هیچ داده ای از شما جمع نمی کند و کوکی یا ردیاب ندارد. <a href=\"/privacy/\">حریم خصوصی</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
-    }
+ "pages": [
+  {
+   "path": "404.html",
+   "lang": "fa",
+   "title": "صفحه پیدا نشد · Page not found | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "about/index.html",
+   "lang": "fa",
+   "title": "درباره dadmor: استودیوی مستقل و فنی | dadmor",
+   "blocks": 7,
+   "hero": false
+  },
+  {
+   "path": "contact/index.html",
+   "lang": "fa",
+   "title": "سفارش طراحی سایت و تماس با دادمور | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/about/index.html",
+   "lang": "en",
+   "title": "About dadmor: an independent, technical studio | dadmor",
+   "blocks": 7,
+   "hero": false
+  },
+  {
+   "path": "en/contact/index.html",
+   "lang": "en",
+   "title": "Order a website, contact dadmor | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/faq/index.html",
+   "lang": "en",
+   "title": "FAQ: price, time, ownership and security | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "en/index.html",
+   "lang": "en",
+   "title": "dadmor | A small technical studio for websites, products and security",
+   "blocks": 12,
+   "hero": true
+  },
+  {
+   "path": "en/journal/index.html",
+   "lang": "en",
+   "title": "dadmor journal moved to articles | dadmor",
+   "blocks": 2,
+   "hero": false
+  },
+  {
+   "path": "en/privacy/index.html",
+   "lang": "en",
+   "title": "Privacy: what is collected and what is not | dadmor",
+   "blocks": 7,
+   "hero": false
+  },
+  {
+   "path": "en/process/index.html",
+   "lang": "en",
+   "title": "Website design process in five steps | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "en/services/ai-agent/index.html",
+   "lang": "en",
+   "title": "AI agents and business automation, scoped in writing | dadmor",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/services/app-development/index.html",
+   "lang": "en",
+   "title": "App and software development, scoped in writing before we start | dadmor",
+   "blocks": 14,
+   "hero": false
+  },
+  {
+   "path": "en/services/business-model/index.html",
+   "lang": "en",
+   "title": "Business model design you can test | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "en/services/documentation/index.html",
+   "lang": "en",
+   "title": "Product, API and handover documentation | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "en/services/index.html",
+   "lang": "en",
+   "title": "Services | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "en/services/marketing-content/index.html",
+   "lang": "en",
+   "title": "Content, video and SEO built from your product's structure | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "en/services/penetration-testing/index.html",
+   "lang": "en",
+   "title": "Manual penetration testing with a signed scope and retest | dadmor",
+   "blocks": 14,
+   "hero": false
+  },
+  {
+   "path": "en/services/ui-ux-design/index.html",
+   "lang": "en",
+   "title": "UI/UX design based on user tasks | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/index.html",
+   "lang": "en",
+   "title": "Website building with a written scope and handover | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "en/tools/estimator/index.html",
+   "lang": "en",
+   "title": "Website cost and scope estimator | dadmor",
+   "blocks": 5,
+   "hero": false
+  },
+  {
+   "path": "en/tools/security-check/index.html",
+   "lang": "en",
+   "title": "Security self-check: twelve plain questions | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "en/work/index.html",
+   "lang": "en",
+   "title": "Web design portfolio | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "en/work/ghazalalidoost/index.html",
+   "lang": "en",
+   "title": "Ghazal Alidoust's portfolio website | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/mahoor/index.html",
+   "lang": "en",
+   "title": "Mahoor, beauty salon website sample with booking | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/liana/index.html",
+   "lang": "en",
+   "title": "Liana, cosmetics shop website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/shokoufeh/index.html",
+   "lang": "en",
+   "title": "Shokoufeh, flower boutique website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/diba/index.html",
+   "lang": "en",
+   "title": "Diba, bridal atelier website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/coffee-shop/index.html",
+   "lang": "en",
+   "title": "Nakafi, coffee shop website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/tehran-poster-biennale/index.html",
+   "lang": "en",
+   "title": "Tehran Poster Biennale | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/obscura/index.html",
+   "lang": "en",
+   "title": "OBSCURA, fashion e-commerce design sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/clinic/index.html",
+   "lang": "en",
+   "title": "Labkhand Dental Clinic | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/honey-shop/index.html",
+   "lang": "en",
+   "title": "Kandoo Honey and Dry Fruits Shop | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/salon/index.html",
+   "lang": "en",
+   "title": "Morvarid Beauty Salon | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/language-institute/index.html",
+   "lang": "en",
+   "title": "Goyesh Language Institute | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/restaurant-cafe/index.html",
+   "lang": "en",
+   "title": "Sofreh, restaurant and cafe website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/real-estate/index.html",
+   "lang": "en",
+   "title": "Ashiane, real estate website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/gym-fitness/index.html",
+   "lang": "en",
+   "title": "Tavan, gym website sample with online booking | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/boutique-jewelry/index.html",
+   "lang": "en",
+   "title": "Gohar, jewelry boutique website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/dental-clinic/index.html",
+   "lang": "en",
+   "title": "Labkhand, dental clinic website sample with booking | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/auto-parts/index.html",
+   "lang": "en",
+   "title": "Yadak, auto parts shop website sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/food-delivery-app/index.html",
+   "lang": "en",
+   "title": "Food delivery app | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/saas-dashboard/index.html",
+   "lang": "en",
+   "title": "SaaS dashboard, SaaS dashboard design sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/checkout-redesign/index.html",
+   "lang": "en",
+   "title": "Checkout redesign, online shop checkout redesign sample | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/restaurant-docs/index.html",
+   "lang": "en",
+   "title": "Sofreh restaurant business plan | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/real-estate-docs/index.html",
+   "lang": "en",
+   "title": "Ashiane real-estate agency business plan | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/gym-docs/index.html",
+   "lang": "en",
+   "title": "Tavan gym business plan | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/work/online-shop-docs/index.html",
+   "lang": "en",
+   "title": "Liana online shop business plan | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "faq/index.html",
+   "lang": "fa",
+   "title": "پرسش های رایج: قیمت، زمان، مالکیت و امنیت | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "index.html",
+   "lang": "fa",
+   "title": "dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت",
+   "blocks": 12,
+   "hero": true
+  },
+  {
+   "path": "journal/index.html",
+   "lang": "fa",
+   "title": "مجله دادمور به مقالات منتقل شد | dadmor",
+   "blocks": 2,
+   "hero": false
+  },
+  {
+   "path": "privacy/index.html",
+   "lang": "fa",
+   "title": "حریم خصوصی: چه چیزی جمع می شود و چه چیزی نه | dadmor",
+   "blocks": 7,
+   "hero": false
+  },
+  {
+   "path": "process/index.html",
+   "lang": "fa",
+   "title": "فرایند طراحی سایت در پنج مرحله | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "services/ai-agent/index.html",
+   "lang": "fa",
+   "title": "ایجنت هوشمند و هوشمندسازی کسب وکار با محدوده کار کتبی | dadmor",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "services/app-development/index.html",
+   "lang": "fa",
+   "title": "ساخت اپلیکیشن و نرم افزار با محدوده کار کتبی و مستند تحویل | dadmor",
+   "blocks": 14,
+   "hero": false
+  },
+  {
+   "path": "services/business-model/index.html",
+   "lang": "fa",
+   "title": "طراحی و آزمایش مدل کسب وکار | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "services/documentation/index.html",
+   "lang": "fa",
+   "title": "مستندسازی محصول، API و تحویل | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "services/index.html",
+   "lang": "fa",
+   "title": "خدمت ها | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "services/marketing-content/index.html",
+   "lang": "fa",
+   "title": "تولید محتوا، ویدیو و سئو از روی ساختار محصول | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "services/penetration-testing/index.html",
+   "lang": "fa",
+   "title": "تست نفوذ دستی با محدوده آزمون امضاشده و بازتست | dadmor",
+   "blocks": 14,
+   "hero": false
+  },
+  {
+   "path": "services/ui-ux-design/index.html",
+   "lang": "fa",
+   "title": "طراحی رابط و تجربه کاربری بر اساس وظیفه کاربر | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "services/website-building/index.html",
+   "lang": "fa",
+   "title": "ساخت وب سایت با محدوده کار و مستند تحویل | dadmor",
+   "blocks": 13,
+   "hero": false
+  },
+  {
+   "path": "tools/estimator/index.html",
+   "lang": "fa",
+   "title": "برآورد هزینه و محدوده پروژه سایت | dadmor",
+   "blocks": 5,
+   "hero": false
+  },
+  {
+   "path": "tools/security-check/index.html",
+   "lang": "fa",
+   "title": "خودارزیابی امنیت: دوازده سؤال ساده | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "work/index.html",
+   "lang": "fa",
+   "title": "نمونه کار طراحی سایت | dadmor",
+   "blocks": 4,
+   "hero": false
+  },
+  {
+   "path": "work/ghazalalidoost/index.html",
+   "lang": "fa",
+   "title": "وب سایت پورتفولیوی غزل علی دوست | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/mahoor/index.html",
+   "lang": "fa",
+   "title": "ماهور، نمونه سایت سالن زیبایی با رزرو نوبت | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/liana/index.html",
+   "lang": "fa",
+   "title": "لیانا، نمونه سایت فروشگاه آرایشی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/shokoufeh/index.html",
+   "lang": "fa",
+   "title": "شکوفه، نمونه سایت بوتیک گل فروشی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/diba/index.html",
+   "lang": "fa",
+   "title": "دیبا، نمونه سایت آتلیه عروسی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/coffee-shop/index.html",
+   "lang": "fa",
+   "title": "ناکافی، نمونه سایت فروشگاه قهوه | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/tehran-poster-biennale/index.html",
+   "lang": "fa",
+   "title": "دوسالانه ی پوستر تهران | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/obscura/index.html",
+   "lang": "fa",
+   "title": "ابسکورا، نمونه طراحی فروشگاه اینترنتی لباس | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/clinic/index.html",
+   "lang": "fa",
+   "title": "کلینیک دندان پزشکی لبخند | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/honey-shop/index.html",
+   "lang": "fa",
+   "title": "فروشگاه عسل و خشکبار کندو | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/salon/index.html",
+   "lang": "fa",
+   "title": "سالن زیبایی مروارید | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/language-institute/index.html",
+   "lang": "fa",
+   "title": "آموزشگاه زبان گویش | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/restaurant-cafe/index.html",
+   "lang": "fa",
+   "title": "سفره، نمونه سایت رستوران و کافه | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/real-estate/index.html",
+   "lang": "fa",
+   "title": "آشیانه، نمونه سایت مشاور املاک | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/gym-fitness/index.html",
+   "lang": "fa",
+   "title": "توان، نمونه سایت باشگاه ورزشی با رزرو آنلاین | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/boutique-jewelry/index.html",
+   "lang": "fa",
+   "title": "گوهر، نمونه سایت بوتیک جواهر | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/dental-clinic/index.html",
+   "lang": "fa",
+   "title": "لبخند، نمونه سایت کلینیک دندانپزشکی با نوبت دهی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/auto-parts/index.html",
+   "lang": "fa",
+   "title": "یدک، نمونه سایت فروشگاه لوازم یدکی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/food-delivery-app/index.html",
+   "lang": "fa",
+   "title": "اپ سفارش غذا | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/saas-dashboard/index.html",
+   "lang": "fa",
+   "title": "داشبورد ساس، نمونه طراحی داشبورد نرم افزار | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/checkout-redesign/index.html",
+   "lang": "fa",
+   "title": "بازطراحی تسویه، نمونه بازطراحی تسویه فروشگاه اینترنتی | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/restaurant-docs/index.html",
+   "lang": "fa",
+   "title": "برنامه تجاری رستوران سفره | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/real-estate-docs/index.html",
+   "lang": "fa",
+   "title": "برنامه تجاری مشاور املاک آشیانه | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/gym-docs/index.html",
+   "lang": "fa",
+   "title": "برنامه تجاری باشگاه توان | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "work/online-shop-docs/index.html",
+   "lang": "fa",
+   "title": "برنامه تجاری فروشگاه اینترنتی لیانا | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "articles/index.html",
+   "lang": "fa",
+   "title": "مقالات | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "articles/digikala-marketplace-vs-own-site/index.html",
+   "lang": "fa",
+   "title": "فروش در دیجی کالا یا سایت خودتان؟ حساب واقعی هر دو مسیر",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "articles/online-shop-website-backup/index.html",
+   "lang": "fa",
+   "title": "بکاپ سایت فروشگاه اینترنتی: چه چیزی، هر چند وقت، کجا نگه دارید",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/whatsapp-business-sales/index.html",
+   "lang": "fa",
+   "title": "واتساپ بیزینس برای فروشگاه کوچک: کاتالوگ، پیام خودکار و سفارش | dadmor",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/instagram-to-website/index.html",
+   "lang": "fa",
+   "title": "چطور از فروشگاه اینستاگرامی به سایت خودت مهاجرت کنی؟ | dadmor",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "articles/shop-content-that-sells/index.html",
+   "lang": "fa",
+   "title": "محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟ | dadmor",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "articles/local-seo/index.html",
+   "lang": "fa",
+   "title": "سئوی محلی: چطور مشتری های شهر خودت پیدات کنن؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-for-small-business/index.html",
+   "lang": "fa",
+   "title": "هوش مصنوعی در سایت کسب و کارهای کوچک | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/admin-panel-without-developer/index.html",
+   "lang": "fa",
+   "title": "پنل مدیریت سایت: بدون برنامه نویس، مغازه ات را خودت اداره کن | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/abandoned-cart/index.html",
+   "lang": "fa",
+   "title": "سبد خرید رهاشده را چطور برگردانم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/web-design-contract/index.html",
+   "lang": "fa",
+   "title": "قرارداد طراحی سایت را قبل از امضا چطور بخوانم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/online-chat-support-website/index.html",
+   "lang": "fa",
+   "title": "چت آنلاین در سایت فروشگاه: لازم است یا مشتری را فراری می دهد؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/installment-sales-online-shop/index.html",
+   "lang": "fa",
+   "title": "فروش اقساطی در فروشگاه اینترنتی: پرداخت قسطی را چطور به سایت وصل کنیم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/essential-pages-online-shop/index.html",
+   "lang": "fa",
+   "title": "فروشگاه اینترنتی چه صفحه هایی لازم دارد؟ چک لیست قبل از سفارش سایت | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/admin-password-two-factor/index.html",
+   "lang": "fa",
+   "title": "رمز پنل مدیریت سایت را چطور امن نگه دارم؟ ورود دو مرحله ای برای صاحب فروشگاه | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/google-maps-business-listing/index.html",
+   "lang": "fa",
+   "title": "ثبت کسب وکار در گوگل مپ و نقشه های ایرانی: مشتری نزدیک را چطور پیدا کنیم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/migrate-shop-builder-to-own-site/index.html",
+   "lang": "fa",
+   "title": "انتقال فروشگاه از سایت ساز به سایت اختصاصی بدون از دست دادن مشتری | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/order-tracking-page/index.html",
+   "lang": "fa",
+   "title": "صفحه پیگیری سفارش در فروشگاه اینترنتی: مشتری چطور خودش وضعیت سفارشش را ببیند؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/website-analytics-search-console/index.html",
+   "lang": "fa",
+   "title": "از کجا بفهمم سایتم چقدر بازدید دارد؟ راهنمای آنالیتیکس و سرچ کنسول برای صاحب فروشگاه | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/website-ssl-certificate/index.html",
+   "lang": "fa",
+   "title": "گواهی SSL چیست و چرا مرورگر می گوید سایتتان امن نیست؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/online-shop-inventory-sync/index.html",
+   "lang": "fa",
+   "title": "مدیریت موجودی انبار فروشگاه اینترنتی: چطور جلوی فروش کالای تمام شده را بگیریم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/instagram-vs-website/index.html",
+   "lang": "fa",
+   "title": "پیج اینستاگرام یا سایت؟ چرا فروشگاه اینستاگرامی شما به سایت نیاز دارد | dadmor",
+   "blocks": 10,
+   "hero": false
+  },
+  {
+   "path": "articles/website-cost/index.html",
+   "lang": "fa",
+   "title": "هزینه طراحی سایت چقدر است و قیمت به چه چیزهایی بستگی دارد | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "articles/domain-and-hosting/index.html",
+   "lang": "fa",
+   "title": "دامنه و هاست چیست؟ و چرا هر دو باید به نام خودتان باشد | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/product-page-that-sells/index.html",
+   "lang": "fa",
+   "title": "صفحه محصولی که می فروشد: چطور محصول را در سایت معرفی کنیم که مشتری بخرد | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/connect-shop-to-torob/index.html",
+   "lang": "fa",
+   "title": "اتصال سایت به ترب: از پیش نیاز تا نمایش محصول | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/start-online-shop/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/wordpress-or-custom-site/index.html",
+   "lang": "fa",
+   "title": "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/website-maintenance-support/index.html",
+   "lang": "fa",
+   "title": "پشتیبانی سایت شامل چه کارهایی است؟ و چطور بفهمم انجام شده | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/project-scope/index.html",
+   "lang": "fa",
+   "title": "محدوده کار پروژه سایت چیست و چطور آن را درست بنویسیم | dadmor",
+   "blocks": 10,
+   "hero": false
+  },
+  {
+   "path": "articles/shop-builder-vs-own-site/index.html",
+   "lang": "fa",
+   "title": "فروشگاه ساز یا سایت خودت؟ فرق غرفه اجاره ای با مغازه خودت | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/instagram-hacked/index.html",
+   "lang": "fa",
+   "title": "پیج فروشگاهت هک شد؟ اول این کارها را بکن | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/traffic-but-no-sales/index.html",
+   "lang": "fa",
+   "title": "بازدید داری، فروش نداری؟ این هفت جا را به ترتیب چک کن | dadmor",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "articles/payment-gateway-trust-symbol/index.html",
+   "lang": "fa",
+   "title": "درگاه پرداخت و نماد اعتماد: چطور فروشگاهت را به پول واقعی وصل کنی | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/seo-for-small-shops/index.html",
+   "lang": "fa",
+   "title": "سئو چیست؟ راهنمای شروع سئو برای فروشگاه های کوچک | dadmor",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "articles/website-speed-and-sales/index.html",
+   "lang": "fa",
+   "title": "سرعت سایت چرا برای فروش مهم است و چه چیزهایی سایتت را کند می کند | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/site-not-indexed-google/index.html",
+   "lang": "fa",
+   "title": "چرا سایتم در گوگل دیده نمی شود؟ از بررسی تا درخواست ایندکس | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/ir-or-com-domain/index.html",
+   "lang": "fa",
+   "title": "دامنه ir بخرم یا com؟ چطور انتخاب کنید که بعدا پشیمان نشوید | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/website-design-timeline/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت چقدر طول می کشد؟ از Brief تا تحویل | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/hosting-iran-or-abroad/index.html",
+   "lang": "fa",
+   "title": "هاست ایران بگیرم یا خارج؟ چطور انتخاب کنید که سایتتان هم سریع باشد هم در دسترس | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/app-or-website-for-shop/index.html",
+   "lang": "fa",
+   "title": "برای فروشگاهم اپلیکیشن لازم است یا سایت کافی است؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/index.html",
+   "lang": "en",
+   "title": "Articles | dadmor",
+   "blocks": 3,
+   "hero": false
+  },
+  {
+   "path": "en/articles/digikala-marketplace-vs-own-site/index.html",
+   "lang": "en",
+   "title": "Selling on Digikala or your own site? The real account",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/online-shop-website-backup/index.html",
+   "lang": "en",
+   "title": "Online shop website backup: what to copy, how often, and where to keep it",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/whatsapp-business-sales/index.html",
+   "lang": "en",
+   "title": "WhatsApp Business for a small shop: catalogue, automatic messages and orders | dadmor",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/instagram-to-website/index.html",
+   "lang": "en",
+   "title": "How do I move from an Instagram shop to my own website?",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/articles/shop-content-that-sells/index.html",
+   "lang": "en",
+   "title": "Content for a small shop: what should I write so it sells?",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/articles/local-seo/index.html",
+   "lang": "en",
+   "title": "Local SEO: how do customers in your own city find you? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-for-small-business/index.html",
+   "lang": "en",
+   "title": "AI on a small business website",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/admin-panel-without-developer/index.html",
+   "lang": "en",
+   "title": "The admin panel: run your shop yourself, without a developer | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/abandoned-cart/index.html",
+   "lang": "en",
+   "title": "How do I win back abandoned carts?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/web-design-contract/index.html",
+   "lang": "en",
+   "title": "How do I read a web design contract before signing?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/online-chat-support-website/index.html",
+   "lang": "en",
+   "title": "Online Chat on a Shop Website: Essential, or Does It Drive Customers Away?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/installment-sales-online-shop/index.html",
+   "lang": "en",
+   "title": "Installment Sales in an Online Shop: How to Connect Pay-in-Installments to Your Website",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/essential-pages-online-shop/index.html",
+   "lang": "en",
+   "title": "What Pages Does an Online Shop Need? A Checklist Before Ordering Your Website",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/admin-password-two-factor/index.html",
+   "lang": "en",
+   "title": "How Do I Keep My Website Admin Password Safe? Two-Factor Authentication for Shop Owners",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/google-maps-business-listing/index.html",
+   "lang": "en",
+   "title": "Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/migrate-shop-builder-to-own-site/index.html",
+   "lang": "en",
+   "title": "Moving Your Shop From a Shop Builder to Your Own Website Without Losing Customers",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/order-tracking-page/index.html",
+   "lang": "en",
+   "title": "The order tracking page in an online shop: how can customers check their own order status?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-analytics-search-console/index.html",
+   "lang": "en",
+   "title": "How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-ssl-certificate/index.html",
+   "lang": "en",
+   "title": "What is an SSL certificate, and why does the browser say your site is not secure?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/online-shop-inventory-sync/index.html",
+   "lang": "en",
+   "title": "Online shop inventory management: how do you stop selling items that are out of stock?",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/instagram-vs-website/index.html",
+   "lang": "en",
+   "title": "Instagram page or website? Why your Instagram shop needs a website | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-cost/index.html",
+   "lang": "en",
+   "title": "How much does a website cost, and what does the price depend on? | dadmor",
+   "blocks": 8,
+   "hero": false
+  },
+  {
+   "path": "en/articles/domain-and-hosting/index.html",
+   "lang": "en",
+   "title": "What are a domain and hosting? And why both must be in your name | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/product-page-that-sells/index.html",
+   "lang": "en",
+   "title": "The product page that sells: how to present a product on your site so customers buy | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/connect-shop-to-torob/index.html",
+   "lang": "en",
+   "title": "Connect your shop to Torob: requirements to live products | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/start-online-shop/index.html",
+   "lang": "en",
+   "title": "Online shop website design: where do I start? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/wordpress-or-custom-site/index.html",
+   "lang": "en",
+   "title": "WordPress or a custom site? How to choose so you do not regret it later | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-maintenance-support/index.html",
+   "lang": "en",
+   "title": "What does website support include? And how do you know it got done | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/project-scope/index.html",
+   "lang": "en",
+   "title": "What is a website project scope, and how do you write one properly? | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/articles/shop-builder-vs-own-site/index.html",
+   "lang": "en",
+   "title": "Shop builder or your own website, and where the switching point is | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/instagram-hacked/index.html",
+   "lang": "en",
+   "title": "Your shop page got hacked? Do these things first | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/traffic-but-no-sales/index.html",
+   "lang": "en",
+   "title": "Traffic but no sales? Check these seven places | dadmor",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "en/articles/payment-gateway-trust-symbol/index.html",
+   "lang": "en",
+   "title": "Payment gateway and trust symbol: how to connect your shop to real money | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/seo-for-small-shops/index.html",
+   "lang": "en",
+   "title": "What is SEO? A starter guide for small shops | dadmor",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-speed-and-sales/index.html",
+   "lang": "en",
+   "title": "Why website speed matters for sales, and what makes your site slow | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/site-not-indexed-google/index.html",
+   "lang": "en",
+   "title": "Why is my site not showing on Google? From checking to requesting indexing | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ir-or-com-domain/index.html",
+   "lang": "en",
+   "title": "Should I buy an ir or a com domain? How to choose so you do not regret it later | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-design-timeline/index.html",
+   "lang": "en",
+   "title": "How long does a website take? From Brief to handover | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/hosting-iran-or-abroad/index.html",
+   "lang": "en",
+   "title": "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/app-or-website-for-shop/index.html",
+   "lang": "en",
+   "title": "Does my shop need an app, or is a website enough? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/customer-reviews-on-site/index.html",
+   "lang": "fa",
+   "title": "نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟ راهنمای اعتمادسازی برای فروشگاه | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/choose-domain-name/index.html",
+   "lang": "fa",
+   "title": "اسم دامنه را چطور انتخاب کنم؟ راهنمای انتخاب نام دامنه برای فروشگاه | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/first-customers-after-launch/index.html",
+   "lang": "fa",
+   "title": "بعد از راه اندازی سایت، اولین مشتری ها را از کجا بیاورم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/booking-site-salon-clinic/index.html",
+   "lang": "fa",
+   "title": "سایت نوبت دهی برای سالن و کلینیک چه فرقی با فروشگاه دارد؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/site-security-customer-data/index.html",
+   "lang": "fa",
+   "title": "اطلاعات مشتری ها در سایت چطور امن می ماند؟ راهنمای صاحب فروشگاه | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/website-redesign-signs/index.html",
+   "lang": "fa",
+   "title": "بازطراحی سایت کی لازم است؟ نشانه هایی که سایت فعلی دارد فروش را کم می کند | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/shop-shipping-setup/index.html",
+   "lang": "fa",
+   "title": "هزینه و روش ارسال در فروشگاه اینترنتی را چطور تنظیم کنم که مشتری در پرداخت رها نکند؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/discount-code-festival-setup/index.html",
+   "lang": "fa",
+   "title": "کد تخفیف و جشنواره فروش در سایت را چطور تنظیم کنم که سودم نسوزد؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/product-photos-for-website/index.html",
+   "lang": "fa",
+   "title": "عکس محصول برای سایت: با موبایل چطور عکسی بگیریم که مشتری اعتماد کند؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/content-needed-before-website/index.html",
+   "lang": "fa",
+   "title": "برای سفارش سایت چه متن و عکس هایی باید آماده کنم؟ چک لیست قبل از شروع | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/return-policy-page-shop/index.html",
+   "lang": "fa",
+   "title": "شرایط بازگشت کالا در فروشگاه اینترنتی را چطور بنویسم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/how-to-know-site-hacked/index.html",
+   "lang": "fa",
+   "title": "از کجا بفهمم سایتم هک شده؟ نشانه ها و اولین کارها | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/instagram-customers-to-website/index.html",
+   "lang": "fa",
+   "title": "مشتری های اینستاگرامم را چطور به سایت بیاورم؟ | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/customer-reviews-on-site/index.html",
+   "lang": "en",
+   "title": "Where and how should I show customer reviews on my site? A trust building guide for shops | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/choose-domain-name/index.html",
+   "lang": "en",
+   "title": "How should I choose a domain name? A guide to choosing a domain name for a shop | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/first-customers-after-launch/index.html",
+   "lang": "en",
+   "title": "After launching my site, where do I get the first customers from? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/booking-site-salon-clinic/index.html",
+   "lang": "en",
+   "title": "How is a booking site for a salon and clinic different from a shop? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/site-security-customer-data/index.html",
+   "lang": "en",
+   "title": "How does customer data stay safe on your website? A guide for shop owners | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/website-redesign-signs/index.html",
+   "lang": "en",
+   "title": "When is a website redesign necessary? Signs your current website is reducing sales | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/shop-shipping-setup/index.html",
+   "lang": "en",
+   "title": "How do I set shipping cost and methods in an online shop so customers do not abandon at payment? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/discount-code-festival-setup/index.html",
+   "lang": "en",
+   "title": "How do I set up discount codes and a sales festival on my website so my profit does not burn? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/product-photos-for-website/index.html",
+   "lang": "en",
+   "title": "Product photos for your website: how to take photos with your phone that customers trust | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/content-needed-before-website/index.html",
+   "lang": "en",
+   "title": "What text and photos should I prepare to order a website? A checklist before you start | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/return-policy-page-shop/index.html",
+   "lang": "en",
+   "title": "How should I write the return policy for an online shop? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/how-to-know-site-hacked/index.html",
+   "lang": "en",
+   "title": "How do I know if my site has been hacked? The signs and the first steps | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/instagram-customers-to-website/index.html",
+   "lang": "en",
+   "title": "How do I bring my Instagram customers to my website? | dadmor",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/corporate-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت شرکتی: صفحه ها، هزینه و محدوده کار",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/corporate-website-design/index.html",
+   "lang": "en",
+   "title": "Corporate website design: pages, cost and Scope",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-support-agent-online-shop/index.html",
+   "lang": "fa",
+   "title": "چت بات فروشگاه اینترنتی: کی لازم است و کی پول هدر می رود",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-support-agent-online-shop/index.html",
+   "lang": "en",
+   "title": "Online shop chatbot: when you need one and when money is wasted",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/shopping-app-development-cost/index.html",
+   "lang": "fa",
+   "title": "هزینه ساخت اپلیکیشن فروشگاهی به چه چیزهایی بستگی دارد",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/shopping-app-development-cost/index.html",
+   "lang": "en",
+   "title": "What shopping app development cost depends on",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "articles/connect-online-shop-accounting-software/index.html",
+   "lang": "fa",
+   "title": "اتصال فروشگاه اینترنتی به نرم افزار حسابداری: از کجا شروع کنیم",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/connect-online-shop-accounting-software/index.html",
+   "lang": "en",
+   "title": "Connecting Your Online Shop to Accounting Software: Where to Start",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "services/website-building/online-shop/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت فروشگاهی با درگاه پرداخت و اتصال ترب | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "services/website-building/corporate/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/online-shop/index.html",
+   "lang": "en",
+   "title": "Ecommerce website design with payments and order panel | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/corporate/index.html",
+   "lang": "en",
+   "title": "Corporate website design with clear services and contact | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "articles/penetration-test-cost/index.html",
+   "lang": "fa",
+   "title": "هزینه تست نفوذ سایت به چه چیزهایی بستگی دارد",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/penetration-test-cost/index.html",
+   "lang": "en",
+   "title": "Penetration Test Cost: What Your Quote Actually Buys",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/custom-software-development-cost/index.html",
+   "lang": "fa",
+   "title": "هزینه ساخت نرم افزار اختصاصی به چه چیزهایی بستگی دارد",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/custom-software-development-cost/index.html",
+   "lang": "en",
+   "title": "What custom software development cost depends on",
+   "blocks": 17,
+   "hero": false
   }
+ ],
+ "chrome": {
+  "en": {
+   "header_html": "<nav class=\"nav container\" aria-label=\"Main menu\"> <a class=\"brand\" href=\"/en/\" aria-label=\"dadmor, home\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/en/services/\">Services</a></li><li><a href=\"/en/process/\">Process</a></li><li><a href=\"/en/work/\">Work</a></li><li><a href=\"/en/about/\">About</a></li><li><a href=\"/en/faq/\">FAQ</a></li><li><a href=\"/en/contact/\">Contact</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/en/tools/estimator/\">Project estimator</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"Language\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\" aria-current=\"true\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"Switch to dark mode\" data-to-dark-label=\"Switch to dark mode\" data-to-light-label=\"Switch to light mode\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"Open menu\" data-close-label=\"Close menu\"><span data-menu-label=\"None\">Open menu</span></button> </div> </nav>",
+   "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">A structure that lasts.</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">Services</h2> <ul><li><a href=\"/en/services/website-building/\">Website building</a></li><li><a href=\"/en/services/ui-ux-design/\">UI/UX design</a></li><li><a href=\"/en/services/business-model/\">Business model design</a></li><li><a href=\"/en/services/documentation/\">Documentation</a></li><li><a href=\"/en/services/penetration-testing/\">Penetration testing</a></li><li><a href=\"/en/services/marketing-content/\">Marketing and content</a></li></ul> </div> <div> <h2 class=\"footer-h\">Tools</h2> <ul> <li><a href=\"/en/tools/estimator/\">Project estimator</a></li> <li><a href=\"/en/tools/security-check/\">Security self-check</a></li> </ul> </div> <div> <h2 class=\"footer-h\">Studio</h2> <ul> <li><a href=\"/en/process/\">Process</a></li> <li><a href=\"/en/work/\">Work</a></li> <li><a href=\"/en/about/\">About</a></li> <li><a href=\"/en/faq/\">FAQ</a></li> <li><a href=\"/en/contact/\">Contact</a></li> <li><a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">By default this site collects no data about you and uses no cookies or trackers. <a href=\"/en/privacy/\">Privacy</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
+  },
+  "fa": {
+   "header_html": "<nav class=\"nav container\" aria-label=\"منوی اصلی\"> <a class=\"brand\" href=\"/\" aria-label=\"dadmor، صفحه اصلی\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </a> <ul class=\"nav-links\" id=\"nav-links\"> <li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/process/\">فرایند کار</a></li><li><a href=\"/work/\">نمونه کار</a></li><li><a href=\"/about/\">درباره ما</a></li><li><a href=\"/faq/\">پرسش ها</a></li><li><a href=\"/contact/\">تماس</a></li> <li class=\"nav-cta-item\"><a class=\"btn btn-primary btn-small\" href=\"/tools/estimator/\">برآوردگر پروژه</a></li> </ul> <div class=\"nav-actions\"> <nav class=\"lang-switch\" aria-label=\"زبان\"> <a href=\"/\" hreflang=\"fa\" lang=\"fa\" data-lang-toggle=\"None\" aria-current=\"true\">FA</a><span class=\"lang-sep\" aria-hidden=\"true\"></span><a href=\"/en/\" hreflang=\"en\" lang=\"en\" data-lang-toggle=\"None\">EN</a> </nav> <button type=\"button\" class=\"theme-toggle\" data-theme-toggle=\"None\" aria-label=\"تغییر به حالت تاریک\" data-to-dark-label=\"تغییر به حالت تاریک\" data-to-light-label=\"تغییر به حالت روشن\"> <svg class=\"icon-moon\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z\"></path></svg> <svg class=\"icon-sun\" viewbox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"></path></svg> </button> <button type=\"button\" class=\"menu-btn\" data-menu-btn=\"None\" aria-expanded=\"false\" aria-controls=\"nav-links\" data-open-label=\"باز کردن منو\" data-close-label=\"بستن منو\"><span data-menu-label=\"None\">باز کردن منو</span></button> </div> </nav>",
+   "footer_html": "<div class=\"container\"> <div class=\"footer-brand\"> <span class=\"footer-lockup\"> <span class=\"lion-inline lion-icon\" aria-hidden=\"true\"><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-icon.svg#lion-root\"></use></svg><svg viewbox=\"123 74 312 356\" focusable=\"false\"><use class=\"eyes-use\" href=\"/assets/img/dadmor-halftone-icon.svg#eyes\"></use></svg></span> <span class=\"lion-inline lion-word\" aria-hidden=\"true\"><svg viewbox=\"139 435 301 78\" focusable=\"false\"><use href=\"/assets/img/dadmor-halftone-logo.svg#wordmark\"></use></svg></span> </span> <p class=\"tagline\">ساختاری که می ماند</p> </div> <div class=\"footer-cols\"> <div> <h2 class=\"footer-h\">خدمت ها</h2> <ul><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li><a href=\"/services/ui-ux-design/\">طراحی رابط و تجربه کاربری</a></li><li><a href=\"/services/business-model/\">طراحی مدل کسب وکار</a></li><li><a href=\"/services/documentation/\">مستندسازی</a></li><li><a href=\"/services/penetration-testing/\">تست نفوذ</a></li><li><a href=\"/services/marketing-content/\">بازاریابی و تولید محتوا</a></li></ul> </div> <div> <h2 class=\"footer-h\">ابزارها</h2> <ul> <li><a href=\"/tools/estimator/\">برآوردگر پروژه</a></li> <li><a href=\"/tools/security-check/\">خودارزیابی امنیت</a></li> </ul> </div> <div> <h2 class=\"footer-h\">استودیو</h2> <ul> <li><a href=\"/process/\">فرایند کار</a></li> <li><a href=\"/work/\">نمونه کار</a></li> <li><a href=\"/about/\">درباره ما</a></li> <li><a href=\"/faq/\">پرسش ها</a></li> <li><a href=\"/contact/\">تماس</a></li> <li><a href=\"mailto:roar@dadmor.com\" dir=\"ltr\">roar@dadmor.com</a></li> <li><a href=\"https://t.me/dadmorco\" rel=\"noopener\" dir=\"ltr\">Telegram @dadmorco</a></li> <li><a href=\"https://wa.me/989101865200?s=p\" rel=\"noopener\">WhatsApp +989101865200</a></li> </ul> </div> </div> <div class=\"footer-meta\"> <p class=\"footer-privacy\">این سایت به طور پیش فرض هیچ داده ای از شما جمع نمی کند و کوکی یا ردیاب ندارد. <a href=\"/privacy/\">حریم خصوصی</a></p> <p class=\"footer-copy\">© dadmor <span data-year=\"None\">2026</span></p> </div> </div>"
+  }
+ }
 }
