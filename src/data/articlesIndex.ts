@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/corporate-website-redesign-checklist/",
+      cover: "/covers/cover-corporate-website-redesign-checklist-card.webp",
+      alt: "کاور مقاله: ساختمان اداری گلی که پوسته جلوی آن جدا شده و کنار آن ایستاده و میز و فرم درخواست داخل ساختمان سر جایش مانده است",
+      category: "قبل از سفارش سایت",
+      title: "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
+      excerpt: "بازطراحی سایت شرکتی را با چک لیست شروع کنید: صفحه های ارزشمند، نقشه انتقال آدرس، فرم درخواست و تست موبایل، قبل از تغییر ظاهر.",
+      date: "۲ دی ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
+      href: "/articles/agentic-commerce-online-shop/",
+      cover: "/covers/cover-agentic-commerce-online-shop-card.webp",
+      alt: "کاور مقاله: ربات گلی کوچک با سبد خرید جلوی قفسه محصول ایستاده و برچسب قیمت را می خواند",
+      category: "هوش مصنوعی",
+      title: "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد",
+      excerpt: "تجارت ایجنتی یعنی ایجنت برای مشتری جستجو و مقایسه و خرید می کند. فروشگاه اینترنتی امروز با داده محصول تمیز و شرایط روشن شروع می کند.",
+      date: "۲ دی ۱۴۰۵",
+      read: "۱۵ دقیقه خواندن",
+    },
+    {
       href: "/articles/penetration-test-cost/",
       cover: "/covers/cover-penetration-test-cost-card.webp",
       alt: "کاور مقاله: فانوس دریایی گلی با نور نرم روی سه بسته پستی و مسیر سنگی تا در ورودی",
@@ -636,6 +656,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/corporate-website-redesign-checklist/",
+      cover: "/covers/cover-corporate-website-redesign-checklist-card.webp",
+      alt: "Article cover: clay office building with its front shell separated and standing beside it, desk and enquiry form intact inside",
+      category: "Before you order a website",
+      title: "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+      excerpt: "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
+      date: "23 December 2026",
+      read: "14 min read",
+    },
+    {
+      href: "/en/articles/agentic-commerce-online-shop/",
+      cover: "/covers/cover-agentic-commerce-online-shop-card.webp",
+      alt: "Article cover: small clay robot with a shopping basket in front of a product shelf, reading a price tag",
+      category: "Artificial intelligence",
+      title: "What agentic commerce is and what an online shop should do today",
+      excerpt: "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
+      date: "23 December 2026",
+      read: "14 min read",
+    },
     {
       href: "/en/articles/penetration-test-cost/",
       cover: "/covers/cover-penetration-test-cost-card.webp",

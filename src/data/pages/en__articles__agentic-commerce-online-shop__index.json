@@ -1,0 +1,565 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What agentic commerce is and what an online shop should do today</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>What agentic commerce is and what an online shop should do today</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>23 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-agentic-commerce-online-shop-card.webp\" alt=\"Article cover: small clay robot with a shopping basket in front of a product shelf, reading a price tag\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Agentic commerce in plain language</a></li><li><a href=\"#sec-2\">What actually changed in December 2026</a></li><li><a href=\"#sec-3\">What a buyer agent reads first in your shop</a></li><li><a href=\"#sec-4\">A preparation checklist for your shop, starting this week</a></li><li><a href=\"#sec-5\">When an internal business agent is needed and when it wastes money</a></li><li><a href=\"#sec-6\">Mistakes that leave a shop behind in this wave</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Agentic commerce means a buyer agent searches and compares for the customer and sometimes completes the purchase. The December 2026 news shows this path moving inside specific platforms and countries, and it is not yet a ready sales channel for an Iranian shop. Your step today is clear: clean product data, real price and stock, transparent shipping and returns, and a checkout with no surprises. An internal agent makes sense when measurable repetitive work, such as matching orders and invoices, creates real time and real errors.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Agentic commerce means an AI agent searches for the shopper, compares the options and, on some paths, completes the purchase as well. For an Iranian online shop, the step for today is not buying a new tool. The step for today is cleaning the data that both a human customer and a buying agent read: an exact product title, a correct price, real stock, clear sizes and variants, shipping cost and time, and the return terms. If that data is wrong or incomplete, the agent either skips your shop or moves ahead with wrong information, and you and the customer pay for that mistake."
+    },
+    {
+     "t": "p",
+     "html": "This article separates three things that keep getting mixed together: a support chatbot, an internal business agent that does real work inside your company, and a buyer agent that comes from outside and buys for the customer. Each one has its own problem and its own right time. We then read the December 2026 news with source and date, and finish with a practical checklist you can start this week."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Agentic commerce in plain language</h2>"
+    },
+    {
+     "t": "p",
+     "html": "In ordinary shopping, the customer enters the shop, looks through the products, reads the details, compares prices, fills the basket and pays. In agentic commerce, an AI agent does part of that work or all of it. The shopper tells the agent the need, the spending limit and the preferences. The agent searches across shops, puts the options side by side, works out the final price with shipping, and then either completes the purchase on that path or sends the shopper to the shop checkout to pay."
+    },
+    {
+     "t": "p",
+     "html": "Ordinary shopping starts with seeing. Shopping with an agent starts with reading, and it may never reach your page at all. A human customer sees the look and the photos. The agent reads the data first: an exact title, the price with shipping, real stock, delivery time and return terms. If the data is incomplete, the agent either drops the shop or guesses. A guess in a purchase means the wrong size or a cost the shopper did not expect."
+    },
+    {
+     "t": "p",
+     "html": "The right question is not how to connect to a buying agent today. The right question is this: if a precise reader read your product data right now, could that reader pick the right product at the right price on the right terms, with no phone call and no guessing. If the answer is no, that is where your work for today is."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Ordinary shopping and agent shopping, step by step</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The shopper states the need and the budget. The agent finds shops whose product data can be read and compared. It then sets price, stock, delivery time and return terms side by side. A shop with incomplete data is dropped or read with guesses, and guesses turn into wrong sizes, wrong colours and cancelled orders. A shop with clean data stays in the comparison even if its design is simple, because the agent can verify what it is recommending."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Chatbot, internal agent and buyer agent are three different things</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A support chatbot sits inside your shop and answers customer questions: opening hours, order status, size guidance. It can reduce the support load, but it does not do your internal company work and it does not buy from other shops for the customer. A ready made chatbot with prewritten answers is neither an internal agent nor a buyer agent. Calling it an agent does not fix the problem."
+    },
+    {
+     "t": "p",
+     "html": "An internal business agent works inside your company and does real work. It matches orders with invoices, finds stock mismatches, prepares documents for the manager to approve, builds sales reports from raw data and moves repetitive work between sales, warehouse and accounting. That is the real dadmor smart agent service: an agent that does work, not a chat page with canned answers. You can see that service on the <a href=\"/en/services/ai-agent/\">smart agent and business automation</a> page."
+    },
+    {
+     "t": "p",
+     "html": "A buyer agent belongs to the customer, not to you. It comes from outside and compares your data with your competitors for the shopper. You do not buy it or install it. Your job is to organise your shop data so this outside reader understands the product correctly and compares it fairly."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">What actually changed in December 2026</h2>"
+    },
+    {
+     "t": "p",
+     "html": "The five news items below come from the news section of Agentic Commerce Atlas, and each one has its own boundary."
+    },
+    {
+     "t": "p",
+     "html": "On 21 December 2026, Amazon opened its catalog through its Shopping MCP to the Instinct agent, but the final purchase is handed to Alexa for Shopping or to Amazon&#x27;s own site and app. Even Amazon keeps checkout in its own hands on this path. On 16 December 2026, Adobe unveiled the Commerce Business Agent so brands can recognise a shopper&#x27;s personal agent and the agent can complete a transaction inside the frame the brand itself sets."
+    },
+    {
+     "t": "p",
+     "html": "On 15 December 2026, Shopify said a shopper can set a spending limit in advance in dots, the OpenAI personal agent in ChatGPT, and the agent can then buy inside that limit without asking on every purchase. Permission is given in advance with a clear cap, not without limits. On 14 December 2026, Google started a new Gemini agent that watches for deals and buys with Google Pay after user approval. Buying on this path is currently only in the United States, so for an Iranian shop this news shows market direction, not a ready sales channel."
+    },
+    {
+     "t": "p",
+     "html": "On 1 December 2026, Shopify said orders from AI channels over Black Friday and Cyber Monday were 6.6 times the 2025 level and AI traffic to shops was 5.8 times higher. That is Shopify own report. It is a growth multiplier, not sales volume, and it does not transfer to an Iranian shop."
+    },
+    {
+     "t": "p",
+     "html": "Source for all five items: <a href=\"https://agenticcommerceatlas.com/news/\">Agentic Commerce Atlas, news section</a> (read on 23 December 2026). The monthly state report for this field is at <a href=\"https://www.agentic-commerce.sh/en/research/state-of-agentic-commerce/2026-12/\">State of Agentic Commerce, December 2026</a> (read on 23 December 2026)."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Which parts are still limited to one country or platform</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Automatic buying inside a conversation is still tied to a specific country, platform and frame. None of these news items means an independent Iranian shop should pay this week to connect to a foreign buying agent."
+    },
+    {
+     "t": "p",
+     "html": "On every one of these paths, the agent first reads product data, then compares, and then either buys or sends the shopper to the shop checkout. Clean data is needed in every case, and a human customer reads the same data. This step is an investment in your own asset, not rent paid on a news wave."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What a buyer agent reads first in your shop</h2>"
+    },
+    {
+     "t": "p",
+     "html": "If the data on the product page does not match the warehouse, the comparison goes against you, even when your product is better."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Title, price, stock and product variants</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The product title should state the name, use, material or model and size, with no advertising claims. A title like best product on the market gives an agent no data. The price on the page must be the price at checkout. Stock must be real and current. A sold out product that still looks buyable creates cancelled orders and damages the shop data in every reader&#x27;s eyes."
+    },
+    {
+     "t": "p",
+     "html": "Each size and colour has its own stock and price. If the medium size is sold out, the page must say so, not only in stock. The agent picks a specific size, and vague data sends it to a mistake or to a competitor. The full logic of this page is in the article on <a href=\"/en/articles/product-page-that-sells/\">a product page that sells</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Shipping, returns and contact details, with no guessing</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The final price means the product price plus shipping. If shipping only appears at the last checkout step, the agent comparison stays incomplete and the human customer leaves at the same point. Write dispatch time and delivery time separately, and write the return terms plainly where people can find them: how many days, in what condition, and who pays for the return. The article on <a href=\"/en/articles/return-policy-page-shop/\">the return policy page for a shop</a> explains that page."
+    },
+    {
+     "t": "p",
+     "html": "Contact details are part of the data too. A clear phone number and support hours build human trust, and when data is missing, the agent knows where to point the shopper."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">A preparation checklist for your shop, starting this week</h2>"
+    },
+    {
+     "t": "p",
+     "html": "This checklist needs no new tool and starts with the shop you already have. If the shop structure does not allow this clean up, settle the shop itself first. The <a href=\"/en/services/website-building/online-shop/\">online shop building</a> page shows the scope of that service."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Product data and the product page</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Start with the best selling products, not the whole catalog. For each product check: an exact title, a price equal to checkout, real stock for every size and colour, a clear photo, full details such as material, size, weight and use, and a description that answers a real customer question. Do not guess data you do not know. Ask the supplier, or write that shoppers should ask support before buying."
+    },
+    {
+     "t": "p",
+     "html": "Then run a simple test. Ask someone who does not know your shop to pick the right size and state the final price with shipping, using only the product page. If that person cannot do it, the page is not ready. The agent has even less patience than that person."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Stock that matches across channels</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Instagram, messaging apps and in person sales also take from the same warehouse. Keep one main source for stock and deduct every sale from every channel in that one place. If the work is manual today, fix the update time and name the person responsible. Stock with no known update time is not trustworthy for any reader."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Checkout and order tracking that both human and agent can finish</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Shipping cost must be clear before payment and the payment method must be plain. After payment, the customer should know the order is registered, when it ships and how to track it. The buyer agent sends the shopper to this same checkout. A checkout where a human gets lost is closed to the agent too."
+    },
+    {
+     "t": "p",
+     "html": "Keep one simple file: which products are cleaned up, which data is still incomplete and who owns each item. That same clean data later becomes the input for an internal agent."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">When an internal business agent is needed and when it wastes money</h2>"
+    },
+    {
+     "t": "p",
+     "html": "An internal agent is needed when repetitive, measurable work takes team time every day or every week and its errors cost money. The clear example is matching orders and invoices. Orders arrive from the site and messaging apps, invoices are recorded in accounting, and someone must check the two against each other every day to find mismatches. The agent can do that matching, separate the mismatches and prepare the documents for the manager to approve. The final decision stays with a human."
+    },
+    {
+     "t": "p",
+     "html": "Other examples have the same shape: a sales report built from raw data, stock mismatches found before a customer hits them, customer requests routed to the right person, and documents prepared for manager approval. The common thread is a clear rule, available data and a result that can be checked."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>When an internal agent wastes money</h3>"
+    },
+    {
+     "t": "p",
+     "html": "If order volume is low and the daily work takes a few minutes, an internal agent is an extra cost. On messy data, an agent copies the mess faster. If the process itself is unclear, clarify the process first. A ready made chatbot with prewritten answers is not an internal agent either. Canned answers do not do work."
+    },
+    {
+     "t": "p",
+     "html": "Pick one repetitive task and record its time and errors for one week. If the time and errors justify the build and upkeep cost and the data is clean, an agent makes sense. If not, clean the data and the process first and calculate again."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A written scope before any build</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before building, write the scope down: what work the agent does, which data it can access, what stays for human approval and how its errors are found and fixed. Price is set after the Brief and the written scope, and this article gives no figure for it. The <a href=\"/en/tools/estimator/\">dadmor estimator</a> prepares your needs sheet for writing that scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Mistakes that leave a shop behind in this wave</h2>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is following the news headline instead of your own data. Sales today come from correct data and a clear checkout, not from an early connection to a foreign buying agent."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Old prices and old stock on the product page</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A human customer trusts an old price once and does not come back. The agent also drops a shop with wrong data from the next comparison. Keeping price and stock current is daily shop work, not a one time project."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Hidden or vague shipping and return terms</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Terms that only appear after payment mean risk to the shopper. When the agent cannot find shipping cost and return terms, it drops the shop. Clear terms are the cheapest preparation step there is."
+    },
+    {
+     "t": "p",
+     "html": "The right order is: first product data and clear terms, then checkout and matched stock, and then, if repetitive work justifies it, an internal agent with a written scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "If you want to know which step comes first for your shop and which purchase is still too early, let us first clarify the Scope. Start from the needs sheet so the scope is written from your shop&#x27;s real needs, not from news headlines."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent service",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and customer trust</span><h3 class=\"art-card-title\">How should I write the return policy for an online shop? A page that builds trust and prevents loss</h3><span class=\"art-card-excerpt\">A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-support-agent-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-support-agent-online-shop-card.webp\" alt=\"Article cover: a large clay headset on a stand beside a parcel and three empty clay speech bubbles\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Online shop chatbot: when you need one and when money is wasted</h3><span class=\"art-card-excerpt\">An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.</span><span class=\"art-card-meta\"><span>21 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>12 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How does a buying agent choose between shops?</h3><p>The agent takes the shopper need and spending limit and sets shop data side by side: final price with shipping, real stock, delivery time and return terms. A shop that writes that data completely and correctly is seen in the comparison. A shop with incomplete or wrong data is dropped or read with guesses, and guesses in a purchase become mistakes.</p></div><div class=\"art-faq-item\"><h3>Should my shop connect to ChatGPT?</h3><p>For an Iranian shop, not today. The December 2026 news shows buying with an agent still tied to a specific country, platform and frame. Your step today is clean product data, real stock and clear terms. That data sells to the human customer now and leaves the shop ready if an agent buying path reaches your market.</p></div><div class=\"art-faq-item\"><h3>What is the difference between a chatbot and an internal agent?</h3><p>A chatbot answers customer questions. An internal agent does work: it matches orders and invoices, finds stock mismatches and prepares documents for manager approval. A ready made chatbot with prewritten answers is not an internal agent and does not reduce your team&#x27;s repetitive work.</p></div><div class=\"art-faq-item\"><h3>Where do I start preparing?</h3><p>Start with the best selling products. Fix the title, price and stock of every size and colour, write shipping cost, delivery time and return terms clearly, and make site stock match the warehouse. Then walk through checkout with a test purchase from start to finish. Those four steps are most of the preparation.</p></div><div class=\"art-faq-item\"><h3>What does a shop agent cost depend on?</h3><p>It depends on the work the agent must do, the data it must read, the systems it must connect to and the boundary that stays with human approval. First measure the repetitive task, its time and its errors, then write the scope down. Price is set after the Brief and the written scope.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/agentic-commerce-online-shop/",
+ "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/agentic-commerce-online-shop/",
+  "fa": "https://dadmor.com/articles/agentic-commerce-online-shop/",
+  "x-default": "https://dadmor.com/articles/agentic-commerce-online-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "What agentic commerce is and what an online shop should do today",
+   "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
+   "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/agentic-commerce-online-shop/",
+   "citation": [
+    "https://agenticcommerceatlas.com/news/",
+    "https://www.agentic-commerce.sh/en/research/state-of-agentic-commerce/2026-12/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How does a buying agent choose between shops?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The agent takes the shopper need and spending limit and sets shop data side by side: final price with shipping, real stock, delivery time and return terms. A shop that writes that data completely and correctly is seen in the comparison. A shop with incomplete or wrong data is dropped or read with guesses, and guesses in a purchase become mistakes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should my shop connect to ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For an Iranian shop, not today. The December 2026 news shows buying with an agent still tied to a specific country, platform and frame. Your step today is clean product data, real stock and clear terms. That data sells to the human customer now and leaves the shop ready if an agent buying path reaches your market."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between a chatbot and an internal agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot answers customer questions. An internal agent does work: it matches orders and invoices, finds stock mismatches and prepares documents for manager approval. A ready made chatbot with prewritten answers is not an internal agent and does not reduce your team's repetitive work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I start preparing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with the best selling products. Fix the title, price and stock of every size and colour, write shipping cost, delivery time and return terms clearly, and make site stock match the warehouse. Then walk through checkout with a test purchase from start to finish. Those four steps are most of the preparation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does a shop agent cost depend on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the work the agent must do, the data it must read, the systems it must connect to and the boundary that stays with human approval. First measure the repetitive task, its time and its errors, then write the scope down. Price is set after the Brief and the written scope."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What agentic commerce is and what an online shop should do today",
+     "item": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
+  "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "What agentic commerce is and what an online shop should do today",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
+ },
+ "path": "en/articles/agentic-commerce-online-shop/index.html",
+ "title": "What agentic commerce is and what an online shop should do today"
+}
