@@ -1,0 +1,612 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>23 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-redesign-checklist-card.webp\" alt=\"Article cover: clay office building with its front shell separated and standing beside it, desk and enquiry form intact inside\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</a></li><li><a href=\"#sec-2\">Record these assets before you order</a></li><li><a href=\"#sec-3\">What a redirect map is and how you check it</a></li><li><a href=\"#sec-4\">The 12 item checklist to ask every vendor for</a></li><li><a href=\"#sec-5\">Mistakes that cut traffic and enquiries</a></li><li><a href=\"#sec-6\">What the redesign Scope must make clear</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>A corporate website redesign starts by recording assets: pages with clicks and enquiries, addresses, forms and access. If the problem is one part, buy a limited repair and leave the full redesign for the day the current structure blocks growth. The redirect map gives every old address a same topic destination, not the homepage. Ask every vendor for the 12 item checklist and take each output in writing. Nobody promises to keep the Google ranking, and the definite price is set after the Brief and a written Scope.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A corporate website redesign starts with the assets you already have, not with a new colour scheme or template. Before the look changes, record the pages that earn clicks from Google, the pages that produce enquiries, every address, every form and every account access. Then decide whether a limited repair is enough or a full redesign is needed. Skip that record and the new site can look better while bringing in less traffic and fewer enquiries. No honest vendor promises to keep your Google ranking, but a good vendor shows how your assets are protected."
+    },
+    {
+     "t": "p",
+     "html": "This is a buyer checklist. Every step has an output you can inspect: the address inventory, the redirect map, the form test and the first week report. If only one part is broken, do not buy a full redesign. General signs of needing change are covered in <a href=\"/en/articles/website-redesign-signs/\">website redesign signs</a>. Here you compare proposals against one yardstick before signing."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Walk the real customer path on your own phone, from a service page to a submitted enquiry or a call. If the customer gets stuck at one point, that point is the problem. If the customer is confused at several steps, the structure of the site is the problem. That boundary has to be clear before you look at any design sample."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Signs that a limited repair will do the job</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A limited repair works when the problem has a name and sits in one place: no submit button on the mobile form, one slow service page, a menu that does not close, a wrong phone number, old text on sound pages. Paying for a full redesign then risks pages that already earn traffic for a problem smaller than the site."
+    },
+    {
+     "t": "p",
+     "html": "If your team publishes comfortably in the current panel and enquiries reach you, the engine still works. A tired look alone is not a reason to replace it."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Signs that the current structure blocks growth</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A full redesign makes sense when the current structure stands in the way of the work. Every service page has its own template, so changing one phone number means editing dozens of pages by hand. Adding a new service needs a developer. The mobile version is unreadable on most pages, not just one. The enquiry form connects to nothing and nobody knows where enquiries are stored. A second language was bolted on and half the pages have no translation. In that state, patching one piece at a time builds a new cost every time and leaves the main problem in place."
+    },
+    {
+     "t": "p",
+     "html": "One question settles it: could your team publish a new service page alone and see the enquiry the same day? If not, the problem is not only the look. The <a href=\"/en/services/website-building/corporate/\">corporate website design</a> service at dadmor, the joint work of Roxana and Arshia Amani, starts from the pages and the enquiry path. There is no dadmor price in this article, because the price is set after the Brief and a written Scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Record these assets before you order</h2>"
+    },
+    {
+     "t": "p",
+     "html": "An asset is not only the domain. Every page that earns clicks, every address that other sites link to and every form that produces enquiries is an asset. Before the build starts, hold a written inventory of the situation today, so after launch you have a baseline to compare against."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Pages with clicks, enquiries and links</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Beside each current address, note three things: clicks from Google, enquiries or calls, and links from other sites. A page with none of the three does not weigh the same as a page with weekly enquiries. Delete, merge and move decisions come only from this inventory."
+    },
+    {
+     "t": "p",
+     "html": "Accurate text and real photos are assets too. Write whether each is kept, edited or written again, and who owns it."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Forms, phone numbers and the price enquiry path</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Fill in every current form yourself once and see where the result lands: email, the site panel, a messenger, or nowhere. The price enquiry form, the contact form, the call button and the messenger link are separate paths, and each one belongs in the asset inventory. If enquiries today go to the email of a former employee, find that out before the redesign, not after the new site launches."
+    },
+    {
+     "t": "p",
+     "html": "Write the enquiry path step by step as the launch day test standard. The vendor shows it with a real test enquiry, not a picture of the form."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Domain, hosting, panel and access: whose name are they in</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The domain must be registered to your company, not to the previous vendor. Hosting, the site admin panel, the Search Console account and the visitor statistics tool follow the same rule. Before you order, list every account, who holds it and which email created it. If the main access is not in your hands, take it back first and sign the redesign contract after that. A site whose key belongs to someone else is not your asset."
+    },
+    {
+     "t": "p",
+     "html": "Take a complete backup before any change, files and database together, outside the same hosting, so the way back exists already."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What a redirect map is and how you check it</h2>"
+    },
+    {
+     "t": "p",
+     "html": "A redirect map is a table: old address in one column, new destination in the other. Unchanged, deleted and merged pages each have a marked row. It is ready before launch. A vendor with no redirect map has no plan for your addresses."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Every old address gets a destination on the same topic, not the homepage</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The common mistake is sending every old address to the homepage. A customer who came from Google looking for a specific service and lands on the homepage leaves at once. Each destination must match its own topic: the old service page goes to the same service on the new site, the old article goes to the same article or the closest one on the topic. If a page is truly deleted, the reason and the replacement destination are written in the table so the decision is yours and informed."
+    },
+    {
+     "t": "p",
+     "html": "Take a few important addresses from the inventory, find them in the table and ask the destination and the reason. One answer for every row means the map is not real. After launch, open those addresses in the browser."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Titles, internal links and the sitemap after launch</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Titles, main text and internal links of important pages must also be in place. A page no other page links to is harder to find. The new sitemap is submitted in Search Console."
+    },
+    {
+     "t": "p",
+     "html": "The test version of the new site must stay out of Google before launch, and that restriction comes off on launch day. Swap those two steps and either the unfinished version is seen too early or the new site stays hidden from Google for weeks. If pages are not seen in Google after launch, the steps to check are explained separately in <a href=\"/en/articles/site-not-indexed-google/\">site not indexed by Google</a>."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-4\">The 12 item checklist to ask every vendor for</h2>"
+    },
+    {
+     "t": "p",
+     "html": "Ask every vendor for these 12 items and take each output in writing. An item with no output counts as not done."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Before the start</h3>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<strong>Asset inventory:</strong> the list of all current addresses with the clicks, enquiries and links of each page, delivered before the build starts.",
+      "<strong>Repair or redesign decision:</strong> the reason for a full redesign or a limited repair in a short text, naming the parts that stay untouched.",
+      "<strong>Access and backup:</strong> domain, hosting, panel and Search Console checked in your company name, and a complete backup taken before any change."
+     ]
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>During the build</h3>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<strong>Redirect map:</strong> the table of old addresses and same topic destinations, ready before launch and sent to you for approval.",
+      "<strong>Text and photo decisions:</strong> for each important page, whether text and photos are kept, edited or written again, and who owns each one.",
+      "<strong>Test version hidden from Google:</strong> the new site is built in a test environment and stays out of Google until launch day."
+     ]
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Launch day</h3>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<strong>Form and call test:</strong> every form is filled with a real test enquiry and its arrival in your hands is seen the same day.",
+      "<strong>Mobile enquiry path test:</strong> the full customer path from service page to submitted enquiry is walked on mobile and the result recorded.",
+      "<strong>Visibility restriction removed:</strong> the test restriction comes off, the new sitemap is submitted and the titles of important pages are compared with the asset inventory."
+     ]
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The first week after launch</h3>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<strong>Important addresses opened:</strong> addresses with clicks and enquiries from the inventory are opened one by one and their destinations checked.",
+      "<strong>Error and enquiry report:</strong> Search Console errors and the first week enquiry count are compared with the situation before launch and reported in writing.",
+      "<strong>Access handover and training:</strong> final access is handed over in your company name and editing the agreed pages is taught to your team."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Score every proposal against these same 12 rows. An empty cell is your next question, and the risk of that part stays with you until it is added to the Scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Mistakes that cut traffic and enquiries</h2>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Deleting pages in bulk and changing every address</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Every deleted page with clicks or links is a closed entrance. A clean structure is worth nothing if the page that brought the customer is gone. Deletion is a business decision, seen row by row in the redirect map."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Launching without testing forms and mobile</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The enquiry goes to the wrong email, no success message shows, or the call button hides under the mobile menu. Only a real test finds these. One week with a broken form is one week of lost enquiries."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Promising to keep the ranking, which nobody can promise</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Ranking is not in the vendor&#x27;s hands. Changing addresses, text and structure can move how a page shows, even with every right step taken. An honest vendor shows the asset protection plan and post launch monitoring. We keep the same boundary: no ranking promise."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-6\">What the redesign Scope must make clear</h2>"
+    },
+    {
+     "t": "p",
+     "html": "A written Scope names the deliverables before the start: the page and template list, text and photo decisions, the redirect map, the second language if there is one, connections such as forms and statistics tools, launch day testing, first week monitoring, training and access handover. Anything outside the document either does not happen or comes back later at a separate cost."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Pages, content, second language and connections are written separately</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Compare the final number of two proposals only when the Scope rows sit side by side. To show why the rows matter, here are two vendor numbers with name and date. Neither is a dadmor price and neither is a definite market price. Hanet, on its website redesign page read on 23 December 2026, states that corporate website redesign starts from 60 million toman, for a scope it describes as design of the agreed templates, rearranging the important pages and a redirect plan for valuable addresses. Yara Rasaneh, in its corporate website design cost guide read on 23 December 2026, gives 45 million toman from its own calculator for a new ten page corporate site with a blog, states that a second language adds 30 percent, and states hosting and support at one million five hundred thousand toman per month. The second number is for building a new site, not for redesigning one and protecting its current assets, so placing the two side by side without the rows makes a false comparison. The general cost drivers of building a site are opened up separately in <a href=\"/en/articles/website-cost/\">website design cost</a>."
+    },
+    {
+     "t": "p",
+     "html": "A second language, copywriting and photography each need their own row. If you write the text, its deadline is written too. Connections are named: where the form goes and who sees the enquiry."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The needs assessment sheet and clarifying the Scope first</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The needs assessment sheet in the <a href=\"/en/tools/estimator/\">project estimator</a> asks about pages, language, forms and connections step by step and gives you one tidy sheet to send to every vendor, so each proposal answers the same text. Then score each proposal against that sheet and the 12 item checklist in this article. The definite dadmor price is also stated after the Brief and a written Scope, not before your assets and pages have been seen."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h2 class=\"art-h2\" id=\"sec-7\">Sources</h2>"
+    },
+    {
+     "t": "p",
+     "html": "These two vendor sources were read on 23 December 2026. Their numbers are their own tariffs and appear in the text with the scope of each number, not as a dadmor price and not as a definite market price."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Hanet, website redesign with SEO protection, read on 23 December 2026: <a href=\"https://hanet.ir/website-redesign/\">https://hanet.ir/website-redesign/</a>",
+      "Yara Rasaneh, corporate website design cost in 1405, read on 23 December 2026: <a href=\"https://yararasaneh.com/corporate-website-design-cost/\">https://yararasaneh.com/corporate-website-design-cost/</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "First build your needs assessment sheet with the estimator, so your request to every vendor is the same text. Then use that sheet as the basis for comparing proposals and the 12 item checklist."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Corporate website design service",
+       "href": "/en/services/website-building/corporate/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/website-redesign-signs/\"><span class=\"art-card-media\"><img src=\"/covers/cover-website-redesign-signs-card.webp\" alt=\"Article cover: an old browser window and a redesign brush\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a website</span><h3 class=\"art-card-title\">When is a website redesign necessary? Signs your current website is reducing sales</h3><span class=\"art-card-excerpt\">You have a website but customers do not buy from it? This article covers the real signs you need a website redesign, explains the difference between a small repair and a full redesign, and says what to check before spending.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/website-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-cost-card.webp\" alt=\"Article cover: a price tag and coins\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Cost and pricing</span><h3 class=\"art-card-title\">How much does a website cost? An honest anatomy of the price</h3><span class=\"art-card-excerpt\">One brief, two quotes: five million and fifty million. Both can be honest. Here we open up, hour by hour, what your money buys and where a cheap quote quietly cuts.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-not-indexed-google/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-not-indexed-google-card.webp\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">Why is my site not showing on Google? From checking to requesting indexing</h3><span class=\"art-card-excerpt\">The site is up, you type its name into Google, and nothing comes up. This guide helps you use Google's own tools to find which stage the page is stuck at, and how to request indexing after fixing the problem.</span><span class=\"art-card-meta\"><span>6 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does a redesign lower the Google ranking?</h3><p>A drop is not certain, and no drop cannot be promised either. Changing addresses, text and structure can move how a page shows. The asset inventory, a same topic redirect map and first week monitoring reduce the risk of human error. Ask the vendor for a plan and a report, not a ranking promise.</p></div><div class=\"art-faq-item\"><h3>Can page addresses be kept?</h3><p>In most projects yes, and keeping the addresses of pages with clicks and links is the first choice. Where an address must change, its same topic destination is written in the redirect map before launch and checked on launch day by opening the old address. Sending every address to the homepage is not the right way.</p></div><div class=\"art-faq-item\"><h3>Build the current site from zero or repair it?</h3><p>If the problem sits in one part and your team works comfortably in the current panel, choose a repair of that part. If the current structure blocks adding pages, editing and seeing enquiries, a full redesign makes sense. Decide from the real customer path on mobile, not from tiredness with the look.</p></div><div class=\"art-faq-item\"><h3>What happens to the old text and photos?</h3><p>The fate of text and photos on each important page is written in the Scope before the start: kept, edited or written again, with an owner for each. Accurate text and real photos on pages that earn enquiries are assets, and deleting them without a reason throws away trust already built.</p></div><div class=\"art-faq-item\"><h3>What should we check after launch?</h3><p>In the first week, open the important addresses from the asset inventory, fill every form with a test enquiry, compare Search Console errors and enquiry counts with the period before launch, and take the written report from the vendor. Final access must also be handed over in your company name.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/",
+ "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/",
+  "fa": "https://dadmor.com/articles/corporate-website-redesign-checklist/",
+  "x-default": "https://dadmor.com/articles/corporate-website-redesign-checklist/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+   "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
+   "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/",
+   "citation": [
+    "https://hanet.ir/website-redesign/",
+    "https://yararasaneh.com/corporate-website-design-cost/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does a redesign lower the Google ranking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A drop is not certain, and no drop cannot be promised either. Changing addresses, text and structure can move how a page shows. The asset inventory, a same topic redirect map and first week monitoring reduce the risk of human error. Ask the vendor for a plan and a report, not a ranking promise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can page addresses be kept?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In most projects yes, and keeping the addresses of pages with clicks and links is the first choice. Where an address must change, its same topic destination is written in the redirect map before launch and checked on launch day by opening the old address. Sending every address to the homepage is not the right way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Build the current site from zero or repair it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the problem sits in one part and your team works comfortably in the current panel, choose a repair of that part. If the current structure blocks adding pages, editing and seeing enquiries, a full redesign makes sense. Decide from the real customer path on mobile, not from tiredness with the look."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to the old text and photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The fate of text and photos on each important page is written in the Scope before the start: kept, edited or written again, with an owner for each. Accurate text and real photos on pages that earn enquiries are assets, and deleting them without a reason throws away trust already built."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should we check after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the first week, open the important addresses from the asset inventory, fill every form with a test enquiry, compare Search Console errors and enquiry counts with the period before launch, and take the written report from the vendor. Final access must also be handed over in your company name."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+     "item": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
+  "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
+ },
+ "path": "en/articles/corporate-website-redesign-checklist/index.html",
+ "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic"
+}

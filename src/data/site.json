@@ -1490,6 +1490,34 @@
    "title": "What custom software development cost depends on",
    "blocks": 17,
    "hero": false
+  },
+  {
+   "path": "articles/corporate-website-redesign-checklist/index.html",
+   "lang": "fa",
+   "title": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/corporate-website-redesign-checklist/index.html",
+   "lang": "en",
+   "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "articles/agentic-commerce-online-shop/index.html",
+   "lang": "fa",
+   "title": "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/articles/agentic-commerce-online-shop/index.html",
+   "lang": "en",
+   "title": "What agentic commerce is and what an online shop should do today",
+   "blocks": 15,
+   "hero": false
   }
  ],
  "chrome": {
