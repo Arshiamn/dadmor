@@ -23,7 +23,12 @@ import wordmarkSvgRaw from '/img/dadmor-halftone-wordmark.svg?raw'
    and animation are class-based: .lion-eyes, .lion-face, .lion-dots), so
    strip them at inline time and keep the document valid. */
 const stripIds = (svg: string) =>
-  svg.replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
+  svg
+    .replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
+    /* Inline SVG <title> counts as extra document titles in SEO
+       crawlers (multiple title / title outside head on every page).
+       The wrapper span already carries aria-hidden or aria-label. */
+    .replace(/<title>[^<]*<\/title>/g, '')
 const wordmarkSvg = stripIds(wordmarkSvgRaw)
 
 export function LionIcon({

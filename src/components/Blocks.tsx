@@ -89,7 +89,7 @@ function FaqListAccordion({ inner, lang }: { inner: Block[]; lang: Lang }) {
         content: <>{answer.map((ab, j) => renderBlock(ab, j, lang))}</>,
       }
     })
-  return <FaqAccordion items={items} titleAs="h2" />
+  return <FaqAccordion items={items} titleAs="h3" />
 }
 
 /* Article FAQ sections carry their Q&A as one raw HTML list
@@ -129,7 +129,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
            it stays on h1, eyebrow, lion AND section headings. */
         return <h2 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
       }
-      return <h3 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
+      return <h3 key={key} className={b.visual === 2 ? 'glitchable seo-h2-visual' : 'glitchable'} dangerouslySetInnerHTML={{ __html: html }} />
     }
     case 'p': {
       const html = (b.html as string) ?? ''

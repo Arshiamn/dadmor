@@ -137,7 +137,7 @@ export default function ServiceFinder({ lang }: { lang: Lang }) {
               {F.aboutCta.replace('{service}', F.services[key])}
             </Link>
             {' · '}
-            <Link className="service-link" to={`${F.estimatorUrl}?service=${key}`}>
+            <Link className="service-link" to={`${F.estimatorUrl}#service-${key}`}>
               {F.scopeCta}
             </Link>
           </p>
