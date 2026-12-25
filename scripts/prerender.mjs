@@ -86,13 +86,75 @@ function esc(s) {
     .replace(/"/g, '&quot;')
 }
 
+
+/* Hreflang codes match the og:locale values already on every page
+   (fa_IR / en_US). Page data stores short fa/en keys; emitting the
+   region form everywhere keeps HTML, sitemap and og:locale consistent
+   and reciprocal. */
+const HREFLANG_CODE = { fa: 'fa-IR', en: 'en-US', 'x-default': 'x-default' }
+function hreflangTags(map) {
+  const seen = new Set()
+  const out = []
+  for (const [hl, href] of Object.entries(map || {})) {
+    const code = HREFLANG_CODE[hl] || hl
+    if (seen.has(code)) continue
+    seen.add(code)
+    out.push([code, href])
+  }
+  return out
+}
+
+const SECTION_NAME = {
+  fa: { articles: 'مقاله ها', services: 'خدمات', work: 'نمونه کارها', tools: 'ابزارها', about: 'درباره ما', contact: 'تماس', process: 'فرایند', privacy: 'حریم خصوصی', faq: 'پرسش های متداول' },
+  en: { articles: 'Articles', services: 'Services', work: 'Work', tools: 'Tools', about: 'About', contact: 'Contact', process: 'Process', privacy: 'Privacy', faq: 'FAQ' },
+}
+function structuredData(page, route) {
+  /* Page data sometimes nests the whole graph as one array entry.
+     Flatten it: each entity gets its own JSON-LD block. */
+  const items = []
+  for (const j of page.jsonld || []) {
+    if (Array.isArray(j)) items.push(...j)
+    else if (j) items.push(j)
+  }
+  for (const j of items) {
+    const types = Array.isArray(j['@type']) ? j['@type'] : [j['@type']]
+    if ((types.includes('ProfessionalService') || types.includes('LocalBusiness')) && !j.address) {
+      /* City level only, no invented street address. */
+      j.address = { '@type': 'PostalAddress', addressLocality: 'Tehran', addressCountry: 'IR' }
+    }
+  }
+  const hasBreadcrumb = items.some((j) => j['@type'] === 'BreadcrumbList')
+  if (!hasBreadcrumb && route !== '/' && route !== '/en/' && route !== '/404.html') {
+    const lang = page.lang === 'en' ? 'en' : 'fa'
+    const home = lang === 'en' ? 'https://dadmor.com/en/' : 'https://dadmor.com/'
+    const parts = route.replace(/^\/(en\/)?/, '').replace(/\/$/, '').split('/').filter(Boolean)
+    const crumbs = [{ '@type': 'ListItem', position: 1, name: lang === 'en' ? 'Home' : 'خانه', item: home }]
+    if (parts.length > 1 && SECTION_NAME[lang][parts[0]]) {
+      crumbs.push({
+        '@type': 'ListItem',
+        position: 2,
+        name: SECTION_NAME[lang][parts[0]],
+        item: `${home}${parts[0]}/`,
+      })
+    }
+    crumbs.push({
+      '@type': 'ListItem',
+      position: crumbs.length + 1,
+      name: String(page.title || '').replace(/\s*\|\s*dadmor\s*$/i, ''),
+      item: page.canonical || `https://dadmor.com${route}`,
+    })
+    items.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs })
+  }
+  return items
+}
+
 function headFor(page, route) {
   const lang = page.lang
   const dir = lang === 'fa' ? 'rtl' : 'ltr'
   const title = esc(page.title)
   const desc = esc(page.description)
   const canon = esc(page.canonical || `https://dadmor.com${route}`)
-  const hreflang = Object.entries(page.hreflang || {})
+  const hreflang = hreflangTags(page.hreflang)
     .map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" href="${esc(href)}" />`)
     .join('\n    ')
   const og = Object.entries(page.og || {})
@@ -107,7 +169,7 @@ function headFor(page, route) {
     twitterLines.push(`<meta name="twitter:image" content="${esc(page.og.image)}" />`)
   }
   const twitter = twitterLines.join('\n    ')
-  const jsonld = (page.jsonld || [])
+  const jsonld = structuredData(page, route)
     .map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`)
     .join('\n    ')
   return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld }
@@ -155,10 +217,22 @@ for (const p of pages) {
     out = out.replace(new RegExp(` *<link rel="preload"[^>]*href="/fonts/${f}\\.woff2"[^>]*>\\n?`), '')
   }
   out = out.replace('<html lang="fa" dir="rtl" data-theme="dark">', `<html lang="${head.lang}" dir="${head.dir}" data-theme="dark">`)
-  out = out.replace(
-    '<title>dadmor | استودیوی کوچک و فنی برای وب سایت، محصول و امنیت</title>',
-    `<title>${head.title}</title>`,
-  )
+  /* Template guard: dist/index.html is overwritten with the prerendered
+     homepage, so a prerender rerun without a fresh Vite build would
+     otherwise carry the homepage canonical, hreflang, OG, Twitter and
+     JSON-LD into every page (duplicate hreflang/canonical) and keep
+     the homepage title. Strip any previously injected head tags and
+     replace the title by pattern, not by exact string. */
+  out = out
+    .replace(/\s*<link rel="canonical"[^>]*>/g, '')
+    .replace(/\s*<link rel="alternate" hreflang="[^"]*"[^>]*>/g, '')
+    .replace(/\s*<meta property="og:[^"]*"[^>]*>/g, '')
+    .replace(/\s*<meta name="twitter:[^"]*"[^>]*>/g, '')
+    .replace(/\s*<meta name="robots"[^>]*>/g, '')
+    .replace(/\s*<meta http-equiv="refresh"[^>]*>/g, '')
+    .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+    .replace(/\s*<link rel="modulepreload"[^>]*>/g, '')
+  out = out.replace(/<title>[^<]*<\/title>/, `<title>${head.title}</title>`)
   out = out.replace(
     /<meta name="description" content="[^"]*" \/>/,
     `<meta name="description" content="${head.desc}" />`,
@@ -203,7 +277,7 @@ const xmlEscape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => (
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sitemapEntries.map(({ loc, lastmod, hreflang }) => {
-  const alternates = Object.entries(hreflang || {})
+  const alternates = hreflangTags(hreflang)
     .map(([lang, href]) => `    <xhtml:link rel="alternate" hreflang="${xmlEscape(lang)}" href="${xmlEscape(href)}" />`)
     .join('\n')
   const modified = lastmod ? `\n    <lastmod>${xmlEscape(lastmod)}</lastmod>` : ''

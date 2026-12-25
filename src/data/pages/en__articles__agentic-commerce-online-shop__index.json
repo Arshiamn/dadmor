@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What agentic commerce is and what an online shop should do today</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What agentic commerce is and what an online shop must do</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>What agentic commerce is and what an online shop should do today</h1>"
+     "html": "<h1>What agentic commerce is and what an online shop must do</h1>"
     },
     {
      "t": "raw",
@@ -451,7 +451,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "What agentic commerce is and what an online shop should do today",
+   "headline": "What agentic commerce is and what an online shop must do",
    "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
    "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
    "author": {
@@ -541,7 +541,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "What agentic commerce is and what an online shop should do today",
+     "name": "What agentic commerce is and what an online shop must do",
      "item": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
     }
    ]
@@ -556,10 +556,10 @@
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "What agentic commerce is and what an online shop should do today",
+  "title": "What agentic commerce is and what an online shop must do",
   "type": "article",
   "url": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
  },
  "path": "en/articles/agentic-commerce-online-shop/index.html",
- "title": "What agentic commerce is and what an online shop should do today"
+ "title": "What agentic commerce is and what an online shop must do"
 }

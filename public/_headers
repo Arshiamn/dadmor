@@ -16,6 +16,25 @@
   Cache-Control: public, max-age=31536000, must-revalidate
 /img/*
   Cache-Control: public, max-age=31536000, must-revalidate
+/covers/*
+  Cache-Control: public, max-age=31536000, must-revalidate
+/samples/*
+  Cache-Control: public, max-age=604800, must-revalidate
+/*.svg
+  Cache-Control: public, max-age=31536000, must-revalidate
+/*.png
+  Cache-Control: public, max-age=31536000, must-revalidate
+/*.ico
+  Cache-Control: public, max-age=31536000, must-revalidate
+# Security headers on every response. No CSP here: GA4, Clarity and
+# Cloudflare beacons need their origins allowed first, a wrong CSP
+# breaks analytics silently. Add CSP only with those origins listed.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 /

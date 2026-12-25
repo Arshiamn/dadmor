@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد</h1>"
+     "html": "<h1>بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور</h1>"
     },
     {
      "t": "raw",
@@ -498,7 +498,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
+   "headline": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور",
    "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
    "description": "بازطراحی سایت شرکتی را با چک لیست شروع کنید: صفحه های ارزشمند، نقشه انتقال آدرس، فرم درخواست و تست موبایل، قبل از تغییر ظاهر.",
    "author": {
@@ -588,7 +588,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
+     "name": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور",
      "item": "https://dadmor.com/articles/corporate-website-redesign-checklist/"
     }
    ]
@@ -603,10 +603,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
+  "title": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور",
   "type": "article",
   "url": "https://dadmor.com/articles/corporate-website-redesign-checklist/"
  },
  "path": "articles/corporate-website-redesign-checklist/index.html",
- "title": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد"
+ "title": "بازطراحی سایت شرکتی: چک لیست قبل از سفارش | دادمور"
 }

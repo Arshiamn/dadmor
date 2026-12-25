@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate website redesign checklist before you order</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</h1>"
+     "html": "<h1>Corporate website redesign checklist before you order</h1>"
     },
     {
      "t": "raw",
@@ -498,7 +498,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+   "headline": "Corporate website redesign checklist before you order",
    "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
    "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
    "author": {
@@ -588,7 +588,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+     "name": "Corporate website redesign checklist before you order",
      "item": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
     }
    ]
@@ -603,10 +603,10 @@
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+  "title": "Corporate website redesign checklist before you order",
   "type": "article",
   "url": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
  },
  "path": "en/articles/corporate-website-redesign-checklist/index.html",
- "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic"
+ "title": "Corporate website redesign checklist before you order"
 }

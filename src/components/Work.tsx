@@ -14,7 +14,7 @@ export function workHref(lang: Lang, slug: string): string {
   return lang === 'fa' ? `/work/${slug}/` : `/en/work/${slug}/`
 }
 
-function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; headingLevel?: 2 | 3 }) {
+function WorkCard({ s, lang, headingLevel = 3, priority = false }: { s: WorkSample; lang: Lang; headingLevel?: 2 | 3; priority?: boolean }) {
   const data = WORK_INDEX[lang]
   const cover = s.images[0]
   const TitleTag = headingLevel === 2 ? 'h2' : 'h3'
@@ -31,10 +31,10 @@ function WorkCard({ s, lang, headingLevel = 3 }: { s: WorkSample; lang: Lang; he
               sizes="(max-width: 720px) 100vw, (max-width: 1200px) 50vw, 640px"
               type="image/webp"
             />
-            <img src={cover.src} alt={cover.alt} loading="lazy" width={cover.w} height={cover.h} />
+            <img src={cover.src} alt={cover.alt} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} width={cover.w} height={cover.h} />
           </picture>
         ) : (
-          <img src={cover.src} alt={cover.alt} loading="lazy" width={cover.w} height={cover.h} />
+          <img src={cover.src} alt={cover.alt} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} width={cover.w} height={cover.h} />
         )}
         <span className="wk-card-chip">{data.categories[s.category]}</span>
         <span className="wk-card-view">{data.view}</span>
@@ -104,8 +104,8 @@ export function WorkIndex({ lang }: { lang: Lang }) {
         </button>
       </div>
       <div className="wk-grid">
-        {visible.map((s) => (
-          <WorkCard key={s.slug} s={s} lang={lang} headingLevel={2} />
+        {visible.map((s, i) => (
+          <WorkCard key={s.slug} s={s} lang={lang} headingLevel={2} priority={i === 0} />
         ))}
       </div>
     </section>
@@ -168,10 +168,10 @@ export function WorkDetail({ lang, slug }: { lang: Lang; slug: string }) {
               {im.webp ? (
                 <picture>
                   <source srcSet={im.webp} type="image/webp" />
-                  <img src={im.src} alt={im.alt} loading={i === 0 ? undefined : 'lazy'} width={im.w} height={im.h} />
+                  <img src={im.src} alt={im.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : undefined} width={im.w} height={im.h} />
                 </picture>
               ) : (
-                <img src={im.src} alt={im.alt} loading={i === 0 ? undefined : 'lazy'} width={im.w} height={im.h} />
+                <img src={im.src} alt={im.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : undefined} width={im.w} height={im.h} />
               )}
             </figure>
           ))}

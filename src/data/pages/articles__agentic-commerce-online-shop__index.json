@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد</h1>"
+     "html": "<h1>تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد</h1>"
     },
     {
      "t": "raw",
@@ -447,7 +447,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد",
+   "headline": "تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد",
    "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
    "description": "تجارت ایجنتی یعنی ایجنت برای مشتری جستجو و مقایسه و خرید می کند. فروشگاه اینترنتی امروز با داده محصول تمیز و شرایط روشن شروع می کند.",
    "author": {
@@ -537,7 +537,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد",
+     "name": "تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد",
      "item": "https://dadmor.com/articles/agentic-commerce-online-shop/"
     }
    ]
@@ -552,10 +552,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد",
+  "title": "تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد",
   "type": "article",
   "url": "https://dadmor.com/articles/agentic-commerce-online-shop/"
  },
  "path": "articles/agentic-commerce-online-shop/index.html",
- "title": "تجارت ایجنتی چیست و فروشگاه اینترنتی امروز چه قدم هایی لازم دارد"
+ "title": "تجارت ایجنتی چیست و فروشگاه اینترنتی چه قدم هایی لازم دارد"
 }

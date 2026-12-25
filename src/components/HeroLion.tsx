@@ -13,7 +13,12 @@ import heroD3Raw from '/img/hero-lion-d3.svg?raw'
    them (styling and animation are class-based), so strip them at
    inline time and keep the document valid. */
 const stripIds = (svg: string) =>
-  svg.replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
+  svg
+    .replace(/ id="(?:eyes|face|lion-root|wordmark)"/g, '')
+    /* Inline SVG <title> counts as extra document titles in SEO
+       crawlers (multiple title / title outside head on every page).
+       The wrapper span already carries aria-hidden or aria-label. */
+    .replace(/<title>[^<]*<\/title>/g, '')
 
 const HERO = { d3: stripIds(heroD3Raw) } as const
 
