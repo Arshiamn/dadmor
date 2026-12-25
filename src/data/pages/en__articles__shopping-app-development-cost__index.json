@@ -44,7 +44,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shopping-app-development-cost-card.webp\" alt=\"Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the output tray and three round buttons\" width=\"600\" height=\"400\"></figure>"
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-shopping-app-development-cost-card.webp\" alt=\"Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the\" width=\"600\" height=\"400\"></figure>"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Short answer: where the cost is built</a></li><li><a href=\"#sec-2\">What a shopping app is made of</a></li><li><a href=\"#sec-3\">Three Scope levels: app on an existing shop, app with its own panel, multi vendor marketplace</a></li><li><a href=\"#sec-4\">Android, iOS, both, or an installable web version</a></li><li><a href=\"#sec-5\">Monthly costs after launch</a></li><li><a href=\"#sec-6\">Ownership and delivery: code, store account, domain and customer data</a></li><li><a href=\"#sec-7\">How to compare two proposals with one table</a></li><li><a href=\"#sec-8\">External sources</a></li><li><a href=\"#faq\">Frequently asked questions</a></li><li><a href=\"#sec-9\">Conclusion and next step</a></li></ol></nav>"
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: where the cost is built</a></li><li><a href=\"#sec-2\">What a shopping app is made of</a></li><li><a href=\"#sec-3\">Three Scope levels: app on an existing shop, app with its own panel, multi vendor marketplace</a></li><li><a href=\"#sec-4\">Android, iOS, both, or an installable web version</a></li><li><a href=\"#sec-5\">Monthly costs after launch</a></li><li><a href=\"#sec-6\">Ownership and delivery: code, store account, domain and customer data</a></li><li><a href=\"#sec-7\">How to compare two proposals with one table</a></li><li><a href=\"#sec-8\">External sources</a></li><li><a href=\"#faq\">Frequently asked questions</a></li><li><a href=\"#sec-9\">Conclusion and next step</a></li></ol></nav>"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Shopping app development cost is not built by screen count. It is built by the number of roles, the depth of the admin panel and connections such as payment, SMS, inventory and accounting. An app on top of an existing shop is one job, an app with its own admin panel is another, and a multi vendor marketplace is a different job entirely. Before comparing two numbers, make the Scope level identical, look at monthly post launch costs separately, and write ownership of code, store account, domain and customer data into the contract.</p></aside>"
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Shopping app development cost is not built by screen count. It is built by the number of roles, the depth of the admin panel and connections such as payment, SMS, inventory and accounting. An app on top of an existing shop is one job, an app with its own admin panel is another, and a multi vendor marketplace is a different job entirely. Before comparing two numbers, make the Scope level identical, look at monthly post launch costs separately, and write ownership of code, store account, domain and customer data into the contract.</p></aside>"
         }
       ]
     },
@@ -94,7 +94,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Short answer: where shopping app development cost is built</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: where shopping app development cost is built</h3>"
         },
         {
           "t": "p",
@@ -118,7 +118,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What a shopping app is made of</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What a shopping app is made of</h3>"
         },
         {
           "t": "p",
@@ -150,7 +150,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three Scope levels</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three Scope levels</h3>"
         },
         {
           "t": "p",
@@ -208,7 +208,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Android, iOS, both, or an installable web version</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Android, iOS, both, or an installable web version</h3>"
         },
         {
           "t": "p",
@@ -234,7 +234,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Monthly costs after launch</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Monthly costs after launch</h3>"
         },
         {
           "t": "p",
@@ -271,7 +271,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Ownership and delivery: code, store account, domain and customer data</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Ownership and delivery: code, store account, domain and customer data</h3>"
         },
         {
           "t": "p",
@@ -301,7 +301,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">How to compare two proposals with one table</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">How to compare two proposals with one table</h3>"
         },
         {
           "t": "p",
@@ -327,7 +327,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">External sources</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">External sources</h3>"
         },
         {
           "t": "p",
@@ -352,7 +352,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-9\">Conclusion and next step</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">Conclusion and next step</h3>"
         },
         {
           "t": "p",
@@ -366,7 +366,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Take the next step with a clear Scope"
         },
         {
@@ -399,7 +399,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -421,7 +421,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
@@ -446,7 +446,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What shopping app development cost depends on",
-      "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.png",
+      "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.webp",
       "description": "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
       "author": {
         "@type": "Organization",
@@ -545,7 +545,7 @@
   "lang": "en",
   "og": {
     "description": "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
-    "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.png",
+    "image": "https://dadmor.com/covers/cover-shopping-app-development-cost.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

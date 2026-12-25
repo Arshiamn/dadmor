@@ -15,7 +15,7 @@
     "title": "How do I move from an Instagram shop to my own website?",
     "description": "Keep the page as the shop window and move the selling to your own home.",
     "url": "https://dadmor.com/en/articles/instagram-to-website/",
-    "image": "https://dadmor.com/covers/cover-migration.jpg",
+    "image": "https://dadmor.com/covers/cover-migration.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How do I move from an Instagram shop to my own website?",
-      "image": "https://dadmor.com/covers/cover-migration.jpg",
+      "image": "https://dadmor.com/covers/cover-migration.webp",
       "description": "Keep the page as the shop window and move the selling to your own home.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The page is a window, not a home</a></li><li><a href=\"#sec-2\">First, move the catalogue</a></li><li><a href=\"#sec-3\">Move payment and ordering to the site</a></li><li><a href=\"#sec-4\">Bring the customers with you</a></li><li><a href=\"#sec-5\">Keep the page, change its role</a></li><li><a href=\"#sec-6\">Wrap-up: a four-week plan</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The page is a window, not a home</a></li><li><a href=\"#sec-2\">First, move the catalogue</a></li><li><a href=\"#sec-3\">Move payment and ordering to the site</a></li><li><a href=\"#sec-4\">Bring the customers with you</a></li><li><a href=\"#sec-5\">Keep the page, change its role</a></li><li><a href=\"#sec-6\">Wrap-up: a four-week plan</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Do not close the page; change its role. The page stays the place of being seen, and the site becomes the place of buying.</li><li>The order of migration: first the catalogue and photos, then payment and ordering, then guiding the customers, and finally the new habit of buying from the site.</li><li>Show prices clearly on the site and do not close the DM route all at once; after a good purchase from the site, the customer stays on their own.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Do not close the page; change its role. The page stays the place of being seen, and the site becomes the place of buying.</li><li>The order of migration: first the catalogue and photos, then payment and ordering, then guiding the customers, and finally the new habit of buying from the site.</li><li>Show prices clearly on the site and do not close the DM route all at once; after a good purchase from the site, the customer stays on their own.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The page is a window, not a home</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The page is a window, not a home</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">First, move the catalogue</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">First, move the catalogue</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -275,7 +275,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Move payment and ordering to the site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Move payment and ordering to the site</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -308,7 +308,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Bring the customers with you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Bring the customers with you</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -341,7 +341,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Keep the page, change its role</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Keep the page, change its role</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: a four-week plan</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up: a four-week plan</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Build your own shop"
         },
         {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -437,7 +437,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, and what a website owns.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">WhatsApp Business for shops and small businesses: from catalogue to order</h3><span class=\"art-card-excerpt\">The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/instagram-vs-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-instagram-card.webp\" alt=\"Article cover: a locked phone beside a house of your own\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Instagram page or website? Why your Instagram shop needs a website of its own</h3><span class=\"art-card-excerpt\">It is seven in the morning. You open Instagram and your shop page is gone. This article starts on that morning: what a page rents, and what a website owns.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand a month your shop opens and everything is ready. But the stall belongs to the mall: its rent never ends, and it sets the rules.</span><span class=\"art-card-meta\"><span>7 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/whatsapp-business-sales/\"><span class=\"art-card-media\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">WhatsApp Business for shops and small businesses: from catalogue to order</h3><span class=\"art-card-excerpt\">The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
             }
           ]
         }
@@ -449,7 +449,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

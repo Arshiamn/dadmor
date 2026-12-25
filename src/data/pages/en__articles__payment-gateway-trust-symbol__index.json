@@ -15,7 +15,7 @@
     "title": "Payment gateway and trust symbol | dadmor",
     "description": "How to get an online payment gateway and the Iranian trust symbol (eNAMAD) for your shop: direct bank gateway versus payment facilitators, the steps.",
     "url": "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
-    "image": "https://dadmor.com/covers/cover-payment.jpg",
+    "image": "https://dadmor.com/covers/cover-payment.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Payment gateway and trust symbol",
-      "image": "https://dadmor.com/covers/cover-payment.jpg",
+      "image": "https://dadmor.com/covers/cover-payment.webp",
       "description": "How to get an online payment gateway and the Iranian trust symbol (eNAMAD) for your shop: direct bank gateway versus payment facilitators, the steps.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why manual card transfers cap your shop</a></li><li><a href=\"#sec-2\">What a payment gateway is, and the two ways to get one</a></li><li><a href=\"#sec-3\">What the trust symbol is and how to get it</a></li><li><a href=\"#sec-4\">Complete this checklist on your site before you apply</a></li><li><a href=\"#sec-5\">What changes after the gateway is connected?</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why manual card transfers cap your shop</a></li><li><a href=\"#sec-2\">What a payment gateway is, and the two ways to get one</a></li><li><a href=\"#sec-3\">What the trust symbol is and how to get it</a></li><li><a href=\"#sec-4\">Complete this checklist on your site before you apply</a></li><li><a href=\"#sec-5\">What changes after the gateway is connected?</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A payment gateway means the customer pays inside your site, at that moment, and the order registers itself. No more chats asking for a card number, no receipts to check by hand.</li><li>You have two routes: a direct bank gateway, which asks for the trust symbol and a tax tracking code, and a payment facilitator, which starts with simpler verification. The trust symbol comes from the eNAMAD system.</li><li>Before you apply, your site must be ready: real contact details, buying and returns rules, a privacy page, and correct prices and stock. They look at your site first, then grant the symbol and the gateway.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A payment gateway means the customer pays inside your site, at that moment, and the order registers itself. No more chats asking for a card number, no receipts to check by hand.</li><li>You have two routes: a direct bank gateway, which asks for the trust symbol and a tax tracking code, and a payment facilitator, which starts with simpler verification. The trust symbol comes from the eNAMAD system.</li><li>Before you apply, your site must be ready: real contact details, buying and returns rules, a privacy page, and correct prices and stock. They look at your site first, then grant the symbol and the gateway.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why manual card transfers cap your shop</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why manual card transfers cap your shop</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What a payment gateway is, and the two ways to get one</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What a payment gateway is, and the two ways to get one</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -281,7 +281,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What the trust symbol is and how to get it</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What the trust symbol is and how to get it</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -311,7 +311,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Complete this checklist on your site before you apply</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Complete this checklist on your site before you apply</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -342,7 +342,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What changes after the gateway is connected?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What changes after the gateway is connected?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -367,7 +367,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -383,7 +383,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Is your site ready for a gateway?"
         },
         {
@@ -416,7 +416,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -438,7 +438,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

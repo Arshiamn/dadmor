@@ -157,7 +157,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-ir-or-com-domain.webp\" type=\"image/webp\"><img src=\"/covers/cover-ir-or-com-domain.jpg\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-ir-or-com-domain.webp\" type=\"image/webp\"><img src=\"/covers/cover-ir-or-com-domain.webp\" alt=\"Article cover: two paths splitting from one point, symbolising the choice between an ir and a\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }
@@ -169,7 +169,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a domain extension is and why it matters</a></li><li><a href=\"#sec-2\">What does an ir domain mean? Benefits and limits</a></li><li><a href=\"#sec-3\">What does a com domain mean? Benefits and limits</a></li><li><a href=\"#sec-4\">Which one fits your shop better?</a></li><li><a href=\"#sec-5\">Why many shops get both</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What a domain extension is and why it matters</a></li><li><a href=\"#sec-2\">What does an ir domain mean? Benefits and limits</a></li><li><a href=\"#sec-3\">What does a com domain mean? Benefits and limits</a></li><li><a href=\"#sec-4\">Which one fits your shop better?</a></li><li><a href=\"#sec-5\">Why many shops get both</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -181,7 +181,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The domain extension is part of your site's address, and the customer finds you through it. ir is Iran's national domain, and com is the most international extension in the world.</li><li>If your customers are inside Iran, ir is usually cheaper, it is registered with your own documents, and it is familiar and trustworthy to an Iranian customer. If you want customers outside Iran too, com is closer to hand.</li><li>Whichever you take, the main point is the same: the domain must be registered in your own name and account, and its expiry date goes in the calendar the same day.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The domain extension is part of your site's address, and the customer finds you through it. ir is Iran's national domain, and com is the most international extension in the world.</li><li>If your customers are inside Iran, ir is usually cheaper, it is registered with your own documents, and it is familiar and trustworthy to an Iranian customer. If you want customers outside Iran too, com is closer to hand.</li><li>Whichever you take, the main point is the same: the domain must be registered in your own name and account, and its expiry date goes in the calendar the same day.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -207,7 +207,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a domain extension is and why it matters</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What a domain extension is and why it matters</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -240,7 +240,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What does an ir domain mean? Benefits and limits</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What does an ir domain mean? Benefits and limits</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -286,7 +286,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What does a com domain mean? Benefits and limits</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What does a com domain mean? Benefits and limits</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -332,7 +332,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Which one fits your shop better?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Which one fits your shop better?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -362,7 +362,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Why many shops get both</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Why many shops get both</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -406,7 +406,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -422,7 +422,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -455,7 +455,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -477,7 +477,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

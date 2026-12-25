@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The pages customers need in order to buy</a></li><li><a href=\"#sec-2\">The pages that build trust</a></li><li><a href=\"#sec-3\">The pages needed after the purchase</a></li><li><a href=\"#sec-4\">The pages you do not need at the start</a></li><li><a href=\"#sec-5\">How to put this checklist into your Scope</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The pages customers need in order to buy</a></li><li><a href=\"#sec-2\">The pages that build trust</a></li><li><a href=\"#sec-3\">The pages needed after the purchase</a></li><li><a href=\"#sec-4\">The pages you do not need at the start</a></li><li><a href=\"#sec-5\">How to put this checklist into your Scope</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A complete shop has three groups of pages: buying pages, trust pages, and after-purchase pages. All three groups are needed from day one.</li><li>Terms, returns, and contact pages are not decoration: customers look for them before paying, and missing them costs sales.</li><li>Every page you want should be in the written Scope before work starts, with its name and purpose, so there is neither a dispute nor a surprise extra cost midway through the project.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A complete shop has three groups of pages: buying pages, trust pages, and after-purchase pages. All three groups are needed from day one.</li><li>Terms, returns, and contact pages are not decoration: customers look for them before paying, and missing them costs sales.</li><li>Every page you want should be in the written Scope before work starts, with its name and purpose, so there is neither a dispute nor a surprise extra cost midway through the project.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The pages customers need in order to buy</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The pages customers need in order to buy</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -118,7 +118,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The pages that build <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a></h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The pages that build <a href=\"https://www.enamad.ir\" target=\"_blank\" rel=\"noreferrer noopener\">trust</a></h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -145,7 +145,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The pages needed after the purchase</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The pages needed after the purchase</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The pages you do not need at the start</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The pages you do not need at the start</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -198,7 +198,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to put this checklist into your Scope</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How to put this checklist into your Scope</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -223,7 +223,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -296,7 +296,7 @@
           "items": [
             {
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/project-scope/\"><span class=\"art-card-media\"><img src=\"/covers/cover-scope-card.webp\" alt=\"Article cover: a signed document with a seal of approval\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Project scope</span><h3 class=\"art-card-title\">What is a project scope? Take dadmor’s real template, free</h3><span class=\"art-card-excerpt\">We publish the exact scope template we sign before every project: ten sections, a filled example and the fight each line prevents. Take it and write your project scope tonight.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
             }
           ],
           "t": "cards"
@@ -327,7 +327,7 @@
       "datePublished": "2026-12-11",
       "description": "Before ordering a shop website, know which pages you actually need: from the homepage and categories to the cart, terms, and order tracking.",
       "headline": "What Pages Does an Online Shop Need?",
-      "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.jpg",
+      "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/essential-pages-online-shop/",
       "publisher": {
@@ -410,7 +410,7 @@
   "lang": "en",
   "og": {
     "description": "Before ordering a shop website, know which pages you actually need: from the homepage and categories to the cart, terms, and order tracking.",
-    "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.jpg",
+    "image": "https://dadmor.com/covers/cover-essential-pages-online-shop.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

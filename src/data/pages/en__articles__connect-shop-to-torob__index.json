@@ -15,7 +15,7 @@
     "title": "Connect your shop to Torob | dadmor",
     "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
     "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
-    "image": "https://dadmor.com/covers/cover-torob.jpg",
+    "image": "https://dadmor.com/covers/cover-torob.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How do I connect my shop to Torob? From requirements to live products",
-      "image": "https://dadmor.com/covers/cover-torob.jpg",
+      "image": "https://dadmor.com/covers/cover-torob.webp",
       "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">How Torob works, and where the customer comes from</a></li><li><a href=\"#sec-2\">Requirements: have these ready before you register</a></li><li><a href=\"#sec-3\">Registering your shop on Torob, step by step</a></li><li><a href=\"#sec-4\">After approval: the panel, charging your account, and product import</a></li><li><a href=\"#sec-5\">How Torob charges you</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">How Torob works, and where the customer comes from</a></li><li><a href=\"#sec-2\">Requirements: have these ready before you register</a></li><li><a href=\"#sec-3\">Registering your shop on Torob, step by step</a></li><li><a href=\"#sec-4\">After approval: the panel, charging your account, and product import</a></li><li><a href=\"#sec-5\">How Torob charges you</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Torob is a shopping search engine: the customer compares your product's price across shops and clicks through to your website; the purchase and payment happen on your own site, and Torob takes no commission on your sales.</li><li>An online shop must have the electronic trust symbol (Enamad) and a website on an independent domain; a shop builder's subdomain is not accepted, and your shop name must match your domain.</li><li>After registration and expert approval, you charge your account and provide sample product links; your products are then read from your site and displayed automatically, and you only pay per session out of your balance.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Torob is a shopping search engine: the customer compares your product's price across shops and clicks through to your website; the purchase and payment happen on your own site, and Torob takes no commission on your sales.</li><li>An online shop must have the electronic trust symbol (Enamad) and a website on an independent domain; a shop builder's subdomain is not accepted, and your shop name must match your domain.</li><li>After registration and expert approval, you charge your account and provide sample product links; your products are then read from your site and displayed automatically, and you only pay per session out of your balance.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">How Torob works, and where the customer comes from</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">How Torob works, and where the customer comes from</h3>",
           "class": "",
           "tag": "div"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Requirements: have these ready before you register</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Requirements: have these ready before you register</h3>",
           "class": "",
           "tag": "div"
         },
@@ -267,7 +267,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Registering your shop on Torob, step by step</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Registering your shop on Torob, step by step</h3>",
           "class": "",
           "tag": "div"
         },
@@ -311,7 +311,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">After approval: the panel, charging your account, and product import</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">After approval: the panel, charging your account, and product import</h3>",
           "class": "",
           "tag": "div"
         },
@@ -346,7 +346,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How Torob charges you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How Torob charges you</h3>",
           "class": "",
           "tag": "div"
         },
@@ -379,7 +379,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrapping up</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrapping up</h3>",
           "class": "",
           "tag": "div"
         },
@@ -395,7 +395,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -428,7 +428,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -450,7 +450,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

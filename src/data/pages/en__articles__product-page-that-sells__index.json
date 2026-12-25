@@ -15,7 +15,7 @@
     "title": "The product page that sells | dadmor",
     "description": "A customer lands on a product page and decides within seconds whether to stay or leave.",
     "url": "https://dadmor.com/en/articles/product-page-that-sells/",
-    "image": "https://dadmor.com/covers/cover-product-page.jpg",
+    "image": "https://dadmor.com/covers/cover-product-page.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "The product page that sells",
-      "image": "https://dadmor.com/covers/cover-product-page.jpg",
+      "image": "https://dadmor.com/covers/cover-product-page.webp",
       "description": "A customer lands on a product page and decides within seconds whether to stay or leave.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a customer is looking for on a product page</a></li><li><a href=\"#sec-2\">Product photos: the first and most important salesperson</a></li><li><a href=\"#sec-3\">Title and description: write so the customer understands what they are buying</a></li><li><a href=\"#sec-4\">Price and discount: clear, with no surprises</a></li><li><a href=\"#sec-5\">Trust and the buy button: the moment the decision is made</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What a customer is looking for on a product page</a></li><li><a href=\"#sec-2\">Product photos: the first and most important salesperson</a></li><li><a href=\"#sec-3\">Title and description: write so the customer understands what they are buying</a></li><li><a href=\"#sec-4\">Price and discount: clear, with no surprises</a></li><li><a href=\"#sec-5\">Trust and the buy button: the moment the decision is made</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer decides in the first few seconds whether to stay or leave; a clear photo, a plain title and a transparent price are exactly what they are looking for in that first glance.</li><li>A good description talks about the use and the result of the product, not only its material and size; the customer wants to know what this product does for them.</li><li>The page that sells is the one whose buy button is easy to find, whose shipping cost and payment method are clear, and where buying never requires hunting around.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The customer decides in the first few seconds whether to stay or leave; a clear photo, a plain title and a transparent price are exactly what they are looking for in that first glance.</li><li>A good description talks about the use and the result of the product, not only its material and size; the customer wants to know what this product does for them.</li><li>The page that sells is the one whose buy button is easy to find, whose shipping cost and payment method are clear, and where buying never requires hunting around.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a customer is looking for on a product page</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What a customer is looking for on a product page</h3>",
           "class": "",
           "tag": "div"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Product photos: the first and most important salesperson</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Product photos: the first and most important salesperson</h3>",
           "class": "",
           "tag": "div"
         },
@@ -271,7 +271,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Title and description: write so the customer understands what they are buying</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Title and description: write so the customer understands what they are buying</h3>",
           "class": "",
           "tag": "div"
         },
@@ -324,7 +324,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Price and discount: clear, with no surprises</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Price and discount: clear, with no surprises</h3>",
           "class": "",
           "tag": "div"
         },
@@ -354,7 +354,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Trust and the buy button: the moment the decision is made</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Trust and the buy button: the moment the decision is made</h3>",
           "class": "",
           "tag": "div"
         },
@@ -388,7 +388,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "class": "",
           "tag": "div"
         },
@@ -404,7 +404,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -437,7 +437,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -459,7 +459,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

@@ -56,7 +56,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Automated scan versus manual test</a></li><li><a href=\"#sec-2\">Penetration test cost at three levels of test scope</a></li><li><a href=\"#sec-3\">What drives the cost up and down</a></li><li><a href=\"#sec-4\">What to prepare before the test</a></li><li><a href=\"#sec-5\">What a good report delivers</a></li><li><a href=\"#sec-6\">How to compare two proposals</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Automated scan versus manual test</a></li><li><a href=\"#sec-2\">Penetration test cost at three levels of test scope</a></li><li><a href=\"#sec-3\">What drives the cost up and down</a></li><li><a href=\"#sec-4\">What to prepare before the test</a></li><li><a href=\"#sec-5\">What a good report delivers</a></li><li><a href=\"#sec-6\">How to compare two proposals</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
     }
    ]
   },
@@ -68,7 +68,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Penetration test cost is made by the test scope, not by the package name. An automated scan shows known signs and misses business logic flaws in selling. A manual test of the purchase path and the panel proves weaknesses with a real account for every role and delivers evidence. A retest shows whether the fix actually worked. Before comparing numbers, fill in the comparison table, prepare written authorization and a test account for every role, and ask every vendor to write down what is outside the test scope. The cheapest package is usually an automated scan only, and no test promises complete security.</p></aside>"
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Penetration test cost is made by the test scope, not by the package name. An automated scan shows known signs and misses business logic flaws in selling. A manual test of the purchase path and the panel proves weaknesses with a real account for every role and delivers evidence. A retest shows whether the fix actually worked. Before comparing numbers, fill in the comparison table, prepare written authorization and a test account for every role, and ask every vendor to write down what is outside the test scope. The cheapest package is usually an automated scan only, and no test promises complete security.</p></aside>"
     }
    ]
   },
@@ -94,7 +94,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Automated scan versus manual test</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Automated scan versus manual test</h3>"
     },
     {
      "t": "p",
@@ -122,7 +122,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Penetration test cost at three levels of test scope</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Penetration test cost at three levels of test scope</h3>"
     },
     {
      "t": "p",
@@ -207,7 +207,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What drives the cost up and down</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What drives the cost up and down</h3>"
     },
     {
      "t": "p",
@@ -243,7 +243,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to prepare before the test</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What to prepare before the test</h3>"
     },
     {
      "t": "p",
@@ -279,7 +279,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">What a good report delivers</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What a good report delivers</h3>"
     },
     {
      "t": "p",
@@ -319,7 +319,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">How to compare two proposals</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">How to compare two proposals</h3>"
     },
     {
      "t": "p",
@@ -349,7 +349,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-7\">Sources</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Sources</h3>"
     },
     {
      "t": "p",
@@ -370,7 +370,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Take the next step with a clear Scope"
     },
     {
@@ -403,7 +403,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "More articles"
     },
     {
@@ -425,7 +425,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Frequently asked questions"
     },
     {
@@ -450,7 +450,7 @@
    "@context": "https://schema.org",
    "@type": "Article",
    "headline": "Penetration Test Cost: What Your Quote Actually Buys",
-   "image": "https://dadmor.com/covers/cover-penetration-test-cost.png",
+   "image": "https://dadmor.com/covers/cover-penetration-test-cost.webp",
    "description": "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
    "author": {
     "@type": "Organization",
@@ -548,7 +548,7 @@
  "lang": "en",
  "og": {
   "description": "Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.",
-  "image": "https://dadmor.com/covers/cover-penetration-test-cost.png",
+  "image": "https://dadmor.com/covers/cover-penetration-test-cost.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

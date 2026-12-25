@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a site on its own does not bring in customers</a></li><li><a href=\"#sec-2\">The first customers: the ones who already know you</a></li><li><a href=\"#sec-3\">Connect Instagram to the site instead of competing with it</a></li><li><a href=\"#sec-4\">Make the first purchase easy so the customer dares to buy</a></li><li><a href=\"#sec-5\">Search and being seen: work that starts from the first week</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why a site on its own does not bring in customers</a></li><li><a href=\"#sec-2\">The first customers: the ones who already know you</a></li><li><a href=\"#sec-3\">Connect Instagram to the site instead of competing with it</a></li><li><a href=\"#sec-4\">Make the first purchase easy so the customer dares to buy</a></li><li><a href=\"#sec-5\">Search and being seen: work that starts from the first week</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A site is like a shop you have opened on a quiet side street. Until you give its address to someone, customers will not come, and that is natural, not a sign that the site is broken.</li><li>The first customers come from where you already are: your Instagram page, your old customers, and the people who know you.</li><li>The first purchase must be easy and low risk. A customer who does not trust the site yet is put off by a small reason, and also buys for a small reason.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A site is like a shop you have opened on a quiet side street. Until you give its address to someone, customers will not come, and that is natural, not a sign that the site is broken.</li><li>The first customers come from where you already are: your Instagram page, your old customers, and the people who know you.</li><li>The first purchase must be easy and low risk. A customer who does not trust the site yet is put off by a small reason, and also buys for a small reason.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a site on its own does not bring in customers</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why a site on its own does not bring in customers</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">The first customers: the ones who already know you</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The first customers: the ones who already know you</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -143,7 +143,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Connect Instagram to the site instead of competing with it</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Connect Instagram to the site instead of competing with it</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -184,7 +184,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Make the first purchase easy so the customer dares to buy</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Make the first purchase easy so the customer dares to buy</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -214,7 +214,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Search and being seen: work that starts from the first week</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Search and being seen: work that starts from the first week</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -243,7 +243,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -349,7 +349,7 @@
    "datePublished": "2026-12-09",
    "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search.",
    "headline": "First customers after launching your site",
-   "image": "https://dadmor.com/covers/cover-first-customers-after-launch.jpg",
+   "image": "https://dadmor.com/covers/cover-first-customers-after-launch.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/first-customers-after-launch/",
    "publisher": {
@@ -432,7 +432,7 @@
  "lang": "en",
  "og": {
   "description": "Your site is ready but no orders are coming in? This article explains how to bring in the first customers from Instagram, old customers, and search.",
-  "image": "https://dadmor.com/covers/cover-first-customers-after-launch.jpg",
+  "image": "https://dadmor.com/covers/cover-first-customers-after-launch.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

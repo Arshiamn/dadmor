@@ -15,7 +15,7 @@
     "title": "Instagram page or website? Why your shop needs a website",
     "description": "What happens on the morning your shop page is gone? What a page rents and what a website owns, and when a page alone is honestly enough.",
     "url": "https://dadmor.com/en/articles/instagram-vs-website/",
-    "image": "https://dadmor.com/covers/cover-instagram.jpg",
+    "image": "https://dadmor.com/covers/cover-instagram.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Instagram page or website? Why your Instagram shop needs a website of its own",
-      "image": "https://dadmor.com/covers/cover-instagram.jpg",
+      "image": "https://dadmor.com/covers/cover-instagram.webp",
       "description": "What happens on the morning your shop page is gone? What a page rents and what a website owns, and when a page alone is honestly enough.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">A page is rented. Here is what that means</a></li><li><a href=\"#sec-2\">Where DMs stop working</a></li><li><a href=\"#sec-3\">When is a page honestly enough?</a></li><li><a href=\"#sec-4\">The right model: page for attention, website for the till</a></li><li><a href=\"#sec-5\">What a website for an Instagram shop actually means</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">A page is rented. Here is what that means</a></li><li><a href=\"#sec-2\">Where DMs stop working</a></li><li><a href=\"#sec-3\">When is a page honestly enough?</a></li><li><a href=\"#sec-4\">The right model: page for attention, website for the till</a></li><li><a href=\"#sec-5\">What a website for an Instagram shop actually means</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A page is rented attention: the audience, the rules and the road to your customer are not yours. A website is the one digital asset with your name on the deed.</li><li>While sales are small and experimental, a page alone is honestly enough, and building a website is rushing.</li><li>The right model is not choosing one: the page brings the customer, the website closes the sale and keeps it.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A page is rented attention: the audience, the rules and the road to your customer are not yours. A website is the one digital asset with your name on the deed.</li><li>While sales are small and experimental, a page alone is honestly enough, and building a website is rushing.</li><li>The right model is not choosing one: the page brings the customer, the website closes the sale and keeps it.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">A page is rented. Here is what that means</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">A page is rented. Here is what that means</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Where DMs stop working</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Where DMs stop working</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -284,7 +284,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">When is a page honestly enough?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">When is a page honestly enough?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -304,7 +304,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The right model: page for attention, website for the till</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The right model: page for attention, website for the till</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -324,7 +324,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What a website for an Instagram shop actually means</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What a website for an Instagram shop actually means</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -344,7 +344,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -360,7 +360,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Take the next step from a number"
         },
         {
@@ -393,7 +393,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -415,7 +415,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

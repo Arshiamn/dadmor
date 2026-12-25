@@ -15,7 +15,7 @@
     "title": "Content for a small shop: what should I write so it sells?",
     "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.",
     "url": "https://dadmor.com/en/articles/shop-content-that-sells/",
-    "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+    "image": "https://dadmor.com/covers/cover-shop-content.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Content for a small shop: what should I write so it sells?",
-      "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+      "image": "https://dadmor.com/covers/cover-shop-content.webp",
       "description": "A product description that answers the customer's real question, an honest buying guide and a good photo are the three jobs your shop's text must do.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Customers buy with text, not adjectives</a></li><li><a href=\"#sec-2\">What a good product description looks like</a></li><li><a href=\"#sec-3\">The buying guide, your silent salesperson</a></li><li><a href=\"#sec-4\">The right photo, half the text</a></li><li><a href=\"#sec-5\">What not to write</a></li><li><a href=\"#sec-6\">Wrap-up: fix one product today</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Customers buy with text, not adjectives</a></li><li><a href=\"#sec-2\">What a good product description looks like</a></li><li><a href=\"#sec-3\">The buying guide, your silent salesperson</a></li><li><a href=\"#sec-4\">The right photo, half the text</a></li><li><a href=\"#sec-5\">What not to write</a></li><li><a href=\"#sec-6\">Wrap-up: fix one product today</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good product description answers the customer's real question, material, size, use and care, not empty adjectives.</li><li>An honest buying guide leads the customer to the right choice, and even recommending the cheaper product builds trust.</li><li>Real photos and unique text are half the sale; copied text, a hidden price and fake urgency break trust.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A good product description answers the customer's real question, material, size, use and care, not empty adjectives.</li><li>An honest buying guide leads the customer to the right choice, and even recommending the cheaper product builds trust.</li><li>Real photos and unique text are half the sale; copied text, a hidden price and fake urgency break trust.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Customers buy with text, not adjectives</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Customers buy with text, not adjectives</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What a good product description looks like</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What a good product description looks like</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -274,7 +274,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The buying guide, your silent salesperson</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The buying guide, your silent salesperson</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -307,7 +307,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The right photo, half the text</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The right photo, half the text</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -340,7 +340,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What not to write</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What not to write</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: fix one product today</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up: fix one product today</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Build a shop that sells with text"
         },
         {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -449,7 +449,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

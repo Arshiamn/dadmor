@@ -15,7 +15,7 @@
     "title": "Local SEO: customers in your own city | dadmor",
     "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile.",
     "url": "https://dadmor.com/en/articles/local-seo/",
-    "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+    "image": "https://dadmor.com/covers/cover-local-seo.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Local SEO: customers in your own city",
-      "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+      "image": "https://dadmor.com/covers/cover-local-seo.webp",
       "description": "When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is local SEO?</a></li><li><a href=\"#sec-2\">Complete your business profile</a></li><li><a href=\"#sec-3\">One name, address and phone, everywhere</a></li><li><a href=\"#sec-4\">Pages for your own city and neighbourhood</a></li><li><a href=\"#sec-5\">Customer reviews, the fuel of local SEO</a></li><li><a href=\"#sec-6\">Wrap-up: start this week</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Sections in this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What is local SEO?</a></li><li><a href=\"#sec-2\">Complete your business profile</a></li><li><a href=\"#sec-3\">One name, address and phone, everywhere</a></li><li><a href=\"#sec-4\">Pages for your own city and neighbourhood</a></li><li><a href=\"#sec-5\">Customer reviews, the fuel of local SEO</a></li><li><a href=\"#sec-6\">Wrap-up: start this week</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Local SEO means that when someone in your city looks for your work, they find you, not through ads, but through correct and complete information.</li><li>Three foundations: a complete business profile, the same name, address and phone everywhere, and pages that speak to your city and neighbourhood.</li><li>Customer reviews build trust, and search engines pay attention to them too; ask for reviews, answer every one, and never buy any.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Local SEO means that when someone in your city looks for your work, they find you, not through ads, but through correct and complete information.</li><li>Three foundations: a complete business profile, the same name, address and phone everywhere, and pages that speak to your city and neighbourhood.</li><li>Customer reviews build trust, and search engines pay attention to them too; ask for reviews, answer every one, and never buy any.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is local SEO?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What is local SEO?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Complete your business profile</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Complete your business profile</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -275,7 +275,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">One name, address and phone, everywhere</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">One name, address and phone, everywhere</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -320,7 +320,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Pages for your own city and neighbourhood</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Pages for your own city and neighbourhood</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -357,7 +357,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Customer reviews, the fuel of local SEO</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Customer reviews, the fuel of local SEO</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -391,7 +391,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up: start this week</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up: start this week</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -415,7 +415,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Get your site ready for your own city"
         },
         {
@@ -448,7 +448,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -470,7 +470,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

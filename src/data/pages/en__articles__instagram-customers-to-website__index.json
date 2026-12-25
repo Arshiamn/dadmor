@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why selling in direct messages hits a ceiling</a></li><li><a href=\"#sec-2\">The website is easier for the customer too, not only for you</a></li><li><a href=\"#sec-3\">First: complete the buying path on the site</a></li><li><a href=\"#sec-4\">Second: put the site link in the right places</a></li><li><a href=\"#sec-5\">Third: give the customer a reason to tap the link</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why selling in direct messages hits a ceiling</a></li><li><a href=\"#sec-2\">The website is easier for the customer too, not only for you</a></li><li><a href=\"#sec-3\">First: complete the buying path on the site</a></li><li><a href=\"#sec-4\">Second: put the site link in the right places</a></li><li><a href=\"#sec-5\">Third: give the customer a reason to tap the link</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Direct messages are good for talking and bad for selling; every order there needs several messages back and forth, and every extra message tires a customer out.</li><li>Moving customers to the site does not happen all at once; first the buying path on the site must be complete and smooth, then the link finds its right place in the bio and the stories.</li><li>A customer taps the link when there is a clear reason: up-to-date stock, a transparent price, safe payment and clear delivery. Say those reasons in posts and stories, not only in the bio.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Direct messages are good for talking and bad for selling; every order there needs several messages back and forth, and every extra message tires a customer out.</li><li>Moving customers to the site does not happen all at once; first the buying path on the site must be complete and smooth, then the link finds its right place in the bio and the stories.</li><li>A customer taps the link when there is a clear reason: up-to-date stock, a transparent price, safe payment and clear delivery. Say those reasons in posts and stories, not only in the bio.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why selling in direct messages hits a ceiling</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why selling in direct messages hits a ceiling</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -119,7 +119,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The website is easier for the customer too, not only for you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The website is easier for the customer too, not only for you</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -148,7 +148,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">First: complete the buying path on the site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">First: complete the buying path on the site</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -190,7 +190,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Second: put the site link in the right places</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Second: put the site link in the right places</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -219,7 +219,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Third: give the customer a reason to tap the link</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Third: give the customer a reason to tap the link</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -248,7 +248,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -352,7 +352,7 @@
       "datePublished": "2026-12-09",
       "description": "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website.",
       "headline": "Bring Instagram customers to your website",
-      "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.jpg",
+      "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/instagram-customers-to-website/",
       "publisher": {
@@ -435,7 +435,7 @@
   "lang": "en",
   "og": {
     "description": "Is your page full of customers while selling still spins inside direct messages? This article shows how to bring Instagram customers to your website.",
-    "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.jpg",
+    "image": "https://dadmor.com/covers/cover-instagram-customers-to-website.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
