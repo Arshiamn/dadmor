@@ -1,0 +1,592 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What does an AI accounting agent do? From invoice matching to your approval</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>What does an AI accounting agent do? From invoice matching to your approval</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>25 December 2026</span><span aria-hidden=\"true\">·</span><span>16 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-accounting-agent-invoice-matching-card.webp\" alt=\"Article cover: a long clay receipt roll bent into a large tick beside a small approval stamp\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What happened in December 2026</a></li><li><a href=\"#sec-2\">How an accounting agent differs from a chatbot and simple automation</a></li><li><a href=\"#sec-3\">How invoice matching works step by step</a></li><li><a href=\"#sec-4\">Which tasks to give the agent and which to keep</a></li><li><a href=\"#sec-5\">Where your business should start</a></li><li><a href=\"#sec-6\">Mistakes that ruin an accounting agent project</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>The December 2026 news shows a clear direction: the agent has entered the accounting ledger, does real work, and keeps final posting with human approval. For your business, the practical translation is simple. Choose one limited flow such as supplier invoice matching, write down the boundary of authority, give preparation and mismatch detection to the agent, and keep final posting, payment, and bank detail changes in human hands. Measure the result with your own real numbers, then expand.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "An AI accounting agent reads a document, matches it against the purchase order and the warehouse receipt, prepares the matching lines for posting, and sends mismatches separately to a person. Final posting, payment, and changes to bank details stay with human approval and are not the agent&#x27;s job. If a tool only answers your questions and never moves a document or a mismatch forward, it is a chatbot, not an accounting agent. That difference is the main test for choosing one and for starting."
+    },
+    {
+     "t": "p",
+     "html": "This article starts from a real December 2026 launch, then shows invoice matching step by step, and ends with the boundary of the agent&#x27;s authority and a limited way for your business to start. It does not promise to remove the accountant, it does not promise complete security, and it invents no savings figure. Every number that comes from the vendor is written with that vendor&#x27;s name attached."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What happened in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 8 December 2026, Intuit launched QuickBooks in Claude. According to Intuit&#x27;s official page, the user can categorize transactions, reconcile accounts, and manage bills inside the conversation. More important than the conversation itself is the boundary of authority: no change is posted to the books before human approval. The agent prepares the change, the person reviews and approves it, and only then is it saved."
+    },
+    {
+     "t": "p",
+     "html": "A second official Intuit page, published on 17 December 2026, says that since the beta began in late October, more than 85,000 businesses have used QuickBooks in Claude. That number is Intuit&#x27;s own claim and is written here with that attribution, not as an independent statistic and not as a sign of the result your business will get. A usage number never replaces measuring the result in your own business."
+    },
+    {
+     "t": "p",
+     "html": "The product is currently available only in the US and works with QuickBooks Online. For a business in Iran, this news is therefore not a ready solution to buy. Its value is the direction of travel: the agent has moved from support chat into the accounting ledger and does real work, while final posting stays in human hands. That same pattern, preparation by the agent and approval by a person, is the right standard for designing an agent in your business."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/\">Intuit&#x27;s official page for QuickBooks in Claude</a> and <a href=\"https://www.intuit.com/blog/innovative-thinking/tech-innovation/intuit-anthropic-agentic-ai-businesses-accountants/\">Intuit&#x27;s official post of 17 December 2026</a>, both read on 25 December 2026."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What QuickBooks inside Claude does</h3>"
+    },
+    {
+     "t": "p",
+     "html": "According to Intuit&#x27;s official page, the user categorizes transactions, reconciles an account against a bank statement, and manages bills inside the conversation. The agent reads the books and prepares the proposed change. Until the user approves it, nothing is saved to the accounting records."
+    },
+    {
+     "t": "p",
+     "html": "Compare that with a chatbot. A chatbot explains what reconciliation means or lists the steps for closing the month. An accounting agent reads your specific document, compares a specific line with a specific order, and puts the result on the table for your decision. The first gives information. The second moves work forward."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Why human approval before posting is the heart of the design</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Accounting is not a place for guessing. One wrong number in a posting shows up again in the monthly report, in inventory, and in the payment to a supplier. If the agent posts without human approval, speed goes up, but the error enters the ledger at the same speed and becomes harder to find."
+    },
+    {
+     "t": "p",
+     "html": "Human approval does not mean the agent never misreads a document. It changes where the mistake is caught: during preparation, before it enters the books. That is why every accounting agent project must state first what the agent only prepares and what it must never finalize on its own."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">How an accounting agent differs from a chatbot and simple automation</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Three different things are sold under one name in this market, and they need to be separated."
+    },
+    {
+     "t": "p",
+     "html": "A chatbot answers questions. It has prepared text or builds answers from your texts. It does not match your documents and it does not find mismatches. It may help with customer support, but it does not solve closing the month."
+    },
+    {
+     "t": "p",
+     "html": "Simple automation follows a fixed rule: if this column equals that value, do this. It works for completely uniform tasks, but when every supplier invoice has a different format, the warehouse receipt is incomplete, or the price differs from the order, a fixed rule either stops or moves forward wrongly."
+    },
+    {
+     "t": "p",
+     "html": "An accounting agent sits between the two. It reads the document, compares it with the order and the receipt, separates the matching items, puts each mismatch in front of a person with a clear reason, and prepares the proposed posting. The final decision stays human. The <a href=\"/en/services/ai-agent/\">AI agent and business automation service</a> at dadmor uses this same definition: an agent that does real business work, not a chat page with prepared answers."
+    },
+    {
+     "t": "p",
+     "html": "You have a simple test for any vendor. Ask them to show, with one real invoice and one real mismatch, what the agent prepares, how it separates the mismatch, and where it stops for human approval. If the demo is only questions and answers, you have seen a chatbot."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How invoice matching works step by step</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Invoice matching means reading three documents together: the supplier invoice, your purchase order, and the warehouse or delivery receipt. The main question is simple: did the same thing we ordered arrive, in the same quantity and at the same price, and was it billed that way. The agent makes this comparison line by line and splits the result into two groups: ready to post, and needing a human decision."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Reading the document and extracting the lines</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first step is reading. From the invoice, the agent extracts the supplier name, invoice number, date, product or service lines, quantity, unit price, discount, tax, and final amount. The invoice may be a file, a photo of a document, or a scanned paper invoice. Reading quality depends on document quality: a blurry photo, a cropped image, or a missing invoice number creates a mismatch from the start."
+    },
+    {
+     "t": "p",
+     "html": "At this step, the original document must stay next to the extracted result. When a person comes to approve, they must be able to compare the extracted number with the document itself. A result whose source cannot be seen is not trustworthy for accounting, however neatly it is displayed."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Matching against the purchase order and warehouse receipt</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The second step is comparison. Each invoice line is checked against the purchase order line and the warehouse receipt: the product is the same, the received quantity equals the billed quantity, the unit price equals the ordered price, and the payment terms are the ones that were agreed."
+    },
+    {
+     "t": "p",
+     "html": "If all three documents match, the agent prepares the proposed posting: the expense or inventory account, the supplier, the amount, and the due date. A person reviews this prepared posting and approves it. In this path, the agent has done the repetitive comparison and the person has made only the final decision."
+    },
+    {
+     "t": "p",
+     "html": "If your business runs an online shop and sales orders and sales invoices sit in the same cycle, the article on <a href=\"/en/articles/connect-online-shop-accounting-software/\">connecting an online shop to accounting software</a> explains the step of connecting sales data to accounting separately."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Mismatches, duplicate documents, and different prices</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The main value of the agent is not in the matching items. It is in the mismatches. The common ones are these: the invoiced quantity is higher than the warehouse receipt, the unit price differs from the order, the same invoice was sent twice, goods arrived but no invoice came, an invoice came but no receipt was recorded, or a document number or date was confused with another document."
+    },
+    {
+     "t": "p",
+     "html": "The agent must not resolve any of these on its own. The right behavior is to separate the mismatch, write its reason with specific numbers, and place the related documents side by side. For example: the order shows a quantity of 100 at a set unit price, the warehouse receipt records 96, and the invoice bills 100. Deciding whether payment is made for 96 or the supplier sends a corrected document is a human decision."
+    },
+    {
+     "t": "p",
+     "html": "A duplicate document is a clear example. If one invoice enters twice and the agent prepares both for posting, a double payment is on its way. The agent must notice the similar invoice number, supplier, and amount, and stop the second one before posting. That stop is the agent&#x27;s work itself, not a defect in it."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Which tasks to give the agent and which to keep</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The boundary of authority must be written before the project starts, not after the first error. The simple rule is this: preparation and mismatch detection belong to the agent; final posting, payment, and changes to sensitive details belong to people."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Preparation and mismatch detection tasks</h3>"
+    },
+    {
+     "t": "p",
+     "html": "These tasks suit the agent: reading invoices and documents, extracting lines, matching against purchase orders and warehouse receipts, separating mismatches with reasons, finding duplicate documents, categorizing transactions for review, preparing proposed postings, preparing the list of due payments for a manager&#x27;s approval, and building reports from data that has already been approved."
+    },
+    {
+     "t": "p",
+     "html": "In all of these tasks, the agent&#x27;s output is a reviewable proposal. A person can accept it, correct it, or reject it, and rejecting it must not disturb the accounting ledger."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Final posting, payment, and bank detail changes</h3>"
+    },
+    {
+     "t": "p",
+     "html": "These tasks stay with people: final posting of a document to the ledger, approving and making a payment, changing a supplier&#x27;s bank account or bank details, deleting or editing a posted document, closing a financial period, and any decision that creates a new financial commitment."
+    },
+    {
+     "t": "p",
+     "html": "Changing bank details is the most sensitive case. If the agent could change a supplier&#x27;s bank details and payment moved forward on the same path, a forged document could send money to a different account. Bank detail changes must therefore sit outside the agent&#x27;s authority and happen with separate approval through a separate path. No tool gives complete security, and this article makes no such promise. Good design reduces risk and makes errors visible. It does not make them zero."
+    },
+    {
+     "t": "p",
+     "html": "The accountant is not removed by this design either. The agent moves the repetitive comparison and preparation forward so the accountant can spend time on mismatches, decisions, and control. Anyone who promises to remove the accountant entirely either does not know your problem or is hiding the boundary of authority."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Where your business should start</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The right start is small and specific. An accounting agent should not take over all of accounting from day one. One limited flow is chosen, its result is measured with your own real numbers, and only then is expansion decided."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Choose one limited flow, not all of accounting</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Choose one flow that repeats every month and whose mismatches cause a specific pain: the invoices of one frequent supplier, closing the month for one department, or matching warehouse receipts with purchase invoices. The scope of work for that one flow is written down: which document comes in, which document it is matched against, what the ready-to-post output looks like, how mismatches are reported, and who approves."
+    },
+    {
+     "t": "p",
+     "html": "A clear scope of work has two benefits. First, a specific price and a specific proposal are given for that scope, not based on a guess. Second, if the result is not good, that one limited flow is corrected or stopped and the whole of accounting was never involved."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Data and access needed before starting</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before starting, these points must be clear: where invoices live and in what format they arrive, where purchase orders and warehouse receipts are recorded, what your current accounting software is and whether a connection to it exists, who approves documents, and whether the agent&#x27;s access is limited to only the data it needs."
+    },
+    {
+     "t": "p",
+     "html": "If purchase orders and warehouse receipts are not recorded at all, the agent has nothing to match against and can only read the invoice. In that case, the first step is building that simple record, not buying an agent. An agent does not work on data that does not exist. For a wider view of starting with AI in a small business, read the article on <a href=\"/en/articles/ai-for-small-business/\">AI for small business</a>."
+    },
+    {
+     "t": "p",
+     "html": "Access must also be limited. An agent matching invoices does not need all of the company&#x27;s data. Access only to the documents and data of that flow, with the ability to cut access off, is part of the design and belongs in the scope of work."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Measuring the result with your own real numbers</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Measure the result with your own numbers, not the vendor&#x27;s. Before starting, record the current state: how many invoices are matched in a month, how many mismatches are found, how long closing the month takes, and how many duplicate or wrong documents were found last month. After a defined period, take the same numbers again."
+    },
+    {
+     "t": "p",
+     "html": "If the numbers did not improve, expanding the project has no justification. If mismatches were seen earlier and prepared postings were approved with fewer corrections, the next step is clear. This simple measurement stops you from buying a tool that only works well in the vendor&#x27;s demo."
+    },
+    {
+     "t": "p",
+     "html": "To start, fill in the <a href=\"/en/tools/estimator/\">dadmor project estimator</a> so your needs sheet is built and the scope of that one flow is clear before any specific proposal."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that ruin an accounting agent project</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is buying a chatbot under the name of an agent. If the tool does not read your documents and does not separate mismatches, your accounting problem is not solved."
+    },
+    {
+     "t": "p",
+     "html": "The second mistake is giving posting and payment authority from day one. Speed without human approval in accounting means faster errors, not better work."
+    },
+    {
+     "t": "p",
+     "html": "The third mistake is starting with all of accounting. A limited, measurable flow is the right way to start. A large project without measurement becomes expensive, and it stays unclear where it went wrong."
+    },
+    {
+     "t": "p",
+     "html": "The fourth mistake is ignoring the data. An invoice without a number, an unrecorded receipt, and a verbal order are not data an agent can match correctly. First put document recording in order, then put the agent on top of it."
+    },
+    {
+     "t": "p",
+     "html": "The fifth mistake is believing a ready-made market number. A foreign company&#x27;s usage number, even if accurate, is not your business result. Your result is measured by your invoices, your mismatches, and your month-closing time."
+    },
+    {
+     "t": "p",
+     "html": "The sixth mistake is removing the accountant from the design. The agent prepares and the accountant decides. A project that sets the accountant aside from day one has lost its main control."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent service",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/connect-online-shop-accounting-software/\"><span class=\"art-card-media\"><img src=\"/covers/cover-connect-online-shop-accounting-software-card.webp\" alt=\"Article cover: a large clay abacus with mint, violet and pink beads beside a parcel and three\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and shop management</span><h3 class=\"art-card-title\">Connecting Your Online Shop to Accounting Software: Where to Start</h3><span class=\"art-card-excerpt\">Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.</span><span class=\"art-card-meta\"><span>21 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>14 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-support-agent-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-support-agent-online-shop-card.webp\" alt=\"Article cover: a large clay headset on a stand beside a parcel and three empty clay speech bubbles\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Online shop chatbot: when you need one and when money is wasted</h3><span class=\"art-card-excerpt\">An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.</span><span class=\"art-card-meta\"><span>21 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>12 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/agentic-commerce-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-agentic-commerce-online-shop-card.webp\" alt=\"Article cover: small clay robot with a shopping basket in front of a product shelf, reading a\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">What agentic commerce is and what an online shop should do today</h3><span class=\"art-card-excerpt\">Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.</span><span class=\"art-card-meta\"><span>23 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>14 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does the agent post the document itself, or do I approve it?</h3><p>In a sound design, the agent prepares the proposed posting and you or your accountant approve it. Final posting without human approval is not recommended in this article, and in the Intuit launch no change is posted before human approval either.</p></div><div class=\"art-faq-item\"><h3>Can paper invoices and photos of documents be read?</h3><p>Yes, if the photo or scan is readable and the invoice number and lines are visible. A blurry or cropped document creates a mismatch and must be separated for human review, not have its numbers guessed by the agent.</p></div><div class=\"art-faq-item\"><h3>What happens if it reads a number wrongly?</h3><p>The extracted number is shown next to the original document, and a person approves it before posting. A misreading is caught during preparation. If a tool does not show the original document or posts without approval, that tool is not suitable for accounting.</p></div><div class=\"art-faq-item\"><h3>What data is needed to start?</h3><p>Invoices in a defined format, recorded purchase orders and warehouse receipts, the name of your current accounting software, and a named person who approves documents. If orders and receipts are not recorded, the first step is building that record.</p></div><div class=\"art-faq-item\"><h3>Will it work with my current accounting software?</h3><p>That depends on your software and its connection options, and it must be checked before any specific proposal. If a direct connection is not possible, the ready-to-post output can be delivered as a file or a reviewable list for the accountant to enter. This is settled in the scope of work, not with a general promise.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-accounting-agent-invoice-matching/",
+ "description": "An AI accounting agent matches invoices and documents, separates mismatches, and prepares final posting for your approval. See where its authority ends.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-accounting-agent-invoice-matching/",
+  "fa": "https://dadmor.com/articles/ai-accounting-agent-invoice-matching/",
+  "x-default": "https://dadmor.com/articles/ai-accounting-agent-invoice-matching/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "What does an AI accounting agent do? From invoice matching to your approval",
+   "image": "https://dadmor.com/covers/cover-ai-accounting-agent-invoice-matching.webp",
+   "description": "An AI accounting agent matches invoices and documents, separates mismatches, and prepares final posting for your approval. See where its authority ends.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-accounting-agent-invoice-matching/",
+   "citation": [
+    "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/",
+    "https://www.intuit.com/blog/innovative-thinking/tech-innovation/intuit-anthropic-agentic-ai-businesses-accountants/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does the agent post the document itself, or do I approve it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In a sound design, the agent prepares the proposed posting and you or your accountant approve it. Final posting without human approval is not recommended in this article, and in the Intuit launch no change is posted before human approval either."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can paper invoices and photos of documents be read?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if the photo or scan is readable and the invoice number and lines are visible. A blurry or cropped document creates a mismatch and must be separated for human review, not have its numbers guessed by the agent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if it reads a number wrongly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The extracted number is shown next to the original document, and a person approves it before posting. A misreading is caught during preparation. If a tool does not show the original document or posts without approval, that tool is not suitable for accounting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What data is needed to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Invoices in a defined format, recorded purchase orders and warehouse receipts, the name of your current accounting software, and a named person who approves documents. If orders and receipts are not recorded, the first step is building that record."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will it work with my current accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That depends on your software and its connection options, and it must be checked before any specific proposal. If a direct connection is not possible, the ready-to-post output can be delivered as a file or a reviewable list for the accountant to enter. This is settled in the scope of work, not with a general promise."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What does an AI accounting agent do? From invoice matching to your approval",
+     "item": "https://dadmor.com/en/articles/ai-accounting-agent-invoice-matching/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "An AI accounting agent matches invoices and documents, separates mismatches, and prepares final posting for your approval. See where its authority ends.",
+  "image": "https://dadmor.com/covers/cover-ai-accounting-agent-invoice-matching.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "What does an AI accounting agent do? From invoice matching to your approval",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-accounting-agent-invoice-matching/"
+ },
+ "path": "en/articles/ai-accounting-agent-invoice-matching/index.html",
+ "title": "What does an AI accounting agent do? From invoice matching to your approval"
+}

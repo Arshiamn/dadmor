@@ -1518,6 +1518,62 @@
    "title": "What agentic commerce is and what an online shop should do today",
    "blocks": 15,
    "hero": false
+  },
+  {
+   "path": "articles/language-institute-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت آموزشگاه زبان: تعیین سطح و ثبت نام ترم بدون صف پذیرش",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/language-institute-website-design/index.html",
+   "lang": "en",
+   "title": "Language institute website design: placement and term registration without the front desk queue",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-agent-security-governance/index.html",
+   "lang": "fa",
+   "title": "امنیت ایجنت هوش مصنوعی در کسب وکار: دسترسی، تایید انسانی و لاگ",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-agent-security-governance/index.html",
+   "lang": "en",
+   "title": "AI agent security for business: access, human approval and logs",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "articles/restaurant-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت رستوران: منوی دیجیتال کافی است یا سفارش آنلاین لازم دارید؟",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "en/articles/restaurant-website-design/index.html",
+   "lang": "en",
+   "title": "Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?",
+   "blocks": 17,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-accounting-agent-invoice-matching/index.html",
+   "lang": "fa",
+   "title": "ایجنت هوش مصنوعی حسابداری چه کاری می کند؟ از تطبیق فاکتور تا تایید شما",
+   "blocks": 15,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-accounting-agent-invoice-matching/index.html",
+   "lang": "en",
+   "title": "What does an AI accounting agent do? From invoice matching to your approval",
+   "blocks": 15,
+   "hero": false
   }
  ],
  "chrome": {
