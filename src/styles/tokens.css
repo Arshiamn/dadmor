@@ -298,3 +298,16 @@
     --duration-breath: 0ms;
   }
 }
+
+/* Service/tool icon colours as classes (no inline style attributes). */
+.svc-icon-1 { color: var(--icon-1); }
+.svc-icon-2 { color: var(--icon-2); }
+.svc-icon-3 { color: var(--icon-3); }
+.svc-icon-4 { color: var(--icon-4); }
+.svc-icon-5 { color: var(--icon-5); }
+.svc-icon-6 { color: var(--icon-6); }
+.svc-icon-7 { color: var(--icon-7); }
+.svc-icon-8 { color: var(--icon-8); }
+.svc-icon-primary { color: var(--color-primary); }
+.tool-icon-violet { color: #8c80ff; }
+.tool-icon-red { color: #ff5252; }
