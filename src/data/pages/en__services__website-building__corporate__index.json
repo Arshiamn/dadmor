@@ -44,7 +44,7 @@
             "name": "How much does a corporate website cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+              "text": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price."
             }
           },
           {
@@ -193,7 +193,7 @@
           "t": "raw",
           "class": "price-card",
           "tag": "div",
-          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">Price is given after the written scope, not by guessing. It depends on pages, services and ready content. Installment payment is available and its terms are written into the scope. Domain and accounts stay in your name.</p></div>"
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">Price is given after the written scope, not by guessing. It depends on pages, services and ready content. Domain and accounts stay in your name.</p></div>"
         }
       ]
     },
@@ -261,7 +261,7 @@
                       "blocks": [
                         {
                           "t": "p",
-                          "html": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price, with installment payment available by written agreement."
+                          "html": "It depends on page count, services and ready content. After the Brief and written scope, we give a fixed price."
                         }
                       ]
                     }
