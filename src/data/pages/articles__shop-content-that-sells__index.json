@@ -15,7 +15,7 @@
     "title": "محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟ | dadmor",
     "description": "توضیح محصولی که سؤال واقعی مشتری را جواب می دهد، راهنمای خرید صادقانه و عکس درست، سه کاری هستند که متن فروشگاه تو باید انجام دهد.",
     "url": "https://dadmor.com/articles/shop-content-that-sells/",
-    "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+    "image": "https://dadmor.com/covers/cover-shop-content.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "محتوا برای فروشگاه کوچک: چی بنویسم که بفروشه؟",
-      "image": "https://dadmor.com/covers/cover-shop-content.jpg",
+      "image": "https://dadmor.com/covers/cover-shop-content.webp",
       "description": "توضیح محصولی که سؤال واقعی مشتری را جواب می دهد، راهنمای خرید صادقانه و عکس درست، سه کاری هستند که متن فروشگاه تو باید انجام دهد.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h2>در این مقاله می خوانید</h2><ol><li><a href=\"#sec-1\">مشتری با متن می خرد، نه با صفت</a></li><li><a href=\"#sec-2\">توضیح محصول خوب چه شکلی است</a></li><li><a href=\"#sec-3\">راهنمای خرید، فروشنده ساکت تو</a></li><li><a href=\"#sec-4\">عکس درست، نصف متن</a></li><li><a href=\"#sec-5\">چی ننویس</a></li><li><a href=\"#sec-6\">جمع بندی: یک محصول را امروز درست کن</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h3 class=\"seo-h2-visual\">در این مقاله می خوانید</h3><ol><li><a href=\"#sec-1\">مشتری با متن می خرد، نه با صفت</a></li><li><a href=\"#sec-2\">توضیح محصول خوب چه شکلی است</a></li><li><a href=\"#sec-3\">راهنمای خرید، فروشنده ساکت تو</a></li><li><a href=\"#sec-4\">عکس درست، نصف متن</a></li><li><a href=\"#sec-5\">چی ننویس</a></li><li><a href=\"#sec-6\">جمع بندی: یک محصول را امروز درست کن</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>خلاصه</h2><ol><li>توضیح محصول خوب، سؤال واقعی مشتری را جواب می دهد؛ جنس، اندازه، کاربرد و نگه داری، نه صفت های خالی.</li><li>راهنمای خرید صادقانه، مشتری را به انتخاب درست می رساند و حتی اگر محصول ارزان تر را پیشنهاد بدهی، اعتماد می سازد.</li><li>عکس واقعی و متن یکتا، نصف فروش اند؛ متن کپی شده، قیمت پنهان و عجله دروغین، اعتماد را می ریزند.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">خلاصه</h3><ol><li>توضیح محصول خوب، سؤال واقعی مشتری را جواب می دهد؛ جنس، اندازه، کاربرد و نگه داری، نه صفت های خالی.</li><li>راهنمای خرید صادقانه، مشتری را به انتخاب درست می رساند و حتی اگر محصول ارزان تر را پیشنهاد بدهی، اعتماد می سازد.</li><li>عکس واقعی و متن یکتا، نصف فروش اند؛ متن کپی شده، قیمت پنهان و عجله دروغین، اعتماد را می ریزند.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">مشتری با متن می خرد، نه با صفت</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">مشتری با متن می خرد، نه با صفت</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">توضیح محصول خوب چه شکلی است</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">توضیح محصول خوب چه شکلی است</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -274,7 +274,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">راهنمای خرید، فروشنده ساکت تو</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">راهنمای خرید، فروشنده ساکت تو</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -307,7 +307,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">عکس درست، نصف متن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">عکس درست، نصف متن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -340,7 +340,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">چی ننویس</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">چی ننویس</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">جمع بندی: یک محصول را امروز درست کن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">جمع بندی: یک محصول را امروز درست کن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "فروشگاهی بساز که با متن می فروشد"
         },
         {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مقاله های دیگر"
         },
         {
@@ -449,7 +449,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های پرتکرار"
         },
         {

@@ -15,7 +15,7 @@
     "title": "مهاجرت از فروشگاه اینستاگرامی به سایت خودت | dadmor",
     "description": "پیج را ویترین نگه دار و فروش را به خانه خودت ببر. مهاجرت قدم به قدم: کاتالوگ، پرداخت، مشتری ها و نقش تازه پیج، بدون این که مخاطبی را از دست بدهی.",
     "url": "https://dadmor.com/articles/instagram-to-website/",
-    "image": "https://dadmor.com/covers/cover-migration.jpg",
+    "image": "https://dadmor.com/covers/cover-migration.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "مهاجرت از فروشگاه اینستاگرامی به سایت خودت",
-      "image": "https://dadmor.com/covers/cover-migration.jpg",
+      "image": "https://dadmor.com/covers/cover-migration.webp",
       "description": "پیج را ویترین نگه دار و فروش را به خانه خودت ببر. مهاجرت قدم به قدم: کاتالوگ، پرداخت، مشتری ها و نقش تازه پیج، بدون این که مخاطبی را از دست بدهی.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h2>در این مقاله می خوانید</h2><ol><li><a href=\"#sec-1\">پیج، ویترین است نه خانه</a></li><li><a href=\"#sec-2\">اول، کاتالوگ را منتقل کن</a></li><li><a href=\"#sec-3\">پرداخت و سفارش را به سایت ببر</a></li><li><a href=\"#sec-4\">مشتری ها را با خودت بیاور</a></li><li><a href=\"#sec-5\">پیج را نگه دار، نقشش را عوض کن</a></li><li><a href=\"#sec-6\">جمع بندی: برنامه چهار هفته ای</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h3 class=\"seo-h2-visual\">در این مقاله می خوانید</h3><ol><li><a href=\"#sec-1\">پیج، ویترین است نه خانه</a></li><li><a href=\"#sec-2\">اول، کاتالوگ را منتقل کن</a></li><li><a href=\"#sec-3\">پرداخت و سفارش را به سایت ببر</a></li><li><a href=\"#sec-4\">مشتری ها را با خودت بیاور</a></li><li><a href=\"#sec-5\">پیج را نگه دار، نقشش را عوض کن</a></li><li><a href=\"#sec-6\">جمع بندی: برنامه چهار هفته ای</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>خلاصه</h2><ol><li>پیج را نبند؛ نقشش را عوض کن. پیج محل دیده شدن می ماند و سایت، محل خرید می شود.</li><li>ترتیب مهاجرت: اول کاتالوگ و عکس ها، بعد پرداخت و سفارش، بعد هدایت مشتری ها و در آخر عادت تازه خرید از سایت.</li><li>قیمت را در سایت شفاف بنویس و راه دایرکت را یک باره نبند؛ مشتری با تجربه خوب خرید از سایت، خودش می ماند.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">خلاصه</h3><ol><li>پیج را نبند؛ نقشش را عوض کن. پیج محل دیده شدن می ماند و سایت، محل خرید می شود.</li><li>ترتیب مهاجرت: اول کاتالوگ و عکس ها، بعد پرداخت و سفارش، بعد هدایت مشتری ها و در آخر عادت تازه خرید از سایت.</li><li>قیمت را در سایت شفاف بنویس و راه دایرکت را یک باره نبند؛ مشتری با تجربه خوب خرید از سایت، خودش می ماند.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">پیج، ویترین است نه خانه</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">پیج، ویترین است نه خانه</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">اول، کاتالوگ را منتقل کن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">اول، کاتالوگ را منتقل کن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -275,7 +275,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">پرداخت و سفارش را به سایت ببر</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">پرداخت و سفارش را به سایت ببر</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -308,7 +308,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">مشتری ها را با خودت بیاور</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">مشتری ها را با خودت بیاور</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -341,7 +341,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">پیج را نگه دار، نقشش را عوض کن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">پیج را نگه دار، نقشش را عوض کن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">جمع بندی: برنامه چهار هفته ای</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">جمع بندی: برنامه چهار هفته ای</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "فروشگاه خودت را بساز"
         },
         {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مقاله های دیگر"
         },
         {
@@ -449,7 +449,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های پرتکرار"
         },
         {
