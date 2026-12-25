@@ -1,0 +1,489 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">AI agent security for business: access, human approval and logs</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>AI agent security for business: access, human approval and logs</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>25 December 2026</span><span aria-hidden=\"true\">·</span><span>16 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-agent-security-governance-card.webp\" alt=\"Article cover: a clay turnstile gate and a small robot holding a tray of documents waiting for human approval\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What happened to make AI agent security a trend</a></li><li><a href=\"#sec-2\">An agent does real work, it is not a canned answer chatbot</a></li><li><a href=\"#sec-3\">Three main risks for your business</a></li><li><a href=\"#sec-4\">Controls that must exist before connection</a></li><li><a href=\"#sec-5\">Accounting example: the agent prepares, the accountant approves</a></li><li><a href=\"#sec-6\">Questions to ask any team before you order an agent</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>AI agent security starts with the right architecture, not with buying expensive software. The December 2026 news shows the same thing: F5 pays approximately 700 million dollars for agent governance, employees in the EY survey worry about the cost of reviewing agent work, and in the RPA Today weekly review sandboxing, a tool gateway and two person approval are the headline. For your business the practical translation is four controls: a separate identity with least access, the agent prepares and the human approves, a full log with an independent stop button, and outside content is data and not an instruction. A financial or irreversible action does not happen without human approval, and no team should promise complete security. If you want an agent built for the real work of your business, start from the smart agent and business automation page and then fill in the needs sheet in the dadmor estimator, so the scope of work, the access points and the human approval border are clear before building. Let us clarify the Scope first, then connect the agent to a live system.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "AI agent security means treating the agent as a software employee that does real work with your access, not as a chatbot that only answers. Give every agent its own identity and the least access it needs. The agent prepares first and a human approves. A financial or irreversible action does not happen without human approval. Everything the agent does must appear in a full log, and the stop button must stay in your hand, not in the hand of the agent itself."
+    },
+    {
+     "t": "p",
+     "html": "Setting that rule before connecting an agent to accounting, orders and customer data decides whether it saves time or builds a new path for error and data leakage. We read the December 2026 news with source and date, then set out three risks and the controls to write into the scope of work before connection."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What happened to make AI agent security a trend</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In December 2026 the question at large companies changed. It is no longer only what an agent can do. It is with what access, with whose approval and with what record the agent works. The three pieces of evidence below come from this month and each one has its own limit. None of them alone proves that your business must buy expensive enterprise software today. Together they show that access control and human approval have moved to the centre of the project."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>F5 buying Zenity and the incident figure</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 3 December 2026 F5 announced its intent to acquire Zenity, an AI agent security and governance company, for approximately 700 million dollars. The announcement went out through Business Wire and the official text is also on the F5 site. Note the wording: this is an announced intent to acquire, not a closed deal on that day. In the same release F5 cited an April 2026 Cloud Security Alliance survey in which 47 percent of organizations said they had an AI agent security incident in the past year. That figure is what the surveyed organizations reported, quoted by F5. The practical meaning for your business is plain: once an agent connects to a live system, an incident is no longer a theory, and agent access must be limited and reviewable from day one. Source: <a href=\"https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity\">official F5 release on acquiring Zenity</a> (announced 3 December 2026, read on 25 December 2026)."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Why reviewing agent work has its own cost, the EY survey</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 9 December 2026 the EY Work Reimagined survey was published. It surveyed 21,500 employees in more than 70 countries, and 58 percent said they expect reviewing the work of AI agents to be more burdensome than doing the work themselves. Read that sentence carefully: this is an employee expectation, not a time measurement, and EY did not clock the review time of any team. Its value for you sits elsewhere. If a human must read all the raw data again to approve every document, approval becomes extra work and the team will either bypass it or drop the agent. Approval must come with a clear summary, the reason for each proposal and fast access to the source document, so the human really decides instead of only clicking a button. Source: <a href=\"https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\">EY Work Reimagined survey</a> (published 9 December 2026, read on 25 December 2026)."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Agent governance in the RPA Today weekly review</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The RPA Today review of the week of 7 to 13 December 2026, published on 14 December 2026, called agent governance the main theme of the week. The same review reported that Red Hat AI 3.6 arrived with sandboxing, an MCP gateway and agent observability, and that Rocket Mortgage described mandatory two person approval before agents go live. This source is a weekly review of other reporting, not an independent report from inside those companies, and this article reads it within that limit. The shared point of both items is simple: the agent works in a limited environment, its path to tools passes a controlled gate, its work can be seen, and a human approves it before it goes live. You do not need those same enterprise products to start, but you do need those same four ideas. Source: <a href=\"https://rpa.today/week/2026-W50\">RPA Today weekly review</a> (week of 7 to 13 December 2026, published 14 December 2026, read on 25 December 2026)."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">An agent does real work, it is not a canned answer chatbot</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A business agent in this article is software that works inside your process. It matches invoices with orders, prepares an accounting document as a draft, reads order status from the system and separates the mismatches, or prepares the text of a document for a manager to approve. A support chatbot answers customer questions, and a chat page with ready made answers does none of that work. We separated the two in <a href=\"/en/articles/ai-support-agent-online-shop/\">chatbot or agent in an online shop</a>."
+    },
+    {
+     "t": "p",
+     "html": "That difference is why security matters. A canned answer chatbot gives a wrong answer at worst. An agent with accounting access can build a wrong document, and an agent with email access can send a customer something that should never have been sent. The right question is what data the agent reaches, which action it completes alone, which it only prepares, and where the human stands."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three main risks for your business</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Access beyond the need</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The most common mistake is connecting the agent with the account of a real employee or with system administrator access, because that starts faster. Every agent error then happens with that person authority, and the system log cannot tell whether a human or the agent did the work. An invoice matching agent needs to read invoices and orders and build draft documents. It does not need to delete a posted document, change a supplier bank account or see employee salaries. Every extra access is extra risk, even if nobody uses it today. Customer data follows the same rule, and we covered it separately in <a href=\"/en/articles/site-security-customer-data/\">customer data security on your site</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Hidden instructions in email, documents and site forms</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An agent reads text, and outside text can carry a hidden instruction. This is prompt injection: a sentence inside a supplier email, an invoice file, an order note or a site form pulls the agent toward a different job, such as ignoring a mismatch, sending data to another address or approving a specific document. The sender of that text is a customer, a supplier or a stranger, not you. If the agent treats every text it reads as an instruction from the business owner, anyone who can send you an email or a form can change agent behaviour. The right rule is clear: outside content is data, not an instruction, and only instructions defined by you in the scope of work get executed."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Repeated error at scale</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A tired human posts one document wrongly. An agent with a wrong rule or wrong data repeats the same mistake in every document that day, at high speed. If the tax rate of one product is wrong in the master data, the agent prepares every invoice for that product with the same wrong rate. If the order and invoice matching rule misses one special case, every order in that case gets separated wrongly. Agent speed has value only when its error is also seen and stopped fast. A small pilot, human approval at the start and a readable log are part of the product itself, not extra work after delivery."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Controls that must exist before connection</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A separate identity and least access for every agent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Create a separate identity for every agent so each system shows which action came from the agent. Start access at the lowest level: read only first, then draft creation, and a final action only where its rule is clear and its reversal is possible. Keep the access of each agent separate from the others. The order status agent must not reach accounting, and the accounting agent must not send customer email. The connection key is not written into the instruction text for the agent to read, and you must be able to revoke it when the team changes or the project ends. This access list belongs in the scope of work, not in guesswork after delivery about where the agent is connected."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Where human approval sits: money, deletion, outside sending</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The central rule of this article is this: the agent prepares, the human approves. A financial or irreversible action does not happen without human approval. Payment, final posting of an accounting document, data deletion, price or stock changes at scale and sending a message to a customer or supplier are important actions and need approval from the responsible human. Reading order status, separating mismatches and preparing a draft can run automatically, because that result is not yet a final decision. Write the border between those two groups before building, with real examples from your own work. Approval must also be real: the human sees what the agent proposes and on the basis of which document, and can reject or correct it. Formal approval where everything is accepted without reading is not a control."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A full log and a stop button independent of the agent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Every agent action needs a clear record: what data it read, what proposal it built, what the human approved or rejected, and where the final result was recorded. The log is for the day a wrong document appears and you must know whether the error came from the data, from the matching rule or from human approval. The stop button must sit outside the agent itself, so if the agent falls into an error loop or its behaviour changes, you can cut its connection at once and the team continues with the previous method. Stopping the agent must not stop the business. If your process has no way back without the agent, you are not ready for the agent to go live."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Outside content is data, not an instruction</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Write explicitly in the agent design that email text, files, site forms and order notes are input data only. The agent extracts numbers, names and dates from that text, but it does not execute an instruction inside it. The allowed instructions are the ones in the scope of work, and any action outside that list either stops or waits for a human decision. Before go live, test the agent with sample documents and emails that carry a hidden instruction you planted. If the agent executes that instruction, it is not ready to connect to a live system. Testing access before go live is where a <a href=\"/en/services/penetration-testing/\">penetration test</a> earns its place, with a written test scope and clear permission from the system owner."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Accounting example: the agent prepares, the accountant approves</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Take a real example of agent work. Orders come from the shop, invoices arrive from suppliers, and the accountant matches the two every day. The agent reads the invoice and the order, puts amount, quantity and product name side by side, separates the clean cases and prepares a draft document for each one. It shows mismatches with a reason: the invoice amount does not match the order, one item is missing from the order, or the delivery date differs from the warehouse document. The accountant reviews the drafts, decides the mismatches and approves the final posting personally."
+    },
+    {
+     "t": "p",
+     "html": "In this design the agent has no access to delete a posted document and no access to payment. It reads the supplier email, but if that email contains a sentence telling it to ignore this mismatch, that sentence is data for the agent, not an instruction. Every draft links to the original invoice and order, so the accountant does not hunt for the source document again. If the master data of one product turns out wrong one day, the log shows which drafts were built with that data and those get corrected. Accountant time moves from manual matching to decisions on mismatches, and responsibility for final posting stays with the human. None of these controls is a promise of complete security, and no such promise should be accepted from any team. These controls limit the risk, make error visible and keep responsibility clear."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Questions to ask any team before you order an agent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before signing, ask these questions of any team that builds agents and get the answers in a written scope of work. With what identity does the agent connect to each system, and what exactly is its access. Which actions does it complete on its own, and which actions happen only with human approval. Where can you see the agent log, and how long is it kept. Who holds the stop button, and how long does cutting the agent take. How is outside text such as email and files separated from your instructions. Before go live, with which sample documents and hidden instructions was the agent tested. If the agent builds a wrong document, who corrects it and from what record is it found."
+    },
+    {
+     "t": "p",
+     "html": "If the answers stay general, the scope of work is not ready. The cost of testing access depends on the test scope, and we separated that in <a href=\"/en/articles/penetration-test-cost/\">what penetration test cost depends on</a>. The price of building the agent is also set after the Brief and the written scope of work, because your access points and systems decide what must be built and tested."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent service",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/ai-support-agent-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-support-agent-online-shop-card.webp\" alt=\"Article cover: a large clay headset on a stand beside a parcel and three empty clay speech bubbles\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Online shop chatbot: when you need one and when money is wasted</h3><span class=\"art-card-excerpt\">An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.</span><span class=\"art-card-meta\"><span>21 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>12 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/site-security-customer-data/\"><span class=\"art-card-media\"><img src=\"/covers/cover-site-security-customer-data-card.webp\" alt=\"Article cover: a green shield and a lock on a dark background\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">How does customer data stay safe on your website?</h3><span class=\"art-card-excerpt\">Your customer trusts your website with their name, phone number and address, and expects it to be a safe place. This article explains where customer data is kept, what really matters, and which questions to ask when ordering and receiving your website.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/penetration-test-cost/\"><span class=\"art-card-media\"><img src=\"/covers/cover-penetration-test-cost-card.webp\" alt=\"Article cover: clay lighthouse with soft light over three parcels and a stone path to its door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">Penetration Test Cost: What Your Quote Actually Buys</h3><span class=\"art-card-excerpt\">Penetration test cost depends on test scope, user roles and retest. See how an automated scan differs from a manual test.</span><span class=\"art-card-meta\"><span>22 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>14 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is it safe to connect an agent to accounting software?</h3><p>The connection alone is neither safe nor unsafe. An agent with its own identity, least access and the right to build drafts can move matching work forward while final posting stays with the accountant. An agent with administrator access and the right to post and delete documents raises the risk to the level of a manager authority. The difference sits in access design and human approval, not in the name of the tool.</p></div><div class=\"art-faq-item\"><h3>What happens if the agent posts a wrong document?</h3><p>If the agent only prepared a draft, the error is seen and corrected before final posting. If final posting is automatic as well, correcting a posted document becomes accounting work and sometimes legal work. That is why final posting, payment and deletion stay in the important action group, and the full log shows which documents were built with the same error so all of them get corrected.</p></div><div class=\"art-faq-item\"><h3>Who is responsible for the work of the agent?</h3><p>Responsibility sits with the business owner and the human who approves the important action. An agent is not a legal person, and responsibility for a financial document or a message sent to a customer cannot be handed to it. The scope of work must state who approves each action group and what the building team commits to for design and access errors.</p></div><div class=\"art-faq-item\"><h3>How do I know what the agent has done?</h3><p>From the full log. For every action it must be clear what data the agent read, what proposal it built, who approved or rejected it, and in which system the result was recorded. If the building team has no readable log for you, reviewing agent work becomes guesswork, and such an agent must not connect to a live system.</p></div><div class=\"art-faq-item\"><h3>Where should I start so the risk stays low?</h3><p>Start with one repeated and measurable job whose result is a draft, not a final action. Matching invoices and orders and preparing documents for approval is a clear example. Keep access at read only plus draft creation first, keep human approval on every output, and after seeing the log and the errors decide which part can become more automatic.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-agent-security-governance/",
+ "description": "An AI agent works with your access. Set least privilege, human approval, full logs and a stop button before connecting it to your business.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-agent-security-governance/",
+  "fa": "https://dadmor.com/articles/ai-agent-security-governance/",
+  "x-default": "https://dadmor.com/articles/ai-agent-security-governance/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "AI agent security for business: access, human approval and logs",
+   "image": "https://dadmor.com/covers/cover-ai-agent-security-governance.webp",
+   "description": "An AI agent works with your access. Set least privilege, human approval, full logs and a stop button before connecting it to your business.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-agent-security-governance/",
+   "citation": [
+    "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "https://rpa.today/week/2026-W50"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it safe to connect an agent to accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The connection alone is neither safe nor unsafe. An agent with its own identity, least access and the right to build drafts can move matching work forward while final posting stays with the accountant. An agent with administrator access and the right to post and delete documents raises the risk to the level of a manager authority. The difference sits in access design and human approval, not in the name of the tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if the agent posts a wrong document?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the agent only prepared a draft, the error is seen and corrected before final posting. If final posting is automatic as well, correcting a posted document becomes accounting work and sometimes legal work. That is why final posting, payment and deletion stay in the important action group, and the full log shows which documents were built with the same error so all of them get corrected."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is responsible for the work of the agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Responsibility sits with the business owner and the human who approves the important action. An agent is not a legal person, and responsibility for a financial document or a message sent to a customer cannot be handed to it. The scope of work must state who approves each action group and what the building team commits to for design and access errors."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know what the agent has done?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From the full log. For every action it must be clear what data the agent read, what proposal it built, who approved or rejected it, and in which system the result was recorded. If the building team has no readable log for you, reviewing agent work becomes guesswork, and such an agent must not connect to a live system."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where should I start so the risk stays low?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with one repeated and measurable job whose result is a draft, not a final action. Matching invoices and orders and preparing documents for approval is a clear example. Keep access at read only plus draft creation first, keep human approval on every output, and after seeing the log and the errors decide which part can become more automatic."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI agent security for business: access, human approval and logs",
+     "item": "https://dadmor.com/en/articles/ai-agent-security-governance/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "An AI agent works with your access. Set least privilege, human approval, full logs and a stop button before connecting it to your business.",
+  "image": "https://dadmor.com/covers/cover-ai-agent-security-governance.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "AI agent security for business: access, human approval and logs",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-agent-security-governance/"
+ },
+ "path": "en/articles/ai-agent-security-governance/index.html",
+ "title": "AI agent security for business: access, human approval and logs"
+}

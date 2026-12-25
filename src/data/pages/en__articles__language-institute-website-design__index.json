@@ -1,0 +1,551 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Language institute website design: placement and term registration without the front desk queue</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Language institute website design: placement and term registration without the front desk queue</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>25 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Where a new student starts</a></li><li><a href=\"#sec-2\">Build the pages by language, level and age group</a></li><li><a href=\"#sec-3\">Term registration and class capacity</a></li><li><a href=\"#sec-4\">Current students and parents, two separate paths</a></li><li><a href=\"#sec-5\">Do not mix three scopes: website, online registration, online class system</a></li><li><a href=\"#sec-6\">Mistakes that reduce registration</a></li><li><a href=\"#sec-7\">What to prepare before you order</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>A language institute site has three jobs: settle the level, show the right class with real capacity and finish term registration. The term cycle means three separate paths are needed: the new student with placement, the current student with term renewal and the parent with reports and tuition. Build the pages by language, level and age group, connect the placement result to a class, control capacity and the waitlist at the moment of registration and write the payment and withdrawal rules before payment.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Language institute website design is done right when the site finishes three jobs: it settles the level of a new student, it shows the right class for that level with its days, hours and open seats, and it completes term registration without a front desk queue and without back and forth in a messaging app. A site that only introduces courses and answers every next step with a phone call is still an online brochure. The core is the term cycle: every few weeks a current student decides again whether to stay, so the paths for a new student, a current student and a parent must be designed separately from the start."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Where a new student starts</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A new student enters the site with one question: which level do I start from? That student does not yet know your book names or the order of your levels, and should not have to read every course page to learn the first step. The home page and each language page therefore need a clear placement button, with the next term calendar beside it. In the first look, the student should understand when the next term starts, how placement works and what happens after it."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Online placement test or placement request form, what is the difference</h3>"
+    },
+    {
+     "t": "p",
+     "html": "These two tools are not the same thing and should not be sold under one name in a website order. A placement request form only records the request: the student writes the language, the goal, the age group and a phone number, and the institute arranges an in person test or a short conversation. The test itself happens outside the site and the front desk or a teacher announces the result."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The placement result must connect to a class, not to a lone code</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A placement result should not end with a level code. When a student hears that the level is intermediate, that student still does not know which class, on which days, with which teacher and at what tuition is open. A correct result connects to the classes of that level in the current or next term and shows, for each class, the days, hours, teacher, remaining capacity and the next registration step."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Build the pages by language, level and age group</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Page structure matters more than the look of a language institute site. A student searches and decides by language, level and age group. The parent of a child looks for a children class and does not want to search through adult classes. An adult student looks for a level and an hour after work. A candidate preparing for an international exam looks for the prerequisites and the programme of that exam. The address, branch and way to reach the institute must also be clear, and that part is explained separately in the article on <a href=\"/en/articles/local-seo/\">local SEO for attracting nearby students</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Why one courses page with a long table does not work</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A long courses table looks complete at first glance, but in practice it has three problems. First, a new student does not know which row belongs to that student, because the student does not know the level yet. Second, the table usually mixes days, hours and capacity, and when the term changes, updating it is hard and error prone. Third, a parent, an adult and an exam candidate all have to read one long list to reach their own part."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Each level page: book, prerequisites, teacher, hours</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Each level page should answer the questions a student asks before paying. What is the book or source for this level, and does the student buy it or does the institute provide it. What is the prerequisite for entering this level, and how does a student coming from another institute enter. What skill does the student gain at the end of the level, and which level comes next."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Term registration and class capacity</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Term registration is the heart of a language institute site, and it differs from selling goods. In a shop, a product is either there or not. In an institute, each class has a fixed capacity, a start date and a teacher, and when capacity fills, the next student should not pay first and learn later that there is no seat. That difference of capacity and time is the same one explained for appointment based businesses in the article on <a href=\"/en/articles/booking-site-salon-clinic/\">the difference between selling time and selling goods</a>, and it holds for a class as well."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Real capacity, waitlist and notice when a seat opens</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The capacity of each class must be real, and the site must control that capacity at the moment of registration. When the last seat of a class is taken, the registration button for that class should close and a waitlist should open in its place. The student on the waitlist records a name and phone number, and when a seat opens the institute notifies that student."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Tuition and deposit payment, withdrawal and refund rules on the site</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Tuition payment on the site must connect to that class and that student. The payment receipt, class name, days and hours and start date should be clear to the student after payment, and the front desk should see the same record in its panel. If the institute takes a deposit and the rest of the tuition is paid later, the deposit amount and the time for paying the remainder must be written before payment."
+    },
+    {
+     "t": "p",
+     "html": "The withdrawal, refund and absence rules must be on the site before payment. What happens if the student withdraws before the term starts. What the rule is if withdrawal happens after classes begin. How absence and a make up session are counted. The institute must write these texts from its real rules, and the site only shows them in the right places: the rules page, beside the registration form and in the receipt or confirmation message."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Current students and parents, two separate paths</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most institute sites are built only for the new student, while institute income comes from the current student staying. Every term, the current student decides again whether to continue. If term renewal for that student means the front desk queue again, a paper form again and manual payment again, the site has missed the most important path of the institute. The parent has a separate path too: the parent registers, pays the tuition and wants a progress report, but does not sit in the class."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Term renewal without the front desk queue</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A current student knows the next level and knows the teacher and class hour. The renewal path for that student should be short: sign in to the account, see the next level class with its days and hours, choose the same hour if it still fits, pay the tuition and receive confirmation. If the previous hour does not fit, see the other classes of the same level."
+    },
+    {
+     "t": "p",
+     "html": "Renewal timing matters more than the form itself. The renewal link should reach current students before the public announcement of the next term, so their seats in the next level class are kept. If public registration opens first and the next level class fills, the current student who spent a full term with the institute gets no seat. That simple rule, current students first and public registration after, should be written into the term calendar and the behaviour of the site from the start."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>When a parent panel is needed and when it is extra cost</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A parent panel is needed when the parent is the decision maker and the payer and wants a regular report: the child class schedule, absences, a mid term grade or assessment, teacher notes and tuition payment status. For a children and teenagers institute, that panel can be the reason a family stays, because the parent sees progress and decides on the next term with open eyes."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Do not mix three scopes: website, online registration, online class system</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The most important decision before ordering is to recognise three separate scopes. The first scope is an introduction site with a placement form: language, level and teacher pages, a term calendar, rules and a request form. This scope answers student questions and delivers the request to the front desk, but registration and payment do not finish inside the site."
+    },
+    {
+     "t": "p",
+     "html": "The second scope is a registration and payment site: each term class with real capacity, seat control at the moment of registration, a waitlist, tuition or deposit payment, a confirmation message and a front desk panel for seeing registrations. Term renewal for current students also belongs in this scope. This scope connects to the rules of the institute: capacity, registration opening time, withdrawal and refund rules and placement result validity."
+    },
+    {
+     "t": "p",
+     "html": "The third scope is a complete online class system: holding the online session, attendance, homework, files and video, a test builder and progress reports. That system is a separate product and is not the same as a registration site. An institute with in person classes whose only problem is busy registration does not need an online class system. An institute that sells online classes must know from the start which tool holds the session, who holds recordings and files, and who supports the session."
+    },
+    {
+     "t": "p",
+     "html": "In the market review done today, competitor pages show the same boundary in different forms. One template vendor states plainly that an automatic placement test and a virtual class are not in its package and the form only records the request. Another vendor puts page structure by language, level and exam and the placement to registration path at the centre of the work. A third vendor stands on trust, teachers and build steps."
+    },
+    {
+     "t": "p",
+     "html": "To see the shape of a business programme in this trade, look at the <a href=\"/en/work/language-institute/\">language institute business programme sample</a>, and for the general frame of this kind of site read the <a href=\"/en/services/website-building/corporate/\">corporate and service website design</a> page. Compare the sample with your own scope: which part is an introduction site, which part is registration and payment, and which part, if you need it, is a class system. That comparison settles the scope before any price conversation."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that reduce registration</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is hiding tuition and the withdrawal rule until the moment of the call. A student needs tuition, days and hours and the refund rule to decide, and without them either waits in the call queue or goes to the next institute."
+    },
+    {
+     "t": "p",
+     "html": "The second mistake is putting all levels and age groups into one courses page."
+    },
+    {
+     "t": "p",
+     "html": "The third mistake is placement that does not connect to a class."
+    },
+    {
+     "t": "p",
+     "html": "The fourth mistake is displayed capacity. If the site does not close registration for a full class and has no real waitlist, the front desk has to give bad news after payment."
+    },
+    {
+     "t": "p",
+     "html": "The fifth mistake is opening next term registration late. The current student should take a seat before public registration, and the term calendar on the site must stay current."
+    },
+    {
+     "t": "p",
+     "html": "The sixth mistake is buying an online class system when the main problem is registration."
+    },
+    {
+     "t": "p",
+     "html": "The seventh mistake is invented trust copy: an invented teacher credential, invented student results and invented reviews."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">What to prepare before you order</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before ordering the site, prepare these on paper so the scope is clear from the start. The list of languages, age groups and the levels of each language. The book and prerequisites of each level. The placement method, and whether the online result is approximate or final and how long it stays valid. The term calendar and the registration opening time for current students and then for the public."
+    },
+    {
+     "t": "p",
+     "html": "dadmor is the work of Roxana and Arshia Amani and starts every project with a written scope. For the first step, fill in the <a href=\"/en/tools/estimator/\">needs assessment sheet</a> so your languages, levels, placement method and registration type become clear, and then receive the scope and a clear proposal based on that sheet. The starting button is the same one we use in every project: اول Scope را روشن کنیم."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\">External sources</h3>"
+    },
+    {
+     "t": "p",
+     "html": "These three pages are vendor and competitor pages in this market and were read on 25 December 2026 for a market review. No price figure from them is stated as a dadmor price, and their features are not the basis of the proposal in this article."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li><a href=\"https://arrcotech.ir/blog/language-school-website-design\">arrcotech.ir, language institute website design page</a>, competitor vendor, read on 25 December 2026, review scope: page structure by language, level and exam and the placement to registration path.</li><li><a href=\"https://webnab.ir/tarahi-site-amoozeshgah-zaban\">webnab.ir, language institute website design page</a>, competitor vendor, read on 25 December 2026, review scope: term registration and class capacity and the explicit feature boundary, including no automatic placement test and no virtual class in that vendor package.</li><li><a href=\"https://siteeman.ir/website-design-language-institute/\">siteeman.ir, language institute website design page</a>, competitor vendor, read on 25 December 2026, review scope: trust, teachers and institute site build steps.</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Corporate and service website design",
+       "href": "/en/services/website-building/corporate/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/corporate-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-corporate-website-design-card.webp\" alt=\"Article cover: a clay office building with lit windows, a stone path to the entrance and three\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Corporate website design: pages, cost and Scope</h3><span class=\"art-card-excerpt\">Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.</span><span class=\"art-card-meta\"><span>21 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>13 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work on a salon and clinic site, what is needed there that is not needed in a shop, and what you should write in the Scope when ordering.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is an online placement test needed, or is a form enough?</h3><p>It depends on the method of your institute. If your placement is a spoken conversation with a teacher and request volume is low, a placement request form with clear scheduling is enough. If request volume before a term is high, a short online test brings the student to an approximate level and a nearby class, with the conversation left for confirmation. Either way, the result must connect to the open classes of that level.</p></div><div class=\"art-faq-item\"><h3>How does tuition payment work on the site?</h3><p>The student chooses the class, writes the required information and pays the tuition or the deposit through the payment gateway. After payment, the registration confirmation with the class name, days and hours and start date is clear to the student, and the front desk sees the same record in the panel. The deposit amount, the time for paying the remainder and the withdrawal rule must be written on the site before payment.</p></div><div class=\"art-faq-item\"><h3>What happens when a class fills up?</h3><p>Registration for that class closes and a waitlist opens. The student records a name and phone number, and when a seat opens the institute notifies that student. The notice rule and the deadline for completing registration must be written in advance, so the waitlist order stays regular and the front desk does not follow up by hand without order.</p></div><div class=\"art-faq-item\"><h3>Do we need a parent panel?</h3><p>If children and teenagers are the core of your work and the parent is the payer who wants a progress report, a parent panel is needed: class schedule, absence, assessment and payment status. If most students are adults, or you do not yet have a regular report inside the institute, a parent panel is extra cost and the reporting method should be fixed first.</p></div><div class=\"art-faq-item\"><h3>Does an institute need a bilingual site?</h3><p>It is needed when a student or parent really enters the site in the second language and needs the same placement and registration path in that language. If your audience is Persian speaking, a second version only builds double maintenance and updating cost. Decide from the real audience, not to complete a feature list.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/language-institute-website-design/",
+ "description": "Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/language-institute-website-design/",
+  "fa": "https://dadmor.com/articles/language-institute-website-design/",
+  "x-default": "https://dadmor.com/articles/language-institute-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Language institute website design: placement and term registration without the front desk queue",
+   "image": "https://dadmor.com/covers/cover-language-institute-website-design.webp",
+   "description": "Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/language-institute-website-design/",
+   "citation": [
+    "https://arrcotech.ir/blog/language-school-website-design",
+    "https://webnab.ir/tarahi-site-amoozeshgah-zaban",
+    "https://siteeman.ir/website-design-language-institute/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is an online placement test needed, or is a form enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the method of your institute. If your placement is a spoken conversation with a teacher and request volume is low, a placement request form with clear scheduling is enough. If request volume before a term is high, a short online test brings the student to an approximate level and a nearby class, with the conversation left for confirmation. Either way, the result must connect to the open classes of that level."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does tuition payment work on the site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The student chooses the class, writes the required information and pays the tuition or the deposit through the payment gateway. After payment, the registration confirmation with the class name, days and hours and start date is clear to the student, and the front desk sees the same record in the panel. The deposit amount, the time for paying the remainder and the withdrawal rule must be written on the site before payment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when a class fills up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Registration for that class closes and a waitlist opens. The student records a name and phone number, and when a seat opens the institute notifies that student. The notice rule and the deadline for completing registration must be written in advance, so the waitlist order stays regular and the front desk does not follow up by hand without order."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we need a parent panel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If children and teenagers are the core of your work and the parent is the payer who wants a progress report, a parent panel is needed: class schedule, absence, assessment and payment status. If most students are adults, or you do not yet have a regular report inside the institute, a parent panel is extra cost and the reporting method should be fixed first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does an institute need a bilingual site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is needed when a student or parent really enters the site in the second language and needs the same placement and registration path in that language. If your audience is Persian speaking, a second version only builds double maintenance and updating cost. Decide from the real audience, not to complete a feature list."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Language institute website design: placement and term registration without the front desk queue",
+     "item": "https://dadmor.com/en/articles/language-institute-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.",
+  "image": "https://dadmor.com/covers/cover-language-institute-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Language institute website design: placement and term registration without the front desk queue",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/language-institute-website-design/"
+ },
+ "path": "en/articles/language-institute-website-design/index.html",
+ "title": "Language institute website design: placement and term registration without the front desk queue"
+}
