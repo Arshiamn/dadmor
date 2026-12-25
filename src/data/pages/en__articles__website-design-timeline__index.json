@@ -157,7 +157,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-website-design-timeline.webp\" type=\"image/webp\"><img src=\"/covers/cover-website-design-timeline.jpg\" alt=\"Article cover about how long a website takes, from Brief to handover\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-website-design-timeline.webp\" type=\"image/webp\"><img src=\"/covers/cover-website-design-timeline.webp\" alt=\"Article cover about how long a website takes, from Brief to handover\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }
@@ -169,7 +169,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The short answer: what it depends on</a></li><li><a href=\"#sec-2\">The stages of the work and the rough time for each</a></li><li><a href=\"#sec-3\">What takes the most time: content and decisions</a></li><li><a href=\"#sec-4\">Why some projects drag on</a></li><li><a href=\"#sec-5\">How to pin the handover date down in the contract</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The short answer: what it depends on</a></li><li><a href=\"#sec-2\">The stages of the work and the rough time for each</a></li><li><a href=\"#sec-3\">What takes the most time: content and decisions</a></li><li><a href=\"#sec-4\">Why some projects drag on</a></li><li><a href=\"#sec-5\">How to pin the handover date down in the contract</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -181,7 +181,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The time a website takes is set by the size of the site and how ready your content is, not only by the builder's speed; a small shop and a shop with hundreds of products are two different projects.</li><li>The work has five stages: Brief and Scope, design, development, content, and testing and handover. Most delays happen at the content and decision stage, not in coding.</li><li>Write the handover date in the contract with its stage, and say what each stage delivers and by when your feedback must arrive.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The time a website takes is set by the size of the site and how ready your content is, not only by the builder's speed; a small shop and a shop with hundreds of products are two different projects.</li><li>The work has five stages: Brief and Scope, design, development, content, and testing and handover. Most delays happen at the content and decision stage, not in coding.</li><li>Write the handover date in the contract with its stage, and say what each stage delivers and by when your feedback must arrive.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -207,7 +207,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The short answer: what it depends on</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The short answer: what it depends on</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -236,7 +236,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The stages of the work and the rough time for each</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The stages of the work and the rough time for each</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -263,7 +263,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What takes the most time: content and decisions</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What takes the most time: content and decisions</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -304,7 +304,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Why some projects drag on</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Why some projects drag on</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -334,7 +334,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to pin the handover date down in the contract</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How to pin the handover date down in the contract</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -361,7 +361,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -377,7 +377,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -410,7 +410,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -432,7 +432,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

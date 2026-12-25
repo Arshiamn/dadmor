@@ -61,7 +61,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "پورتفولیوی مد و فشن غزل علیدوست، طراح مد و استایلیست و مدل، به سه زبان انگلیسی و فارسی و فرانسوی منتشر شده است. این وب سایت ۵۵ طرح او را معرفی می کند و نمونه کار واقعی دادمور است، نه یک قالب آماده.",
       labels: [],
       external: "https://ghazalalidoost.art",
-      images: [{ src: "/img/ghazal-home-dark-en.jpg", alt: "صفحه اصلی وب سایت غزل علی دوست، حالت شب، زبان انگلیسی", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/ghazal-home-dark-en.webp", alt: "صفحه اصلی وب سایت غزل علی دوست، حالت شب، زبان انگلیسی", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'mahoor',
@@ -70,7 +70,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · سامانه رزرو و نوبت دهی برای سالن و کلینیک",
       desc: "ماهور یک سالن زیبایی کامل است در قالب یک سیستم رزرو: مشتری در پنج قدم نوبتش را می بندد و سالن، همه رزروها را از یک پنل مدیریت می کند.",
       labels: ["رزرو آنلاین نوبت در پنج قدم: انتخاب خدمت، متخصص، روز در تقویم جلالی، ساعت های خالی واقعی و مشخصات مشتری، با کد پیگیری برای هر رزرو", "صفحه خدمات و متخصصان با قیمت و مدت هر خدمت، و صفحه پیگیری رزرو با شماره موبایل و کد پیگیری", "پنل مدیریت رزروها برای سالن: فهرست رزروها، فیلتر وضعیت و تاریخ، تایید، لغو و ثبت انجام"],
-      images: [{ src: "/img/mahoor-home.jpg", alt: "صفحه اصلی ماهور، سامانه رزرو نوبت سالن زیبایی", webp: "/img/mahoor-home.webp", w: 1280, h: 800 }, { src: "/img/mahoor-booking.jpg", alt: "رزرو نوبت در ماهور، قدم اول: انتخاب خدمت", webp: "/img/mahoor-booking.webp", w: 1280, h: 800 }, { src: "/img/mahoor-specialists.jpg", alt: "متخصصان سالن در صفحه اصلی ماهور", webp: "/img/mahoor-specialists.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/mahoor-home.webp", alt: "صفحه اصلی ماهور، سامانه رزرو نوبت سالن زیبایی", webp: "/img/mahoor-home.webp", w: 1280, h: 800 }, { src: "/img/mahoor-booking.webp", alt: "رزرو نوبت در ماهور، قدم اول: انتخاب خدمت", webp: "/img/mahoor-booking.webp", w: 1280, h: 800 }, { src: "/img/mahoor-specialists.webp", alt: "متخصصان سالن در صفحه اصلی ماهور", webp: "/img/mahoor-specialists.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'liana',
@@ -80,7 +80,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · فروشگاه اینترنتی لوازم آرایشی و زیبایی",
       desc: "لیانا فروشگاه آرایشی کاملی است که از روز اول برای فروش ساخته شده: کاتالوگ واقعی، سبد و تسویه کامل و پیگیری سفارش، در دنیای گلام رزگلد و آلویی که کارت هر محصولش تناژ، قیمت خط خورده و قیمت نهایی را کنار هم نشان می دهد.",
       labels: ["کاتالوگ ۲۰ محصول از ۱۵ برند بین المللی با فیلتر دسته و برند، جستجو و مرتب سازی، و انتخاب تناژ روی صفحه هر محصول", "سبد خرید و تسویه کامل، با کد پیگیری برای هر سفارش و صفحه پیگیری سفارش با شماره موبایل", "بخش لوک های آرایشی و مجله زیبایی لیانا، راهنمای روتین مراقبت پوست و پرسش های پرتکرار"],
-      images: [{ src: "/img/liana-home.jpg", alt: "صفحه اصلی لیانا، فروشگاه اینترنتی لوازم آرایشی و زیبایی", webp: "/img/liana-home.webp", w: 1280, h: 800 }, { src: "/img/liana-shop.jpg", alt: "فروشگاه لیانا، فهرست محصولات با برند، تناژ و قیمت", webp: "/img/liana-shop.webp", w: 1280, h: 800 }, { src: "/img/liana-product.jpg", alt: "صفحه محصول در لیانا، انتخاب تناژ و افزودن به سبد خرید", webp: "/img/liana-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/liana-home.webp", alt: "صفحه اصلی لیانا، فروشگاه اینترنتی لوازم آرایشی و زیبایی", webp: "/img/liana-home.webp", w: 1280, h: 800 }, { src: "/img/liana-shop.webp", alt: "فروشگاه لیانا، فهرست محصولات با برند، تناژ و قیمت", webp: "/img/liana-shop.webp", w: 1280, h: 800 }, { src: "/img/liana-product.webp", alt: "صفحه محصول در لیانا، انتخاب تناژ و افزودن به سبد خرید", webp: "/img/liana-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'shokoufeh',
@@ -90,7 +90,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · بوتیک گل و اشتراک گل هفتگی",
       desc: "شکوفه یک بوتیک گل به سبک فرانسوی است: دسته گل را می شود شاخه به شاخه ساخت، برای هر مناسبت فیلتر کرد، یا اشتراک گل هفتگی گرفت تا هر هفته در روز و ساعت ثابت برسد.",
       labels: ["فروشگاه گل با فیلتر دسته و مناسبت: تولد، سالگرد، عروسی، عذرخواهی و بقیه مناسبت ها، با مرتب سازی و قیمت هر دسته گل", "اشتراک گل هفتگی در سه پلن اقتصادی، کلاسیک و لوکس، با تحویل در روز و ساعت ثابت دلخواه و یک هفته توقف رایگان در ماه", "ساخت دسته گل دلخواه شاخه به شاخه با پیش نمایش و قیمت لحظه ای، سفارش عروسی و مراسم، سبد خرید و تسویه کامل و پیگیری سفارش با شماره موبایل و کد پیگیری"],
-      images: [{ src: "/img/shokoufeh-home.jpg", alt: "صفحه اصلی شکوفه، بوتیک گل در تهران", webp: "/img/shokoufeh-home.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-shop.jpg", alt: "فروشگاه شکوفه، دسته گل ها با فیلتر مناسبت و قیمت", webp: "/img/shokoufeh-shop.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-subscription.jpg", alt: "پلن های اشتراک گل هفتگی شکوفه: اقتصادی، کلاسیک و لوکس", webp: "/img/shokoufeh-subscription.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/shokoufeh-home.webp", alt: "صفحه اصلی شکوفه، بوتیک گل در تهران", webp: "/img/shokoufeh-home.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-shop.webp", alt: "فروشگاه شکوفه، دسته گل ها با فیلتر مناسبت و قیمت", webp: "/img/shokoufeh-shop.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-subscription.webp", alt: "پلن های اشتراک گل هفتگی شکوفه: اقتصادی، کلاسیک و لوکس", webp: "/img/shokoufeh-subscription.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'diba',
@@ -99,7 +99,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · آتلیه عروس و استودیو عکس و فیلم",
       desc: "دیبا آتلیه عروسی است که با فیلم شروع می شود: ورودی تمام صفحه با فیلم عروس، بعد لوک بوک سه لاین مزون و رزرو جلسه پرو با شمارش معکوس تا روز عروسی.",
       labels: ["ورودی تمام صفحه با فیلم عروس و لوک بوک تعاملی سه لاین مزون یاس، پرنیان و شیدا، با اجاره لباس، سایزها و قیمت اجاره هر لاین", "نمونه کار عروسی های واقعی با اسلایدر قبل و بعد درجه بندی رنگ روی یک قاب، تایم لاین روز عروس و نامه های عروس ها", "پکیج های عکاسی و فیلم برداری، رزرو جلسه پرو و مشاوره با شمارش معکوس تا روز عروسی و کد پیگیری، و صفحه پیگیری رزرو"],
-      images: [{ src: "/img/diba-home.jpg", alt: "صفحه اصلی دیبا، ورودی تمام صفحه با فیلم عروس", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.jpg", alt: "واژه عروس با حروف بسیار بزرگ در صفحه اصلی دیبا", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.jpg", alt: "لوک بوک مزون دیبا، لاین یاس با تور دانتل در قاب طلایی", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.jpg", alt: "رزرو جلسه در دیبا، شمارش معکوس تا روز عروسی", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/diba-home.webp", alt: "صفحه اصلی دیبا، ورودی تمام صفحه با فیلم عروس", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.webp", alt: "واژه عروس با حروف بسیار بزرگ در صفحه اصلی دیبا", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.webp", alt: "لوک بوک مزون دیبا، لاین یاس با تور دانتل در قاب طلایی", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.webp", alt: "رزرو جلسه در دیبا، شمارش معکوس تا روز عروسی", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'coffee-shop',
@@ -112,7 +112,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       pdf: "/samples/nacoffee-catalog.pdf",
       pdfLabel: "دانلود کاتالوگ چاپی",
       external: "https://nacoffee.com",
-      images: [{ src: "/img/coffee-shop-home.jpg", alt: "صفحه اصلی ناکافی، فروشگاه قهوه با بنر آسمان شب", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "فروشگاه ناکافی، ترکیب های قهوه با فیلتر هدف و کافئین", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "صفحه ترکیب مطالعه در ناکافی، پروفایل طعمی و انتخاب وزن", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/coffee-shop-home.webp", alt: "صفحه اصلی ناکافی، فروشگاه قهوه با بنر آسمان شب", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.webp", alt: "فروشگاه ناکافی، ترکیب های قهوه با فیلتر هدف و کافئین", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.webp", alt: "صفحه ترکیب مطالعه در ناکافی، پروفایل طعمی و انتخاب وزن", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'tehran-poster-biennale',
@@ -121,7 +121,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "پروژه واقعی · هویت بصری و تجربه ی دیجیتال جشنواره",
       desc: "هویت بصری و وب سایت هشتمین دوره ی بین المللی دوسالانه ی پوستر تهران: صفحه ی اصلی جشنواره با تایپوگرافی در مقیاس پوستر، برنامه ی ده روز رویداد در قالب جدول پوستر و نمایه ی هنرمندان دوره؛ ۴۸۰ پوستر از ۳۲ کشور، اسفند ۱۴۰۳. این یک پروژه واقعی است، نه نمونه نمایشی.",
       labels: ["صفحه ی اصلی: تیتر پوستری «پوستر، صدای خیابان است»، نوار رشته های جشنواره و تاریخ دوره در همان نگاه اول", "برنامه ی روزها و نمایه ی هنرمندان با همان زبان گرافیکی طراحی شده اند؛ جدول ها خوانا می مانند و به فرم های اداری تبدیل نمی شوند"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "صفحه ی اصلی وب سایت دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "برنامه ی روز اول دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "نمایه ی هنرمندان دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.webp", alt: "صفحه ی اصلی وب سایت دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.webp", alt: "برنامه ی روز اول دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.webp", alt: "نمایه ی هنرمندان دوسالانه ی پوستر تهران", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -131,7 +131,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "نمونه طراحی رابط و تجربه کاربری · فروشگاه اینترنتی لباس",
       desc: "ابسکورا یک نمونه طراحی رابط و تجربه کاربری برای یک فروشگاه اینترنتی لباس است: دنیای تیره و آینده گرا با تایپوگرافی بسیار بزرگ، صفحه اصلی با تصویر قهرمان تمام صفحه، بخش دراپ با دو استایل و نسخه موبایل با همان زبان بصری. این یک نمونه طراحی است، نه کار مشتری.",
       labels: ["صفحه اصلی با تیتر بسیار بزرگ، تصویر قهرمان تمام صفحه و نوار متحرک در دنیای تیره و آینده گرا", "بخش دراپ با کارت محصول، انتخاب سایز، تعداد و افزودن به سبد خرید", "نسخه موبایل با همان زبان بصری، تیتر بزرگ و ناوبری پایین صفحه"],
-      images: [{ src: "/img/obscura-home-fa.jpg", alt: "صفحه اصلی ابسکورا، فروشگاه اینترنتی لباس در دنیای تیره و آینده گرا", webp: "/img/obscura-home-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop-fa.jpg", alt: "صفحه دراپ ابسکورا، دراپ ۰۰۸ با انتخاب سایز و افزودن به سبد خرید", webp: "/img/obscura-drop-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile-fa.jpg", alt: "نسخه موبایل صفحه اصلی ابسکورا", webp: "/img/obscura-home-mobile-fa.webp", w: 390, h: 600 }],
+      images: [{ src: "/img/obscura-home-fa.webp", alt: "صفحه اصلی ابسکورا، فروشگاه اینترنتی لباس در دنیای تیره و آینده گرا", webp: "/img/obscura-home-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop-fa.webp", alt: "صفحه دراپ ابسکورا، دراپ ۰۰۸ با انتخاب سایز و افزودن به سبد خرید", webp: "/img/obscura-drop-fa.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile-fa.webp", alt: "نسخه موبایل صفحه اصلی ابسکورا", webp: "/img/obscura-home-mobile-fa.webp", w: 390, h: 600 }],
     },
     {
       slug: 'clinic',
@@ -141,7 +141,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار کلینیک دندانپزشکی لبخند: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران. این یک نمونه نمایشی است.",
       labels: ["کسب و کار مستندشده: لبخند، کلینیک دندانپزشکی در جردن تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/clinic-package.pdf",
-      images: [{ src: "/samples/documentation/clinic.png", alt: "جلد مستندسازی کسب و کار کلینیک دندانپزشکی لبخند: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/clinic.webp", alt: "جلد مستندسازی کسب و کار کلینیک دندانپزشکی لبخند: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'honey-shop',
@@ -151,7 +151,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: کندو، فروشگاه عسل و خشکبار در تجریش تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/honey-shop-package.pdf",
-      images: [{ src: "/samples/documentation/honey-shop.png", alt: "جلد مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/honey-shop.webp", alt: "جلد مستندسازی کسب و کار فروشگاه عسل و خشکبار کندو: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'salon',
@@ -161,7 +161,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: مروارید، سالن زیبایی در الهیه تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/salon-package.pdf",
-      images: [{ src: "/samples/documentation/salon.png", alt: "جلد مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/salon.webp", alt: "جلد مستندسازی کسب و کار سالن زیبایی مروارید: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'language-institute',
@@ -171,7 +171,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: گویش، آموزشگاه زبان در میرداماد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/language-institute-package.pdf",
-      images: [{ src: "/samples/documentation/language-institute.png", alt: "جلد مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/language-institute.webp", alt: "جلد مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'restaurant-cafe',
@@ -180,7 +180,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · رستوران و کافه با منوی دیجیتال و رزرو میز",
       desc: "سفره یک رستوران کافه کامل است: منوی دیجیتال با عکس و قیمت هر غذا، رزرو میز با انتخاب روز و ساعت، و سفارش آنلاین با پیگیری سفارش، همه در یک دنیای گرم و اشتها آور.",
       labels: ["منوی دیجیتال با عکس هر غذا، دسته بندی پیش غذا، غذای اصلی و نوشیدنی، فیلتر رژیمی و قیمت هر آیتم", "رزرو میز با انتخاب روز در تقویم جلالی و ساعت های خالی واقعی، با کد پیگیری برای هر رزرو", "سفارش آنلاین و سبد خرید با تسویه کامل، و صفحه پیگیری سفارش با شماره موبایل و کد پیگیری"],
-      images: [{ src: "/img/restaurant-cafe-home.jpg", alt: "صفحه اصلی سفره، رستوران کافه با منوی دیجیتال", webp: "/img/restaurant-cafe-home.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-menu.jpg", alt: "منوی دیجیتال سفره، غذاها با عکس و قیمت", webp: "/img/restaurant-cafe-menu.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-reservation.jpg", alt: "رزرو میز در سفره، انتخاب روز و ساعت", webp: "/img/restaurant-cafe-reservation.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/restaurant-cafe-home.webp", alt: "صفحه اصلی سفره، رستوران کافه با منوی دیجیتال", webp: "/img/restaurant-cafe-home.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-menu.webp", alt: "منوی دیجیتال سفره، غذاها با عکس و قیمت", webp: "/img/restaurant-cafe-menu.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-reservation.webp", alt: "رزرو میز در سفره، انتخاب روز و ساعت", webp: "/img/restaurant-cafe-reservation.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'real-estate',
@@ -189,7 +189,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · سامانه املاک با لیست ملک و فیلتر",
       desc: "آشیانه یک سامانه املاک کامل است: لیست ملک ها با فیلتر قیمت و متراژ و منطقه، گالری عکس هر ملک، و تماس مستقیم با مشاور برای بازدید.",
       labels: ["لیست ملک ها با فیلتر قیمت، متراژ، تعداد اتاق و منطقه، جستجو و مرتب سازی، و مقایسه ملک ها کنار هم", "صفحه هر ملک با گالری عکس، نقشه و جزئیات کامل: سال ساخت، امکانات و شرایط پرداخت", "درخواست بازدید و تماس با مشاور با فرم کوتاه، و صفحه پیگیری درخواست با شماره موبایل"],
-      images: [{ src: "/img/real-estate-home.jpg", alt: "صفحه اصلی آشیانه، سامانه املاک با جستجوی ملک", webp: "/img/real-estate-home.webp", w: 1280, h: 800 }, { src: "/img/real-estate-listings.jpg", alt: "لیست ملک ها در آشیانه، فیلتر قیمت و متراژ و منطقه", webp: "/img/real-estate-listings.webp", w: 1280, h: 800 }, { src: "/img/real-estate-property.jpg", alt: "صفحه یک ملک در آشیانه، گالری عکس و تماس با مشاور", webp: "/img/real-estate-property.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/real-estate-home.webp", alt: "صفحه اصلی آشیانه، سامانه املاک با جستجوی ملک", webp: "/img/real-estate-home.webp", w: 1280, h: 800 }, { src: "/img/real-estate-listings.webp", alt: "لیست ملک ها در آشیانه، فیلتر قیمت و متراژ و منطقه", webp: "/img/real-estate-listings.webp", w: 1280, h: 800 }, { src: "/img/real-estate-property.webp", alt: "صفحه یک ملک در آشیانه، گالری عکس و تماس با مشاور", webp: "/img/real-estate-property.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'gym-fitness',
@@ -198,7 +198,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · باشگاه و فیتنس با کلاس ها و عضویت",
       desc: "توان یک باشگاه و فیتنس کامل است: برنامه کلاس ها با رزرو آنلاین، معرفی مربی ها با تخصص هر مربی، و عضویت با پلن ها و قیمت شفاف.",
       labels: ["برنامه هفتگی کلاس ها با فیلتر نوع کلاس و مربی، رزرو جای در کلاس و ظرفیت لحظه ای هر جلسه", "صفحه مربی ها با تخصص، سابقه و کلاس های هر مربی، و امکان مشاوره اول رایگان", "پلن های عضویت ماهانه، سه ماهه و سالانه با قیمت شفاف، و ثبت نام آنلاین با پرداخت کامل"],
-      images: [{ src: "/img/gym-fitness-home.jpg", alt: "صفحه اصلی توان، باشگاه و فیتنس", webp: "/img/gym-fitness-home.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-classes.jpg", alt: "برنامه کلاس ها در توان، جدول هفتگی با رزرو جای", webp: "/img/gym-fitness-classes.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-pricing.jpg", alt: "پلن های عضویت توان، ماهانه، سه ماهه و سالانه", webp: "/img/gym-fitness-pricing.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/gym-fitness-home.webp", alt: "صفحه اصلی توان، باشگاه و فیتنس", webp: "/img/gym-fitness-home.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-classes.webp", alt: "برنامه کلاس ها در توان، جدول هفتگی با رزرو جای", webp: "/img/gym-fitness-classes.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-pricing.webp", alt: "پلن های عضویت توان، ماهانه، سه ماهه و سالانه", webp: "/img/gym-fitness-pricing.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'boutique-jewelry',
@@ -208,7 +208,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · بوتیک جواهر و فروشگاه لوکس",
       desc: "گوهر یک بوتیک جواهر شیک است: ویترینی طلایی و آرام که هر قطعه را مثل یک اثر هنری نشان می دهد، با فروشگاه کامل، سبد خرید و تسویه، و پیگیری سفارش. مشتری می تواند بر اساس نوع قطعه، جنس و بازه قیمت جستجو کند و جزئیات هر محصول را پیش از خرید ببیند.",
       labels: ["فروشگاه جواهر با فیلتر نوع قطعه، جنس و بازه قیمت، جستجو و مرتب سازی، و صفحه هر محصول با جزئیات جنس، وزن و قیمت", "سبد خرید و تسویه کامل، با کد پیگیری برای هر سفارش و صفحه پیگیری سفارش با شماره موبایل", "ویترین مجموعه های فصلی و راهنمای انتخاب جواهر، با بخش داستان برند و پرسش های پرتکرار"],
-      images: [{ src: "/img/boutique-jewelry-home.jpg", alt: "صفحه اصلی گوهر، بوتیک جواهر و فروشگاه لوکس", webp: "/img/boutique-jewelry-home.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-shop.jpg", alt: "فروشگاه گوهر، فهرست جواهرات با فیلتر نوع قطعه و قیمت", webp: "/img/boutique-jewelry-shop.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-product.jpg", alt: "صفحه محصول در گوهر، گردنبند طلا با جزئیات و افزودن به سبد خرید", webp: "/img/boutique-jewelry-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/boutique-jewelry-home.webp", alt: "صفحه اصلی گوهر، بوتیک جواهر و فروشگاه لوکس", webp: "/img/boutique-jewelry-home.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-shop.webp", alt: "فروشگاه گوهر، فهرست جواهرات با فیلتر نوع قطعه و قیمت", webp: "/img/boutique-jewelry-shop.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-product.webp", alt: "صفحه محصول در گوهر، گردنبند طلا با جزئیات و افزودن به سبد خرید", webp: "/img/boutique-jewelry-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'dental-clinic',
@@ -217,7 +217,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · وب سایت کلینیک دندانپزشکی با نوبت دهی آنلاین",
       desc: "لبخند وب سایت یک کلینیک دندانپزشکی مدرن است: معرفی خدمات و پزشکان، و نوبت دهی آنلاین که بیمار در چند قدم پزشک، روز و ساعت را انتخاب می کند و کد پیگیری می گیرد. همه چیز برای اعتماد ساخته شده است: محیطی روشن، اطلاعات شفاف و نوبتی که بدون تماس تلفنی ثبت می شود.",
       labels: ["نوبت دهی آنلاین در چند قدم: انتخاب خدمت و پزشک، روز در تقویم جلالی، ساعت های خالی واقعی و مشخصات بیمار، با کد پیگیری برای هر نوبت", "صفحه خدمات با قیمت و مدت هر درمان، و صفحه پزشکان با تخصص، سابقه و روزهای حضور هر پزشک", "صفحه پیگیری نوبت با شماره موبایل و کد پیگیری، و بخش پرسش های پرتکرار درباره درمان ها و بیمه"],
-      images: [{ src: "/img/dental-clinic-home.jpg", alt: "صفحه اصلی لبخند، وب سایت کلینیک دندانپزشکی", webp: "/img/dental-clinic-home.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-services.jpg", alt: "خدمات کلینیک لبخند، درمان ها با قیمت و پزشکان کلینیک", webp: "/img/dental-clinic-services.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-booking.jpg", alt: "نوبت دهی آنلاین در لبخند، انتخاب پزشک و ساعت خالی", webp: "/img/dental-clinic-booking.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/dental-clinic-home.webp", alt: "صفحه اصلی لبخند، وب سایت کلینیک دندانپزشکی", webp: "/img/dental-clinic-home.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-services.webp", alt: "خدمات کلینیک لبخند، درمان ها با قیمت و پزشکان کلینیک", webp: "/img/dental-clinic-services.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-booking.webp", alt: "نوبت دهی آنلاین در لبخند، انتخاب پزشک و ساعت خالی", webp: "/img/dental-clinic-booking.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'auto-parts',
@@ -227,7 +227,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "قالب دادمور · فروشگاه لوازم یدکی خودرو با جستجو بر اساس خودرو",
       desc: "یدک فروشگاه لوازم یدکی خودرو است که قطعه درست را از روی خودرو پیدا می کند: مشتری خودرو، مدل و سال ساخت را انتخاب می کند و فقط قطعه های سازگار با همان خودرو را می بیند. کاتالوگ کامل با فیلتر برند و سازگاری، سبد خرید و تسویه، و پیگیری سفارش، همه در یک فروشگاه تیره و صنعتی با لهجه نارنجی.",
       labels: ["جستجو بر اساس خودرو: انتخاب سازنده، مدل و سال ساخت، با فیلتر برند و سازگاری که فقط قطعه های مناسب همان خودرو را نشان می دهد", "کاتالوگ قطعات با شماره فنی، قیمت و موجودی، و صفحه هر قطعه با جدول سازگاری خودروها و بررسی سازگاری پیش از خرید", "سبد خرید و تسویه کامل، با کد پیگیری برای هر سفارش و صفحه پیگیری سفارش با شماره موبایل"],
-      images: [{ src: "/img/auto-parts-home.jpg", alt: "صفحه اصلی یدک، فروشگاه لوازم یدکی خودرو", webp: "/img/auto-parts-home.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-catalogue.jpg", alt: "کاتالوگ یدک، جستجو بر اساس خودرو با فیلتر برند و سازگاری", webp: "/img/auto-parts-catalogue.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-product.jpg", alt: "صفحه محصول در یدک، دیسک ترمز با جدول سازگاری خودروها", webp: "/img/auto-parts-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/auto-parts-home.webp", alt: "صفحه اصلی یدک، فروشگاه لوازم یدکی خودرو", webp: "/img/auto-parts-home.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-catalogue.webp", alt: "کاتالوگ یدک، جستجو بر اساس خودرو با فیلتر برند و سازگاری", webp: "/img/auto-parts-catalogue.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-product.webp", alt: "صفحه محصول در یدک، دیسک ترمز با جدول سازگاری خودروها", webp: "/img/auto-parts-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'food-delivery-app',
@@ -236,7 +236,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "نمونه طراحی رابط و تجربه کاربری · اپلیکیشن سفارش غذا",
       desc: "نمونه طراحی یک اپلیکیشن سفارش غذا: صفحه اصلی رستوران ها را با دسته بندی و جستجو نشان می دهد و هر کارت، امتیاز و زمان تحویل را کنار هم دارد؛ در صفحه غذا، اندازه و افزودنی ها انتخاب می شود و جمع مبلغ در سبد دیده می شود؛ تسویه هم روی موبایل با آدرس، زمان تحویل و روش پرداخت کامل می شود. این یک نمونه طراحی است، نه کار مشتری.",
       labels: ["صفحه اصلی: دسته بندی رستوران ها، جستجو، و کارت هر رستوران با امتیاز و زمان تحویل", "صفحه غذا: انتخاب اندازه و افزودنی ها، با جمع مبلغ در سبد خرید", "تسویه موبایل: آدرس، زمان تحویل و روش پرداخت در یک جریان کوتاه"],
-      images: [{ src: "/img/food-delivery-app-home.jpg", alt: "صفحه اصلی اپ سفارش غذا، فهرست رستوران ها با دسته بندی و امتیاز", webp: "/img/food-delivery-app-home.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-dish.jpg", alt: "صفحه غذا در اپ سفارش غذا، انتخاب غذا و سبد خرید", webp: "/img/food-delivery-app-dish.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-home-mobile.jpg", alt: "نسخه موبایل تسویه در اپ سفارش غذا", webp: "/img/food-delivery-app-home-mobile.webp", w: 390, h: 600 }],
+      images: [{ src: "/img/food-delivery-app-home.webp", alt: "صفحه اصلی اپ سفارش غذا، فهرست رستوران ها با دسته بندی و امتیاز", webp: "/img/food-delivery-app-home.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-dish.webp", alt: "صفحه غذا در اپ سفارش غذا، انتخاب غذا و سبد خرید", webp: "/img/food-delivery-app-dish.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-home-mobile.webp", alt: "نسخه موبایل تسویه در اپ سفارش غذا", webp: "/img/food-delivery-app-home-mobile.webp", w: 390, h: 600 }],
     },
     {
       slug: 'saas-dashboard',
@@ -245,7 +245,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "نمونه طراحی رابط و تجربه کاربری · داشبورد مدیریت نرم افزار",
       desc: "نمونه طراحی داشبورد مدیریتی یک نرم افزار: مدیر محصول در یک نگاه کارت های شاخص و نمودار درآمد را می بیند، در صفحه تحلیل کاربران فعال، منابع ترافیک و نرخ تبدیل را بررسی می کند، و اعضای تیم را با نقش و وضعیت در یک جدول مدیریت می کند. این یک نمونه طراحی است، نه کار مشتری.",
       labels: ["صفحه اصلی داشبورد: کارت های شاخص، نمودار درآمد و فعالیت های اخیر", "صفحه تحلیل: نمودار کاربران فعال، منابع ترافیک و نرخ تبدیل", "جدول اعضای تیم با نقش و وضعیت، و پنل تنظیمات"],
-      images: [{ src: "/img/saas-dashboard-home.jpg", alt: "صفحه اصلی داشبورد ساس، کارت های شاخص و نمودار درآمد", webp: "/img/saas-dashboard-home.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-analytics.jpg", alt: "صفحه تحلیل داشبورد ساس، نمودار کاربران و منابع ترافیک", webp: "/img/saas-dashboard-analytics.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-table.jpg", alt: "جدول اعضای تیم و تنظیمات در داشبورد ساس", webp: "/img/saas-dashboard-table.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/saas-dashboard-home.webp", alt: "صفحه اصلی داشبورد ساس، کارت های شاخص و نمودار درآمد", webp: "/img/saas-dashboard-home.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-analytics.webp", alt: "صفحه تحلیل داشبورد ساس، نمودار کاربران و منابع ترافیک", webp: "/img/saas-dashboard-analytics.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-table.webp", alt: "جدول اعضای تیم و تنظیمات در داشبورد ساس", webp: "/img/saas-dashboard-table.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'checkout-redesign',
@@ -254,7 +254,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "نمونه طراحی رابط و تجربه کاربری · بازطراحی جریان تسویه فروشگاه",
       desc: "بازطراحی تسویه یک نمونه طراحی رابط و تجربه کاربری برای بازطراحی جریان تسویه یک فروشگاه اینترنتی است: سبد خرید شفاف، تسویه سه مرحله ای ساده و صفحه تایید سفارش که تکمیل خرید را راحت تر می کند. این یک نمونه طراحی است، نه کار مشتری.",
       labels: ["سبد خرید با خلاصه سفارش شفاف و دکمه تسویه واضح", "تسویه سه مرحله ای با نشانگر پیشرفت و فرم آدرس ساده", "صفحه تایید سفارش با شماره سفارش و دکمه پیگیری"],
-      images: [{ src: "/img/checkout-redesign-cart.jpg", alt: "سبد خرید در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-cart.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-steps.jpg", alt: "مراحل تسویه در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-steps.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-success.jpg", alt: "صفحه تایید سفارش در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-success.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/checkout-redesign-cart.webp", alt: "سبد خرید در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-cart.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-steps.webp", alt: "مراحل تسویه در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-steps.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-success.webp", alt: "صفحه تایید سفارش در بازطراحی تسویه فروشگاه", webp: "/img/checkout-redesign-success.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'restaurant-docs',
@@ -264,7 +264,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار رستوران سفره: تحلیل بازار و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه از بازار تهران.",
       labels: ["کسب و کار مستندشده: سفره، رستوران و کافه در سعادت آباد تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/restaurant-docs-package.pdf",
-      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "جلد مستندسازی کسب و کار رستوران سفره: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/restaurant-docs.webp", alt: "جلد مستندسازی کسب و کار رستوران سفره: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'real-estate-docs',
@@ -274,7 +274,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار مسکن تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: آشیانه، آژانس املاک در ونک تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/real-estate-docs-package.pdf",
-      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "جلد مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/real-estate-docs.webp", alt: "جلد مستندسازی کسب و کار آژانس املاک آشیانه: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'gym-docs',
@@ -284,7 +284,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار باشگاه توان: تحلیل بازار فیتنس تهران و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: توان، باشگاه و فیتنس در شهرک غرب تهران", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/gym-docs-package.pdf",
-      images: [{ src: "/samples/documentation/gym-docs.png", alt: "جلد مستندسازی کسب و کار باشگاه توان: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/gym-docs.webp", alt: "جلد مستندسازی کسب و کار باشگاه توان: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'online-shop-docs',
@@ -294,7 +294,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار آرایشی و مدل کسب و کار، مدل مالی ماهانه، شاخص های کلیدی، نرخ بازگشت سرمایه و نقشه راه ۱۲ ماهه، با عددهای فرضی واقع گرایانه.",
       labels: ["کسب و کار مستندشده: لیانا، فروشگاه اینترنتی آرایشی و زیبایی", "محتوای بسته: تحلیل کسب و کار، مدل مالی، شاخص های کلیدی، بازگشت سرمایه و نقشه راه"],
       pdf: "/samples/documentation/online-shop-docs-package.pdf",
-      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "جلد مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/online-shop-docs.webp", alt: "جلد مستندسازی کسب و کار فروشگاه اینترنتی لیانا: تحلیل بازار، مدل مالی و نقشه راه", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
     },
     ],
   },
@@ -315,7 +315,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Ghazal Alidoust's fashion portfolio website, for the fashion designer, stylist and model, is published in three languages: English, Persian and French. The site presents her 55 designs and is a real dadmor project, not a ready-made template.",
       labels: [],
       external: "https://ghazalalidoost.art",
-      images: [{ src: "/img/ghazal-home-dark-en.jpg", alt: "Ghazal Alidoust's website home page, dark mode, English", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/ghazal-home-dark-en.webp", alt: "Ghazal Alidoust's website home page, dark mode, English", webp: "/img/ghazal-home-dark-en.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'mahoor',
@@ -324,7 +324,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Booking and appointment system for salons and clinics",
       desc: "Mahoor is a complete beauty salon inside a booking system: clients book in five steps, and the salon runs every appointment from a single admin panel.",
       labels: ["Online booking in five steps: pick a service, a specialist, a day on the Jalali calendar, a real free time slot and your details, with a tracking code for every booking", "Services and specialists pages with the price and duration of each service, plus a booking tracking page by mobile number and tracking code", "Bookings admin panel for the salon: booking list, status and date filters, confirm, cancel and mark as done"],
-      images: [{ src: "/img/mahoor-home.jpg", alt: "Mahoor home page, a beauty salon booking system", webp: "/img/mahoor-home.webp", w: 1280, h: 800 }, { src: "/img/mahoor-booking.jpg", alt: "Booking an appointment in Mahoor, step one: choosing a service", webp: "/img/mahoor-booking.webp", w: 1280, h: 800 }, { src: "/img/mahoor-specialists.jpg", alt: "The salon specialists on the Mahoor home page", webp: "/img/mahoor-specialists.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/mahoor-home.webp", alt: "Mahoor home page, a beauty salon booking system", webp: "/img/mahoor-home.webp", w: 1280, h: 800 }, { src: "/img/mahoor-booking.webp", alt: "Booking an appointment in Mahoor, step one: choosing a service", webp: "/img/mahoor-booking.webp", w: 1280, h: 800 }, { src: "/img/mahoor-specialists.webp", alt: "The salon specialists on the Mahoor home page", webp: "/img/mahoor-specialists.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'liana',
@@ -334,7 +334,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Online cosmetics and beauty store",
       desc: "Liana is a full cosmetics store built to sell from day one: a real catalog, cart and checkout with order tracking, wrapped in a rose gold and plum glam world whose product cards put shade, struck price and final price side by side.",
       labels: ["A catalog of 20 products from 15 international brands with category and brand filters, search and sorting, and shade selection on every product page", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number", "Makeup looks and the Liana beauty magazine, a skincare routine guide and frequently asked questions"],
-      images: [{ src: "/img/liana-home.jpg", alt: "Liana home page, an online cosmetics store", webp: "/img/liana-home.webp", w: 1280, h: 800 }, { src: "/img/liana-shop.jpg", alt: "The Liana shop, product grid with brands, shades and prices", webp: "/img/liana-shop.webp", w: 1280, h: 800 }, { src: "/img/liana-product.jpg", alt: "A product page in Liana, shade selection and add to cart", webp: "/img/liana-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/liana-home.webp", alt: "Liana home page, an online cosmetics store", webp: "/img/liana-home.webp", w: 1280, h: 800 }, { src: "/img/liana-shop.webp", alt: "The Liana shop, product grid with brands, shades and prices", webp: "/img/liana-shop.webp", w: 1280, h: 800 }, { src: "/img/liana-product.webp", alt: "A product page in Liana, shade selection and add to cart", webp: "/img/liana-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'shokoufeh',
@@ -344,7 +344,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Flower boutique and weekly flower subscription",
       desc: "Shokoufeh is a French style flower boutique: build a bouquet stem by stem, filter by occasion, or take a weekly flower subscription that arrives on your chosen day and hour.",
       labels: ["A flower shop with category and occasion filters: birthday, anniversary, wedding, apology and more, with sorting and the price of every bouquet", "Weekly flower subscription in three plans, Essentielle, Classique and Signature, delivered on a fixed day and time of your choice with one free pause week every month", "A build your own bouquet tool, stem by stem with a live preview and price, wedding and events orders, full cart and checkout, and order tracking by mobile number and tracking code"],
-      images: [{ src: "/img/shokoufeh-home.jpg", alt: "Shokoufeh home page, a flower boutique in Tehran", webp: "/img/shokoufeh-home.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-shop.jpg", alt: "The Shokoufeh shop, bouquets with occasion filters and prices", webp: "/img/shokoufeh-shop.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-subscription.jpg", alt: "Shokoufeh weekly flower subscription plans: Essentielle, Classique and Signature", webp: "/img/shokoufeh-subscription.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/shokoufeh-home.webp", alt: "Shokoufeh home page, a flower boutique in Tehran", webp: "/img/shokoufeh-home.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-shop.webp", alt: "The Shokoufeh shop, bouquets with occasion filters and prices", webp: "/img/shokoufeh-shop.webp", w: 1280, h: 800 }, { src: "/img/shokoufeh-subscription.webp", alt: "Shokoufeh weekly flower subscription plans: Essentielle, Classique and Signature", webp: "/img/shokoufeh-subscription.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'diba',
@@ -353,7 +353,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Bridal atelier and photo and film studio",
       desc: "Diba is a bridal atelier that opens with film: a full screen bride film at the door, then the lookbook of three maison lines and fitting bookings with a countdown to the wedding day.",
       labels: ["A full-screen film entry with the bride’s film, and an interactive lookbook of the three maison lines Yas, Parnian and Shida, with dress rental, sizes and the rental price of each line", "A real weddings portfolio with a before and after colour grading slider on a single frame, a wedding day timeline and letters from brides", "Photo and film packages, booking a fitting and consultation session with a countdown to the wedding day and a tracking code, and a booking tracking page"],
-      images: [{ src: "/img/diba-home.jpg", alt: "Diba home page, a full-screen film entry with the bride’s film", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.jpg", alt: "The word Aroos, meaning bride, set at a giant scale on the Diba home page", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.jpg", alt: "The Diba maison lookbook, the Yas line with a lace veil in a gold arch frame", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.jpg", alt: "Booking a session in Diba, the countdown to the wedding day", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/diba-home.webp", alt: "Diba home page, a full-screen film entry with the bride’s film", webp: "/img/diba-home.webp", w: 1280, h: 800 }, { src: "/img/diba-word.webp", alt: "The word Aroos, meaning bride, set at a giant scale on the Diba home page", webp: "/img/diba-word.webp", w: 1280, h: 800 }, { src: "/img/diba-lookbook.webp", alt: "The Diba maison lookbook, the Yas line with a lace veil in a gold arch frame", webp: "/img/diba-lookbook.webp", w: 1280, h: 800 }, { src: "/img/diba-booking.webp", alt: "Booking a session in Diba, the countdown to the wedding day", webp: "/img/diba-booking.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'coffee-shop',
@@ -366,7 +366,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       pdf: "/samples/nacoffee-catalog.pdf",
       pdfLabel: "Download the printed catalogue",
       external: "https://nacoffee.com",
-      images: [{ src: "/img/coffee-shop-home.jpg", alt: "Nakafi home page, a coffee shop under a night sky banner", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.jpg", alt: "The Nakafi shop, coffee blends with purpose and caffeine filters", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.jpg", alt: "The Study blend page in Nakafi, taste profile and pack selection", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/coffee-shop-home.webp", alt: "Nakafi home page, a coffee shop under a night sky banner", webp: "/img/coffee-shop-home.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-shop.webp", alt: "The Nakafi shop, coffee blends with purpose and caffeine filters", webp: "/img/coffee-shop-shop.webp", w: 1280, h: 800 }, { src: "/img/coffee-shop-product.webp", alt: "The Study blend page in Nakafi, taste profile and pack selection", webp: "/img/coffee-shop-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'tehran-poster-biennale',
@@ -375,7 +375,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Real project · Festival visual identity and digital experience",
       desc: "Visual identity and website for the eighth international edition of the Tehran Poster Biennale: a festival homepage with poster-scale typography, the ten-day programme set as a poster table, and the artist index of the edition; 480 posters from 32 countries, Esfand 1403. This is a real client project, not a design sample.",
       labels: ["Homepage: the poster headline \"Poster is the voice of the street\", the festival strands marquee, and the edition dates at first glance", "The day-by-day programme and the artist index are designed in the same graphic language; the tables stay readable and never turn into admin forms"],
-      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.png", alt: "Homepage of the Tehran Poster Biennale website", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.png", alt: "Day one programme of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.png", alt: "Artist index of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
+      images: [{ src: "/samples/ui-ux/tehran-poster-biennale/hero.webp", alt: "Homepage of the Tehran Poster Biennale website", webp: "/samples/ui-ux/tehran-poster-biennale/hero.webp", w: 3528, h: 2205 }, { src: "/samples/ui-ux/tehran-poster-biennale/programme.webp", alt: "Day one programme of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/programme.webp", w: 3712, h: 2320 }, { src: "/samples/ui-ux/tehran-poster-biennale/artists.webp", alt: "Artist index of the Tehran Poster Biennale", webp: "/samples/ui-ux/tehran-poster-biennale/artists.webp", w: 3712, h: 2320 }],
     },
     {
       slug: 'obscura',
@@ -385,7 +385,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "UI/UX design sample · Fashion e-commerce",
       desc: "OBSCURA is a UI/UX design sample for a fashion e-commerce store: a dark, futuristic world with oversized typography, a full-screen hero, a drop section with two looks, and a mobile version in the same visual language. This is a design sample, not a client project.",
       labels: ["Homepage with oversized type, a full-screen hero and a moving marquee in a dark, futuristic world", "Drop section with a product card, size selection, quantity and add to cart", "Mobile version in the same visual language, with oversized type and bottom navigation"],
-      images: [{ src: "/img/obscura-home.jpg", alt: "OBSCURA home page, a fashion e-commerce store in a dark, futuristic world", webp: "/img/obscura-home.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop.jpg", alt: "OBSCURA drop page, drop 008 with size selection and add to cart", webp: "/img/obscura-drop.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile.jpg", alt: "OBSCURA home page on mobile", webp: "/img/obscura-home-mobile.webp", w: 390, h: 600 }],
+      images: [{ src: "/img/obscura-home.webp", alt: "OBSCURA home page, a fashion e-commerce store in a dark, futuristic world", webp: "/img/obscura-home.webp", w: 1280, h: 853 }, { src: "/img/obscura-drop.webp", alt: "OBSCURA drop page, drop 008 with size selection and add to cart", webp: "/img/obscura-drop.webp", w: 1280, h: 853 }, { src: "/img/obscura-home-mobile.webp", alt: "OBSCURA home page on mobile", webp: "/img/obscura-home-mobile.webp", w: 390, h: 600 }],
     },
     {
       slug: 'clinic',
@@ -395,7 +395,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Labkhand dental clinic: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market. This is a sample documentation package.",
       labels: ["Business documented: Labkhand, a dental clinic in Jordan, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/clinic-package.pdf",
-      images: [{ src: "/samples/documentation/clinic.png", alt: "Cover of the Labkhand dental clinic business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/clinic.webp", alt: "Cover of the Labkhand dental clinic business documentation: market analysis, financial model and", webp: "/samples/documentation/clinic.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'honey-shop',
@@ -405,7 +405,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Kandoo honey and dry fruits shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Kandoo, a honey and dry fruits shop in Tajrish, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/honey-shop-package.pdf",
-      images: [{ src: "/samples/documentation/honey-shop.png", alt: "Cover of the Kandoo honey shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/honey-shop.webp", alt: "Cover of the Kandoo honey shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/honey-shop.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'salon',
@@ -415,7 +415,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Morvarid beauty salon: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Morvarid, a beauty salon in Elahiyeh, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/salon-package.pdf",
-      images: [{ src: "/samples/documentation/salon.png", alt: "Cover of the Morvarid beauty salon business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/salon.webp", alt: "Cover of the Morvarid beauty salon business documentation: market analysis, financial model and", webp: "/samples/documentation/salon.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'language-institute',
@@ -425,7 +425,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Goyesh language institute: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Goyesh, a language institute in Mirdamad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/language-institute-package.pdf",
-      images: [{ src: "/samples/documentation/language-institute.png", alt: "Cover of the Goyesh language institute business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/language-institute.webp", alt: "Cover of the Goyesh language institute business documentation: market analysis, financial model", webp: "/samples/documentation/language-institute.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'restaurant-cafe',
@@ -434,7 +434,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Restaurant and café with digital menu and table reservation",
       desc: "Sofreh is a complete restaurant café: a digital menu with a photo and price for every dish, table reservation by day and hour, and online ordering with tracking, all in one warm and appetising world.",
       labels: ["A digital menu with a photo of every dish, grouped into starters, mains and drinks, with dietary filters and the price of every item", "Table reservation by day on the Jalali calendar and real free time slots, with a tracking code for every reservation", "Online ordering and cart with full checkout, and an order tracking page by mobile number and tracking code"],
-      images: [{ src: "/img/restaurant-cafe-home.jpg", alt: "Sofreh home page, a restaurant café with a digital menu", webp: "/img/restaurant-cafe-home.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-menu.jpg", alt: "The Sofreh digital menu, dishes with photos and prices", webp: "/img/restaurant-cafe-menu.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-reservation.jpg", alt: "Table reservation in Sofreh, choosing a day and hour", webp: "/img/restaurant-cafe-reservation.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/restaurant-cafe-home.webp", alt: "Sofreh home page, a restaurant café with a digital menu", webp: "/img/restaurant-cafe-home.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-menu.webp", alt: "The Sofreh digital menu, dishes with photos and prices", webp: "/img/restaurant-cafe-menu.webp", w: 1280, h: 800 }, { src: "/img/restaurant-cafe-reservation.webp", alt: "Table reservation in Sofreh, choosing a day and hour", webp: "/img/restaurant-cafe-reservation.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'real-estate',
@@ -443,7 +443,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Real estate platform with property listings and filters",
       desc: "Ashiane is a complete real estate platform: property listings with price, size and neighbourhood filters, a photo gallery for every property, and direct contact with an advisor to arrange a viewing.",
       labels: ["Property listings with price, size, room count and neighbourhood filters, search and sorting, and side by side comparison", "Every property page with a photo gallery, a map and full details: year built, amenities and payment terms", "A viewing request and advisor contact with a short form, and a request tracking page by mobile number"],
-      images: [{ src: "/img/real-estate-home.jpg", alt: "Ashiane home page, a real estate platform with property search", webp: "/img/real-estate-home.webp", w: 1280, h: 800 }, { src: "/img/real-estate-listings.jpg", alt: "Property listings in Ashiane, price, size and neighbourhood filters", webp: "/img/real-estate-listings.webp", w: 1280, h: 800 }, { src: "/img/real-estate-property.jpg", alt: "A property page in Ashiane, photo gallery and advisor contact", webp: "/img/real-estate-property.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/real-estate-home.webp", alt: "Ashiane home page, a real estate platform with property search", webp: "/img/real-estate-home.webp", w: 1280, h: 800 }, { src: "/img/real-estate-listings.webp", alt: "Property listings in Ashiane, price, size and neighbourhood filters", webp: "/img/real-estate-listings.webp", w: 1280, h: 800 }, { src: "/img/real-estate-property.webp", alt: "A property page in Ashiane, photo gallery and advisor contact", webp: "/img/real-estate-property.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'gym-fitness',
@@ -452,7 +452,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Gym and fitness with classes and membership",
       desc: "Tavan is a complete gym and fitness club: a class timetable with online booking, trainers introduced with each trainer's speciality, and membership with transparent plans and prices.",
       labels: ["A weekly class timetable with class type and trainer filters, seat booking in a class and the live capacity of every session", "Trainer pages with speciality, experience and each trainer's classes, with a first consultation free", "Monthly, quarterly and annual membership plans with transparent prices, and online sign up with full payment"],
-      images: [{ src: "/img/gym-fitness-home.jpg", alt: "Tavan home page, a gym and fitness club", webp: "/img/gym-fitness-home.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-classes.jpg", alt: "Class timetable in Tavan, a weekly schedule with seat booking", webp: "/img/gym-fitness-classes.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-pricing.jpg", alt: "Tavan membership plans, monthly, quarterly and annual", webp: "/img/gym-fitness-pricing.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/gym-fitness-home.webp", alt: "Tavan home page, a gym and fitness club", webp: "/img/gym-fitness-home.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-classes.webp", alt: "Class timetable in Tavan, a weekly schedule with seat booking", webp: "/img/gym-fitness-classes.webp", w: 1280, h: 800 }, { src: "/img/gym-fitness-pricing.webp", alt: "Tavan membership plans, monthly, quarterly and annual", webp: "/img/gym-fitness-pricing.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'boutique-jewelry',
@@ -462,7 +462,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Luxury jewelry boutique and shop",
       desc: "Gohar is a chic jewelry boutique: a calm, golden storefront that presents every piece like a work of art, with a full shop, cart and checkout, and order tracking. Shoppers can search by piece type, material and price range, and inspect every product's details before buying.",
       labels: ["A jewelry shop with filters for piece type, material and price range, search and sorting, and a product page with material, weight and price details", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number", "Seasonal collection showcases and a jewelry choosing guide, with a brand story section and frequently asked questions"],
-      images: [{ src: "/img/boutique-jewelry-home.jpg", alt: "Gohar home page, a luxury jewelry boutique and shop", webp: "/img/boutique-jewelry-home.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-shop.jpg", alt: "The Gohar shop, jewelry grid with piece-type and price filters", webp: "/img/boutique-jewelry-shop.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-product.jpg", alt: "A product page in Gohar, a gold necklace with details and add to cart", webp: "/img/boutique-jewelry-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/boutique-jewelry-home.webp", alt: "Gohar home page, a luxury jewelry boutique and shop", webp: "/img/boutique-jewelry-home.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-shop.webp", alt: "The Gohar shop, jewelry grid with piece-type and price filters", webp: "/img/boutique-jewelry-shop.webp", w: 1280, h: 800 }, { src: "/img/boutique-jewelry-product.webp", alt: "A product page in Gohar, a gold necklace with details and add to cart", webp: "/img/boutique-jewelry-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'dental-clinic',
@@ -471,7 +471,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Dental clinic website with online booking",
       desc: "Labkhand is the website of a modern dental clinic: services and doctors introduced clearly, and online booking where patients pick a doctor, a day and a time in a few steps and receive a tracking code. Everything is built for trust: a bright setting, transparent information, and an appointment booked without a phone call.",
       labels: ["Online booking in a few steps: pick a service and a doctor, a day on the Jalali calendar, a real free time slot and your details, with a tracking code for every appointment", "Services page with the price and duration of each treatment, and doctors page with each doctor's specialty, experience and working days", "Appointment tracking page by mobile number and tracking code, plus frequently asked questions about treatments and insurance"],
-      images: [{ src: "/img/dental-clinic-home.jpg", alt: "Labkhand home page, a dental clinic website", webp: "/img/dental-clinic-home.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-services.jpg", alt: "Labkhand services, treatments with prices and the clinic doctors", webp: "/img/dental-clinic-services.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-booking.jpg", alt: "Online booking in Labkhand, choosing a doctor and a free time slot", webp: "/img/dental-clinic-booking.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/dental-clinic-home.webp", alt: "Labkhand home page, a dental clinic website", webp: "/img/dental-clinic-home.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-services.webp", alt: "Labkhand services, treatments with prices and the clinic doctors", webp: "/img/dental-clinic-services.webp", w: 1280, h: 800 }, { src: "/img/dental-clinic-booking.webp", alt: "Online booking in Labkhand, choosing a doctor and a free time slot", webp: "/img/dental-clinic-booking.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'auto-parts',
@@ -481,7 +481,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "Dadmor template · Auto spare parts store with search by vehicle",
       desc: "Yadak is an auto spare parts store that finds the right part from the car itself: shoppers pick the make, model and year and only see parts compatible with that exact vehicle. A full catalog with brand and compatibility filters, cart and checkout, and order tracking, all in a dark industrial store with orange accents.",
       labels: ["Search by vehicle: pick the make, model and year, with brand and compatibility filters that show only parts that fit that exact car", "Parts catalog with part numbers, prices and stock, and a product page with a vehicle compatibility table and a fitment check before buying", "Full cart and checkout, with a tracking code for every order and an order tracking page by mobile number"],
-      images: [{ src: "/img/auto-parts-home.jpg", alt: "Yadak home page, an auto spare parts store", webp: "/img/auto-parts-home.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-catalogue.jpg", alt: "The Yadak catalog, search by vehicle with brand and compatibility filters", webp: "/img/auto-parts-catalogue.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-product.jpg", alt: "A product page in Yadak, a brake disc with a vehicle compatibility table", webp: "/img/auto-parts-product.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/auto-parts-home.webp", alt: "Yadak home page, an auto spare parts store", webp: "/img/auto-parts-home.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-catalogue.webp", alt: "The Yadak catalog, search by vehicle with brand and compatibility filters", webp: "/img/auto-parts-catalogue.webp", w: 1280, h: 800 }, { src: "/img/auto-parts-product.webp", alt: "A product page in Yadak, a brake disc with a vehicle compatibility table", webp: "/img/auto-parts-product.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'food-delivery-app',
@@ -490,7 +490,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "UI/UX design sample · Food delivery app",
       desc: "A UI/UX design sample for a food delivery app: the home screen lists restaurants by category and search, each card showing its rating and delivery time; the dish screen handles size and extras with a running cart total; and checkout on mobile runs through address, delivery time and payment method in one short flow. This is a design sample, not a client project.",
       labels: ["Home screen: restaurant categories, search, and a card for each restaurant with rating and delivery time", "Dish screen: size and extras selection, with the running total in the cart", "Mobile checkout: address, delivery time and payment method in one short flow"],
-      images: [{ src: "/img/food-delivery-app-home.jpg", alt: "Food delivery app home page, restaurant list with categories and ratings", webp: "/img/food-delivery-app-home.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-dish.jpg", alt: "Dish page in the food delivery app, dish selection and cart", webp: "/img/food-delivery-app-dish.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-home-mobile.jpg", alt: "Mobile checkout in the food delivery app", webp: "/img/food-delivery-app-home-mobile.webp", w: 390, h: 600 }],
+      images: [{ src: "/img/food-delivery-app-home.webp", alt: "Food delivery app home page, restaurant list with categories and ratings", webp: "/img/food-delivery-app-home.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-dish.webp", alt: "Dish page in the food delivery app, dish selection and cart", webp: "/img/food-delivery-app-dish.webp", w: 1280, h: 800 }, { src: "/img/food-delivery-app-home-mobile.webp", alt: "Mobile checkout in the food delivery app", webp: "/img/food-delivery-app-home-mobile.webp", w: 390, h: 600 }],
     },
     {
       slug: 'saas-dashboard',
@@ -499,7 +499,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "UI/UX design sample · SaaS admin dashboard",
       desc: "A UI/UX design sample for a software admin dashboard: the product manager sees the key metrics and the revenue chart at a glance, checks active users, traffic sources and conversion rate on the analytics page, and manages team members by role and status in a single table. This is a design sample, not a client project.",
       labels: ["Dashboard home: key metric cards, a revenue chart and recent activity", "Analytics page: active users chart, traffic sources and conversion rate", "Team table with roles and status, plus the settings panel"],
-      images: [{ src: "/img/saas-dashboard-home.jpg", alt: "SaaS dashboard home page, key metric cards and revenue chart", webp: "/img/saas-dashboard-home.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-analytics.jpg", alt: "SaaS dashboard analytics page, user charts and traffic sources", webp: "/img/saas-dashboard-analytics.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-table.jpg", alt: "Team members table and settings in the SaaS dashboard", webp: "/img/saas-dashboard-table.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/saas-dashboard-home.webp", alt: "SaaS dashboard home page, key metric cards and revenue chart", webp: "/img/saas-dashboard-home.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-analytics.webp", alt: "SaaS dashboard analytics page, user charts and traffic sources", webp: "/img/saas-dashboard-analytics.webp", w: 1280, h: 800 }, { src: "/img/saas-dashboard-table.webp", alt: "Team members table and settings in the SaaS dashboard", webp: "/img/saas-dashboard-table.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'checkout-redesign',
@@ -508,7 +508,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       kind: "UI/UX design sample · E-commerce checkout flow redesign",
       desc: "Checkout redesign is a UI/UX design sample for redesigning an online store checkout flow: a clear cart, a simple three-step checkout and an order confirmation page that makes completing a purchase easier. This is a design sample, not a client project.",
       labels: ["Cart with a clear order summary and a prominent checkout button", "Three-step checkout with a progress indicator and a simple address form", "Order confirmation page with order number and a track order button"],
-      images: [{ src: "/img/checkout-redesign-cart.jpg", alt: "Cart in the checkout redesign for an online store", webp: "/img/checkout-redesign-cart.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-steps.jpg", alt: "Checkout steps in the checkout redesign for an online store", webp: "/img/checkout-redesign-steps.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-success.jpg", alt: "Order confirmation page in the checkout redesign for an online store", webp: "/img/checkout-redesign-success.webp", w: 1280, h: 800 }],
+      images: [{ src: "/img/checkout-redesign-cart.webp", alt: "Cart in the checkout redesign for an online store", webp: "/img/checkout-redesign-cart.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-steps.webp", alt: "Checkout steps in the checkout redesign for an online store", webp: "/img/checkout-redesign-steps.webp", w: 1280, h: 800 }, { src: "/img/checkout-redesign-success.webp", alt: "Order confirmation page in the checkout redesign for an online store", webp: "/img/checkout-redesign-success.webp", w: 1280, h: 800 }],
     },
     {
       slug: 'restaurant-docs',
@@ -518,7 +518,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Sofreh restaurant: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures from the Tehran market.",
       labels: ["Business documented: Sofreh, a restaurant and café in Saadat Abad, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/restaurant-docs-package.pdf",
-      images: [{ src: "/samples/documentation/restaurant-docs.png", alt: "Cover of the Sofreh restaurant business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/restaurant-docs.webp", alt: "Cover of the Sofreh restaurant business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/restaurant-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'real-estate-docs',
@@ -528,7 +528,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Ashiane real-estate agency: Tehran housing market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Ashiane, a real-estate agency in Vanak, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/real-estate-docs-package.pdf",
-      images: [{ src: "/samples/documentation/real-estate-docs.png", alt: "Cover of the Ashiane real-estate agency business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/real-estate-docs.webp", alt: "Cover of the Ashiane real-estate agency business documentation: market analysis, financial model", webp: "/samples/documentation/real-estate-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'gym-docs',
@@ -538,7 +538,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Tavan gym: Tehran fitness market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Tavan, a gym and fitness club in Shahrak-e Gharb, Tehran", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/gym-docs-package.pdf",
-      images: [{ src: "/samples/documentation/gym-docs.png", alt: "Cover of the Tavan gym business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/gym-docs.webp", alt: "Cover of the Tavan gym business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/gym-docs.webp", w: 1560, h: 1233 }],
     },
     {
       slug: 'online-shop-docs',
@@ -548,7 +548,7 @@ export const WORK_INDEX: Record<'fa' | 'en', WorkIndexData> = {
       desc: "Business documentation for the Liana online cosmetics shop: market and business model analysis, a monthly financial model, key KPIs, return on investment and a 12-month roadmap, with realistic hypothetical figures.",
       labels: ["Business documented: Liana, an online cosmetics and beauty store", "Package contents: business analysis, financial model, key KPIs, return on investment and roadmap"],
       pdf: "/samples/documentation/online-shop-docs-package.pdf",
-      images: [{ src: "/samples/documentation/online-shop-docs.png", alt: "Cover of the Liana online shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
+      images: [{ src: "/samples/documentation/online-shop-docs.webp", alt: "Cover of the Liana online shop business documentation: market analysis, financial model and roadmap", webp: "/samples/documentation/online-shop-docs.webp", w: 1560, h: 1233 }],
     },
     ],
   },

@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What does SSL mean in plain language?</a></li><li><a href=\"#sec-2\">Why does the browser warn without it?</a></li><li><a href=\"#sec-3\">What the padlock next to the address guarantees, and what it does not</a></li><li><a href=\"#sec-4\">How is the certificate activated and renewed?</a></li><li><a href=\"#sec-5\">When you see the not secure warning, what should you check first?</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What does SSL mean in plain language?</a></li><li><a href=\"#sec-2\">Why does the browser warn without it?</a></li><li><a href=\"#sec-3\">What the padlock next to the address guarantees, and what it does not</a></li><li><a href=\"#sec-4\">How is the certificate activated and renewed?</a></li><li><a href=\"#sec-5\">When you see the not secure warning, what should you check first?</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An SSL certificate encrypts the connection between the customer's browser and your site, so information is not read or tampered with on the way, and the site address starts with https.</li><li>Without a valid certificate, browsers show a not secure warning and most customers leave the site before buying.</li><li>Activating and renewing the certificate should be part of delivering the site from day one, and you should keep its expiry date in your calendar, like your domain and hosting.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>An SSL certificate encrypts the connection between the customer's browser and your site, so information is not read or tampered with on the way, and the site address starts with https.</li><li>Without a valid certificate, browsers show a not secure warning and most customers leave the site before buying.</li><li>Activating and renewing the certificate should be part of delivering the site from day one, and you should keep its expiry date in your calendar, like your domain and hosting.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What does SSL mean in plain language?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What does SSL mean in plain language?</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -114,7 +114,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why does the browser warn without it?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Why does the browser warn without it?</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -138,7 +138,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What the padlock next to the address guarantees, and what it does not</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What the padlock next to the address guarantees, and what it does not</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -183,7 +183,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How is the certificate activated and renewed?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How is the certificate activated and renewed?</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -216,7 +216,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">When you see the not secure warning, what should you check first?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">When you see the not secure warning, what should you check first?</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -246,7 +246,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -350,7 +350,7 @@
       "datePublished": "2026-12-10",
       "description": "The “this site is not secure” warning drives the customer away before they buy.",
       "headline": "What is an SSL certificate",
-      "image": "https://dadmor.com/covers/cover-website-ssl-certificate.jpg",
+      "image": "https://dadmor.com/covers/cover-website-ssl-certificate.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/website-ssl-certificate/",
       "publisher": {
@@ -433,7 +433,7 @@
   "lang": "en",
   "og": {
     "description": "The “this site is not secure” warning drives the customer away before they buy.",
-    "image": "https://dadmor.com/covers/cover-website-ssl-certificate.jpg",
+    "image": "https://dadmor.com/covers/cover-website-ssl-certificate.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
