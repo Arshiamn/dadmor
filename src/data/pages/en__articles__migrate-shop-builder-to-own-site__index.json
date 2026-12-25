@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">How to tell the time to move has come</a></li><li><a href=\"#sec-2\">Before anything else: list your shop's assets</a></li><li><a href=\"#sec-3\">How to keep your old addresses working</a></li><li><a href=\"#sec-4\">What happens to your domain, payment gateway and trust badge during the move</a></li><li><a href=\"#sec-5\">Moving day and the first week after it</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">How to tell the time to move has come</a></li><li><a href=\"#sec-2\">Before anything else: list your shop's assets</a></li><li><a href=\"#sec-3\">How to keep your old addresses working</a></li><li><a href=\"#sec-4\">What happens to your domain, payment gateway and trust badge during the move</a></li><li><a href=\"#sec-5\">Moving day and the first week after it</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good move starts with a list: products, customers, orders, the address of every page, and access details. Anything not on the list will surprise you on moving day.</li><li>If the domain is yours, customers type the same address as always and land in the new shop. The addresses of important pages also need to point to their new pages, so old links do not end at a dead end.</li><li>Do not switch the old site off on the same day. Test the new site fully first, then move, and keep an eye on both for a few weeks.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A good move starts with a list: products, customers, orders, the address of every page, and access details. Anything not on the list will surprise you on moving day.</li><li>If the domain is yours, customers type the same address as always and land in the new shop. The addresses of important pages also need to point to their new pages, so old links do not end at a dead end.</li><li>Do not switch the old site off on the same day. Test the new site fully first, then move, and keep an eye on both for a few weeks.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">How to tell the time to move has come</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">How to tell the time to move has come</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -120,7 +120,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Before anything else: list your shop's assets</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Before anything else: list your shop's assets</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -151,7 +151,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How to keep your old addresses working</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How to keep your old addresses working</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -199,7 +199,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What happens to your domain, payment gateway and trust badge during the move</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What happens to your domain, payment gateway and trust badge during the move</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -228,7 +228,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Moving day and the first week after it</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Moving day and the first week after it</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -255,7 +255,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -359,7 +359,7 @@
       "datePublished": "2026-12-11",
       "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move.",
       "headline": "Moving your shop to your own website",
-      "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.jpg",
+      "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/migrate-shop-builder-to-own-site/",
       "publisher": {
@@ -442,7 +442,7 @@
   "lang": "en",
   "og": {
     "description": "If your shop has outgrown a shop builder and you want to move to your own website, this guide explains what to list before the move.",
-    "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.jpg",
+    "image": "https://dadmor.com/covers/cover-migrate-shop-builder-to-own-site.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

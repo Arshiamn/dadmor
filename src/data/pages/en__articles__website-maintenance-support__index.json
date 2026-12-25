@@ -15,7 +15,7 @@
     "title": "What does website support include? | dadmor",
     "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors.",
     "url": "https://dadmor.com/en/articles/website-maintenance-support/",
-    "image": "https://dadmor.com/covers/cover-support.jpg",
+    "image": "https://dadmor.com/covers/cover-support.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What does website support include?",
-      "image": "https://dadmor.com/covers/cover-support.jpg",
+      "image": "https://dadmor.com/covers/cover-support.webp",
       "description": "What website support means and what work it should include: updates, backups, checking the site stays up, and fixing errors.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What does website support actually mean?</a></li><li><a href=\"#sec-2\">The fixed monthly support tasks</a></li><li><a href=\"#sec-3\">What is not part of support</a></li><li><a href=\"#sec-4\">How do I know the support really got done?</a></li><li><a href=\"#sec-5\">How to read a support contract</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What does website support actually mean?</a></li><li><a href=\"#sec-2\">The fixed monthly support tasks</a></li><li><a href=\"#sec-3\">What is not part of support</a></li><li><a href=\"#sec-4\">How do I know the support really got done?</a></li><li><a href=\"#sec-5\">How to read a support contract</a></li><li><a href=\"#sec-6\">Wrapping up</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Support means your site stays up and healthy: updates, regular backups, checking the site is online, and catching errors early.</li><li>Support is different from building again: a new page design, a new feature, and content production are separate jobs and must be written separately in the Scope.</li><li>Good support is visible: a monthly report, your own access to the panel, and a list of the work done. If there is nothing to see, there is nothing to check either.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Support means your site stays up and healthy: updates, regular backups, checking the site is online, and catching errors early.</li><li>Support is different from building again: a new page design, a new feature, and content production are separate jobs and must be written separately in the Scope.</li><li>Good support is visible: a monthly report, your own access to the panel, and a list of the work done. If there is nothing to see, there is nothing to check either.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What does website support actually mean?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What does website support actually mean?</h3>",
           "class": "",
           "tag": "div"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The fixed monthly support tasks</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The fixed monthly support tasks</h3>",
           "class": "",
           "tag": "div"
         },
@@ -268,7 +268,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What is not part of support</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What is not part of support</h3>",
           "class": "",
           "tag": "div"
         },
@@ -310,7 +310,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How do I know the support really got done?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How do I know the support really got done?</h3>",
           "class": "",
           "tag": "div"
         },
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to read a support contract</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How to read a support contract</h3>",
           "class": "",
           "tag": "div"
         },
@@ -363,7 +363,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrapping up</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrapping up</h3>",
           "class": "",
           "tag": "div"
         },
@@ -379,7 +379,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -412,7 +412,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
@@ -429,7 +429,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {

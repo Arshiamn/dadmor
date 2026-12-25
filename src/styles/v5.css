@@ -4713,3 +4713,16 @@ main p a:hover,
 .anim-paused *::after {
   animation-play-state: paused !important;
 }
+
+/* SEO heading order: sections beyond the first four H2 render as H3
+   with the exact H2 visual treatment, appearance unchanged. */
+h3.seo-h2-visual { font-size: var(--text-h2); line-height: var(--leading-heading); letter-spacing: -0.01em; }
+.art-section h3.seo-h2-visual { font-size: 1.55rem; line-height: 1.4; margin: 0 0 var(--space-4); scroll-margin-top: var(--scroll-offset); }
+.art-admin-body h3.seo-h2-visual { margin: var(--space-7) 0 var(--space-3); font-size: 1.55rem; line-height: 1.4; scroll-margin-top: var(--scroll-offset); }
+.art-toc h3.seo-h2-visual { font-size: 1.1rem; margin: 0 0 var(--space-3); }
+.art-summary h3.seo-h2-visual { font-size: 1.15rem; margin: 0; padding-bottom: var(--space-3); border-bottom: var(--border-width) solid var(--color-border); }
+.art-related > h3.seo-h2-visual { margin: 0 0 var(--space-5); }
+.faq-section > h3.seo-h2-visual { margin: 0 0 var(--space-4); color: var(--acc-section); }
+.service-section h3.seo-h2-visual, .home-services h3.seo-h2-visual, .home-how h3.seo-h2-visual,
+.home-work h3.seo-h2-visual, .home-tools h3.seo-h2-visual, .home-faq h3.seo-h2-visual,
+.home-contact h3.seo-h2-visual { color: var(--acc-section); }

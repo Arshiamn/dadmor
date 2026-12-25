@@ -192,7 +192,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "This is for you if"
         },
         {
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Honestly, skip us if"
         },
         {
@@ -232,7 +232,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "How a build runs"
         },
         {
@@ -254,7 +254,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Deliverables"
         },
         {
@@ -276,7 +276,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "What makes it bigger or smaller"
         },
         {
@@ -297,7 +297,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "What the effort band means"
         },
         {
@@ -319,7 +319,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Price"
         },
         {
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "The fine print"
         },
         {
@@ -358,7 +358,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Find out what yours would take"
         },
         {
@@ -372,7 +372,7 @@
             {
               "t": "cta",
               "text": "Start scoping your agent",
-              "href": "/en/tools/estimator/?service=ai-agent",
+              "href": "/en/tools/estimator/#service-ai-agent",
               "class": "btn btn-primary"
             },
             {
@@ -391,7 +391,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Proof"
         },
         {
@@ -406,7 +406,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "FAQs"
         },
         {

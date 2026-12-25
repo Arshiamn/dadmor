@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h2>در این مقاله می خوانید</h2><ol><li><a href=\"#sec-1\">چرا حرف مشتری قبلی بیشتر از تبلیغ شما اثر می کند</a></li><li><a href=\"#sec-2\">نظر واقعی را از کجا جمع کنید</a></li><li><a href=\"#sec-3\">نظر را کجای سایت بگذارید که دیده شود</a></li><li><a href=\"#sec-4\">نظر منفی را چطور مدیریت کنید</a></li><li><a href=\"#sec-5\">نظر جعلی چرا به فروشگاه ضرر می زند</a></li><li><a href=\"#sec-6\">جمع بندی</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h3 class=\"seo-h2-visual\">در این مقاله می خوانید</h3><ol><li><a href=\"#sec-1\">چرا حرف مشتری قبلی بیشتر از تبلیغ شما اثر می کند</a></li><li><a href=\"#sec-2\">نظر واقعی را از کجا جمع کنید</a></li><li><a href=\"#sec-3\">نظر را کجای سایت بگذارید که دیده شود</a></li><li><a href=\"#sec-4\">نظر منفی را چطور مدیریت کنید</a></li><li><a href=\"#sec-5\">نظر جعلی چرا به فروشگاه ضرر می زند</a></li><li><a href=\"#sec-6\">جمع بندی</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>خلاصه</h2><ol><li>مشتری قبل از خرید دنبال اثبات است، نه ادعا؛ نظر مشتری قبلی همان اثبات است و نبودنش یعنی مشتری باید فقط به حرف شما اعتماد کند.</li><li>بهترین محل نظر، کنار تصمیم خرید است: زیر هر محصول و نزدیک دکمه خرید، نه فقط در یک صفحه جداگانه که کسی بازش نمی کند.</li><li>نظر منفی حذف شده بدتر از نظر منفی جواب داده شده است؛ جواب درست به یک شکایت، خودش یک تبلیغ اعتماد است.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">خلاصه</h3><ol><li>مشتری قبل از خرید دنبال اثبات است، نه ادعا؛ نظر مشتری قبلی همان اثبات است و نبودنش یعنی مشتری باید فقط به حرف شما اعتماد کند.</li><li>بهترین محل نظر، کنار تصمیم خرید است: زیر هر محصول و نزدیک دکمه خرید، نه فقط در یک صفحه جداگانه که کسی بازش نمی کند.</li><li>نظر منفی حذف شده بدتر از نظر منفی جواب داده شده است؛ جواب درست به یک شکایت، خودش یک تبلیغ اعتماد است.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">چرا حرف مشتری قبلی بیشتر از تبلیغ شما اثر می کند</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">چرا حرف مشتری قبلی بیشتر از تبلیغ شما اثر می کند</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">نظر واقعی را از کجا جمع کنید</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">نظر واقعی را از کجا جمع کنید</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -144,7 +144,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">نظر را کجای سایت بگذارید که دیده شود</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">نظر را کجای سایت بگذارید که دیده شود</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -185,7 +185,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">نظر منفی را چطور مدیریت کنید</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">نظر منفی را چطور مدیریت کنید</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -218,7 +218,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">نظر جعلی چرا به فروشگاه ضرر می زند</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">نظر جعلی چرا به فروشگاه ضرر می زند</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -246,7 +246,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">جمع بندی</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">جمع بندی</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -352,7 +352,7 @@
    "datePublished": "2026-12-09",
    "description": "مشتری قبل از خرید دنبال حرف مشتری های قبلی می گردد. این مقاله می گوید نظر واقعی را از کجا جمع کنید، کجای سایت بگذارید.",
    "headline": "نظرات مشتری ها را کجا و چطور در سایت نشان بدهم؟",
-   "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.jpg",
+   "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.webp",
    "inLanguage": "fa-IR",
    "mainEntityOfPage": "https://dadmor.com/articles/customer-reviews-on-site/",
    "publisher": {
@@ -435,7 +435,7 @@
  "lang": "fa",
  "og": {
   "description": "مشتری قبل از خرید دنبال حرف مشتری های قبلی می گردد. این مقاله می گوید نظر واقعی را از کجا جمع کنید، کجای سایت بگذارید.",
-  "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.jpg",
+  "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "fa_IR",

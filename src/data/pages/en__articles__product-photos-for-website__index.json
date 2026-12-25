@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What the customer is looking for in a product photo</a></li><li><a href=\"#sec-2\">Good light matters more than a good camera</a></li><li><a href=\"#sec-3\">A simple, consistent background for all products</a></li><li><a href=\"#sec-4\">How many photos of each product, and from which angles</a></li><li><a href=\"#sec-5\">Photo size and file size for a website</a></li><li><a href=\"#sec-6\">Mistakes that reduce customer trust</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What the customer is looking for in a product photo</a></li><li><a href=\"#sec-2\">Good light matters more than a good camera</a></li><li><a href=\"#sec-3\">A simple, consistent background for all products</a></li><li><a href=\"#sec-4\">How many photos of each product, and from which angles</a></li><li><a href=\"#sec-5\">Photo size and file size for a website</a></li><li><a href=\"#sec-6\">Mistakes that reduce customer trust</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer uses the product photo to decide whether this shop is real and well run or not. A clean, bright photo is possible with a phone too, as long as the light is right and the background is simple.</li><li>Each product needs at least three photos: a full view, the details, and the product's real size next to a familiar object or in a hand.</li><li>Large, heavy photos slow the website down. Resize the photo to the right size before uploading it, so it both looks clean and opens quickly.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The customer uses the product photo to decide whether this shop is real and well run or not. A clean, bright photo is possible with a phone too, as long as the light is right and the background is simple.</li><li>Each product needs at least three photos: a full view, the details, and the product's real size next to a familiar object or in a hand.</li><li>Large, heavy photos slow the website down. Resize the photo to the right size before uploading it, so it both looks clean and opens quickly.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What the customer is looking for in a product photo</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What the customer is looking for in a product photo</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -110,7 +110,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Good light matters more than a good camera</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Good light matters more than a good camera</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -134,7 +134,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">A simple, consistent background for all products</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">A simple, consistent background for all products</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -170,7 +170,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How many photos of each product, and from which angles</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How many photos of each product, and from which angles</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -200,7 +200,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Photo size and file size for a website</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Photo size and file size for a website</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -224,7 +224,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Mistakes that reduce customer trust</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that reduce customer trust</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -338,7 +338,7 @@
    "datePublished": "2026-12-09",
    "description": "You do not need to hire a professional photographer from the start for your website product photos.",
    "headline": "Product photos for your website",
-   "image": "https://dadmor.com/covers/cover-product-photos-for-website.jpg",
+   "image": "https://dadmor.com/covers/cover-product-photos-for-website.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/product-photos-for-website/",
    "publisher": {
@@ -421,7 +421,7 @@
  "lang": "en",
  "og": {
   "description": "You do not need to hire a professional photographer from the start for your website product photos.",
-  "image": "https://dadmor.com/covers/cover-product-photos-for-website.jpg",
+  "image": "https://dadmor.com/covers/cover-product-photos-for-website.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

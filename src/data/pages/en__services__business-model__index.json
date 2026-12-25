@@ -164,7 +164,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Who it is not for"
         },
         {
@@ -184,7 +184,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Approach"
         },
         {
@@ -204,7 +204,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Deliverables"
         }
       ]
@@ -215,7 +215,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Scope and timeline factors"
         },
         {
@@ -235,7 +235,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Effort band"
         },
         {
@@ -257,7 +257,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Price"
         },
         {
@@ -274,7 +274,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Limits and risks"
         },
         {
@@ -294,7 +294,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": ""
         },
         {
@@ -308,7 +308,7 @@
             {
               "t": "cta",
               "text": "Scope a business model project",
-              "href": "/en/tools/estimator/?service=business-model",
+              "href": "/en/tools/estimator/#service-business-model",
               "class": "btn btn-primary"
             },
             {
@@ -327,7 +327,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Proof"
         },
         {
@@ -342,7 +342,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "FAQs"
         },
         {

@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What agentic commerce is and what an online shop should do today</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">What agentic commerce is and what an online shop must do</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>What agentic commerce is and what an online shop should do today</h1>"
+     "html": "<h1>What agentic commerce is and what an online shop must do</h1>"
     },
     {
      "t": "raw",
@@ -44,7 +44,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-agentic-commerce-online-shop-card.webp\" alt=\"Article cover: small clay robot with a shopping basket in front of a product shelf, reading a price tag\" width=\"600\" height=\"400\"></figure>"
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-agentic-commerce-online-shop-card.webp\" alt=\"Article cover: small clay robot with a shopping basket in front of a product shelf, reading a\" width=\"600\" height=\"400\"></figure>"
     }
    ]
   },
@@ -56,7 +56,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Agentic commerce in plain language</a></li><li><a href=\"#sec-2\">What actually changed in December 2026</a></li><li><a href=\"#sec-3\">What a buyer agent reads first in your shop</a></li><li><a href=\"#sec-4\">A preparation checklist for your shop, starting this week</a></li><li><a href=\"#sec-5\">When an internal business agent is needed and when it wastes money</a></li><li><a href=\"#sec-6\">Mistakes that leave a shop behind in this wave</a></li></ol></nav>"
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Agentic commerce in plain language</a></li><li><a href=\"#sec-2\">What actually changed in December 2026</a></li><li><a href=\"#sec-3\">What a buyer agent reads first in your shop</a></li><li><a href=\"#sec-4\">A preparation checklist for your shop, starting this week</a></li><li><a href=\"#sec-5\">When an internal business agent is needed and when it wastes money</a></li><li><a href=\"#sec-6\">Mistakes that leave a shop behind in this wave</a></li></ol></nav>"
     }
    ]
   },
@@ -68,7 +68,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>Agentic commerce means a buyer agent searches and compares for the customer and sometimes completes the purchase. The December 2026 news shows this path moving inside specific platforms and countries, and it is not yet a ready sales channel for an Iranian shop. Your step today is clear: clean product data, real price and stock, transparent shipping and returns, and a checkout with no surprises. An internal agent makes sense when measurable repetitive work, such as matching orders and invoices, creates real time and real errors.</p></aside>"
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Agentic commerce means a buyer agent searches and compares for the customer and sometimes completes the purchase. The December 2026 news shows this path moving inside specific platforms and countries, and it is not yet a ready sales channel for an Iranian shop. Your step today is clear: clean product data, real price and stock, transparent shipping and returns, and a checkout with no surprises. An internal agent makes sense when measurable repetitive work, such as matching orders and invoices, creates real time and real errors.</p></aside>"
     }
    ]
   },
@@ -94,7 +94,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Agentic commerce in plain language</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Agentic commerce in plain language</h3>"
     },
     {
      "t": "p",
@@ -146,7 +146,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">What actually changed in December 2026</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What actually changed in December 2026</h3>"
     },
     {
      "t": "p",
@@ -192,7 +192,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What a buyer agent reads first in your shop</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What a buyer agent reads first in your shop</h3>"
     },
     {
      "t": "p",
@@ -236,7 +236,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">A preparation checklist for your shop, starting this week</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">A preparation checklist for your shop, starting this week</h3>"
     },
     {
      "t": "p",
@@ -290,7 +290,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">When an internal business agent is needed and when it wastes money</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">When an internal business agent is needed and when it wastes money</h3>"
     },
     {
      "t": "p",
@@ -334,7 +334,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Mistakes that leave a shop behind in this wave</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that leave a shop behind in this wave</h3>"
     },
     {
      "t": "p",
@@ -372,7 +372,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Take the next step with a clear Scope"
     },
     {
@@ -405,7 +405,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "More articles"
     },
     {
@@ -427,7 +427,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Frequently asked questions"
     },
     {
@@ -451,8 +451,8 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "What agentic commerce is and what an online shop should do today",
-   "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
+   "headline": "What agentic commerce is and what an online shop must do",
+   "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.webp",
    "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
    "author": {
     "@type": "Organization",
@@ -541,7 +541,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "What agentic commerce is and what an online shop should do today",
+     "name": "What agentic commerce is and what an online shop must do",
      "item": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
     }
    ]
@@ -550,16 +550,16 @@
  "lang": "en",
  "og": {
   "description": "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
-  "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.png",
+  "image": "https://dadmor.com/covers/cover-agentic-commerce-online-shop.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "What agentic commerce is and what an online shop should do today",
+  "title": "What agentic commerce is and what an online shop must do",
   "type": "article",
   "url": "https://dadmor.com/en/articles/agentic-commerce-online-shop/"
  },
  "path": "en/articles/agentic-commerce-online-shop/index.html",
- "title": "What agentic commerce is and what an online shop should do today"
+ "title": "What agentic commerce is and what an online shop must do"
 }

@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Two free Google tools, two different questions</a></li><li><a href=\"#sec-2\">Google Analytics: what happens inside the site</a></li><li><a href=\"#sec-3\">Search Console: how Google sees your site</a></li><li><a href=\"#sec-4\">Ownership of the accounts must stay with you</a></li><li><a href=\"#sec-5\">Every week, look at only these three numbers</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Two free Google tools, two different questions</a></li><li><a href=\"#sec-2\">Google Analytics: what happens inside the site</a></li><li><a href=\"#sec-3\">Search Console: how Google sees your site</a></li><li><a href=\"#sec-4\">Ownership of the accounts must stay with you</a></li><li><a href=\"#sec-5\">Every week, look at only these three numbers</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Google Analytics tells you what the visitor did inside the site, and Search Console tells you how you appeared in Google search results. The two complete each other; they do not replace each other.</li><li>Both tools are free, and installing them is the site builder's job, but their accounts must be created with your own email so your business statistics stay with you.</li><li>You do not need to become a specialist. Once a week, look at three numbers: how many people came, where they came from, and how many bought or reached the cart.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Google Analytics tells you what the visitor did inside the site, and Search Console tells you how you appeared in Google search results. The two complete each other; they do not replace each other.</li><li>Both tools are free, and installing them is the site builder's job, but their accounts must be created with your own email so your business statistics stay with you.</li><li>You do not need to become a specialist. Once a week, look at three numbers: how many people came, where they came from, and how many bought or reached the cart.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Two free Google tools, two different questions</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Two free Google tools, two different questions</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -114,7 +114,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Google Analytics: what happens inside the site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Google Analytics: what happens inside the site</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -143,7 +143,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Search Console: how Google sees your site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Search Console: how Google sees your site</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -184,7 +184,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Ownership of the accounts must stay with you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Ownership of the accounts must stay with you</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -218,7 +218,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Every week, look at only these three numbers</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Every week, look at only these three numbers</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -247,7 +247,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -351,7 +351,7 @@
       "datePublished": "2026-12-10",
       "description": "You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google.",
       "headline": "How do I know how many visitors my site gets?",
-      "image": "https://dadmor.com/covers/cover-website-analytics-search-console.jpg",
+      "image": "https://dadmor.com/covers/cover-website-analytics-search-console.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/website-analytics-search-console/",
       "publisher": {
@@ -433,7 +433,7 @@
   "lang": "en",
   "og": {
     "description": "You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google.",
-    "image": "https://dadmor.com/covers/cover-website-analytics-search-console.jpg",
+    "image": "https://dadmor.com/covers/cover-website-analytics-search-console.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

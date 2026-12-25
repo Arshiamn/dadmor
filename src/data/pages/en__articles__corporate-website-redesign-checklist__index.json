@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Corporate website redesign checklist before you order</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic</h1>"
+     "html": "<h1>Corporate website redesign checklist before you order</h1>"
     },
     {
      "t": "raw",
@@ -44,7 +44,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-redesign-checklist-card.webp\" alt=\"Article cover: clay office building with its front shell separated and standing beside it, desk and enquiry form intact inside\" width=\"600\" height=\"400\"></figure>"
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-redesign-checklist-card.webp\" alt=\"Article cover: clay office building with its front shell separated and standing beside it, desk\" width=\"600\" height=\"400\"></figure>"
     }
    ]
   },
@@ -56,7 +56,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</a></li><li><a href=\"#sec-2\">Record these assets before you order</a></li><li><a href=\"#sec-3\">What a redirect map is and how you check it</a></li><li><a href=\"#sec-4\">The 12 item checklist to ask every vendor for</a></li><li><a href=\"#sec-5\">Mistakes that cut traffic and enquiries</a></li><li><a href=\"#sec-6\">What the redesign Scope must make clear</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</a></li><li><a href=\"#sec-2\">Record these assets before you order</a></li><li><a href=\"#sec-3\">What a redirect map is and how you check it</a></li><li><a href=\"#sec-4\">The 12 item checklist to ask every vendor for</a></li><li><a href=\"#sec-5\">Mistakes that cut traffic and enquiries</a></li><li><a href=\"#sec-6\">What the redesign Scope must make clear</a></li><li><a href=\"#sec-7\">Sources</a></li></ol></nav>"
     }
    ]
   },
@@ -68,7 +68,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>A corporate website redesign starts by recording assets: pages with clicks and enquiries, addresses, forms and access. If the problem is one part, buy a limited repair and leave the full redesign for the day the current structure blocks growth. The redirect map gives every old address a same topic destination, not the homepage. Ask every vendor for the 12 item checklist and take each output in writing. Nobody promises to keep the Google ranking, and the definite price is set after the Brief and a written Scope.</p></aside>"
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>A corporate website redesign starts by recording assets: pages with clicks and enquiries, addresses, forms and access. If the problem is one part, buy a limited repair and leave the full redesign for the day the current structure blocks growth. The redirect map gives every old address a same topic destination, not the homepage. Ask every vendor for the 12 item checklist and take each output in writing. Nobody promises to keep the Google ranking, and the definite price is set after the Brief and a written Scope.</p></aside>"
     }
    ]
   },
@@ -94,7 +94,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Does a corporate website redesign need to be complete, or is a repair enough</h3>"
     },
     {
      "t": "p",
@@ -138,7 +138,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Record these assets before you order</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Record these assets before you order</h3>"
     },
     {
      "t": "p",
@@ -196,7 +196,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What a redirect map is and how you check it</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What a redirect map is and how you check it</h3>"
     },
     {
      "t": "p",
@@ -240,7 +240,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">The 12 item checklist to ask every vendor for</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The 12 item checklist to ask every vendor for</h3>"
     },
     {
      "t": "p",
@@ -316,7 +316,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Mistakes that cut traffic and enquiries</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that cut traffic and enquiries</h3>"
     },
     {
      "t": "raw",
@@ -358,7 +358,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">What the redesign Scope must make clear</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">What the redesign Scope must make clear</h3>"
     },
     {
      "t": "p",
@@ -398,7 +398,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-7\">Sources</h2>"
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Sources</h3>"
     },
     {
      "t": "p",
@@ -419,7 +419,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Take the next step with a clear Scope"
     },
     {
@@ -452,7 +452,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "More articles"
     },
     {
@@ -474,7 +474,7 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 2,
+     "level": 3,"visual":2,
      "html": "Frequently asked questions"
     },
     {
@@ -498,8 +498,8 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
-   "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
+   "headline": "Corporate website redesign checklist before you order",
+   "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.webp",
    "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
    "author": {
     "@type": "Organization",
@@ -588,7 +588,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+     "name": "Corporate website redesign checklist before you order",
      "item": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
     }
    ]
@@ -597,16 +597,16 @@
  "lang": "en",
  "og": {
   "description": "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
-  "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.png",
+  "image": "https://dadmor.com/covers/cover-corporate-website-redesign-checklist.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
+  "title": "Corporate website redesign checklist before you order",
   "type": "article",
   "url": "https://dadmor.com/en/articles/corporate-website-redesign-checklist/"
  },
  "path": "en/articles/corporate-website-redesign-checklist/index.html",
- "title": "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic"
+ "title": "Corporate website redesign checklist before you order"
 }

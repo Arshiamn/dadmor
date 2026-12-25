@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why shipping cost at the last moment drives the customer away</a></li><li><a href=\"#sec-2\">How to choose shipping methods</a></li><li><a href=\"#sec-3\">Where and how to show the shipping cost</a></li><li><a href=\"#sec-4\">Free shipping above an amount: when it is worth it</a></li><li><a href=\"#sec-5\">Make delivery time and parcel tracking clear</a></li><li><a href=\"#sec-6\">Summary: a checklist for setting up shop shipping</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why shipping cost at the last moment drives the customer away</a></li><li><a href=\"#sec-2\">How to choose shipping methods</a></li><li><a href=\"#sec-3\">Where and how to show the shipping cost</a></li><li><a href=\"#sec-4\">Free shipping above an amount: when it is worth it</a></li><li><a href=\"#sec-5\">Make delivery time and parcel tracking clear</a></li><li><a href=\"#sec-6\">Summary: a checklist for setting up shop shipping</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The customer is not upset by the shipping cost, they are upset by finding out late. Show the cost and delivery time before the payment stage, on the product page and in the cart.</li><li>To start, one or two clear shipping methods are enough. Many vague choices make the decision harder.</li><li>Free shipping above an amount is worth it when the profit margin on larger orders covers the shipping cost. Work this out with your own shop's numbers, not by guessing.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The customer is not upset by the shipping cost, they are upset by finding out late. Show the cost and delivery time before the payment stage, on the product page and in the cart.</li><li>To start, one or two clear shipping methods are enough. Many vague choices make the decision harder.</li><li>Free shipping above an amount is worth it when the profit margin on larger orders covers the shipping cost. Work this out with your own shop's numbers, not by guessing.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why shipping cost at the last moment drives the customer away</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why shipping cost at the last moment drives the customer away</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">How to choose shipping methods</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">How to choose shipping methods</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -143,7 +143,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Where and how to show the shipping cost</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Where and how to show the shipping cost</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -184,7 +184,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Free shipping above an amount: when it is worth it</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Free shipping above an amount: when it is worth it</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -208,7 +208,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Make delivery time and parcel tracking clear</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Make delivery time and parcel tracking clear</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -232,7 +232,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary: a checklist for setting up shop shipping</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary: a checklist for setting up shop shipping</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -342,7 +342,7 @@
    "datePublished": "2026-12-09",
    "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods.",
    "headline": "Setting shipping cost in an online shop",
-   "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
+   "image": "https://dadmor.com/covers/cover-shop-shipping-setup.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/shop-shipping-setup/",
    "publisher": {
@@ -425,7 +425,7 @@
  "lang": "en",
  "og": {
   "description": "Does the customer reach the payment stage and turn back when they see the shipping cost? This article explains online shop shipping methods.",
-  "image": "https://dadmor.com/covers/cover-shop-shipping-setup.jpg",
+  "image": "https://dadmor.com/covers/cover-shop-shipping-setup.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

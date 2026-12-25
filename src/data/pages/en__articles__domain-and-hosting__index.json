@@ -15,7 +15,7 @@
     "title": "What are a domain and hosting?",
     "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself.",
     "url": "https://dadmor.com/en/articles/domain-and-hosting/",
-    "image": "https://dadmor.com/covers/cover-domain-and-hosting.jpg",
+    "image": "https://dadmor.com/covers/cover-domain-and-hosting.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What are a domain and hosting?",
-      "image": "https://dadmor.com/covers/cover-domain-and-hosting.jpg",
+      "image": "https://dadmor.com/covers/cover-domain-and-hosting.webp",
       "description": "Learn domain and hosting with a shop analogy: the domain is the address, hosting is the shop itself.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is a domain? Your shop address on the internet</a></li><li><a href=\"#sec-2\">What is hosting? The shop itself, not its address</a></li><li><a href=\"#sec-3\">The real question: in whose name?</a></li><li><a href=\"#sec-4\">What to check when buying a domain and hosting</a></li><li><a href=\"#sec-5\">At handover, which access must be in your hands?</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What is a domain? Your shop address on the internet</a></li><li><a href=\"#sec-2\">What is hosting? The shop itself, not its address</a></li><li><a href=\"#sec-3\">The real question: in whose name?</a></li><li><a href=\"#sec-4\">What to check when buying a domain and hosting</a></li><li><a href=\"#sec-5\">At handover, which access must be in your hands?</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A domain is your shop address and hosting is the space your site sits on. The two are separate, and each can be bought and moved on its own.</li><li>Ownership is not decided by the name on an invoice; it is decided by the account the domain and hosting are registered in, and the email the passwords go to.</li><li>Before any project starts, put it in writing that the domain and hosting are registered in your name and your account, and at handover, collect every access in full.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A domain is your shop address and hosting is the space your site sits on. The two are separate, and each can be bought and moved on its own.</li><li>Ownership is not decided by the name on an invoice; it is decided by the account the domain and hosting are registered in, and the email the passwords go to.</li><li>Before any project starts, put it in writing that the domain and hosting are registered in your name and your account, and at handover, collect every access in full.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is a domain? Your shop address on the internet</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What is a domain? Your shop address on the internet</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -241,7 +241,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What is hosting? The shop itself, not its address</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What is hosting? The shop itself, not its address</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -274,7 +274,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The real question: in whose name?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The real question: in whose name?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What to check when buying a domain and hosting</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What to check when buying a domain and hosting</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -363,7 +363,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">At handover, which access must be in your hands?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">At handover, which access must be in your hands?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -410,7 +410,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -443,7 +443,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -465,7 +465,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

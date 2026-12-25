@@ -15,7 +15,7 @@
     "title": "What is a project scope? dadmor's real template, free",
     "description": "What is a project scope? The paper that fixes everything before a website is built.",
     "url": "https://dadmor.com/en/articles/project-scope/",
-    "image": "https://dadmor.com/covers/cover-scope.jpg",
+    "image": "https://dadmor.com/covers/cover-scope.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What is a project scope? Take dadmor’s real template, free",
-      "image": "https://dadmor.com/covers/cover-scope.jpg",
+      "image": "https://dadmor.com/covers/cover-scope.webp",
       "description": "What is a project scope? The paper that fixes everything before a website is built.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a project scope is, and what it is not</a></li><li><a href=\"#sec-2\">The dadmor scope template, section by section</a></li><li><a href=\"#sec-3\">Three classic fights this paper switches off</a></li><li><a href=\"#sec-4\">Tonight, in half an hour, write your own scope</a></li><li><a href=\"#sec-5\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What a project scope is, and what it is not</a></li><li><a href=\"#sec-2\">The dadmor scope template, section by section</a></li><li><a href=\"#sec-3\">Three classic fights this paper switches off</a></li><li><a href=\"#sec-4\">Tonight, in half an hour, write your own scope</a></li><li><a href=\"#sec-5\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A scope is the project’s shared memory: anything not written down has a different shape in each side’s head.</li><li>The most important part of a scope is not the feature list. It is the list of things that are NOT part of the project.</li><li>A one page scope that gets read and signed beats a ten page contract nobody reads.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A scope is the project’s shared memory: anything not written down has a different shape in each side’s head.</li><li>The most important part of a scope is not the feature list. It is the list of things that are NOT part of the project.</li><li>A one page scope that gets read and signed beats a ten page contract nobody reads.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a project scope is, and what it is not</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What a project scope is, and what it is not</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -228,7 +228,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The dadmor scope template, section by section</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The dadmor scope template, section by section</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -266,7 +266,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three classic fights this paper switches off</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three classic fights this paper switches off</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -290,7 +290,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Tonight, in half an hour, write your own scope</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Tonight, in half an hour, write your own scope</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -321,7 +321,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -337,7 +337,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "You have a scope? Now see its number"
         },
         {
@@ -370,7 +370,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -392,7 +392,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

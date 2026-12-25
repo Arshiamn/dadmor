@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What problem online chat solves that DMs and phone calls do not</a></li><li><a href=\"#sec-2\">Which shops it pays off for, and which it does not</a></li><li><a href=\"#sec-3\">The real cost of online chat: people and hours, not just the tool</a></li><li><a href=\"#sec-4\">How to set it up so it does not drive customers away</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What problem online chat solves that DMs and phone calls do not</a></li><li><a href=\"#sec-2\">Which shops it pays off for, and which it does not</a></li><li><a href=\"#sec-3\">The real cost of online chat: people and hours, not just the tool</a></li><li><a href=\"#sec-4\">How to set it up so it does not drive customers away</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Online chat creates sales when the customer, in the middle of a buying decision, has a short question and gets an answer in that same moment. If the answer arrives hours later, that purchase is lost.</li><li>The main cost of online chat is not the tool; it is the person who actually sits at it during the announced hours. Without that person, do not add the chat button at all.</li><li>If you have no one to answer, there are more honest alternatives: a complete FAQ page, a contact form with a clear response time, and a phone number in the right place.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Online chat creates sales when the customer, in the middle of a buying decision, has a short question and gets an answer in that same moment. If the answer arrives hours later, that purchase is lost.</li><li>The main cost of online chat is not the tool; it is the person who actually sits at it during the announced hours. Without that person, do not add the chat button at all.</li><li>If you have no one to answer, there are more honest alternatives: a complete FAQ page, a contact form with a clear response time, and a phone number in the right place.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What problem online chat solves that DMs and phone calls do not</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What problem online chat solves that DMs and phone calls do not</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -114,7 +114,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Which shops it pays off for, and which it does not</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Which shops it pays off for, and which it does not</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -152,7 +152,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The real cost of online chat: people and hours, not just the tool</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The real cost of online chat: people and hours, not just the tool</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -185,7 +185,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to set it up so it does not drive customers away</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to set it up so it does not drive customers away</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -223,7 +223,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -254,7 +254,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -358,7 +358,7 @@
       "datePublished": "2026-12-11",
       "description": "An online chat button on your site, if nobody answers, is worse than not having one.",
       "headline": "Online Chat on a Shop Website",
-      "image": "https://dadmor.com/covers/cover-online-chat-support-website.jpg",
+      "image": "https://dadmor.com/covers/cover-online-chat-support-website.webp",
       "inLanguage": "en-US",
       "mainEntityOfPage": "https://dadmor.com/en/articles/online-chat-support-website/",
       "publisher": {
@@ -417,7 +417,7 @@
   "lang": "en",
   "og": {
     "description": "An online chat button on your site, if nobody answers, is worse than not having one.",
-    "image": "https://dadmor.com/covers/cover-online-chat-support-website.jpg",
+    "image": "https://dadmor.com/covers/cover-online-chat-support-website.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

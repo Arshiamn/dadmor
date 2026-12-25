@@ -127,7 +127,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "Your request has arrived."
                 },
                 {
@@ -144,7 +144,7 @@
           "blocks": [
             {
               "t": "heading",
-              "level": 2,
+              "level": 3,"visual":2,
               "html": "What happens next"
             },
             {

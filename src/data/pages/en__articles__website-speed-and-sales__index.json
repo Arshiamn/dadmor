@@ -15,7 +15,7 @@
     "title": "Why website speed matters for sales | dadmor",
     "description": "Website speed affects sales directly: a mobile customer will not wait for a slow page.",
     "url": "https://dadmor.com/en/articles/website-speed-and-sales/",
-    "image": "https://dadmor.com/covers/cover-speed.jpg",
+    "image": "https://dadmor.com/covers/cover-speed.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Why website speed matters for sales",
-      "image": "https://dadmor.com/covers/cover-speed.jpg",
+      "image": "https://dadmor.com/covers/cover-speed.webp",
       "description": "Website speed affects sales directly: a mobile customer will not wait for a slow page.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The mobile customer does not wait</a></li><li><a href=\"#sec-2\">What makes a shop site slow?</a></li><li><a href=\"#sec-3\">Measure your site’s speed yourself</a></li><li><a href=\"#sec-4\">The right order to fix slowness: photos first</a></li><li><a href=\"#sec-5\">What counts as fast enough?</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The mobile customer does not wait</a></li><li><a href=\"#sec-2\">What makes a shop site slow?</a></li><li><a href=\"#sec-3\">Measure your site’s speed yourself</a></li><li><a href=\"#sec-4\">The right order to fix slowness: photos first</a></li><li><a href=\"#sec-5\">What counts as fast enough?</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Most of your customers arrive on a phone, on mobile data. A page that opens late has lost the customer before the product was even seen.</li><li>The most common cause of slowness is your own heavy photos; after that, cheap crowded hosting, and themes and plugins piled on top of each other. Most of it is cheap to fix.</li><li>Measure the speed with your own phone first, then fix in order of impact: photos, extra plugins, hosting. A redesign is the last step, not the first.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Most of your customers arrive on a phone, on mobile data. A page that opens late has lost the customer before the product was even seen.</li><li>The most common cause of slowness is your own heavy photos; after that, cheap crowded hosting, and themes and plugins piled on top of each other. Most of it is cheap to fix.</li><li>Measure the speed with your own phone first, then fix in order of impact: photos, extra plugins, hosting. A redesign is the last step, not the first.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The mobile customer does not wait</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The mobile customer does not wait</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -232,7 +232,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What makes a shop site slow?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What makes a shop site slow?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -254,7 +254,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Measure your site’s speed yourself</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Measure your site’s speed yourself</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -275,7 +275,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The right order to fix slowness: photos first</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The right order to fix slowness: photos first</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -313,7 +313,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What counts as fast enough?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What counts as fast enough?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -333,7 +333,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -349,7 +349,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Your site is slow and you do not know where it comes from?"
         },
         {
@@ -382,7 +382,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -404,7 +404,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

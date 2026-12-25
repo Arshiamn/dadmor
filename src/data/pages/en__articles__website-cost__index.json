@@ -15,7 +15,7 @@
     "title": "How much does a website cost? | dadmor",
     "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
     "url": "https://dadmor.com/en/articles/website-cost/",
-    "image": "https://dadmor.com/covers/cover-cost.jpg",
+    "image": "https://dadmor.com/covers/cover-cost.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How much does a website cost? An honest anatomy of the price",
-      "image": "https://dadmor.com/covers/cover-cost.jpg",
+      "image": "https://dadmor.com/covers/cover-cost.webp",
       "description": "What is a website price made of? dadmor opens it up hour by hour: what your money buys, and why a five and a fifty million quote can both be honest.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What exactly does your money buy?</a></li><li><a href=\"#sec-2\">How can five million and fifty million both be honest?</a></li><li><a href=\"#sec-3\">Where exactly does a cheap quote cut?</a></li><li><a href=\"#sec-4\">What moves the price?</a></li><li><a href=\"#sec-5\">Checklist: judge every quote like this</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What exactly does your money buy?</a></li><li><a href=\"#sec-2\">How can five million and fifty million both be honest?</a></li><li><a href=\"#sec-3\">Where exactly does a cheap quote cut?</a></li><li><a href=\"#sec-4\">What moves the price?</a></li><li><a href=\"#sec-5\">Checklist: judge every quote like this</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A website price is hours of work multiplied by the depth of each stage. Do not compare the final number; compare the list of work.</li><li>A cheap quote usually cuts in three places: a written scope, payment testing, and handover with documentation. You pay for all three later, at a higher price.</li><li>A quote that will not write down what is NOT included is hiding the most expensive part of the project: surprises.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A website price is hours of work multiplied by the depth of each stage. Do not compare the final number; compare the list of work.</li><li>A cheap quote usually cuts in three places: a written scope, payment testing, and handover with documentation. You pay for all three later, at a higher price.</li><li>A quote that will not write down what is NOT included is hiding the most expensive part of the project: surprises.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What exactly does your money buy?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What exactly does your money buy?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -273,7 +273,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">How can five million and fifty million both be honest?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">How can five million and fifty million both be honest?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -309,7 +309,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Where exactly does a cheap quote cut?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Where exactly does a cheap quote cut?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -338,7 +338,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What moves the price?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What moves the price?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -371,7 +371,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Checklist: judge every quote like this</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Checklist: judge every quote like this</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -404,7 +404,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -420,7 +420,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "See the number for your own project"
         },
         {
@@ -453,7 +453,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -475,7 +475,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

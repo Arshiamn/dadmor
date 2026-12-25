@@ -15,7 +15,7 @@
     "title": "WordPress or a custom site? | dadmor",
     "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you.",
     "url": "https://dadmor.com/en/articles/wordpress-or-custom-site/",
-    "image": "https://dadmor.com/covers/cover-wordpress-or-custom.jpg",
+    "image": "https://dadmor.com/covers/cover-wordpress-or-custom.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "WordPress or a custom site?",
-      "image": "https://dadmor.com/covers/cover-wordpress-or-custom.jpg",
+      "image": "https://dadmor.com/covers/cover-wordpress-or-custom.webp",
       "description": "WordPress arrives with ready plugins, and a custom site is built from scratch for you.",
       "author": {
         "@type": "Organization",
@@ -158,7 +158,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-wordpress-or-custom-card.webp\" alt=\"Article cover: two shops side by side, one built from ready-made blocks and the other with a curved roof and a small tower, with a signpost between them\" width=\"600\" height=\"400\"></figure>",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-wordpress-or-custom-card.webp\" alt=\"Article cover: two shops side by side, one built from ready-made blocks and the other with a\" width=\"600\" height=\"400\"></figure>",
           "class": "",
           "tag": "div"
         }
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What WordPress means, and what a custom site means</a></li><li><a href=\"#sec-2\">Getting started: speed, cost and the first hassle</a></li><li><a href=\"#sec-3\">What happens when your work grows</a></li><li><a href=\"#sec-4\">Security and maintenance: who looks after the site</a></li><li><a href=\"#sec-5\">When WordPress is the better choice</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What WordPress means, and what a custom site means</a></li><li><a href=\"#sec-2\">Getting started: speed, cost and the first hassle</a></li><li><a href=\"#sec-3\">What happens when your work grows</a></li><li><a href=\"#sec-4\">Security and maintenance: who looks after the site</a></li><li><a href=\"#sec-5\">When WordPress is the better choice</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>WordPress is ready and fast, and it works for a standard site; a custom site is built for work that a ready plugin only does halfway.</li><li>The right choice starts from the need, not from what others say; first say what the site must do, then see which path does those things completely.</li><li>Both paths need maintenance; a site left alone after handover, whether WordPress or custom, becomes trouble sooner or later.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>WordPress is ready and fast, and it works for a standard site; a custom site is built for work that a ready plugin only does halfway.</li><li>The right choice starts from the need, not from what others say; first say what the site must do, then see which path does those things completely.</li><li>Both paths need maintenance; a site left alone after handover, whether WordPress or custom, becomes trouble sooner or later.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What WordPress means, and what a custom site means</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What WordPress means, and what a custom site means</h3>",
           "class": "",
           "tag": "div"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Getting started: <a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">speed</a>, cost and the first hassle</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Getting started: <a href=\"https://web.dev/articles/vitals\" target=\"_blank\" rel=\"noreferrer noopener\">speed</a>, cost and the first hassle</h3>",
           "class": "",
           "tag": "div"
         },
@@ -266,7 +266,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What happens when your work grows</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What happens when your work grows</h3>",
           "class": "",
           "tag": "div"
         },
@@ -307,7 +307,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Security and maintenance: who looks after the site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Security and maintenance: who looks after the site</h3>",
           "class": "",
           "tag": "div"
         },
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">When WordPress is the better choice</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">When WordPress is the better choice</h3>",
           "class": "",
           "tag": "div"
         },
@@ -366,7 +366,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "class": "",
           "tag": "div"
         },
@@ -382,7 +382,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -415,7 +415,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -425,7 +425,7 @@
             {
               "title": "",
               "href": "",
-              "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+              "html": "<a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/shop-builder-vs-own-site/\"><span class=\"art-card-media\"><img src=\"/covers/cover-builder-card.webp\" alt=\"Article cover: a market stall with a striped awning beside your own shop with a green door\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">Shop builder or your own website? Renting a stall in someone else’s mall or owning your shop</h3><span class=\"art-card-excerpt\">For a few hundred thousand tomans a month your shop opens and everything is ready. But the stall belongs to the mall: its rent runs forever, its rules are set by someone else, and on the day you leave, the customers stay behind.</span><span class=\"art-card-meta\"><span>21 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
             }
           ]
         }
@@ -437,7 +437,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

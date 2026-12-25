@@ -164,7 +164,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مناسب چه کسی نیست"
         },
         {
@@ -184,7 +184,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "رویکرد ما"
         },
         {
@@ -206,7 +206,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "خروجی ها"
         }
       ]
@@ -217,7 +217,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "عوامل موثر بر محدوده کار و زمان بندی"
         },
         {
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "باند تلاش"
         },
         {
@@ -259,7 +259,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "قیمت"
         },
         {
@@ -276,7 +276,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "محدودیت ها و ریسک ها"
         },
         {
@@ -296,7 +296,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": ""
         },
         {
@@ -310,7 +310,7 @@
             {
               "t": "cta",
               "text": "برآورد محدوده کار برای محتوا و سئو",
-              "href": "/tools/estimator/?service=marketing-content",
+              "href": "/tools/estimator/#service-marketing-content",
               "class": "btn btn-primary"
             },
             {
@@ -329,7 +329,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "نمونه کار"
         },
         {
@@ -344,7 +344,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های این خدمت"
         },
         {

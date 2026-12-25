@@ -171,7 +171,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مناسب برای چه کسی است"
         },
         {
@@ -191,7 +191,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مناسب چه کسی نیست"
         },
         {
@@ -211,7 +211,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "رویکرد ما"
         },
         {
@@ -233,7 +233,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "خروجی ها"
         }
       ]
@@ -244,7 +244,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "کد اختصاصی یا وردپرس؟"
         },
         {
@@ -293,7 +293,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "عوامل موثر بر محدوده کار و زمان بندی"
         },
         {
@@ -314,7 +314,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "باند تلاش"
         },
         {
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "قیمت"
         },
         {
@@ -353,7 +353,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "محدودیت ها و ریسک ها"
         },
         {
@@ -375,7 +375,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "نمونه کارهای ساخت وب سایت"
         },
         {
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "محدوده کار سایت تان را بسنجید"
         },
         {
@@ -408,7 +408,7 @@
             {
               "t": "cta",
               "text": "برآورد محدوده کار برای ساخت وب سایت",
-              "href": "/tools/estimator/?service=website-building",
+              "href": "/tools/estimator/#service-website-building",
               "class": "btn btn-primary"
             },
             {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "نمونه کار"
         },
         {
@@ -444,7 +444,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های این خدمت"
         },
         {

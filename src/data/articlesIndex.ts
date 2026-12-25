@@ -37,7 +37,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/articles/corporate-website-redesign-checklist/",
       cover: "/covers/cover-corporate-website-redesign-checklist-card.webp",
-      alt: "کاور مقاله: ساختمان اداری گلی که پوسته جلوی آن جدا شده و کنار آن ایستاده و میز و فرم درخواست داخل ساختمان سر جایش مانده است",
+      alt: "کاور مقاله: ساختمان اداری گلی که پوسته جلوی آن جدا شده و کنار آن ایستاده و میز و فرم درخواست",
       category: "قبل از سفارش سایت",
       title: "بازطراحی سایت شرکتی: چک لیست قبل از سفارش که ورودی گوگل را نگه می دارد",
       excerpt: "بازطراحی سایت شرکتی را با چک لیست شروع کنید: صفحه های ارزشمند، نقشه انتقال آدرس، فرم درخواست و تست موبایل، قبل از تغییر ظاهر.",
@@ -507,7 +507,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/articles/wordpress-or-custom-site/",
       cover: "/covers/cover-wordpress-or-custom-card.webp",
-      alt: "کاور مقاله: دو مغازه کنار هم؛ یکی از بلوک های آماده ساخته شده و دیگری با سقف خمیده و برج کوچک، با تابلوی راهنما وسط راه",
+      alt: "کاور مقاله: دو مغازه کنار هم؛ یکی از بلوک های آماده ساخته شده و دیگری با سقف خمیده و برج کوچک،",
       category: "قبل از سفارش سایت",
       title: "وردپرس یا سایت اختصاصی؟ چطور انتخاب کنید که بعدا پشیمان نشوید",
       excerpt: "وردپرس سریع راه می افتد و سایت اختصاصی برای شما ساخته می شود؛ ولی کدام برای کار شما درست است؟ این مقاله هر دو را کنار هم می گذارد تا انتخابتان با چشم باز باشد.",
@@ -659,7 +659,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/corporate-website-redesign-checklist/",
       cover: "/covers/cover-corporate-website-redesign-checklist-card.webp",
-      alt: "Article cover: clay office building with its front shell separated and standing beside it, desk and enquiry form intact inside",
+      alt: "Article cover: clay office building with its front shell separated and standing beside it, desk",
       category: "Before you order a website",
       title: "Corporate Website Redesign: The Pre Order Checklist That Protects Google Traffic",
       excerpt: "Start a corporate website redesign with a checklist: valuable pages, a redirect map, enquiry forms and mobile testing, before the look changes.",
@@ -669,7 +669,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/agentic-commerce-online-shop/",
       cover: "/covers/cover-agentic-commerce-online-shop-card.webp",
-      alt: "Article cover: small clay robot with a shopping basket in front of a product shelf, reading a price tag",
+      alt: "Article cover: small clay robot with a shopping basket in front of a product shelf, reading a",
       category: "Artificial intelligence",
       title: "What agentic commerce is and what an online shop should do today",
       excerpt: "Agentic commerce means an agent searches, compares and buys for the shopper. An online shop starts today with clean product data and clear terms.",
@@ -689,7 +689,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/custom-software-development-cost/",
       cover: "/covers/cover-custom-software-development-cost-card.webp",
-      alt: "Article cover: clay conveyor belt with three parcels and three blank form cards beside a large clay gear",
+      alt: "Article cover: clay conveyor belt with three parcels and three blank form cards beside a large",
       category: "Cost and pricing",
       title: "What custom software development cost depends on",
       excerpt: "Custom software development cost depends on roles, processes and connections. See three Scope levels and post-delivery costs before you build.",
@@ -699,7 +699,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/shopping-app-development-cost/",
       cover: "/covers/cover-shopping-app-development-cost-card.webp",
-      alt: "Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the output tray and three round buttons",
+      alt: "Article cover: a clay vending machine with colorful parcels behind glass, one parcel in the",
       category: "Cost and pricing",
       title: "What shopping app development cost depends on",
       excerpt: "Shopping app development cost depends on roles, the admin panel and connections. See three Scope levels and post launch monthly costs here.",
@@ -709,7 +709,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/connect-online-shop-accounting-software/",
       cover: "/covers/cover-connect-online-shop-accounting-software-card.webp",
-      alt: "Article cover: a large clay abacus with mint, violet and pink beads beside a parcel and three blank order cards",
+      alt: "Article cover: a large clay abacus with mint, violet and pink beads beside a parcel and three",
       category: "Sales and shop management",
       title: "Connecting Your Online Shop to Accounting Software: Where to Start",
       excerpt: "Connect your online shop to accounting software: stock and price flow out, orders flow back. Methods, failure points and an acceptance test.",
@@ -719,7 +719,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/corporate-website-design/",
       cover: "/covers/cover-corporate-website-design-card.webp",
-      alt: "Article cover: a clay office building with lit windows, a stone path to the entrance and three clay trees",
+      alt: "Article cover: a clay office building with lit windows, a stone path to the entrance and three",
       category: "Before you order a website",
       title: "Corporate website design: pages, cost and Scope",
       excerpt: "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
@@ -769,7 +769,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/whatsapp-business-sales/",
       cover: "/covers/cover-whatsapp-card.webp",
-      alt: "Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel",
+      alt: "Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an",
       category: "Selling online",
       title: "WhatsApp Business for shops and small businesses: from catalogue to order",
       excerpt: "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business, step by step, at no extra cost.",
@@ -1069,7 +1069,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/hosting-iran-or-abroad/",
       cover: "/covers/cover-hosting-iran-or-abroad-card.webp",
-      alt: "Article cover: a green server and a purple server on two clay patches with a clay bridge between them",
+      alt: "Article cover: a green server and a purple server on two clay patches with a clay bridge between",
       category: "Before you order a website",
       title: "Should I get hosting in Iran or abroad? How to choose so your site stays fast and reachable",
       excerpt: "Hosting in Iran is cheaper and closer; hosting abroad is more stable and freer. This article shows how to weigh speed, outages, payment and sanctions, and which choice is wiser for a small shop.",
@@ -1099,7 +1099,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/ir-or-com-domain/",
       cover: "/covers/cover-ir-or-com-domain-card.webp",
-      alt: "Article cover: two paths splitting from one point, symbolising the choice between an ir and a com domain",
+      alt: "Article cover: two paths splitting from one point, symbolising the choice between an ir and a",
       category: "Before you order a website",
       title: "Should I buy an ir or a com domain? How to choose so you do not regret it later",
       excerpt: "An ir domain is cheaper and more familiar for an Iranian shop; com is better known to customers abroad. This guide compares the difference in cost, registration, ownership and customer trust, so you can choose the extension that fits your own market.",
@@ -1119,7 +1119,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/start-online-shop/",
       cover: "/covers/cover-start-online-shop-card.webp",
-      alt: "Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag and stacked boxes",
+      alt: "Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag",
       category: "Selling online",
       title: "I want to start an online shop. Where do I begin?",
       excerpt: "You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.",
@@ -1129,7 +1129,7 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     {
       href: "/en/articles/wordpress-or-custom-site/",
       cover: "/covers/cover-wordpress-or-custom-card.webp",
-      alt: "Article cover: two shops side by side, one built from ready-made blocks and the other with a curved roof and a small tower, with a signpost between them",
+      alt: "Article cover: two shops side by side, one built from ready-made blocks and the other with a",
       category: "Before you order a website",
       title: "WordPress or a custom site? How to choose so you do not regret it later",
       excerpt: "WordPress gets going fast, and a custom site is built for you; but which one is right for your work? This article puts the two side by side so your choice is made with open eyes.",

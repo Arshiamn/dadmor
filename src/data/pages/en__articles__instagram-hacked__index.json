@@ -15,7 +15,7 @@
     "title": "Your shop page got hacked? Do these things first | dadmor",
     "description": "Shop page hacked? How to get it back through Meta’s official path, the recovery scammers to avoid, and prevention that works: two factor and backup codes.",
     "url": "https://dadmor.com/en/articles/instagram-hacked/",
-    "image": "https://dadmor.com/covers/cover-hacked.jpg",
+    "image": "https://dadmor.com/covers/cover-hacked.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Your shop page got hacked? Do these things first",
-      "image": "https://dadmor.com/covers/cover-hacked.jpg",
+      "image": "https://dadmor.com/covers/cover-hacked.webp",
       "description": "Shop page hacked? How to get it back through Meta’s official path, the recovery scammers to avoid, and prevention that works: two factor and backup codes.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">The first hour: what is the right order for getting the page back?</a></li><li><a href=\"#sec-2\">Why do we say the email first? Because that is where most hacks start</a></li><li><a href=\"#sec-3\">What if the official path does not bring it back?</a></li><li><a href=\"#sec-4\">What prevention actually works?</a></li><li><a href=\"#sec-5\">The main lesson: do not build something one password can take away</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The first hour: what is the right order for getting the page back?</a></li><li><a href=\"#sec-2\">Why do we say the email first? Because that is where most hacks start</a></li><li><a href=\"#sec-3\">What if the official path does not bring it back?</a></li><li><a href=\"#sec-4\">What prevention actually works?</a></li><li><a href=\"#sec-5\">The main lesson: do not build something one password can take away</a></li><li><a href=\"#sec-6\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Spend the first hour in the right order: the email first, then Meta’s official recovery path, then change the password and close every session. Trust no “instant recovery for a fee”.</li><li>Most page hacks start from the email, or from a password that reached someone else; a page lock without an email lock is not a lock.</li><li>A page may come back or may not; but your website and customer list cannot be taken from you by stealing one password. Build something that is not tied to a single account.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Spend the first hour in the right order: the email first, then Meta’s official recovery path, then change the password and close every session. Trust no “instant recovery for a fee”.</li><li>Most page hacks start from the email, or from a password that reached someone else; a page lock without an email lock is not a lock.</li><li>A page may come back or may not; but your website and customer list cannot be taken from you by stealing one password. Build something that is not tied to a single account.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">The first hour: what is the right order for getting the page back?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The first hour: what is the right order for getting the page back?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -239,7 +239,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why do we say the email first? Because that is where most hacks start</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Why do we say the email first? Because that is where most hacks start</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -276,7 +276,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">What if the official path does not bring it back?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What if the official path does not bring it back?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -305,7 +305,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What prevention actually works?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What prevention actually works?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -332,7 +332,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">The main lesson: do not build something one password can take away</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">The main lesson: do not build something one password can take away</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -352,7 +352,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -368,7 +368,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Check your own locks today"
         },
         {
@@ -401,7 +401,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -423,7 +423,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

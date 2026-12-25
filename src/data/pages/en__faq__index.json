@@ -241,7 +241,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-3-en\" data-faq-btn=\"None\">How long does it take?</button>"
                 },
                 {
@@ -272,7 +272,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-4-en\" data-faq-btn=\"None\">What if my content is not ready?</button>"
                 },
                 {
@@ -303,7 +303,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-5-en\" data-faq-btn=\"None\">What happens after delivery?</button>"
                 },
                 {
@@ -334,7 +334,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-6-en\" data-faq-btn=\"None\">Who owns the site, code, domain, and content?</button>"
                 },
                 {
@@ -365,7 +365,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-7-en\" data-faq-btn=\"None\">What exactly is a penetration test, and what is it not?</button>"
                 },
                 {
@@ -396,7 +396,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-8-en\" data-faq-btn=\"None\">Can you guarantee SEO rankings?</button>"
                 },
                 {
@@ -427,7 +427,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-9-en\" data-faq-btn=\"None\">How do we start?</button>"
                 },
                 {
@@ -459,7 +459,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-10-en\" data-faq-btn=\"None\">What if I change my mind mid-project?</button>"
                 },
                 {
@@ -490,7 +490,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-11-en\" data-faq-btn=\"None\">Do you work with other teams?</button>"
                 },
                 {
@@ -521,7 +521,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-12-en\" data-faq-btn=\"None\">How is privacy handled for forms and tools?</button>"
                 },
                 {

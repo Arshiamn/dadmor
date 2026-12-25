@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Before the festival, work out the real profit on each product</a></li><li><a href=\"#sec-2\">A discount on everything means a discount on nothing</a></li><li><a href=\"#sec-3\">Limit the discount code: time, cap and conditions</a></li><li><a href=\"#sec-4\">Show the price before and after transparently</a></li><li><a href=\"#sec-5\">Free shipping is a discount too, cost it in</a></li><li><a href=\"#sec-6\">What to check after the festival</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Before the festival, work out the real profit on each product</a></li><li><a href=\"#sec-2\">A discount on everything means a discount on nothing</a></li><li><a href=\"#sec-3\">Limit the discount code: time, cap and conditions</a></li><li><a href=\"#sec-4\">Show the price before and after transparently</a></li><li><a href=\"#sec-5\">Free shipping is a discount too, cost it in</a></li><li><a href=\"#sec-6\">What to check after the festival</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A discount must come off the product's profit, not off your principal. Before any festival, work out how much room you have for a discount on each product.</li><li>A discount code with no end date and no usage cap gets out of control very quickly and trains the customer to wait for a discount.</li><li>With a good festival, it is clear in advance when it starts, when it ends, which products it covers and how its result is measured.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A discount must come off the product's profit, not off your principal. Before any festival, work out how much room you have for a discount on each product.</li><li>A discount code with no end date and no usage cap gets out of control very quickly and trains the customer to wait for a discount.</li><li>With a good festival, it is clear in advance when it starts, when it ends, which products it covers and how its result is measured.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Before the festival, work out the real profit on each product</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Before the festival, work out the real profit on each product</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">A discount on everything means a discount on nothing</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">A discount on everything means a discount on nothing</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -138,7 +138,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Limit the discount code: time, cap and conditions</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Limit the discount code: time, cap and conditions</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -181,7 +181,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Show the price before and after transparently</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Show the price before and after transparently</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -201,7 +201,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Free shipping is a discount too, cost it in</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Free shipping is a discount too, cost it in</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -221,7 +221,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">What to check after the festival</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">What to check after the festival</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -335,7 +335,7 @@
    "datePublished": "2026-12-09",
    "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount.",
    "headline": "How do I set up discount codes",
-   "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.jpg",
+   "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/discount-code-festival-setup/",
    "publisher": {
@@ -418,7 +418,7 @@
  "lang": "en",
  "og": {
   "description": "If a sales festival and discount codes are not set up properly, they both reduce profit and train the customer to buy only with a discount.",
-  "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.jpg",
+  "image": "https://dadmor.com/covers/cover-discount-code-festival-setup.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

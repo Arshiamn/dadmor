@@ -15,7 +15,7 @@
     "title": "What is SEO? A starter guide for small shops | dadmor",
     "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search.",
     "url": "https://dadmor.com/en/articles/seo-for-small-shops/",
-    "image": "https://dadmor.com/covers/cover-seo.jpg",
+    "image": "https://dadmor.com/covers/cover-seo.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What is SEO? A starter guide for small shops",
-      "image": "https://dadmor.com/covers/cover-seo.jpg",
+      "image": "https://dadmor.com/covers/cover-seo.webp",
       "description": "What is SEO and where do you start? A practical SEO starter guide for small shops: the words customers actually search.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What is SEO, in shop language?</a></li><li><a href=\"#sec-2\">What SEO is not: three claims that should scare you</a></li><li><a href=\"#sec-3\">Step zero: a site of your own that can be found</a></li><li><a href=\"#sec-4\">Step one: the words customers actually search</a></li><li><a href=\"#sec-5\">Step two: a product page that answers the customer’s questions</a></li><li><a href=\"#sec-6\">Step three: trust and freshness</a></li><li><a href=\"#sec-7\">How do you know you are going the right way?</a></li><li><a href=\"#sec-8\">In short</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What is SEO, in shop language?</a></li><li><a href=\"#sec-2\">What SEO is not: three claims that should scare you</a></li><li><a href=\"#sec-3\">Step zero: a site of your own that can be found</a></li><li><a href=\"#sec-4\">Step one: the words customers actually search</a></li><li><a href=\"#sec-5\">Step two: a product page that answers the customer’s questions</a></li><li><a href=\"#sec-6\">Step three: trust and freshness</a></li><li><a href=\"#sec-7\">How do you know you are going the right way?</a></li><li><a href=\"#sec-8\">In short</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>SEO means your site gets found for the searches real customers make, and gives the right answer. It starts with the site itself, not with tricks and shortcuts.</li><li>Nobody can guarantee the first rank on Google; keep your distance from anyone who promises it. SEO results should be read in Google Search Console, not in a seller’s promise.</li><li>The right order for a small shop: a findable site of your own, product pages with correct titles and complete content, trust signals, and fresh content. That is enough to start.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>SEO means your site gets found for the searches real customers make, and gives the right answer. It starts with the site itself, not with tricks and shortcuts.</li><li>Nobody can guarantee the first rank on Google; keep your distance from anyone who promises it. SEO results should be read in Google Search Console, not in a seller’s promise.</li><li>The right order for a small shop: a findable site of your own, product pages with correct titles and complete content, trust signals, and fresh content. That is enough to start.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What is SEO, in shop language?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What is SEO, in shop language?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -232,7 +232,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What SEO is not: three claims that should scare you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What SEO is not: three claims that should scare you</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -257,7 +257,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Step zero: a site of your own that can be found</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Step zero: a site of your own that can be found</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -282,7 +282,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Step one: the words customers actually search</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Step one: the words customers actually search</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -311,7 +311,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Step two: a product page that answers the customer’s questions</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Step two: a product page that answers the customer’s questions</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -353,7 +353,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Step three: trust and freshness</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Step three: trust and freshness</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">How do you know you are going the right way?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">How do you know you are going the right way?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">In short</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">In short</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -410,7 +410,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -443,7 +443,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -465,7 +465,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

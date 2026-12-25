@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">A shop sells goods, a salon sells time</a></li><li><a href=\"#sec-2\">The heart of a booking site: the calendar and free time</a></li><li><a href=\"#sec-3\">What is needed on a booking site that is not needed in a shop</a></li><li><a href=\"#sec-4\">Payment on a booking site: deposit or full payment</a></li><li><a href=\"#sec-5\">Reminders and reducing lost appointments</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">A shop sells goods, a salon sells time</a></li><li><a href=\"#sec-2\">The heart of a booking site: the calendar and free time</a></li><li><a href=\"#sec-3\">What is needed on a booking site that is not needed in a shop</a></li><li><a href=\"#sec-4\">Payment on a booking site: deposit or full payment</a></li><li><a href=\"#sec-5\">Reminders and reducing lost appointments</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>The main difference between a booking site and a shop is the product: in a shop the customer buys a product, on a booking site the customer buys a specific hour of your time, so the calendar and free time are the heart of the site, not the shopping cart.</li><li>A good booking site does three things without hassle: the customer chooses the service and the person, sees the free time and books right there, and both sides receive a confirmation and a reminder.</li><li>When ordering, write the list of services with the duration and price of each, each person's work calendar, the cancellation and deposit rules, and text message reminders in the Scope in writing. These are exactly the things that cause the most disagreement later.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>The main difference between a booking site and a shop is the product: in a shop the customer buys a product, on a booking site the customer buys a specific hour of your time, so the calendar and free time are the heart of the site, not the shopping cart.</li><li>A good booking site does three things without hassle: the customer chooses the service and the person, sees the free time and books right there, and both sides receive a confirmation and a reminder.</li><li>When ordering, write the list of services with the duration and price of each, each person's work calendar, the cancellation and deposit rules, and text message reminders in the Scope in writing. These are exactly the things that cause the most disagreement later.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">A shop sells goods, a salon sells time</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">A shop sells goods, a salon sells time</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">The heart of a booking site: the calendar and free time</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The heart of a booking site: the calendar and free time</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -143,7 +143,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">What is needed on a booking site that is not needed in a shop</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What is needed on a booking site that is not needed in a shop</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -182,7 +182,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Payment on a booking site: deposit or full payment</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Payment on a booking site: deposit or full payment</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -211,7 +211,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Reminders and reducing lost appointments</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Reminders and reducing lost appointments</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -240,7 +240,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -346,7 +346,7 @@
    "datePublished": "2026-12-09",
    "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection.",
    "headline": "Booking site for salons and clinics vs a shop",
-   "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.jpg",
+   "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/booking-site-salon-clinic/",
    "publisher": {
@@ -429,7 +429,7 @@
  "lang": "en",
  "og": {
   "description": "A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection.",
-  "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.jpg",
+  "image": "https://dadmor.com/covers/cover-booking-site-salon-clinic.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

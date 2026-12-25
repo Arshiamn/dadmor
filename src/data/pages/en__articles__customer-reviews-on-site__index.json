@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a previous customer's words work better than your advertising</a></li><li><a href=\"#sec-2\">Where to collect real reviews</a></li><li><a href=\"#sec-3\">Where to place reviews on the site so they are seen</a></li><li><a href=\"#sec-4\">How to handle a negative review</a></li><li><a href=\"#sec-5\">Why fake reviews hurt a shop</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why a previous customer's words work better than your advertising</a></li><li><a href=\"#sec-2\">Where to collect real reviews</a></li><li><a href=\"#sec-3\">Where to place reviews on the site so they are seen</a></li><li><a href=\"#sec-4\">How to handle a negative review</a></li><li><a href=\"#sec-5\">Why fake reviews hurt a shop</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Before buying, a customer looks for proof, not a claim. A previous customer's review is that proof, and without it the customer has to trust only your word.</li><li>The best place for a review is next to the buying decision: under each product and close to the buy button, not only on a separate page that nobody opens.</li><li>A deleted negative review is worse than an answered negative review. A good reply to a complaint is itself an advertisement for trust.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Before buying, a customer looks for proof, not a claim. A previous customer's review is that proof, and without it the customer has to trust only your word.</li><li>The best place for a review is next to the buying decision: under each product and close to the buy button, not only on a separate page that nobody opens.</li><li>A deleted negative review is worse than an answered negative review. A good reply to a complaint is itself an advertisement for trust.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a previous customer's words work better than your advertising</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why a previous customer's words work better than your advertising</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -114,7 +114,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Where to collect real reviews</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Where to collect real reviews</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -144,7 +144,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Where to place reviews on the site so they are seen</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Where to place reviews on the site so they are seen</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -185,7 +185,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to handle a negative review</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to handle a negative review</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -218,7 +218,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Why fake reviews hurt a shop</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Why fake reviews hurt a shop</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -246,7 +246,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -352,7 +352,7 @@
    "datePublished": "2026-12-09",
    "description": "Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site.",
    "headline": "Where and how should I show customer reviews on my site?",
-   "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.jpg",
+   "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/customer-reviews-on-site/",
    "publisher": {
@@ -435,7 +435,7 @@
  "lang": "en",
  "og": {
   "description": "Before buying, a customer looks for what previous customers said. This article explains where to collect real reviews, where to place them on your site.",
-  "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.jpg",
+  "image": "https://dadmor.com/covers/cover-customer-reviews-on-site.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

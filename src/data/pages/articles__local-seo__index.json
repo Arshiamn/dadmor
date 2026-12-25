@@ -15,7 +15,7 @@
     "title": "سئوی محلی: چطور مشتری های شهر خودت پیدات کنن؟ | dadmor",
     "description": "وقتی کسی در شهر خودت دنبال خدمت یا محصول تو می گردد، چرا باید تو را پیدا کند؟",
     "url": "https://dadmor.com/articles/local-seo/",
-    "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+    "image": "https://dadmor.com/covers/cover-local-seo.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "fa_IR",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "سئوی محلی: چطور مشتری های شهر خودت پیدات کنن؟",
-      "image": "https://dadmor.com/covers/cover-local-seo.jpg",
+      "image": "https://dadmor.com/covers/cover-local-seo.webp",
       "description": "وقتی کسی در شهر خودت دنبال خدمت یا محصول تو می گردد، چرا باید تو را پیدا کند؟",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h2>در این مقاله می خوانید</h2><ol><li><a href=\"#sec-1\">سئوی محلی یعنی چه؟</a></li><li><a href=\"#sec-2\">پروفایل کسب و کار را کامل کن</a></li><li><a href=\"#sec-3\">نام و نشانی و تلفن، همه جا یکی</a></li><li><a href=\"#sec-4\">صفحه هایی برای شهر و محله خودت</a></li><li><a href=\"#sec-5\">نظر مشتری ها، سوخت سئوی محلی</a></li><li><a href=\"#sec-6\">جمع بندی: از این هفته شروع کن</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h3 class=\"seo-h2-visual\">در این مقاله می خوانید</h3><ol><li><a href=\"#sec-1\">سئوی محلی یعنی چه؟</a></li><li><a href=\"#sec-2\">پروفایل کسب و کار را کامل کن</a></li><li><a href=\"#sec-3\">نام و نشانی و تلفن، همه جا یکی</a></li><li><a href=\"#sec-4\">صفحه هایی برای شهر و محله خودت</a></li><li><a href=\"#sec-5\">نظر مشتری ها، سوخت سئوی محلی</a></li><li><a href=\"#sec-6\">جمع بندی: از این هفته شروع کن</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>خلاصه</h2><ol><li>سئوی محلی یعنی وقتی کسی در شهر تو دنبال کارت می گردد، تو را پیدا کند؛ نه با تبلیغ، با اطلاعات درست و کامل.</li><li>سه پایه کار: پروفایل کسب و کار کامل، نام و نشانی و تلفن یکسان در همه جا، و صفحه هایی که به شهر و محله تو اشاره می کنند.</li><li>نظر مشتری ها اعتماد می سازد و موتور جست و جو هم به آن توجه می کند؛ نظر بخواه، به همه نظرها جواب بده و هیچ وقت نظر نخر.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">خلاصه</h3><ol><li>سئوی محلی یعنی وقتی کسی در شهر تو دنبال کارت می گردد، تو را پیدا کند؛ نه با تبلیغ، با اطلاعات درست و کامل.</li><li>سه پایه کار: پروفایل کسب و کار کامل، نام و نشانی و تلفن یکسان در همه جا، و صفحه هایی که به شهر و محله تو اشاره می کنند.</li><li>نظر مشتری ها اعتماد می سازد و موتور جست و جو هم به آن توجه می کند؛ نظر بخواه، به همه نظرها جواب بده و هیچ وقت نظر نخر.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">سئوی محلی یعنی چه؟</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">سئوی محلی یعنی چه؟</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">پروفایل کسب و کار را کامل کن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">پروفایل کسب و کار را کامل کن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -275,7 +275,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">نام و نشانی و تلفن، همه جا یکی</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">نام و نشانی و تلفن، همه جا یکی</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -320,7 +320,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">صفحه هایی برای شهر و محله خودت</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">صفحه هایی برای شهر و محله خودت</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -357,7 +357,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">نظر مشتری ها، سوخت سئوی محلی</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">نظر مشتری ها، سوخت سئوی محلی</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -391,7 +391,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">جمع بندی: از این هفته شروع کن</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">جمع بندی: از این هفته شروع کن</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -415,7 +415,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "سایتت را برای شهر خودت آماده کن"
         },
         {
@@ -448,7 +448,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "مقاله های دیگر"
         },
         {
@@ -470,7 +470,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های پرتکرار"
         },
         {

@@ -105,7 +105,7 @@ function NavIcon({ href }: { href: string }) {
     ),
   }
   return (
-    <span className="nav-ico" aria-hidden="true">
+    <span className={`nav-ico${key === 'process' ? ' nav-ico-process' : ''}`} aria-hidden="true">
       <svg {...ICON_PROPS}>{paths[key]}</svg>
     </span>
   )
@@ -789,14 +789,36 @@ export function Footer({ lang }: { lang: Lang }) {
     <footer className="site-footer">
       <div className="footer-shell" lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
         <div className="footer-top">
+          <div className="footer-brand">
+            <Link
+              className="footer-brand-mark"
+              to={lang === 'fa' ? '/' : '/en/'}
+              aria-label={lang === 'fa' ? 'dadmor، صفحه اصلی' : 'dadmor, home'}
+            >
+              <LionIcon breathing={false} />
+              <LionWordmark />
+            </Link>
+            <p className="footer-brand-line">
+              {lang === 'fa'
+                ? 'وب‌سایت، محصول و امنیت. اول Scope را روشن می‌کنیم.'
+                : 'Websites, products and security. Scope first, always.'}
+            </p>
+          </div>
           <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
             {footerColumns.map((col, index) => (
               <section className={`footer-link-group footer-link-group-${index + 1}`} key={col.heading}>
-                <h2 className="footer-group-title">{col.heading}</h2>
+                <p className="footer-group-title">{col.heading}</p>
                 <ul>
                   {col.links.map((link) => (
                     <li key={link.href}>
-                      <Link to={link.href}>{link.text}</Link>
+                      <plucked-underline>
+                        <Link to={link.href} data-pluck="">
+                          <span className="nav-link-text">
+                            {link.text}
+                            <PluckString />
+                          </span>
+                        </Link>
+                      </plucked-underline>
                     </li>
                   ))}
                 </ul>
@@ -809,12 +831,19 @@ export function Footer({ lang }: { lang: Lang }) {
 
         <div className="footer-bottom">
           <div className="footer-legal">
-            {hasPrivacy && (
-              <Link to={privacyHref}>{lang === 'fa' ? 'حریم خصوصی' : 'Privacy Policy'}</Link>
-            )}
             <span className="footer-copyright" dir="ltr">
               © dadmor {COPYRIGHT_YEAR}
             </span>
+            {hasPrivacy && (
+              <plucked-underline>
+                <Link to={privacyHref} data-pluck="">
+                  <span className="nav-link-text">
+                    {lang === 'fa' ? 'حریم خصوصی' : 'Privacy Policy'}
+                    <PluckString />
+                  </span>
+                </Link>
+              </plucked-underline>
+            )}
           </div>
           <nav className="footer-socials" aria-label={lang === 'fa' ? 'راه های ارتباطی' : 'Social channels'}>
             {links.map((link) => (

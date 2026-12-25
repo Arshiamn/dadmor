@@ -171,7 +171,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Who it is for"
         },
         {
@@ -191,7 +191,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Who it is not for"
         },
         {
@@ -211,7 +211,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Approach"
         },
         {
@@ -233,7 +233,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Deliverables"
         }
       ]
@@ -244,7 +244,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Custom code or WordPress?"
         },
         {
@@ -293,7 +293,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Scope and timeline factors"
         },
         {
@@ -314,7 +314,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Effort band"
         },
         {
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Price"
         },
         {
@@ -353,7 +353,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Limits and risks"
         },
         {
@@ -375,7 +375,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Website work samples"
         },
         {
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Size your site's scope"
         },
         {
@@ -408,7 +408,7 @@
             {
               "t": "cta",
               "text": "Scope a website project",
-              "href": "/en/tools/estimator/?service=website-building",
+              "href": "/en/tools/estimator/#service-website-building",
               "class": "btn btn-primary"
             },
             {
@@ -427,7 +427,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Proof"
         },
         {
@@ -444,7 +444,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "FAQs"
         },
         {

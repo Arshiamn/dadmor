@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h2>در این مقاله می خوانید</h2><ol><li><a href=\"#sec-1\">چرا نقشه برای کسب وکار محلی از اینستاگرام مهم تر است</a></li><li><a href=\"#sec-2\">در کدام نقشه ها ثبت شوید</a></li><li><a href=\"#sec-3\">اطلاعاتی که مشتری قبل از تماس چک می کند</a></li><li><a href=\"#sec-4\">عکس و نظر مشتری روی نقشه</a></li><li><a href=\"#sec-5\">نقش سایت در کنار نقشه</a></li><li><a href=\"#sec-6\">جمع بندی</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"فهرست بخش های مقاله\"><h3 class=\"seo-h2-visual\">در این مقاله می خوانید</h3><ol><li><a href=\"#sec-1\">چرا نقشه برای کسب وکار محلی از اینستاگرام مهم تر است</a></li><li><a href=\"#sec-2\">در کدام نقشه ها ثبت شوید</a></li><li><a href=\"#sec-3\">اطلاعاتی که مشتری قبل از تماس چک می کند</a></li><li><a href=\"#sec-4\">عکس و نظر مشتری روی نقشه</a></li><li><a href=\"#sec-5\">نقش سایت در کنار نقشه</a></li><li><a href=\"#sec-6\">جمع بندی</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>خلاصه</h2><ol><li>مشتری نزدیک با نیت خرید جستجو می کند: «نزدیک من» یعنی همین امروز می خواهم. نقشه جایی است که این مشتری تصمیم می گیرد به چه کسی زنگ بزند.</li><li>در گوگل مپ و دست کم یکی از نقشه های ایرانی ثبت شوید و اطلاعاتتان در همه جا یکسان باشد: اسم، آدرس، تلفن و ساعت کاری.</li><li>پروفایل ناقص از نبودن بدتر است. ساعت کاری اشتباه و تلفن جواب نداده، مشتری را مستقیم می فرستد سراغ رقیب کناری.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">خلاصه</h3><ol><li>مشتری نزدیک با نیت خرید جستجو می کند: «نزدیک من» یعنی همین امروز می خواهم. نقشه جایی است که این مشتری تصمیم می گیرد به چه کسی زنگ بزند.</li><li>در گوگل مپ و دست کم یکی از نقشه های ایرانی ثبت شوید و اطلاعاتتان در همه جا یکسان باشد: اسم، آدرس، تلفن و ساعت کاری.</li><li>پروفایل ناقص از نبودن بدتر است. ساعت کاری اشتباه و تلفن جواب نداده، مشتری را مستقیم می فرستد سراغ رقیب کناری.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">چرا نقشه برای کسب وکار محلی از اینستاگرام مهم تر است</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">چرا نقشه برای کسب وکار محلی از اینستاگرام مهم تر است</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -119,7 +119,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">در کدام نقشه ها ثبت شوید</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">در کدام نقشه ها ثبت شوید</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -148,7 +148,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">اطلاعاتی که مشتری قبل از تماس چک می کند</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">اطلاعاتی که مشتری قبل از تماس چک می کند</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -187,7 +187,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">عکس و نظر مشتری روی نقشه</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">عکس و نظر مشتری روی نقشه</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -217,7 +217,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">نقش سایت در کنار نقشه</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">نقش سایت در کنار نقشه</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -247,7 +247,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">جمع بندی</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">جمع بندی</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -351,7 +351,7 @@
       "datePublished": "2026-12-11",
       "description": "مشتری محله ای اول روی نقشه دنبالتان می گردد، نه در اینستاگرام. این راهنما می گوید کسب وکارتان را در گوگل مپ و نقشه های ایرانی چطور ثبت و کامل کنید.",
       "headline": "ثبت کسب وکار در گوگل مپ و نقشه های ایرانی",
-      "image": "https://dadmor.com/covers/cover-google-maps-business-listing.jpg",
+      "image": "https://dadmor.com/covers/cover-google-maps-business-listing.webp",
       "inLanguage": "fa-IR",
       "mainEntityOfPage": "https://dadmor.com/articles/google-maps-business-listing/",
       "publisher": {
@@ -434,7 +434,7 @@
   "lang": "fa",
   "og": {
     "description": "مشتری محله ای اول روی نقشه دنبالتان می گردد، نه در اینستاگرام. این راهنما می گوید کسب وکارتان را در گوگل مپ و نقشه های ایرانی چطور ثبت و کامل کنید.",
-    "image": "https://dadmor.com/covers/cover-google-maps-business-listing.jpg",
+    "image": "https://dadmor.com/covers/cover-google-maps-business-listing.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "fa_IR",

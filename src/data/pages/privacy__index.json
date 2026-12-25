@@ -113,7 +113,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "۳. ابزارها"
         },
         {
@@ -128,7 +128,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "۴. کوکی و ردیاب"
         },
         {
@@ -151,7 +151,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "۵. پرسش درباره حریم خصوصی"
         },
         {
