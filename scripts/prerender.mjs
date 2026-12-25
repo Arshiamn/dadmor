@@ -172,8 +172,23 @@ function headFor(page, route) {
   const jsonld = structuredData(page, route)
     .map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`)
     .join('\n    ')
-  const keywords = esc([String(page.title||'').replace(/\s*\|\s*dadmor\s*$/i,''), 'dadmor', 'دادمور'].join(', '))
-  return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld, keywords }
+  const subject = esc(String(page.title||'').replace(/\s*\|\s*dadmor\s*$/i,''))
+  const extra = [
+    `<meta name="DC.title" content="${title}" />`,
+    `<meta name="DC.subject" content="${subject}" />`,
+    `<meta name="DC.keywords" content="${subject}, dadmor, دادمور" />`,
+    `<meta name="DC.description" content="${desc}" />`,
+    `<meta name="DC.language" content="${lang === 'fa' ? 'fa-IR' : 'en-US'}" />`,
+    `<meta property="fb:title" content="${title}" />`,
+    `<meta property="fb:description" content="${desc}" />`,
+    `<meta property="fb:site_name" content="dadmor" />`,
+    ...(page.og && page.og.image ? [`<meta property="fb:image" content="${esc(page.og.image)}" />`] : []),
+    '<meta name="geo.region" content="IR-07" />',
+    '<meta name="geo.placename" content="Tehran" />',
+    '<meta name="geo.position" content="35.6892;51.3890" />',
+    '<meta name="ICBM" content="35.6892, 51.3890" />',
+  ].join('\n    ')
+  return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld, extra }
 }
 
 let count = 0
@@ -231,6 +246,8 @@ for (const p of pages) {
     .replace(/\s*<meta name="twitter:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta name="robots"[^>]*>/g, '')
     .replace(/\s*<meta name="keywords"[^>]*>/g, '')
+    .replace(/\s*<meta name="(?:DC\.|geo\.|ICBM)[^"]*"[^>]*>/g, '')
+    .replace(/\s*<meta property="fb:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta http-equiv="refresh"[^>]*>/g, '')
     .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
     .replace(/\s*<link rel="modulepreload"[^>]*>/g, '')
@@ -242,11 +259,13 @@ for (const p of pages) {
   const preloads = preloadsFor(route, jsonFile, Boolean(p.cms))
   if (route === '/404.html') {
     // The 404 page gets no canonical and no social tags, just noindex.
-    out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n    <meta name="keywords" content="${head.keywords}" />\n    ${preloads}\n  </head>`)
+    out = out.replace('</head>', `    <meta name="robots" content="noindex, follow" />\n    ${head.extra}\n    ${preloads}\n  </head>`)
   } else {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
-    const robots = data.noindex ? '    <meta name="robots" content="noindex" />\n' : ''
+    const robots = data.noindex
+      ? '    <meta name="robots" content="noindex, follow" />\n'
+      : '    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />\n'
     // Redirect pages (data.redirect): a repo-level redirect, not a 301,
     // the prerenderer emits a meta refresh to the target, with the
     // canonical already pointing at it (see headFor). A server-level 301
@@ -256,7 +275,7 @@ for (const p of pages) {
       : ''
     out = out.replace(
       '</head>',
-      `${robots}${refresh}    <meta name="keywords" content="${head.keywords}" />\n    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
+      `${robots}${refresh}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.extra}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
     )
   }
   out = out.replace('<div id="root"></div>', `<div id="root">${html}</div>`)
