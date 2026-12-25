@@ -179,6 +179,10 @@ function headFor(page, route) {
     `<meta name="DC.keywords" content="${subject}, dadmor, دادمور" />`,
     `<meta name="DC.description" content="${desc}" />`,
     `<meta name="DC.language" content="${lang === 'fa' ? 'fa-IR' : 'en-US'}" />`,
+    '<meta name="author" content="dadmor" />',
+    '<meta name="publisher" content="dadmor" />',
+    '<meta name="DC.creator" content="dadmor" />',
+    '<meta name="DC.publisher" content="dadmor" />',
     `<meta property="fb:title" content="${title}" />`,
     `<meta property="fb:description" content="${desc}" />`,
     `<meta property="fb:site_name" content="dadmor" />`,
@@ -246,7 +250,7 @@ for (const p of pages) {
     .replace(/\s*<meta name="twitter:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta name="robots"[^>]*>/g, '')
     .replace(/\s*<meta name="keywords"[^>]*>/g, '')
-    .replace(/\s*<meta name="(?:DC\.|geo\.|ICBM)[^"]*"[^>]*>/g, '')
+    .replace(/\s*<meta name="(?:DC\.|geo\.|ICBM|author|publisher)[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta property="fb:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta http-equiv="refresh"[^>]*>/g, '')
     .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
