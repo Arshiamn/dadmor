@@ -1,8 +1,8 @@
 {
   "path": "en/articles/connect-shop-to-torob/index.html",
   "lang": "en",
-  "title": "Connect your shop to Torob | dadmor",
-  "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
+  "title": "Connect your shop to Torob: setup guide | dadmor",
+  "description": "Connect your shop to Torob step by step, from prerequisites to product listings. Need a shop that is ready first? Message dadmor to start.",
   "canonical": "https://dadmor.com/en/articles/connect-shop-to-torob/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/connect-shop-to-torob/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Connect your shop to Torob | dadmor",
-    "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
+    "title": "Connect your shop to Torob: setup guide | dadmor",
+    "description": "Connect your shop to Torob step by step, from prerequisites to product listings. Need a shop that is ready first? Message dadmor to start.",
     "url": "https://dadmor.com/en/articles/connect-shop-to-torob/",
     "image": "https://dadmor.com/covers/cover-torob.webp",
     "image:width": "1200",
@@ -27,7 +27,7 @@
       "@type": "Article",
       "headline": "How do I connect my shop to Torob? From requirements to live products",
       "image": "https://dadmor.com/covers/cover-torob.webp",
-      "description": "Torob sends shoppers straight from a product search to your website. This article walks through what you need before connecting your shop to Torob.",
+      "description": "Connect your shop to Torob step by step, from prerequisites to product listings. Need a shop that is ready first? Message dadmor to start.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -400,7 +400,7 @@
         },
         {
           "t": "p",
-          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your shop's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the shop is built with an independent domain, the Enamad and payment gateway path, and product pages ready to connect to Torob, and its final list is set by the written Scope."
+          "html": "If you are still deciding, first use the dadmor <a href=\"/en/tools/estimator/\">project estimator</a> to pin down your shop's features, so your Brief and rough range become clear. In our <a href=\"/en/services/website-building/\">website building</a> service, the shop is built with an independent domain, the Enamad and payment gateway path, and product pages ready to connect to Torob, and its final list is set by the written Scope. Our <a href=\"/en/services/website-building/online-shop/\">online shop website design</a> page shows the features and the starting path."
         },
         {
           "t": "group",

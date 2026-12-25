@@ -2,7 +2,7 @@
   "path": "services/website-building/corporate/index.html",
   "lang": "fa",
   "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
-  "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+  "description": "طراحی سایت شرکتی با صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس روشن. محدوده کار کتبی و قیمت ثابت. برای شروع پیام بدهید.",
   "canonical": "https://dadmor.com/services/website-building/corporate/",
   "hreflang": {
     "fa": "https://dadmor.com/services/website-building/corporate/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "طراحی سایت شرکتی با معرفی روشن و فرم تماس | dadmor",
-    "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+    "description": "طراحی سایت شرکتی با صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس روشن. محدوده کار کتبی و قیمت ثابت. برای شروع پیام بدهید.",
     "url": "https://dadmor.com/services/website-building/corporate/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -27,7 +27,7 @@
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "طراحی سایت شرکتی",
-        "description": "طراحی سایت شرکتی برای شرکت و کسب و کار خدماتی: معرفی روشن، صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس، با محدوده کار مکتوب و قیمت ثابت.",
+        "description": "طراحی سایت شرکتی با صفحه جدا برای هر خدمت، نمونه کار واقعی و فرم تماس روشن. محدوده کار کتبی و قیمت ثابت. برای شروع پیام بدهید.",
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
