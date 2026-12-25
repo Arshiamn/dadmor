@@ -156,7 +156,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-site-not-indexed-google.webp\" type=\"image/webp\"><img src=\"/covers/cover-site-not-indexed-google.jpg\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
+          "html": "<figure class=\"art-cover\"><picture><source srcset=\"/covers/cover-site-not-indexed-google.webp\" type=\"image/webp\"><img src=\"/covers/cover-site-not-indexed-google.webp\" alt=\"Article cover: a small shop beside a browser window, in soft pastel colours\" width=\"1200\" height=\"600\" fetchpriority=\"high\"></picture></figure>",
           "class": "",
           "tag": "div"
         }
@@ -168,7 +168,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">First make sure you really are not showing</a></li><li><a href=\"#sec-2\">Google works in three stages: crawling, indexing, showing</a></li><li><a href=\"#sec-3\">Six common causes that keep a page out of Google</a></li><li><a href=\"#sec-4\">Find the exact cause with Search Console</a></li><li><a href=\"#sec-5\">Fix the problem and request indexing</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">First make sure you really are not showing</a></li><li><a href=\"#sec-2\">Google works in three stages: crawling, indexing, showing</a></li><li><a href=\"#sec-3\">Six common causes that keep a page out of Google</a></li><li><a href=\"#sec-4\">Find the exact cause with Search Console</a></li><li><a href=\"#sec-5\">Fix the problem and request indexing</a></li><li><a href=\"#sec-6\">Wrap-up</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -180,7 +180,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Not showing has three stages: crawling, indexing and showing; first work out which stage your page is stuck at.</li><li>The most common causes are these: the site is new, Google has not found it yet, robots.txt or noindex is blocking it, or the page has been judged a duplicate.</li><li>With Search Console and the URL inspection tool you can see the exact cause, and request indexing after fixing the problem; but Google guarantees the indexing of no page.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Not showing has three stages: crawling, indexing and showing; first work out which stage your page is stuck at.</li><li>The most common causes are these: the site is new, Google has not found it yet, robots.txt or noindex is blocking it, or the page has been judged a duplicate.</li><li>With Search Console and the URL inspection tool you can see the exact cause, and request indexing after fixing the problem; but Google guarantees the indexing of no page.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -206,7 +206,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">First make sure you really are not showing</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">First make sure you really are not showing</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -235,7 +235,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Google works in three stages: crawling, indexing, showing</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Google works in three stages: crawling, indexing, showing</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -268,7 +268,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Six common causes that keep a page out of Google</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Six common causes that keep a page out of Google</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -312,7 +312,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Find the exact cause with Search Console</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Find the exact cause with Search Console</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -341,7 +341,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Fix the problem and request indexing</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Fix the problem and request indexing</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -371,7 +371,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Wrap-up</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Wrap-up</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -387,7 +387,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Where do you start?"
         },
         {
@@ -420,7 +420,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -442,7 +442,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

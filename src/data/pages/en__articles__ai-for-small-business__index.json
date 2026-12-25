@@ -15,7 +15,7 @@
     "title": "AI on a small business website",
     "description": "What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations. And what is hype.",
     "url": "https://dadmor.com/en/articles/ai-for-small-business/",
-    "image": "https://dadmor.com/covers/cover-ai.jpg",
+    "image": "https://dadmor.com/covers/cover-ai.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "AI on a small business website",
-      "image": "https://dadmor.com/covers/cover-ai.jpg",
+      "image": "https://dadmor.com/covers/cover-ai.webp",
       "description": "What can AI do on a small business website? Answering repeated questions, helping with content and search, and recommendations. And what is hype.",
       "author": {
         "@type": "Organization",
@@ -170,7 +170,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What AI means on a small site</a></li><li><a href=\"#sec-2\">Answering repeated questions, even at midnight</a></li><li><a href=\"#sec-3\">Helping with content and search on the site</a></li><li><a href=\"#sec-4\">Recommending things to the customer</a></li><li><a href=\"#sec-5\">What is hype and what is real</a></li><li><a href=\"#sec-6\">Where to start</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What AI means on a small site</a></li><li><a href=\"#sec-2\">Answering repeated questions, even at midnight</a></li><li><a href=\"#sec-3\">Helping with content and search on the site</a></li><li><a href=\"#sec-4\">Recommending things to the customer</a></li><li><a href=\"#sec-5\">What is hype and what is real</a></li><li><a href=\"#sec-6\">Where to start</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -182,7 +182,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>AI is an assistant, not the shop owner; give it the repeated work and keep the important decisions for yourself.</li><li>A bot with correct information is useful, and with old information it is dangerous; always leave a way to reach a human.</li><li>Start with one job: ten repeated questions, one month of testing, then the second step.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>AI is an assistant, not the shop owner; give it the repeated work and keep the important decisions for yourself.</li><li>A bot with correct information is useful, and with old information it is dangerous; always leave a way to reach a human.</li><li>Start with one job: ten repeated questions, one month of testing, then the second step.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -208,7 +208,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What AI means on a small site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What AI means on a small site</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -240,7 +240,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Answering repeated questions, even at midnight</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Answering repeated questions, even at midnight</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -272,7 +272,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Helping with content and search on the site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Helping with content and search on the site</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -312,7 +312,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Recommending things to the customer</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Recommending things to the customer</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -340,7 +340,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What is hype and what is real</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What is hype and what is real</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -374,7 +374,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Where to start</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Where to start</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -406,7 +406,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "AI, sized to your business"
         },
         {
@@ -439,7 +439,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -461,7 +461,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

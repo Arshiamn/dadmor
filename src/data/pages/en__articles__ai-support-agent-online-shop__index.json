@@ -56,7 +56,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Which questions it can answer and which it must not</a></li><li><a href=\"#sec-2\">What data must be in order before you buy</a></li><li><a href=\"#sec-3\">The wrong answer boundary and handover to a human</a></li><li><a href=\"#sec-4\">Ready tool or custom build</a></li><li><a href=\"#sec-5\">Cost accounting: cost per resolved conversation</a></li><li><a href=\"#sec-6\">The twenty question test before paying</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Which questions it can answer and which it must not</a></li><li><a href=\"#sec-2\">What data must be in order before you buy</a></li><li><a href=\"#sec-3\">The wrong answer boundary and handover to a human</a></li><li><a href=\"#sec-4\">Ready tool or custom build</a></li><li><a href=\"#sec-5\">Cost accounting: cost per resolved conversation</a></li><li><a href=\"#sec-6\">The twenty question test before paying</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>An online shop chatbot pays off when you have many repeated questions and your sales data is in order: product information, shipping and return policies and support hours, all written and current. If the questions are fixed and simple, canned replies are enough and building an agent wastes money. If the data is messy, fix the data first, or the agent will produce wrong answers. Before paying, test the tool with twenty real customer questions and calculate the cost per resolved conversation, not just the monthly fee.</p></aside>"
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>An online shop chatbot pays off when you have many repeated questions and your sales data is in order: product information, shipping and return policies and support hours, all written and current. If the questions are fixed and simple, canned replies are enough and building an agent wastes money. If the data is messy, fix the data first, or the agent will produce wrong answers. Before paying, test the tool with twenty real customer questions and calculate the cost per resolved conversation, not just the monthly fee.</p></aside>"
         }
       ]
     },
@@ -98,7 +98,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Which questions it can answer and which it must not</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Which questions it can answer and which it must not</h3>"
         },
         {
           "t": "p",
@@ -148,7 +148,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What data must be in order before you buy</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What data must be in order before you buy</h3>"
         },
         {
           "t": "p",
@@ -188,7 +188,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The wrong answer boundary and handover to a human</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The wrong answer boundary and handover to a human</h3>"
         },
         {
           "t": "p",
@@ -224,7 +224,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Ready tool or custom build</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Ready tool or custom build</h3>"
         },
         {
           "t": "p",
@@ -256,7 +256,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Cost accounting: cost per resolved conversation</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Cost accounting: cost per resolved conversation</h3>"
         },
         {
           "t": "p",
@@ -288,7 +288,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">The twenty question test before paying</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">The twenty question test before paying</h3>"
         },
         {
           "t": "p",
@@ -322,7 +322,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Conclusion</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Conclusion</h3>"
         },
         {
           "t": "p",
@@ -338,7 +338,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Sources</h3>"
         },
         {
           "t": "list",
@@ -357,7 +357,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Take the next step with a clear Scope"
         },
         {
@@ -390,7 +390,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -412,7 +412,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
@@ -437,7 +437,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Online shop chatbot: when you need one and when money is wasted",
-      "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.png",
+      "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.webp",
       "description": "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
       "author": {
         "@type": "Organization",
@@ -536,7 +536,7 @@
   "lang": "en",
   "og": {
     "description": "An online shop chatbot works when product data and sales policies are in order. See the conditions, human handover and the cost calculation here.",
-    "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.png",
+    "image": "https://dadmor.com/covers/cover-ai-support-agent-online-shop.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

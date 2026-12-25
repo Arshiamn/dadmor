@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Where the problem starts: three sales channels, one stockroom</a></li><li><a href=\"#sec-2\">Rule one: stock is recorded in only one place</a></li><li><a href=\"#sec-3\">Keep stock for every colour and size separately</a></li><li><a href=\"#sec-4\">Set a warning threshold, not zero</a></li><li><a href=\"#sec-5\">An unpaid order should not lock stock</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Where the problem starts: three sales channels, one stockroom</a></li><li><a href=\"#sec-2\">Rule one: stock is recorded in only one place</a></li><li><a href=\"#sec-3\">Keep stock for every colour and size separately</a></li><li><a href=\"#sec-4\">Set a warning threshold, not zero</a></li><li><a href=\"#sec-5\">An unpaid order should not lock stock</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Most sales of out-of-stock items do not come from a messy stockroom; they come from the website, direct messages and in-person sales each keeping their own separate stock.</li><li>The solution is for stock to be recorded in only one main system, and for every sale, from any channel, to deduct from that same system at that same moment.</li><li>Set separate stock for every colour and size, a warning threshold before an item runs out, and a clear rule for unpaid orders.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Most sales of out-of-stock items do not come from a messy stockroom; they come from the website, direct messages and in-person sales each keeping their own separate stock.</li><li>The solution is for stock to be recorded in only one main system, and for every sale, from any channel, to deduct from that same system at that same moment.</li><li>Set separate stock for every colour and size, a warning threshold before an item runs out, and a clear rule for unpaid orders.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Where the problem starts: three sales channels, one stockroom</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Where the problem starts: three sales channels, one stockroom</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -123,7 +123,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Rule one: stock is recorded in only one place</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Rule one: stock is recorded in only one place</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -156,7 +156,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Keep stock for every colour and size separately</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Keep stock for every colour and size separately</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -192,7 +192,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Set a warning threshold, not zero</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Set a warning threshold, not zero</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -216,7 +216,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">An unpaid order should not lock stock</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">An unpaid order should not lock stock</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -249,7 +249,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -353,7 +353,7 @@
       "datePublished": "2026-12-10",
       "description": "The customer has paid, but the item is out of stock. This article explains how to keep stock for your website.",
       "headline": "Online shop inventory management",
-      "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.jpg",
+      "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/online-shop-inventory-sync/",
       "publisher": {
@@ -436,7 +436,7 @@
   "lang": "en",
   "og": {
     "description": "The customer has paid, but the item is out of stock. This article explains how to keep stock for your website.",
-    "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.jpg",
+    "image": "https://dadmor.com/covers/cover-online-shop-inventory-sync.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

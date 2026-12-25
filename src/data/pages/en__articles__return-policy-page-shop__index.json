@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why a return policy is part of selling, not an extra cost</a></li><li><a href=\"#sec-2\">What you need to write clearly</a></li><li><a href=\"#sec-3\">Terms that are fair and do not burn your profit</a></li><li><a href=\"#sec-4\">Where on the website to show this page</a></li><li><a href=\"#sec-5\">Mistakes that create arguments and loss</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why a return policy is part of selling, not an extra cost</a></li><li><a href=\"#sec-2\">What you need to write clearly</a></li><li><a href=\"#sec-3\">Terms that are fair and do not burn your profit</a></li><li><a href=\"#sec-4\">Where on the website to show this page</a></li><li><a href=\"#sec-5\">Mistakes that create arguments and loss</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A customer who is confident about returns buys more easily: a clear return policy page reduces hesitation before payment.</li><li>Write the deadline, the condition of the product, the return delivery cost and the refund timing precisely and with numbers. General sentences such as \"contact us if you are not satisfied\" neither build trust nor prevent disputes.</li><li>Put the terms in front of the customer's eyes before the purchase, not after it. A term the customer has not seen is not a term in practice and only creates arguments.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A customer who is confident about returns buys more easily: a clear return policy page reduces hesitation before payment.</li><li>Write the deadline, the condition of the product, the return delivery cost and the refund timing precisely and with numbers. General sentences such as \"contact us if you are not satisfied\" neither build trust nor prevent disputes.</li><li>Put the terms in front of the customer's eyes before the purchase, not after it. A term the customer has not seen is not a term in practice and only creates arguments.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why a return policy is part of selling, not an extra cost</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why a return policy is part of selling, not an extra cost</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -110,7 +110,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">What you need to write clearly</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What you need to write clearly</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -142,7 +142,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Terms that are fair and do not burn your profit</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Terms that are fair and do not burn your profit</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -184,7 +184,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Where on the website to show this page</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Where on the website to show this page</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -214,7 +214,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Mistakes that create arguments and loss</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that create arguments and loss</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -237,7 +237,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -343,7 +343,7 @@
    "datePublished": "2026-12-09",
    "description": "A return policy page both builds customer trust and prevents loss and arguments after a purchase.",
    "headline": "Writing your online shop return policy A page that builds trust and prevents loss",
-   "image": "https://dadmor.com/covers/cover-return-policy-page-shop.jpg",
+   "image": "https://dadmor.com/covers/cover-return-policy-page-shop.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/return-policy-page-shop/",
    "publisher": {
@@ -426,7 +426,7 @@
  "lang": "en",
  "og": {
   "description": "A return policy page both builds customer trust and prevents loss and arguments after a purchase.",
-  "image": "https://dadmor.com/covers/cover-return-policy-page-shop.jpg",
+  "image": "https://dadmor.com/covers/cover-return-policy-page-shop.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

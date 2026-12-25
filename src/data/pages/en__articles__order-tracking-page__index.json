@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why the customer gets worried after paying</a></li><li><a href=\"#sec-2\">What the order tracking page should show</a></li><li><a href=\"#sec-3\">How SMS, the postal tracking code and the tracking page work together</a></li><li><a href=\"#sec-4\">Define order statuses simply and honestly</a></li><li><a href=\"#sec-5\">How to ask for this feature when ordering your site</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why the customer gets worried after paying</a></li><li><a href=\"#sec-2\">What the order tracking page should show</a></li><li><a href=\"#sec-3\">How SMS, the postal tracking code and the tracking page work together</a></li><li><a href=\"#sec-4\">Define order statuses simply and honestly</a></li><li><a href=\"#sec-5\">How to ask for this feature when ordering your site</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Most messages after a purchase ask one question: where is my order? The order tracking page answers that question without your involvement.</li><li>A good page shows three things: which stage the order is at now, when it was handed to the post and what its tracking code is, and how to contact you if there is a problem.</li><li>Order tracking is not just a page; it is the statuses you change in the panel and the SMS that goes to the customer at each stage. All three pieces must be written in the project Scope.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Most messages after a purchase ask one question: where is my order? The order tracking page answers that question without your involvement.</li><li>A good page shows three things: which stage the order is at now, when it was handed to the post and what its tracking code is, and how to contact you if there is a problem.</li><li>Order tracking is not just a page; it is the statuses you change in the panel and the SMS that goes to the customer at each stage. All three pieces must be written in the project Scope.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why the customer gets worried after paying</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why the customer gets worried after paying</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -110,7 +110,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What the order tracking page should show</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What the order tracking page should show</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -141,7 +141,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How SMS, the <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">postal</a> tracking code and the tracking page work together</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How SMS, the <a href=\"https://post.ir/\" target=\"_blank\" rel=\"noreferrer noopener\">postal</a> tracking code and the tracking page work together</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -186,7 +186,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Define order statuses simply and honestly</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Define order statuses simply and honestly</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to ask for this feature when ordering your site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How to ask for this feature when ordering your site</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -243,7 +243,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -347,7 +347,7 @@
       "datePublished": "2026-12-10",
       "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show.",
       "headline": "The order tracking page in an online shop",
-      "image": "https://dadmor.com/covers/cover-order-tracking-page.jpg",
+      "image": "https://dadmor.com/covers/cover-order-tracking-page.webp",
       "inLanguage": "en",
       "mainEntityOfPage": "https://dadmor.com/en/articles/order-tracking-page/",
       "publisher": {
@@ -430,7 +430,7 @@
   "lang": "en",
   "og": {
     "description": "Half of a shop's direct messages and calls are one question: where is my order? This article explains what the order tracking page should show.",
-    "image": "https://dadmor.com/covers/cover-order-tracking-page.jpg",
+    "image": "https://dadmor.com/covers/cover-order-tracking-page.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

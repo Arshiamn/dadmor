@@ -44,7 +44,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-design-card.webp\" alt=\"Article cover: a clay office building with lit windows, a stone path to the entrance and three clay trees\" width=\"600\" height=\"400\"></figure>"
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-corporate-website-design-card.webp\" alt=\"Article cover: a clay office building with lit windows, a stone path to the entrance and three\" width=\"600\" height=\"400\"></figure>"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Which pages a corporate website needs</a></li><li><a href=\"#sec-2\">What the cost of corporate website design depends on</a></li><li><a href=\"#sec-3\">Three Scope levels</a></li><li><a href=\"#sec-4\">What you should prepare yourself before ordering</a></li><li><a href=\"#sec-5\">How to compare two proposals with one table</a></li><li><a href=\"#sec-6\">What must happen after the request form</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Which pages a corporate website needs</a></li><li><a href=\"#sec-2\">What the cost of corporate website design depends on</a></li><li><a href=\"#sec-3\">Three Scope levels</a></li><li><a href=\"#sec-4\">What you should prepare yourself before ordering</a></li><li><a href=\"#sec-5\">How to compare two proposals with one table</a></li><li><a href=\"#sec-6\">What must happen after the request form</a></li><li><a href=\"#sec-7\">Conclusion</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><p>A corporate website exists to win cooperation requests, not to sell products. The right starting point is one separate page for each service, real work samples and a short, clear request form. Page count does not set the cost. The Scope sets the cost: how many service pages, how many languages, which connections, how much the admin panel must do, and whether text and photos are ready. Close those items in writing before you sign, and compare two proposals with one identical table.</p></aside>"
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>A corporate website exists to win cooperation requests, not to sell products. The right starting point is one separate page for each service, real work samples and a short, clear request form. Page count does not set the cost. The Scope sets the cost: how many service pages, how many languages, which connections, how much the admin panel must do, and whether text and photos are ready. Close those items in writing before you sign, and compare two proposals with one identical table.</p></aside>"
         }
       ]
     },
@@ -94,7 +94,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Which pages a corporate website needs</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Which pages a corporate website needs</h3>"
         },
         {
           "t": "p",
@@ -134,7 +134,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">What the cost of corporate website design depends on</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What the cost of corporate website design depends on</h3>"
         },
         {
           "t": "p",
@@ -178,7 +178,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Three Scope levels</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three Scope levels</h3>"
         },
         {
           "t": "p",
@@ -232,7 +232,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">What you should prepare yourself before ordering</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What you should prepare yourself before ordering</h3>"
         },
         {
           "t": "p",
@@ -263,7 +263,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">How to compare two proposals with one table</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How to compare two proposals with one table</h3>"
         },
         {
           "t": "p",
@@ -297,7 +297,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">What must happen after the request form</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">What must happen after the request form</h3>"
         },
         {
           "t": "p",
@@ -329,7 +329,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Conclusion</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Conclusion</h3>"
         },
         {
           "t": "p",
@@ -345,7 +345,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Sources</h3>"
         },
         {
           "t": "list",
@@ -363,7 +363,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Take the next step with a clear Scope"
         },
         {
@@ -396,7 +396,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -418,7 +418,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
@@ -443,7 +443,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Corporate website design: pages, cost and Scope",
-      "image": "https://dadmor.com/covers/cover-corporate-website-design.png",
+      "image": "https://dadmor.com/covers/cover-corporate-website-design.webp",
       "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
       "author": {
         "@type": "Organization",
@@ -541,7 +541,7 @@
   "lang": "en",
   "og": {
     "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
-    "image": "https://dadmor.com/covers/cover-corporate-website-design.png",
+    "image": "https://dadmor.com/covers/cover-corporate-website-design.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

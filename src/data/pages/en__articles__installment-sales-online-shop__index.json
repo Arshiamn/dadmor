@@ -52,7 +52,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What installment sales on a website mean, and who pays you</a></li><li><a href=\"#sec-2\">Which shops benefit from installment payments, and which do not</a></li><li><a href=\"#sec-3\">Prerequisites: what must be ready before any integration</a></li><li><a href=\"#sec-4\">Where the cost of installment sales comes from, and how it affects your price</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What installment sales on a website mean, and who pays you</a></li><li><a href=\"#sec-2\">Which shops benefit from installment payments, and which do not</a></li><li><a href=\"#sec-3\">Prerequisites: what must be ready before any integration</a></li><li><a href=\"#sec-4\">Where the cost of installment sales comes from, and how it affects your price</a></li><li><a href=\"#sec-5\">What to fix in the Scope when ordering your website</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
           "t": "raw",
           "tag": "div"
         }
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>With installment sales, the customer pays the installments to the credit provider, and you usually receive the sale amount from that company, not installment by installment from the customer. The settlement details are set by that company&#x27;s contract.</li><li>Installment payments pay off when your product price is high enough that paying in full is hard for the customer. For cheap goods, the complexity costs more than it earns.</li><li>The technical integration is only half the work. Return terms, settlement, fees, and how the installment amount is shown on the product page must be clear on paper before the project starts.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>With installment sales, the customer pays the installments to the credit provider, and you usually receive the sale amount from that company, not installment by installment from the customer. The settlement details are set by that company&#x27;s contract.</li><li>Installment payments pay off when your product price is high enough that paying in full is hard for the customer. For cheap goods, the complexity costs more than it earns.</li><li>The technical integration is only half the work. Return terms, settlement, fees, and how the installment amount is shown on the product page must be clear on paper before the project starts.</li></ol></aside>",
           "t": "raw",
           "tag": "div"
         }
@@ -90,7 +90,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What installment sales on a website mean, and who pays you</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What installment sales on a website mean, and who pays you</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -122,7 +122,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Which shops benefit from installment payments, and which do not</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Which shops benefit from installment payments, and which do not</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -146,7 +146,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">Prerequisites: what must be ready before any integration</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Prerequisites: what must be ready before any integration</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -172,7 +172,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Where the cost of installment sales comes from, and how it affects your price</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Where the cost of installment sales comes from, and how it affects your price</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -205,7 +205,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What to fix in the Scope when ordering your website</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -244,7 +244,7 @@
       "blocks": [
         {
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
           "t": "raw",
           "tag": "div"
         },
@@ -348,7 +348,7 @@
       "datePublished": "2026-12-11",
       "description": "The customer wants the product but does not have the full amount at once.",
       "headline": "Installment Sales in an Online Shop",
-      "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
+      "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.webp",
       "inLanguage": "en-US",
       "mainEntityOfPage": "https://dadmor.com/en/articles/installment-sales-online-shop/",
       "publisher": {
@@ -407,7 +407,7 @@
   "lang": "en",
   "og": {
     "description": "The customer wants the product but does not have the full amount at once.",
-    "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.jpg",
+    "image": "https://dadmor.com/covers/cover-installment-sales-online-shop.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

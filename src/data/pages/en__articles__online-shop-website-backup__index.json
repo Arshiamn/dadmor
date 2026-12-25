@@ -56,7 +56,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a complete online shop website backup actually includes</a></li><li><a href=\"#sec-2\">Why orders live apart from files, and what losing a few hours of orders means</a></li><li><a href=\"#sec-3\">How often to back up: a schedule by orders per day</a></li><li><a href=\"#sec-4\">The 3-2-1 rule in plain words: where to keep copies</a></li><li><a href=\"#sec-5\">A step by step restore test, before the day you need it</a></li><li><a href=\"#sec-6\">Common backup mistakes shop owners make</a></li><li><a href=\"#sec-7\">Wrap up and next step</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
+          "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What a complete online shop website backup actually includes</a></li><li><a href=\"#sec-2\">Why orders live apart from files, and what losing a few hours of orders means</a></li><li><a href=\"#sec-3\">How often to back up: a schedule by orders per day</a></li><li><a href=\"#sec-4\">The 3-2-1 rule in plain words: where to keep copies</a></li><li><a href=\"#sec-5\">A step by step restore test, before the day you need it</a></li><li><a href=\"#sec-6\">Common backup mistakes shop owners make</a></li><li><a href=\"#sec-7\">Wrap up and next step</a></li><li><a href=\"#sec-8\">Sources</a></li></ol></nav>"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Summary: A full backup means files plus database plus uploads and configuration.</li><li>Orders are the sensitive part, because money, customer addresses, and stock are tied to them.</li><li>More daily orders means a shorter backup interval.</li><li>The 3-2-1 rule means three copies, on two types of storage, with one copy away from the main location.</li></ol></aside>"
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Summary: A full backup means files plus database plus uploads and configuration.</li><li>Orders are the sensitive part, because money, customer addresses, and stock are tied to them.</li><li>More daily orders means a shorter backup interval.</li><li>The 3-2-1 rule means three copies, on two types of storage, with one copy away from the main location.</li></ol></aside>"
         }
       ]
     },
@@ -90,7 +90,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a complete online shop website backup actually includes</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What a complete online shop website backup actually includes</h3>"
         },
         {
           "t": "p",
@@ -137,7 +137,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Why orders live apart from files, and what losing a few hours of orders means</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Why orders live apart from files, and what losing a few hours of orders means</h3>"
         },
         {
           "t": "p",
@@ -181,7 +181,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">How often to back up: a schedule by orders per day</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How often to back up: a schedule by orders per day</h3>"
         },
         {
           "t": "p",
@@ -223,7 +223,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">The 3-2-1 rule in plain words: where to keep copies</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The 3-2-1 rule in plain words: where to keep copies</h3>"
         },
         {
           "t": "p",
@@ -255,7 +255,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">A step by step restore test, before the day you need it</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">A step by step restore test, before the day you need it</h3>"
         },
         {
           "t": "p",
@@ -301,7 +301,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">Common backup mistakes shop owners make</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Common backup mistakes shop owners make</h3>"
         },
         {
           "t": "p",
@@ -337,7 +337,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">Wrap up and next step</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Wrap up and next step</h3>"
         },
         {
           "t": "p",
@@ -357,7 +357,7 @@
           "t": "raw",
           "tag": "div",
           "class": "",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Sources</h2>"
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Sources</h3>"
         },
         {
           "t": "list",
@@ -376,7 +376,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Set the backup plan before the bad day"
         },
         {
@@ -409,7 +409,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -431,7 +431,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
@@ -456,7 +456,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Online shop website backup",
-      "image": "https://dadmor.com/covers/cover-online-shop-website-backup.png",
+      "image": "https://dadmor.com/covers/cover-online-shop-website-backup.webp",
       "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
       "author": {
         "@type": "Organization",
@@ -555,7 +555,7 @@
   "lang": "en",
   "og": {
     "description": "An online shop website backup means files, database, and orders together. See the schedule, the 3-2-1 rule, and a step by step restore test.",
-    "image": "https://dadmor.com/covers/cover-online-shop-website-backup.png",
+    "image": "https://dadmor.com/covers/cover-online-shop-website-backup.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",

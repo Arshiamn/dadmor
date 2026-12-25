@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Where customer data is kept on your website</a></li><li><a href=\"#sec-2\">Passwords and access: the first line of defence</a></li><li><a href=\"#sec-3\">The security certificate and a secure connection</a></li><li><a href=\"#sec-4\">Secure payment: the route your customer's money takes</a></li><li><a href=\"#sec-5\">Backups and staying up to date: when something goes wrong</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Where customer data is kept on your website</a></li><li><a href=\"#sec-2\">Passwords and access: the first line of defence</a></li><li><a href=\"#sec-3\">The security certificate and a secure connection</a></li><li><a href=\"#sec-4\">Secure payment: the route your customer's money takes</a></li><li><a href=\"#sec-5\">Backups and staying up to date: when something goes wrong</a></li><li><a href=\"#sec-6\">Summary</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>Customer data is kept in your website's database, and anyone who has access to the website admin panel also has access to that data, so keep access limited and clearly defined.</li><li>Most security problems come from weak passwords and forgotten access, not from complex attacks. Strong, unique passwords and removing access for people who no longer work with you make the biggest difference.</li><li>When your website is handed over, get the list of access, the security certificate, the payment method and the backup plan in writing, and write in the Scope who is responsible for the website's security maintenance.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>Customer data is kept in your website's database, and anyone who has access to the website admin panel also has access to that data, so keep access limited and clearly defined.</li><li>Most security problems come from weak passwords and forgotten access, not from complex attacks. Strong, unique passwords and removing access for people who no longer work with you make the biggest difference.</li><li>When your website is handed over, get the list of access, the security certificate, the payment method and the backup plan in writing, and write in the Scope who is responsible for the website's security maintenance.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">Where customer data is kept on your website</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Where customer data is kept on your website</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -119,7 +119,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Passwords and access: the first line of defence</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Passwords and access: the first line of defence</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -149,7 +149,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">The security certificate and a <a href=\"https://letsencrypt.org/\" target=\"_blank\" rel=\"noreferrer noopener\">secure</a> connection</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The security certificate and a <a href=\"https://letsencrypt.org/\" target=\"_blank\" rel=\"noreferrer noopener\">secure</a> connection</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -190,7 +190,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Secure payment: the route your customer's money takes</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Secure payment: the route your customer's money takes</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -222,7 +222,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Backups and staying up to date: when something goes wrong</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Backups and staying up to date: when something goes wrong</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -250,7 +250,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -356,7 +356,7 @@
    "datePublished": "2026-12-09",
    "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place.",
    "headline": "How does customer data stay safe on your website?",
-   "image": "https://dadmor.com/covers/cover-site-security-customer-data.jpg",
+   "image": "https://dadmor.com/covers/cover-site-security-customer-data.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/site-security-customer-data/",
    "publisher": {
@@ -439,7 +439,7 @@
  "lang": "en",
  "og": {
   "description": "Your customer trusts your website with their name, phone number and address, and expects it to be a safe place.",
-  "image": "https://dadmor.com/covers/cover-site-security-customer-data.jpg",
+  "image": "https://dadmor.com/covers/cover-site-security-customer-data.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

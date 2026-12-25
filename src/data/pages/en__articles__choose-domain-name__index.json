@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What qualities a good domain name has</a></li><li><a href=\"#sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</a></li><li><a href=\"#sec-3\">Five common mistakes in choosing a domain name</a></li><li><a href=\"#sec-4\">How to choose a domain extension</a></li><li><a href=\"#sec-5\">Before registering a domain, check these four things</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What qualities a good domain name has</a></li><li><a href=\"#sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</a></li><li><a href=\"#sec-3\">Five common mistakes in choosing a domain name</a></li><li><a href=\"#sec-4\">How to choose a domain extension</a></li><li><a href=\"#sec-5\">Before registering a domain, check these four things</a></li><li><a href=\"#sec-6\">Conclusion</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>A good domain name is short, simple, and easy to say. Someone who hears the name should be able to write it correctly without asking again.</li><li>The best name is usually your shop or brand name itself, because the customer already knows it and does not need to remember two different names.</li><li>Before registering, be sure to check that the domain is available, that it can also be used on social media, and that it will not be confused with another brand's name.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>A good domain name is short, simple, and easy to say. Someone who hears the name should be able to write it correctly without asking again.</li><li>The best name is usually your shop or brand name itself, because the customer already knows it and does not need to remember two different names.</li><li>Before registering, be sure to check that the domain is available, that it can also be used on social media, and that it will not be confused with another brand's name.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -90,7 +90,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What qualities a good domain name has</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What qualities a good domain name has</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -120,7 +120,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Is a shop name different from a domain name? When is it better for them to be the same</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -153,7 +153,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Five common mistakes in choosing a domain name</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Five common mistakes in choosing a domain name</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -192,7 +192,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">How to choose a domain extension</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to choose a domain extension</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -221,7 +221,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">Before registering a domain, check these four things</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Before registering a domain, check these four things</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -247,7 +247,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Conclusion</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -353,7 +353,7 @@
    "datePublished": "2026-12-09",
    "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years.",
    "headline": "How should I choose a domain name?",
-   "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
+   "image": "https://dadmor.com/covers/cover-choose-domain-name.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/choose-domain-name/",
    "publisher": {
@@ -436,7 +436,7 @@
  "lang": "en",
  "og": {
   "description": "A domain name is the first thing a customer sees of your shop, and it stays with you for years.",
-  "image": "https://dadmor.com/covers/cover-choose-domain-name.jpg",
+  "image": "https://dadmor.com/covers/cover-choose-domain-name.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

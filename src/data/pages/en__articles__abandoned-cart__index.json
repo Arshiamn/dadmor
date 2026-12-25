@@ -15,7 +15,7 @@
     "title": "How do I win back abandoned carts?",
     "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
     "url": "https://dadmor.com/en/articles/abandoned-cart/",
-    "image": "https://dadmor.com/covers/cover-cart.jpg",
+    "image": "https://dadmor.com/covers/cover-cart.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How do I win back abandoned carts?",
-      "image": "https://dadmor.com/covers/cover-cart.jpg",
+      "image": "https://dadmor.com/covers/cover-cart.webp",
       "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
       "author": {
         "@type": "Organization",
@@ -164,7 +164,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">Why do customers abandon the cart?</a></li><li><a href=\"#sec-2\">Make the cart comfortable first: a simple checkout</a></li><li><a href=\"#sec-3\">A reminder that is right and on time</a></li><li><a href=\"#sec-4\">Trust: what holds the customer at the last moment</a></li><li><a href=\"#sec-5\">Guest checkout and payment options</a></li><li><a href=\"#sec-6\">In short: where to start</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why do customers abandon the cart?</a></li><li><a href=\"#sec-2\">Make the cart comfortable first: a simple checkout</a></li><li><a href=\"#sec-3\">A reminder that is right and on time</a></li><li><a href=\"#sec-4\">Trust: what holds the customer at the last moment</a></li><li><a href=\"#sec-5\">Guest checkout and payment options</a></li><li><a href=\"#sec-6\">In short: where to start</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -176,7 +176,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An abandoned cart means the customer came within one step of buying; the problem is usually the checkout, the delivery cost or a lack of trust, not the product itself.</li><li>The simplest win is simplifying the checkout: a short form, guest checkout, and a delivery cost that is clear from the start.</li><li>A good reminder is timely and respectful; neither pressure nor careless discounting.</li><li>Trust can be built at the last moment: a trust symbol, familiar payment methods and a clear returns policy.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>An abandoned cart means the customer came within one step of buying; the problem is usually the checkout, the delivery cost or a lack of trust, not the product itself.</li><li>The simplest win is simplifying the checkout: a short form, guest checkout, and a delivery cost that is clear from the start.</li><li>A good reminder is timely and respectful; neither pressure nor careless discounting.</li><li>Trust can be built at the last moment: a trust symbol, familiar payment methods and a clear returns policy.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -202,7 +202,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">Why do customers abandon the cart?</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why do customers abandon the cart?</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -237,7 +237,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">Make the cart comfortable first: a simple checkout</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Make the cart comfortable first: a simple checkout</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -265,7 +265,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">A reminder that is right and on time</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">A reminder that is right and on time</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -289,7 +289,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Trust: what holds the customer at the last moment</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Trust: what holds the customer at the last moment</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -317,7 +317,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Guest checkout and payment options</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Guest checkout and payment options</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -341,7 +341,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">In short: where to start</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">In short: where to start</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -369,7 +369,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Win the abandoned carts back"
         },
         {
@@ -402,7 +402,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -424,7 +424,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {
