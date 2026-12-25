@@ -69,7 +69,7 @@ export default function Estimator({ lang }: { lang: Lang }) {
   }
   useEffect(() => {
     const q = new URLSearchParams(window.location.search)
-    const raw = q.get('service')
+    const raw = q.get('service') ?? (window.location.hash.startsWith('#service-') ? window.location.hash.slice(9) : null)
     const svcKey = raw ? SERVICE_ALIASES[raw] ?? raw : null
     if (svcKey && E.services[svcKey]) setSt({ ...EMPTY, service: svcKey })
     // eslint-disable-next-line react-hooks/exhaustive-deps

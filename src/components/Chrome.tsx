@@ -807,7 +807,7 @@ export function Footer({ lang }: { lang: Lang }) {
           <nav className="footer-link-columns" aria-label={lang === 'fa' ? 'پیوندهای سایت' : 'Site links'}>
             {footerColumns.map((col, index) => (
               <section className={`footer-link-group footer-link-group-${index + 1}`} key={col.heading}>
-                <h2 className="footer-group-title">{col.heading}</h2>
+                <p className="footer-group-title">{col.heading}</p>
                 <ul>
                   {col.links.map((link) => (
                     <li key={link.href}>

@@ -172,7 +172,8 @@ function headFor(page, route) {
   const jsonld = structuredData(page, route)
     .map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`)
     .join('\n    ')
-  return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld }
+  const keywords = esc([String(page.title||'').replace(/\s*\|\s*dadmor\s*$/i,''), 'dadmor', 'دادمور'].join(', '))
+  return { lang, dir, title, desc, canon, hreflang, og, twitter, jsonld, keywords }
 }
 
 let count = 0
@@ -229,6 +230,7 @@ for (const p of pages) {
     .replace(/\s*<meta property="og:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta name="twitter:[^"]*"[^>]*>/g, '')
     .replace(/\s*<meta name="robots"[^>]*>/g, '')
+    .replace(/\s*<meta name="keywords"[^>]*>/g, '')
     .replace(/\s*<meta http-equiv="refresh"[^>]*>/g, '')
     .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
     .replace(/\s*<link rel="modulepreload"[^>]*>/g, '')
@@ -240,7 +242,7 @@ for (const p of pages) {
   const preloads = preloadsFor(route, jsonFile, Boolean(p.cms))
   if (route === '/404.html') {
     // The 404 page gets no canonical and no social tags, just noindex.
-    out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n    ${preloads}\n  </head>`)
+    out = out.replace('</head>', `    <meta name="robots" content="noindex" />\n    <meta name="keywords" content="${head.keywords}" />\n    ${preloads}\n  </head>`)
   } else {
     // Pages flagged "noindex" in their data keep their canonical/social
     // tags but tell crawlers to stay out.
@@ -254,7 +256,7 @@ for (const p of pages) {
       : ''
     out = out.replace(
       '</head>',
-      `${robots}${refresh}    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
+      `${robots}${refresh}    <meta name="keywords" content="${head.keywords}" />\n    <link rel="canonical" href="${head.canon}" />\n    ${head.hreflang}\n    ${head.og}\n    ${head.twitter}\n    ${head.jsonld}\n    ${preloads}\n  </head>`,
     )
   }
   out = out.replace('<div id="root"></div>', `<div id="root">${html}</div>`)

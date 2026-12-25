@@ -106,7 +106,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "نام"
         },
         {
@@ -121,7 +121,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "چطور کار می کنیم"
         },
         {
@@ -142,7 +142,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "چرا دادمور را راه انداختیم"
         },
         {
