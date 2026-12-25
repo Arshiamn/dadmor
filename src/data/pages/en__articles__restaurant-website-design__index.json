@@ -1,0 +1,593 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>25 December 2026</span><span aria-hidden=\"true\">·</span><span>13 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-restaurant-website-design-card.webp\" alt=\"Article cover: a clay serving cloche on a cream table beside a blank menu card and a small cafe chair\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Three levels of a restaurant website and the guest each level serves</a></li><li><a href=\"#sec-2\">The menu must be text, not a photo of a paper menu</a></li><li><a href=\"#sec-3\">What online ordering needs before it works</a></li><li><a href=\"#sec-4\">Where table reservation helps and where it creates trouble</a></li><li><a href=\"#sec-5\">How nearby guests find you</a></li><li><a href=\"#sec-6\">What to prepare before you order</a></li><li><a href=\"#sec-7\">Mistakes that make a restaurant website useless</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Eat in guests and a menu problem mean level one. Repeat takeaway and regulars to keep direct mean level two with clear zone, payment and kitchen path. A dining room problem means level three with real capacity rules. Do not buy what daily work does not yet need. The right level is the one staff use at the busiest hour while guests finish their task with no extra call. Start there, and when the sign of the next level appears, add that part to the scope.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Not every restaurant needs online ordering from day one. If guests mainly want the menu, prices, opening hours and address, a current text based digital menu is enough. Online ordering pays off when takeaway orders repeat and you want customer details, payment and the order path in your own hands, not only inside a marketplace app. Table reservation is a separate level and only makes sense for a restaurant or cafe with a dining room. Choose the level first, then write the scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Three levels of a restaurant website and the guest each level serves</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Choose from guest behaviour. Price questions on Instagram mean a menu problem. Repeat marketplace orders mean a direct ordering problem. A full room and busy reservation phone mean a reservation problem."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level one: digital menu and profile pages</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level one fits eat in guests, working phone orders, or a first move away from photo menus. Pages: home, full menu with prices, hours, address with directions, phone, and real photos. A QR menu opens the same page."
+    },
+    {
+     "t": "p",
+     "html": "Do not buy a basket, gateway, kitchen panel or loyalty club yet. You do need menu editing in your own hands: prices, sold out dishes, dish of the day and hours must not wait for a designer."
+    },
+    {
+     "t": "p",
+     "html": "The sign to move to level two is repeat takeaway orders and regular guests who come back. Another sign is a busy phone at peak hours and phone order errors, such as a misheard address or a missed extra. Until you see those signs in daily work, a good digital menu beats a half working shop."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level two: online ordering and direct payment</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level two fits real takeaway and delivery sales. The guest picks food and extras, sets address and zone, pays online or by another clear method, and the order reaches the kitchen with a visible status. Customer details stay with you."
+    },
+    {
+     "t": "p",
+     "html": "Level two is a workflow, not a few more pages: orderable menu, basket, zone and fee rules, payment, kitchen or till arrival, status messages, and cancellation or delay answers. The scope must name the order owner and the missed order alert."
+    },
+    {
+     "t": "p",
+     "html": "Do not buy a separate app, complex loyalty club or full accounting links yet. Make direct ordering healthy first. Later features need repeat direct orders and a new question, such as regulars returning or reports matching the till."
+    },
+    {
+     "t": "p",
+     "html": "To explore this path for your own site, our service page on <a href=\"/en/services/website-building/online-shop/\">direct ordering and payment on your own website</a> explains the online shop scope separately."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Level three: table reservation and ordering at the table</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level three is for a dining room. Reservation manages date, time, party size and real capacity. Table ordering sends a QR order for that table to bar or kitchen. One is a capacity problem, the other a speed and error problem. You may need only one."
+    },
+    {
+     "t": "p",
+     "html": "Do not buy a reservation form without capacity rules: free tables per slot, hold time, large groups and cancellation. Without them, the room overfills and staff return to the phone."
+    },
+    {
+     "t": "p",
+     "html": "The sign is guests planning ahead, lost sales with no free table, or reservation calls eating till time. For a small cafe with passing guests, reservation may only create trouble."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The menu must be text, not a photo of a paper menu</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A paper menu photo forces zooming on a phone, needs a new photo for every price change, and hides dish names and prices from search engines and smart assistants. A text menu gives each dish a name, category, description, price and stock status. Photos sit beside text."
+    },
+    {
+     "t": "p",
+     "html": "MyOTgo, a ready made service vendor, says menu text and hours sit in the page itself. Arrcotech, a design competitor, defines the menu with photos, prices and ingredient notes. Both are in the sources with date and scope. Shared point: a menu is data, not a picture."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>How prices and stock stay current</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Ask who edits the menu and how long it takes. The owner or shift manager should do it from phone or computer, with no code change. One menu source should feed the site, QR menu and ordering page."
+    },
+    {
+     "t": "p",
+     "html": "Stock is part of trust. A sold out dish that can still be ordered creates returned orders and apology calls. At level one, switching the dish off in the menu is enough. At level two, the same switch must also block adding it to the basket."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Allergens and dish descriptions</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Keep descriptions short and true: main ingredients, heat, vegetarian status and size when it matters. Mark allergens such as milk, egg, nuts, gluten and soy for each dish. This stops guessing, but does not replace asking an allergic guest."
+    },
+    {
+     "t": "p",
+     "html": "MyOTgo writes that allergen names and reservation labels on its Persian site still appear in English. That is one service limit. Before choosing, open the real Persian page on your phone and check menu, allergens, reservation and payment as a guest."
+    },
+    {
+     "t": "p",
+     "html": "Food photos should be real and sized with care. Show your own real photos for main and best selling dishes and keep the rest as clear text. Heavy photos slow the page on mobile data, and stock photos break trust when the dish that arrives looks nothing like the picture."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What online ordering needs before it works</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Online ordering works when kitchen, till and courier treat it as a real channel. Write the path first: who sees and confirms the order, when food is ready, how the courier hears, and what the guest is told."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Delivery zone and delivery fee</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Define the zone with neighbourhood names and clear borders. Before paying, guests must know if the address is inside, the delivery fee and any minimum order. Outside addresses need a clear answer: pickup, phone, or no order."
+    },
+    {
+     "t": "p",
+     "html": "Own courier or delivery service? Settlement, delivery time and delay ownership must be clear either way. Do not promise a preparation time the kitchen cannot keep at peak hours."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>How the order reaches the kitchen and till</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Orders must land where staff see and hear them: kitchen display, receipt printer or till panel, with a sound alert, order number, extras and allergy note. Table orders need the table number."
+    },
+    {
+     "t": "p",
+     "html": "Do not force till and accounting links from day one unless reports are a daily problem. First put site, phone and in person orders in one clear queue. Later, name the current software and the data that must move."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Online payment beside phone ordering</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Online payment firms up orders, but a gateway has contract, fees and settlement timing and should sit in the business name. MyOTgo writes that its Iran version has no online payment and guests pay cash on delivery. Know this before starting."
+    },
+    {
+     "t": "p",
+     "html": "Keep phone ordering. Regulars like calling, and some orders need explanation. Show the number on menu and ordering pages and put phone orders in the same kitchen queue."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Where table reservation helps and where it creates trouble</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Reservation suits formal restaurants, large cafes, events and groups. Real capacity must live in the system: table count and sizes, time slots and hold rules."
+    },
+    {
+     "t": "p",
+     "html": "For a small cafe or passing trade, reservation may not add sales. An empty reserved table turns away walk in guests. Fix cancellation and confirmation rules before buying a form."
+    },
+    {
+     "t": "p",
+     "html": "Table ordering is not reservation. Without table numbers and separate bar and kitchen views, it is a new error channel. Payment place must also be clear."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How nearby guests find you</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Nearby guests search by cuisine and neighbourhood, check hours, address and menu, then call or order. Menu and branch pages need neighbourhood, cuisine, hours and address in clear text. See <a href=\"/en/articles/local-seo/\">local SEO</a> and <a href=\"/en/articles/google-maps-business-listing/\">listing your business on maps</a>."
+    },
+    {
+     "t": "p",
+     "html": "Google official restaurant guidance puts core details, address, contact, opening and special hours, separate service hours, and menu management with dishes, descriptions and prices together. Site, map and social pages must not disagree."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Hours, address and directions, the same everywhere</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Use one name, address and phone form everywhere. Site, map, Instagram and door hours should match. Kitchen and delivery hours that differ need their own clear lines."
+    },
+    {
+     "t": "p",
+     "html": "Give each branch its own page when menu, hours or zone differ. With one branch, put neighbourhood and exact address on home and menu pages. Do not build empty pages for other neighbourhoods."
+    },
+    {
+     "t": "p",
+     "html": "Our <a href=\"/en/work/restaurant-cafe/\">restaurant and cafe sample work</a> is sample work, not a real client and not the sales result of a named restaurant. Use it to judge menu layout and the order path, not to guess your own sales."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">What to prepare before you order</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Prepare: full menu with prices and allergens, real photos of main dishes, dining, kitchen and delivery hours, address and phone, zones and fees, reservation rules, current till software name, and the daily menu and order owner."
+    },
+    {
+     "t": "p",
+     "html": "Write the level in one sentence: level one text menu with no basket, or level two direct ordering with online payment and kitchen printer, no reservation. If torn, the <a href=\"/en/tools/estimator/\">estimator tool and needs assessment sheet</a> orders the choices."
+    },
+    {
+     "t": "p",
+     "html": "Ask in writing: whose name is the domain in, can we edit the menu, where do orders land, is online payment active, how is the zone defined, how does customer data come out, and what happens to menu and data after the contract?"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Mistakes that make a restaurant website useless</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Buying all three levels at once, stale photo menus, hidden delivery fees, orders with no kitchen alert, reservation with no capacity, mismatched hours, stock photos, removing the phone, and buying an app before direct ordering works all make the site useless. Features were bought, workflow was not written."
+    },
+    {
+     "t": "p",
+     "html": "Comparing only starting price is also a mistake. Ready made services, custom design and simple menus are different scopes. Write the level first, then compare proposals against it."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>MyOTgo, ready made service vendor, read 25 December 2026. Scope: ordering and reservation levels, cash on delivery and no online payment in the Iran version, menu text in page, English reservation and allergen labels. Its free and comparison price claims are not repeated. https://myotgo.ir/free-restaurant-website/</li><li>Arrcotech, design competitor, read 25 December 2026. Scope: order chain to kitchen and courier, delivery zone, till, reservation and local visibility. Its market prices are not repeated. https://arrcotech.ir/blog/restaurant-website-online-ordering</li><li>Google official restaurant Business Profile guidance, read 25 December 2026. Scope: core details, opening, special and separate service hours, menu management and menu link. https://support.google.com/business/answer/14189260</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Online shop website design",
+       "href": "/en/services/website-building/online-shop/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is exactly that: a complete profile, the same details everywhere, local pages, and customer reviews.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps and Iranian maps, which details build trust, and what role your website plays in all of this.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/start-online-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-start-online-shop-card.webp\" alt=\"Article cover: a small shop with a striped awning, a phone showing a shop page, a shopping bag\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">I want to start an online shop. Where do I begin?</h3><span class=\"art-card-excerpt\">You have decided to sell online, but you do not know where to start. This article gives the steps to launching an online shop in the right order: from the product and the domain to the payment gateway, the trust symbol and the first order.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>9 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is a digital menu enough, or do I need a full website?</h3><p>If guests mostly eat in or phone orders still work, a text digital menu and profile pages are enough. A full site with online ordering becomes necessary when takeaway orders repeat, the phone creates errors at peak hours, and you want customer details and payment in your own hands. Look for the sign in daily work, not in a feature list.</p></div><div class=\"art-faq-item\"><h3>How does online ordering reach the kitchen without a marketplace?</h3><p>The order is placed on your site and must appear on a kitchen display, receipt printer or till panel with a clear alert. Write into the scope who confirms the order, how ready status reaches the guest, and what the next alert is if nobody sees it. A basket alone is not online ordering.</p></div><div class=\"art-faq-item\"><h3>Can I change menu prices myself?</h3><p>You must be able to. Changing prices, switching off sold out dishes and adding the dish of the day are daily restaurant work and must not wait for a designer. Before you start, change one price yourself in a real sample and check that the site menu, QR menu and ordering page all show the same change.</p></div><div class=\"art-faq-item\"><h3>Is table reservation worth it for a small cafe?</h3><p>Usually not, if tables are few and guests mostly pass by. Online reservation pays off when guests plan ahead, the room fills at set hours, and capacity and cancellation rules are clear. For a small cafe, a clear menu and fast table or takeaway ordering is often the better choice.</p></div><div class=\"art-faq-item\"><h3>How many food photos do I need?</h3><p>You need your own real photos for main and best selling dishes. You do not need one for every dish. Menu text, descriptions and prices must be complete, with photos beside the text and not instead of it. Heavy stock photos slow the page and reduce guest trust.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/restaurant-website-design/",
+ "description": "Restaurant website design in three levels: digital menu, online ordering, table reservation. See which level fits your cafe and what each scope includes.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/restaurant-website-design/",
+  "fa": "https://dadmor.com/articles/restaurant-website-design/",
+  "x-default": "https://dadmor.com/articles/restaurant-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?",
+   "image": "https://dadmor.com/covers/cover-restaurant-website-design.webp",
+   "description": "Restaurant website design in three levels: digital menu, online ordering, table reservation. See which level fits your cafe and what each scope includes.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/restaurant-website-design/",
+   "citation": [
+    "https://myotgo.ir/free-restaurant-website/",
+    "https://arrcotech.ir/blog/restaurant-website-online-ordering",
+    "https://support.google.com/business/answer/14189260"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a digital menu enough, or do I need a full website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If guests mostly eat in or phone orders still work, a text digital menu and profile pages are enough. A full site with online ordering becomes necessary when takeaway orders repeat, the phone creates errors at peak hours, and you want customer details and payment in your own hands. Look for the sign in daily work, not in a feature list."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does online ordering reach the kitchen without a marketplace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The order is placed on your site and must appear on a kitchen display, receipt printer or till panel with a clear alert. Write into the scope who confirms the order, how ready status reaches the guest, and what the next alert is if nobody sees it. A basket alone is not online ordering."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change menu prices myself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You must be able to. Changing prices, switching off sold out dishes and adding the dish of the day are daily restaurant work and must not wait for a designer. Before you start, change one price yourself in a real sample and check that the site menu, QR menu and ordering page all show the same change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is table reservation worth it for a small cafe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not, if tables are few and guests mostly pass by. Online reservation pays off when guests plan ahead, the room fills at set hours, and capacity and cancellation rules are clear. For a small cafe, a clear menu and fast table or takeaway ordering is often the better choice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many food photos do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You need your own real photos for main and best selling dishes. You do not need one for every dish. Menu text, descriptions and prices must be complete, with photos beside the text and not instead of it. Heavy stock photos slow the page and reduce guest trust."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?",
+     "item": "https://dadmor.com/en/articles/restaurant-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Restaurant website design in three levels: digital menu, online ordering, table reservation. See which level fits your cafe and what each scope includes.",
+  "image": "https://dadmor.com/covers/cover-restaurant-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/restaurant-website-design/"
+ },
+ "path": "en/articles/restaurant-website-design/index.html",
+ "title": "Restaurant Website Design: Is a Digital Menu Enough or Do You Need Online Ordering?"
+}
