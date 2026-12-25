@@ -368,7 +368,7 @@
         },
         {
           "t": "p",
-          "html": "If you want to clarify the Scope for your company first and then get a clear proposal, start with the estimator."
+          "html": "If you want to clarify the Scope for your company first and then get a clear proposal, start with the estimator. See how dadmor handles <a href=\"/en/services/website-building/corporate/\">corporate website design</a> before you decide."
         },
         {
           "t": "group",
@@ -431,7 +431,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/corporate-website-design/",
-  "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+  "description": "Corporate website design with a page per service, real work and a short request form. Clarify cost and Scope, then message dadmor to start.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/corporate-website-design/",
@@ -444,7 +444,7 @@
       "@type": "Article",
       "headline": "Corporate website design: pages, cost and Scope",
       "image": "https://dadmor.com/covers/cover-corporate-website-design.webp",
-      "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+      "description": "Corporate website design with a page per service, real work and a short request form. Clarify cost and Scope, then message dadmor to start.",
       "author": {
         "@type": "Organization",
         "name": "dadmor",
@@ -540,7 +540,7 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Corporate website design starts with a page per service, real work samples and a short request form. Cost follows Scope and content, not page count.",
+    "description": "Corporate website design with a page per service, real work and a short request form. Clarify cost and Scope, then message dadmor to start.",
     "image": "https://dadmor.com/covers/cover-corporate-website-design.webp",
     "image:height": "630",
     "image:width": "1200",

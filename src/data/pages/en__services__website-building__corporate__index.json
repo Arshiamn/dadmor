@@ -2,7 +2,7 @@
   "path": "en/services/website-building/corporate/index.html",
   "lang": "en",
   "title": "Corporate website design: services and contact | dadmor",
-  "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+  "description": "Corporate website design with a page per service, real work and a contact form. Written scope and fixed price. Message dadmor to start your project.",
   "canonical": "https://dadmor.com/en/services/website-building/corporate/",
   "hreflang": {
     "fa": "https://dadmor.com/services/website-building/corporate/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Corporate website design: services and contact | dadmor",
-    "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+    "description": "Corporate website design with a page per service, real work and a contact form. Written scope and fixed price. Message dadmor to start your project.",
     "url": "https://dadmor.com/en/services/website-building/corporate/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -27,7 +27,7 @@
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "Corporate website design",
-        "description": "Corporate website design for companies and service businesses: clear introduction, a page per service, real work and a contact form, with a written scope and fixed price.",
+        "description": "Corporate website design with a page per service, real work and a contact form. Written scope and fixed price. Message dadmor to start your project.",
         "provider": {
           "@type": "Organization",
           "name": "dadmor",

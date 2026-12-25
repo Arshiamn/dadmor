@@ -1,8 +1,8 @@
 {
   "path": "en/contact/index.html",
   "lang": "en",
-  "title": "Order a website, contact dadmor | dadmor",
-  "description": "A short form, email, WhatsApp, Telegram or Instagram. Before any price, we have a scoping conversation.",
+  "title": "Website design order and contact | dadmor",
+  "description": "Order an ecommerce or corporate website from dadmor. We clarify the written scope first, then give a fixed price. Message us to start your project.",
   "canonical": "https://dadmor.com/en/contact/",
   "hreflang": {
     "fa": "https://dadmor.com/contact/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Order a website, contact dadmor | dadmor",
-    "description": "A short form, email, WhatsApp, Telegram or Instagram. Before any price, we have a scoping conversation.",
+    "title": "Website design order and contact | dadmor",
+    "description": "Order an ecommerce or corporate website from dadmor. We clarify the written scope first, then give a fixed price. Message us to start your project.",
     "url": "https://dadmor.com/en/contact/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "Contact: describe your project in a few lines",
-      "description": "A short form, email, WhatsApp, Telegram or Instagram. Before any price, we have a scoping conversation.",
+      "description": "Order an ecommerce or corporate website from dadmor. We clarify the written scope first, then give a fixed price. Message us to start your project.",
       "url": "https://dadmor.com/en/contact/",
       "inLanguage": "en",
       "author": {
