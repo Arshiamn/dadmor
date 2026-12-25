@@ -40,16 +40,20 @@
     </script>
     <!-- Analytics preconnects (SEO batch 2026-12-08): warm the three
          third-party origins so their scripts do not pay DNS+TLS late. -->
-    <link rel="preconnect" href="https://www.googletagmanager.com" />
-    <link rel="preconnect" href="https://www.clarity.ms" />
-    <link rel="preconnect" href="https://static.cloudflareinsights.com" />
-    <!-- Google Analytics 4 (dadmor.com, G-9K1157VH8S) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9K1157VH8S"></script>
+    <!-- GA4 deferred to window load (2026-12-25 LCP fix): the async
+         gtag script competed with fonts/CSS for bandwidth on mobile.
+         dataLayer queue is set up now so early events still record. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-9K1157VH8S');
+      window.addEventListener('load', function () {
+        var t = document.createElement('script');
+        t.async = true;
+        t.src = 'https://www.googletagmanager.com/gtag/js?id=G-9K1157VH8S';
+        document.head.appendChild(t);
+      });
     </script>
     <!-- Microsoft Clarity (dadmor.com, znovkmpg1d) + Cloudflare Web
          Analytics, DEFERRED (speed item 4): both loaders run only
