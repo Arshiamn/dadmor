@@ -113,7 +113,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "3. The tools"
         },
         {
@@ -128,7 +128,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "4. Cookies and trackers"
         },
         {
@@ -151,7 +151,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "5. Questions about privacy"
         },
         {

@@ -52,7 +52,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What a redesign means and how it differs from a repair</a></li><li><a href=\"#sec-2\">First sign: customers cannot buy comfortably on mobile</a></li><li><a href=\"#sec-3\">Second sign: finding the product and price is hard</a></li><li><a href=\"#sec-4\">Third sign: you cannot update the website yourself</a></li><li><a href=\"#sec-5\">What to keep before a redesign</a></li><li><a href=\"#sec-6\">Summary: how to tell the time for a redesign has come</a></li></ol></nav>",
+     "html": "<nav class=\"art-toc\" aria-label=\"Article sections\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What a redesign means and how it differs from a repair</a></li><li><a href=\"#sec-2\">First sign: customers cannot buy comfortably on mobile</a></li><li><a href=\"#sec-3\">Second sign: finding the product and price is hard</a></li><li><a href=\"#sec-4\">Third sign: you cannot update the website yourself</a></li><li><a href=\"#sec-5\">What to keep before a redesign</a></li><li><a href=\"#sec-6\">Summary: how to tell the time for a redesign has come</a></li></ol></nav>",
      "t": "raw",
      "tag": "div"
     }
@@ -64,7 +64,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>An old look on its own is not a reason for a redesign. The real reason is when the customer gets stuck in the buying journey or you cannot manage the website yourself.</li><li>Some problems are solved with one specific repair, and a full redesign is extra expense for them. First find the problem precisely, then choose the size of the work.</li><li>In a redesign, keep the domain, the good content and the addresses of important pages so previous customers and the links you have are not lost.</li></ol></aside>",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>An old look on its own is not a reason for a redesign. The real reason is when the customer gets stuck in the buying journey or you cannot manage the website yourself.</li><li>Some problems are solved with one specific repair, and a full redesign is extra expense for them. First find the problem precisely, then choose the size of the work.</li><li>In a redesign, keep the domain, the good content and the addresses of important pages so previous customers and the links you have are not lost.</li></ol></aside>",
      "t": "raw",
      "tag": "div"
     }
@@ -94,7 +94,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-1\">What a redesign means and how it differs from a repair</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What a redesign means and how it differs from a repair</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -118,7 +118,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-2\">First sign: <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a> cannot buy comfortably on mobile</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">First sign: <a href=\"https://www.nngroup.com/\" target=\"_blank\" rel=\"noreferrer noopener\">customers</a> cannot buy comfortably on mobile</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -142,7 +142,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-3\">Second sign: finding the product and price is hard</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Second sign: finding the product and price is hard</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -178,7 +178,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-4\">Third sign: you cannot update the website yourself</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Third sign: you cannot update the website yourself</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -202,7 +202,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-5\">What to keep before a redesign</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What to keep before a redesign</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -233,7 +233,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<h2 class=\"art-h2\" id=\"sec-6\">Summary: how to tell the time for a redesign has come</h2>",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Summary: how to tell the time for a redesign has come</h3>",
      "t": "raw",
      "tag": "div"
     },
@@ -343,7 +343,7 @@
    "datePublished": "2026-12-09",
    "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign.",
    "headline": "When is a website redesign necessary?",
-   "image": "https://dadmor.com/covers/cover-website-redesign-signs.jpg",
+   "image": "https://dadmor.com/covers/cover-website-redesign-signs.webp",
    "inLanguage": "en-US",
    "mainEntityOfPage": "https://dadmor.com/en/articles/website-redesign-signs/",
    "publisher": {
@@ -426,7 +426,7 @@
  "lang": "en",
  "og": {
   "description": "You have a website but customers do not buy from it? This article covers the real signs you need a website redesign.",
-  "image": "https://dadmor.com/covers/cover-website-redesign-signs.jpg",
+  "image": "https://dadmor.com/covers/cover-website-redesign-signs.webp",
   "image:height": "630",
   "image:width": "1200",
   "locale": "en_US",

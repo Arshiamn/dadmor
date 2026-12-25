@@ -241,7 +241,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-3-fa\" data-faq-btn=\"None\">چقدر طول می کشد؟</button>"
                 },
                 {
@@ -272,7 +272,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-4-fa\" data-faq-btn=\"None\">اگر محتوای من آماده نباشد چه؟</button>"
                 },
                 {
@@ -303,7 +303,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-5-fa\" data-faq-btn=\"None\">بعد از تحویل چه اتفاقی می افتد؟</button>"
                 },
                 {
@@ -334,7 +334,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-6-fa\" data-faq-btn=\"None\">مالکیت سایت، کد، دامنه و محتوا با کیست؟</button>"
                 },
                 {
@@ -365,7 +365,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-7-fa\" data-faq-btn=\"None\">تست نفوذ دقیقاً چیست و چه چیزی نیست؟</button>"
                 },
                 {
@@ -396,7 +396,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-8-fa\" data-faq-btn=\"None\">آیا می توانید سئو را تضمین کنید؟</button>"
                 },
                 {
@@ -427,7 +427,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-9-fa\" data-faq-btn=\"None\">چطور شروع کنیم؟</button>"
                 },
                 {
@@ -459,7 +459,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-10-fa\" data-faq-btn=\"None\">اگر وسط کار نظرم عوض شد؟</button>"
                 },
                 {
@@ -490,7 +490,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-11-fa\" data-faq-btn=\"None\">آیا با تیم های دیگر هم کار می کنید؟</button>"
                 },
                 {
@@ -521,7 +521,7 @@
               "blocks": [
                 {
                   "t": "heading",
-                  "level": 2,
+                  "level": 3,"visual":2,
                   "html": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-12-fa\" data-faq-btn=\"None\">حریم خصوصی فرم و ابزارها چطور است؟</button>"
                 },
                 {

@@ -151,7 +151,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Process"
         },
         {
@@ -171,7 +171,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Work"
         },
         {
@@ -186,7 +186,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Corporate website price"
         },
         {
@@ -203,7 +203,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Start your project with a clear Brief"
         },
         {
@@ -217,7 +217,7 @@
             {
               "t": "cta",
               "text": "Estimate the scope for a corporate site",
-              "href": "/en/tools/estimator/?service=website-building",
+              "href": "/en/tools/estimator/#service-website-building",
               "class": "btn btn-primary"
             },
             {
@@ -236,7 +236,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Corporate website questions"
         },
         {

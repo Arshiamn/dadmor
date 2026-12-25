@@ -161,7 +161,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Work you can check"
         },
         {
@@ -170,31 +170,31 @@
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"https://ghazalalidoost.art\" target=\"_blank\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">Ghazal Alidoust's portfolio website</p> <a class=\"service-link\" href=\"/en/work/ghazalalidoost/\">See the Ghazal case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/ghazal-home-dark-en.webp\" type=\"image/webp\"><img src=\"/img/ghazal-home-dark-en.jpg\" alt=\"Ghazal Alidoust's website home page, dark mode, English\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"https://ghazalalidoost.art\" target=\"_blank\" rel=\"noopener\">ghazalalidoost.art</a></h3> <p class=\"work-label\">Ghazal Alidoust's portfolio website</p> <a class=\"service-link\" href=\"/en/work/ghazalalidoost/\">See the Ghazal case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/ghazal-home-dark-en.webp\" type=\"image/webp\"><img src=\"/img/ghazal-home-dark-en.webp\" alt=\"Ghazal Alidoust's website home page, dark mode, English\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/mahoor/\">Mahoor</a></h3> <p class=\"work-label\">Dadmor template · Booking and appointment system for salons and clinics</p> <a class=\"service-link\" href=\"/en/work/mahoor/\">See the Mahoor case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-home.webp\" type=\"image/webp\"><img src=\"/img/mahoor-home.jpg\" alt=\"Mahoor home page, a beauty salon booking system\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/mahoor/\">Mahoor</a></h3> <p class=\"work-label\">Dadmor template · Booking and appointment system for salons and clinics</p> <a class=\"service-link\" href=\"/en/work/mahoor/\">See the Mahoor case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/mahoor-home.webp\" type=\"image/webp\"><img src=\"/img/mahoor-home.webp\" alt=\"Mahoor home page, a beauty salon booking system\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/liana/\">Liana</a></h3> <p class=\"work-label\">Dadmor template · Online cosmetics and beauty store</p> <a class=\"service-link\" href=\"/en/work/liana/\">See the Liana case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-home.webp\" type=\"image/webp\"><img src=\"/img/liana-home.jpg\" alt=\"Liana home page, an online cosmetics store\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/liana/\">Liana</a></h3> <p class=\"work-label\">Dadmor template · Online cosmetics and beauty store</p> <a class=\"service-link\" href=\"/en/work/liana/\">See the Liana case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/liana-home.webp\" type=\"image/webp\"><img src=\"/img/liana-home.webp\" alt=\"Liana home page, an online cosmetics store\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/shokoufeh/\">Shokoufeh</a></h3> <p class=\"work-label\">Dadmor template · Flower boutique and weekly flower subscription</p> <a class=\"service-link\" href=\"/en/work/shokoufeh/\">See the Shokoufeh case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.jpg\" alt=\"Shokoufeh home page, a flower boutique in Tehran\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/shokoufeh/\">Shokoufeh</a></h3> <p class=\"work-label\">Dadmor template · Flower boutique and weekly flower subscription</p> <a class=\"service-link\" href=\"/en/work/shokoufeh/\">See the Shokoufeh case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/shokoufeh-home.webp\" type=\"image/webp\"><img src=\"/img/shokoufeh-home.webp\" alt=\"Shokoufeh home page, a flower boutique in Tehran\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
         {
           "t": "raw",
-          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/diba/\">Diba</a></h3> <p class=\"work-label\">Dadmor template · Bridal atelier and photo and film studio</p> <a class=\"service-link\" href=\"/en/work/diba/\">See the Diba case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.jpg\" alt=\"Diba home page, a full-screen film entry with the bride’s film\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
+          "html": "<article class=\"work-item work-item-featured work-item-media\"> <div class=\"work-item-text\"> <h3><a href=\"/en/work/diba/\">Diba</a></h3> <p class=\"work-label\">Dadmor template · Bridal atelier and photo and film studio</p> <a class=\"service-link\" href=\"/en/work/diba/\">See the Diba case</a> </div> <figure class=\"work-item-shot\"><picture><source srcset=\"/img/diba-home.webp\" type=\"image/webp\"><img src=\"/img/diba-home.webp\" alt=\"Diba home page, a full-screen film entry with the bride’s film\" loading=\"lazy\" width=\"1280\" height=\"800\"></picture></figure> </article>",
           "class": "work-item work-item-featured",
           "tag": "article"
         },
@@ -215,7 +215,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Two free tools that run in your own browser"
         },
         {
@@ -255,7 +255,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Questions asked before starting"
         },
         {
@@ -311,7 +311,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Describe your project in a few lines"
         },
         {

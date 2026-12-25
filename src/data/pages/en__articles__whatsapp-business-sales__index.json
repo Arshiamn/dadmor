@@ -15,7 +15,7 @@
     "title": "WhatsApp Business for a small shop | dadmor",
     "description": "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business.",
     "url": "https://dadmor.com/en/articles/whatsapp-business-sales/",
-    "image": "https://dadmor.com/covers/cover-whatsapp.jpg",
+    "image": "https://dadmor.com/covers/cover-whatsapp.webp",
     "image:width": "1200",
     "image:height": "630",
     "locale": "en_US",
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "WhatsApp Business for shops and small businesses: from catalogue to order",
-      "image": "https://dadmor.com/covers/cover-whatsapp.jpg",
+      "image": "https://dadmor.com/covers/cover-whatsapp.webp",
       "description": "A customer arrives on WhatsApp, orders and leaves; or stays? The catalogue, greeting message, labels and order taking in WhatsApp Business.",
       "author": {
         "@type": "Organization",
@@ -166,7 +166,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an order parcel\" width=\"600\" height=\"400\"></figure>",
+          "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-whatsapp-card.webp\" alt=\"Article cover: a clay phone with the WhatsApp glyph on its screen, beside shopping bags and an\" width=\"600\" height=\"400\"></figure>",
           "class": "",
           "tag": "div"
         }
@@ -178,7 +178,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<nav class=\"art-toc\" aria-label=\"Article contents\"><h2>In this article</h2><ol><li><a href=\"#sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</a></li><li><a href=\"#sec-2\">The business profile: the first thing a customer sees</a></li><li><a href=\"#sec-3\">The catalogue: a shop window that is always open</a></li><li><a href=\"#sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</a></li><li><a href=\"#sec-5\">Labels: order in your orders, without an extra notebook</a></li><li><a href=\"#sec-6\">From chat to order: how to register an order and not lose it</a></li><li><a href=\"#sec-7\">WhatsApp alone is not enough: why you need a site</a></li><li><a href=\"#sec-8\">Common mistakes</a></li></ol></nav>",
+          "html": "<nav class=\"art-toc\" aria-label=\"Article contents\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</a></li><li><a href=\"#sec-2\">The business profile: the first thing a customer sees</a></li><li><a href=\"#sec-3\">The catalogue: a shop window that is always open</a></li><li><a href=\"#sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</a></li><li><a href=\"#sec-5\">Labels: order in your orders, without an extra notebook</a></li><li><a href=\"#sec-6\">From chat to order: how to register an order and not lose it</a></li><li><a href=\"#sec-7\">WhatsApp alone is not enough: why you need a site</a></li><li><a href=\"#sec-8\">Common mistakes</a></li></ol></nav>",
           "class": "",
           "tag": "div"
         }
@@ -190,7 +190,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<aside class=\"art-summary\"><h2>Summary</h2><ol><li>WhatsApp Business is free and adds a business profile, catalogue, automatic messages, quick replies and labels to the chat.</li><li>A catalogue with real photos and clear prices removes half of the repeated questions customers ask.</li><li>Labels are your order book; check the paid and follow-up chats every morning.</li><li>WhatsApp is the front door of the house, not the house itself; the final order belongs on your own site.</li></ol></aside>",
+          "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><ol><li>WhatsApp Business is free and adds a business profile, catalogue, automatic messages, quick replies and labels to the chat.</li><li>A catalogue with real photos and clear prices removes half of the repeated questions customers ask.</li><li>Labels are your order book; check the paid and follow-up chats every morning.</li><li>WhatsApp is the front door of the house, not the house itself; the final order belongs on your own site.</li></ol></aside>",
           "class": "",
           "tag": "div"
         }
@@ -216,7 +216,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What WhatsApp Business is, and how it differs from regular WhatsApp</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -242,7 +242,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-2\">The business profile: the first thing a customer sees</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The business profile: the first thing a customer sees</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -272,7 +272,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-3\">The catalogue: a shop window that is always open</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The catalogue: a shop window that is always open</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -302,7 +302,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Greeting and away messages: when you do not reply, the customer does not leave</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-5\">Labels: order in your orders, without an extra notebook</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Labels: order in your orders, without an extra notebook</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -366,7 +366,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-6\">From chat to order: how to register an order and not lose it</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">From chat to order: how to register an order and not lose it</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -394,7 +394,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-7\">WhatsApp alone is not enough: why you need a site</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">WhatsApp alone is not enough: why you need a site</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -424,7 +424,7 @@
       "blocks": [
         {
           "t": "raw",
-          "html": "<h2 class=\"art-h2\" id=\"sec-8\">Common mistakes</h2>",
+          "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Common mistakes</h3>",
           "class": "",
           "tag": "h2"
         },
@@ -442,7 +442,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "The next step"
         },
         {
@@ -475,7 +475,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "More articles"
         },
         {
@@ -497,7 +497,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "Frequently asked questions"
         },
         {

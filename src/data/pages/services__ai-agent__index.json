@@ -192,7 +192,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "برای چه کسی ساخته می شود"
         },
         {
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "کِی سراغش نروید"
         },
         {
@@ -232,7 +232,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "راه ما تا تحویل"
         },
         {
@@ -254,7 +254,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "چه تحویل می گیرید"
         },
         {
@@ -276,7 +276,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "عوامل موثر بر محدوده کار و زمان"
         },
         {
@@ -297,7 +297,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "باند تلاش یعنی چه"
         },
         {
@@ -319,7 +319,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "قیمت"
         },
         {
@@ -336,7 +336,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "محدودیت ها، از اول روشن"
         },
         {
@@ -358,7 +358,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "اول محدوده کار ایجنتتان را بسنجید"
         },
         {
@@ -372,7 +372,7 @@
             {
               "t": "cta",
               "text": "برآورد محدوده کار ایجنت هوشمند",
-              "href": "/tools/estimator/?service=ai-agent",
+              "href": "/tools/estimator/#service-ai-agent",
               "class": "btn btn-primary"
             },
             {
@@ -391,7 +391,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "نمونه کار زنده"
         },
         {
@@ -406,7 +406,7 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 2,
+          "level": 3,"visual":2,
           "html": "پرسش های همین خدمت"
         },
         {
