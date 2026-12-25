@@ -47,12 +47,12 @@ const SERVICE_ICON_MARKS = [
    added 2026-12-11 in the same colours the navbar already uses): each
    homepage service mark renders in its own colour; the small accent
    dot stays live green on all eight (CSS: [data-mark-accent]). */
-const SERVICE_ICON_COLORS = ['var(--icon-1)', 'var(--icon-2)', 'var(--icon-3)', 'var(--icon-4)', 'var(--icon-5)', 'var(--icon-6)', 'var(--icon-7)', 'var(--icon-8)']
+/* Colours live in tokens.css as .svc-icon-1..8 classes. */
 
 function withServiceIcon(html: string, index: number): string {
   const mark = SERVICE_ICON_MARKS[index]
   if (!mark) return html
-  const svg = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style=\"color:${SERVICE_ICON_COLORS[index]}\">${mark}</svg>`
+  const svg = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="svc-icon-${index + 1}">${mark}</svg>`
   return html.replace(/(<span class="row-icon"[^>]*>).*?(<\/span>)/s, `$1${svg}$2`)
 }
 
