@@ -1,0 +1,424 @@
+{
+  "path": "services/website-building/institute/index.html",
+  "lang": "fa",
+  "title": "طراحی سایت آموزشگاه با ثبت نام آنلاین دوره ها | dadmor",
+  "description": "طراحی سایت آموزشگاه با معرفی دوره ها، ثبت نام آنلاین و پرداخت شهریه. محدوده کار کتبی و قیمت ثابت بعد از Brief. برای شروع به دادمور پیام بدهید.",
+  "canonical": "https://dadmor.com/services/website-building/institute/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/institute/",
+    "en": "https://dadmor.com/en/services/website-building/institute/",
+    "x-default": "https://dadmor.com/services/website-building/institute/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "طراحی سایت آموزشگاه با ثبت نام آنلاین دوره ها | dadmor",
+    "description": "طراحی سایت آموزشگاه با معرفی دوره ها، ثبت نام آنلاین و پرداخت شهریه. محدوده کار کتبی و قیمت ثابت بعد از Brief. برای شروع به دادمور پیام بدهید.",
+    "url": "https://dadmor.com/services/website-building/institute/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "fa_IR",
+    "locale:alternate": "en_US"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "طراحی سایت آموزشگاه",
+        "description": "طراحی سایت آموزشگاه با معرفی دوره ها، ثبت نام آنلاین و پرداخت شهریه. محدوده کار کتبی و قیمت ثابت بعد از Brief. برای شروع به دادمور پیام بدهید.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/services/website-building/institute/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "قیمت طراحی سایت آموزشگاه چقدر است؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "عدد ثابت بدون دانستن تعداد دوره ها، امکان ثبت نام و پرداخت حدس است. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ثبت نام و پرداخت شهریه آنلاین هم دارد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. فرم ثبت نام و درگاه پرداخت جزو امکان هایی است که در محدوده کار می آید و تست می شود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "خودمان دوره و زمان کلاس را عوض می کنیم؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. پنل و مستند تحویل برای همین است و سه ماه پشتیبانی رایگان هم دارید."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "برای آموزشگاه زبان هم مناسب است؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله. سطح ها، تعیین سطح و صفحه جدا برای هر دوره همان ساختاری است که آموزشگاه زبان لازم دارد."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "رتبه اول گوگل را تضمین می کنید؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "خانه",
+            "item": "https://dadmor.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "خدمت ها",
+            "item": "https://dadmor.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "ساخت وب سایت",
+            "item": "https://dadmor.com/services/website-building/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "طراحی سایت آموزشگاه",
+            "item": "https://dadmor.com/services/website-building/institute/"
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"مسیر صفحه\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/services/\">خدمت ها</a></li><li><a href=\"/services/website-building/\">ساخت وب سایت</a></li><li aria-current=\"page\">طراحی سایت آموزشگاه</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>طراحی سایت آموزشگاه</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "برای آموزشگاه زبان و مرکز آموزشی: دوره ها، سطح ها و زمان کلاس روشن معرفی می شود و هنرجو خودش ثبت نام می کند و شهریه می پردازد، بدون رفت و برگشت پیام و تماس برای هر ثبت نام."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "مزیت ها"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "ثبت نام بدون تماس تلفنی: هنرجو دوره و سطح را می بیند، فرم را پر می کند و پرداخت را همان جا انجام می دهد.",
+            "اعتماد برای هنرجو و والد: صفحه جدا برای هر دوره، مدرس ها و قوانین ثبت نام و انصراف، تصمیم را ساده می کند.",
+            "پیدا شدن در جست و جو: هر دوره صفحه خودش را دارد تا کسی که نام دوره و شهر را جست و جو می کند به شما برسد."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "امکان ها"
+        },
+        {
+          "t": "p",
+          "html": "موارد نهایی در محدوده کار مکتوب روشن می شود تا وسط پروژه غافلگیری نباشد. برای جزئیات بیشتر، مقاله <a href=\"/articles/language-institute-website-design/\">طراحی سایت آموزشگاه زبان</a> را ببینید."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "صفحه جدا برای هر دوره و سطح، با سرفصل، مدت، زمان کلاس و شهریه روشن.",
+            "ثبت نام آنلاین با فرم و درگاه پرداخت شهریه و رسید برای هنرجو.",
+            "تعیین سطح آنلاین یا فرم درخواست تعیین سطح، تا هنرجو در سطح درست بنشیند.",
+            "معرفی مدرس ها و نتیجه هنرجوها برای ساختن اعتماد پیش از ثبت نام.",
+            "پنل ساده برای به روز کردن دوره ها، زمان کلاس ها و ظرفیت هر گروه."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "فرایند کار",
+          "visual": 2
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: هدف، مشتری، صفحه ها و امکان های لازم را با هم روشن می کنیم.",
+            "محدوده کار مکتوب: خروجی، زمان، قیمت ثابت و چیزهایی که جزو پروژه نیست کتبی می شود.",
+            "ساخت، تست و تحویل: سایت روی موبایل و دسکتاپ تست می شود و با مستند تحویل داده می شود. سه ماه پشتیبانی رایگان هم دارید."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "نمونه کار",
+          "visual": 2
+        },
+        {
+          "t": "p",
+          "html": "نمونه کارهای واقعی ما در صفحه <a href=\"/work/\">نمونه کار</a> منتشر است. اگر فروشگاه آنلاین می خواهید، صفحه <a href=\"/services/website-building/online-shop/\">طراحی سایت فروشگاهی</a> را ببینید."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "قیمت طراحی سایت آموزشگاه",
+          "visual": 2
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">برآورد اختصاصی</p><p class=\"price-card-note\">قیمت بعد از محدوده مکتوب اعلام می شود، نه با حدس. عدد نهایی به صفحه ها، امکان ها و محتوای آماده بستگی دارد. دامنه و حساب ها به نام خودتان است.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "پروژه تان را با یک Brief روشن شروع کنید"
+        },
+        {
+          "t": "p",
+          "html": "چند خط درباره کسب و کارتان بفرستید. اول محدوده کار را روشن می کنیم، بعد قیمت ثابت می دهیم."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "برآورد محدوده کار: طراحی سایت آموزشگاه",
+              "href": "/tools/estimator/#service-website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "تماس با دادمور",
+              "href": "/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "پرسش های طراحی سایت آموزشگاه",
+          "visual": 2
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "قیمت طراحی سایت آموزشگاه چقدر است؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "عدد ثابت بدون دانستن تعداد دوره ها، امکان ثبت نام و پرداخت حدس است. بعد از Brief و محدوده کار مکتوب، قیمت ثابت اعلام می شود."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "ثبت نام و پرداخت شهریه آنلاین هم دارد؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. فرم ثبت نام و درگاه پرداخت جزو امکان هایی است که در محدوده کار می آید و تست می شود."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "خودمان دوره و زمان کلاس را عوض می کنیم؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. پنل و مستند تحویل برای همین است و سه ماه پشتیبانی رایگان هم دارید."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "برای آموزشگاه زبان هم مناسب است؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "بله. سطح ها، تعیین سطح و صفحه جدا برای هر دوره همان ساختاری است که آموزشگاه زبان لازم دارد."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "رتبه اول گوگل را تضمین می کنید؟"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "نه. هیچ کس نمی تواند رتبه گوگل را تضمین کند. ما ساختار درست سئو و صفحه های قابل ایندکس تحویل می دهیم."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
