@@ -1464,6 +1464,48 @@
    "hero": false
   },
   {
+   "path": "services/website-building/institute/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت آموزشگاه با ثبت نام آنلاین دوره ها | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/institute/index.html",
+   "lang": "en",
+   "title": "Language institute website design with enrolment | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "services/website-building/restaurant/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت رستوران با منوی آنلاین و سفارش | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/restaurant/index.html",
+   "lang": "en",
+   "title": "Restaurant website design with menu and ordering | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "services/website-building/clinic/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت کلینیک با نوبت دهی آنلاین و معرفی پزشک | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
+   "path": "en/services/website-building/clinic/index.html",
+   "lang": "en",
+   "title": "Clinic website design with online appointments | dadmor",
+   "blocks": 9,
+   "hero": false
+  },
+  {
    "path": "articles/penetration-test-cost/index.html",
    "lang": "fa",
    "title": "هزینه تست نفوذ سایت به چه چیزهایی بستگی دارد",

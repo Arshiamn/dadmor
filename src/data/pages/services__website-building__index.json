@@ -139,6 +139,18 @@
         {
           "t": "p",
           "html": "<a href=\"/services/website-building/corporate/\">طراحی سایت شرکتی</a>: برای شرکت و کسب و کار خدماتی، با معرفی روشن، صفحه جدا برای هر خدمت و فرم تماس."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/services/website-building/institute/\">طراحی سایت آموزشگاه</a>: برای آموزشگاه زبان و مرکز آموزشی، با معرفی دوره ها، ثبت نام آنلاین و پرداخت شهریه."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/services/website-building/restaurant/\">طراحی سایت رستوران</a>: برای رستوران و کافه، با منوی آنلاین، سفارش و رزرو میز."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/services/website-building/clinic/\">طراحی سایت کلینیک</a>: برای کلینیک و مطب، با نوبت دهی آنلاین و معرفی پزشکان و خدمات."
         }
       ]
     },
@@ -171,7 +183,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مناسب برای چه کسی است"
         },
         {
@@ -191,7 +204,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مناسب چه کسی نیست"
         },
         {
@@ -211,7 +225,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "رویکرد ما"
         },
         {
@@ -233,7 +248,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "خروجی ها"
         }
       ]
@@ -244,7 +260,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "کد اختصاصی یا وردپرس؟"
         },
         {
@@ -293,7 +310,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "عوامل موثر بر محدوده کار و زمان بندی"
         },
         {
@@ -314,7 +332,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "باند تلاش"
         },
         {
@@ -336,7 +355,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "قیمت"
         },
         {
@@ -353,7 +373,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "محدودیت ها و ریسک ها"
         },
         {
@@ -375,7 +396,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کارهای ساخت وب سایت"
         },
         {
@@ -394,7 +416,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "محدوده کار سایت تان را بسنجید"
         },
         {
@@ -427,7 +450,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کار"
         },
         {
@@ -444,7 +468,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های این خدمت"
         },
         {

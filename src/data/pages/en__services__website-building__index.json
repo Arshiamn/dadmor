@@ -139,6 +139,18 @@
         {
           "t": "p",
           "html": "<a href=\"/en/services/website-building/corporate/\">Corporate website design</a>: for companies and service businesses, with a clear introduction, a page per service and a contact form."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/en/services/website-building/institute/\">Language institute website design</a>: for language institutes and training centres, with course pages, online enrolment and tuition payment."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/en/services/website-building/restaurant/\">Restaurant website design</a>: for restaurants and cafes, with an online menu, ordering and table booking."
+        },
+        {
+          "t": "p",
+          "html": "<a href=\"/en/services/website-building/clinic/\">Clinic website design</a>: for clinics and practices, with online appointments and doctor and service profiles."
         }
       ]
     },
@@ -171,7 +183,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Who it is for"
         },
         {
@@ -191,7 +204,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Who it is not for"
         },
         {
@@ -211,7 +225,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Approach"
         },
         {
@@ -233,7 +248,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Deliverables"
         }
       ]
@@ -244,7 +260,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Custom code or WordPress?"
         },
         {
@@ -293,7 +310,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Scope and timeline factors"
         },
         {
@@ -314,7 +332,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Effort band"
         },
         {
@@ -336,7 +355,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Price"
         },
         {
@@ -353,7 +373,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Limits and risks"
         },
         {
@@ -375,7 +396,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Website work samples"
         },
         {
@@ -394,7 +416,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Size your site's scope"
         },
         {
@@ -427,7 +450,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Proof"
         },
         {
@@ -444,7 +468,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "FAQs"
         },
         {
