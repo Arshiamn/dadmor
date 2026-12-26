@@ -40,7 +40,7 @@
    "blocks": [
     {
      "class": "",
-     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" width=\"600\" height=\"400\"></figure>",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-booking-site-salon-<a href=\"/en/services/website-building/clinic/\">clinic</a>-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" width=\"600\" height=\"400\"></figure>",
      "t": "raw",
      "tag": "div"
     }
