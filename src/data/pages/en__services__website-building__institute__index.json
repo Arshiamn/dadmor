@@ -2,7 +2,7 @@
   "path": "en/services/website-building/institute/index.html",
   "lang": "en",
   "title": "Language institute website design with enrolment | dadmor",
-  "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price after the Brief. Message dadmor to start.",
+  "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price. Message dadmor to start.",
   "canonical": "https://dadmor.com/en/services/website-building/institute/",
   "hreflang": {
     "fa": "https://dadmor.com/services/website-building/institute/",
@@ -13,7 +13,7 @@
     "site_name": "dadmor",
     "type": "website",
     "title": "Language institute website design with enrolment | dadmor",
-    "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price after the Brief. Message dadmor to start.",
+    "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price. Message dadmor to start.",
     "url": "https://dadmor.com/en/services/website-building/institute/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -27,7 +27,7 @@
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "Language institute website design",
-        "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price after the Brief. Message dadmor to start.",
+        "description": "Language institute website design with course pages, online enrolment and tuition payment. Written scope and fixed price. Message dadmor to start.",
         "provider": {
           "@type": "Organization",
           "name": "dadmor",
