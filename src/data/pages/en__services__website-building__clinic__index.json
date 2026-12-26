@@ -1,0 +1,424 @@
+{
+  "path": "en/services/website-building/clinic/index.html",
+  "lang": "en",
+  "title": "Clinic website design with online appointments | dadmor",
+  "description": "Clinic website design with online appointments, doctor profiles and treatment services. Written scope and fixed price after the Brief. Message dadmor to start.",
+  "canonical": "https://dadmor.com/en/services/website-building/clinic/",
+  "hreflang": {
+    "fa": "https://dadmor.com/services/website-building/clinic/",
+    "en": "https://dadmor.com/en/services/website-building/clinic/",
+    "x-default": "https://dadmor.com/services/website-building/clinic/"
+  },
+  "og": {
+    "site_name": "dadmor",
+    "type": "website",
+    "title": "Clinic website design with online appointments | dadmor",
+    "description": "Clinic website design with online appointments, doctor profiles and treatment services. Written scope and fixed price after the Brief. Message dadmor to start.",
+    "url": "https://dadmor.com/en/services/website-building/clinic/",
+    "image": "https://dadmor.com/og.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale": "en_US",
+    "locale:alternate": "fa_IR"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clinic website design",
+        "description": "Clinic website design with online appointments, doctor profiles and treatment services. Written scope and fixed price after the Brief. Message dadmor to start.",
+        "provider": {
+          "@type": "Organization",
+          "name": "dadmor",
+          "url": "https://dadmor.com/"
+        },
+        "url": "https://dadmor.com/en/services/website-building/clinic/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does a clinic website cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A fixed number without knowing service and doctor count and appointment features is a guess. After the Brief and written scope, we give a fixed price."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it include online appointments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Doctor and time selection with appointment requests are included in the written scope and tested."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we add doctors and services ourselves?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The panel and handover documentation exist for that, with 3 months of free support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it suitable for a private practice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The same structure at a smaller scale: doctor profile, services and appointments in one clear path."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you guarantee first place on Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://dadmor.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://dadmor.com/en/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Website building",
+            "item": "https://dadmor.com/en/services/website-building/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Clinic website design",
+            "item": "https://dadmor.com/en/services/website-building/clinic/"
+          }
+        ]
+      }
+    ]
+  ],
+  "hero": null,
+  "blocks": [
+    {
+      "t": "raw",
+      "html": "<nav class=\"breadcrumb container\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/services/\">Services</a></li><li><a href=\"/en/services/website-building/\">Website building</a></li><li aria-current=\"page\">Clinic website design</li></ol></nav>",
+      "class": "breadcrumb container",
+      "tag": "nav"
+    },
+    {
+      "t": "group",
+      "class": "page-head container",
+      "blocks": [
+        {
+          "t": "raw",
+          "html": "<h1>Clinic website design</h1>",
+          "class": "",
+          "tag": "h1"
+        },
+        {
+          "t": "p",
+          "html": "For clinics and practices: services, doctors and the appointment path, clear and without ambiguity. Patients know which service fits them, who the doctor is and how to book before they ever call."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Benefits"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Appointments without repeated calls: patients pick the service and doctor and the request lands in the panel.",
+            "Trust before the visit: clear doctor profiles, services and appointment rules reduce patient hesitation.",
+            "Found in search: a page per treatment, so a patient searching the treatment name and city lands on you."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 2,
+          "html": "Features"
+        },
+        {
+          "t": "p",
+          "html": "Final items are settled in the written scope so there are no surprises mid-project. For appointment detail, see our article on <a href=\"/en/articles/booking-site-salon-clinic/\">clinic booking websites</a>."
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "A page per treatment service, explained clearly and without promising treatment outcomes.",
+            "Online appointments with doctor, day and time selection and a confirmation for the patient.",
+            "Doctor and care team profiles with clear specialities and background.",
+            "Address, map, opening hours and contact options in a clear, reachable place.",
+            "A simple panel to update services, doctors and appointment times."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "Process",
+          "visual": 2
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            "Brief: we settle the goal, audience, pages and required features together.",
+            "Written scope: deliverables, timeline, fixed price and what is out of scope are put in writing.",
+            "Build, test and handover: the site is tested on mobile and desktop and handed over with documentation, plus 3 months of free support."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "Work",
+          "visual": 2
+        },
+        {
+          "t": "p",
+          "html": "Our real work is published on the <a href=\"/en/work/\">work page</a>. For a company site, see <a href=\"/en/services/website-building/corporate/\">corporate website design</a>."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "Clinic website price",
+          "visual": 2
+        },
+        {
+          "t": "raw",
+          "class": "price-card",
+          "tag": "div",
+          "html": "<div class=\"price-card\"><p class=\"price-card-label\">Custom estimate</p><p class=\"price-card-note\">Price is given after the written scope, not by guessing. It depends on pages, features and ready content. The domain and accounts stay in your name.</p></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-cta container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "Start your project with a clear Brief"
+        },
+        {
+          "t": "p",
+          "html": "Send a few lines about your business. We settle the scope first, then give a fixed price."
+        },
+        {
+          "t": "group",
+          "class": "btn-row",
+          "blocks": [
+            {
+              "t": "cta",
+              "text": "Estimate the scope: Clinic website design",
+              "href": "/en/tools/estimator/#service-website-building",
+              "class": "btn btn-primary"
+            },
+            {
+              "t": "cta",
+              "text": "Contact dadmor",
+              "href": "/en/contact/",
+              "class": "btn btn-ghost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container faq-section",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "html": "Clinic website questions",
+          "visual": 2
+        },
+        {
+          "t": "group",
+          "class": "faq-list",
+          "blocks": [
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "How much does a clinic website cost?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "A fixed number without knowing service and doctor count and appointment features is a guess. After the Brief and written scope, we give a fixed price."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Does it include online appointments?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. Doctor and time selection with appointment requests are included in the written scope and tested."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Can we add doctors and services ourselves?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. The panel and handover documentation exist for that, with 3 months of free support."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Is it suitable for a private practice?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "Yes. The same structure at a smaller scale: doctor profile, services and appointments in one clear path."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "group",
+              "class": "faq-item",
+              "blocks": [
+                {
+                  "t": "heading",
+                  "level": 3,
+                  "html": "Do you guarantee first place on Google?"
+                },
+                {
+                  "t": "group",
+                  "class": "faq-a",
+                  "blocks": [
+                    {
+                      "t": "group",
+                      "blocks": [
+                        {
+                          "t": "p",
+                          "html": "No. Nobody can guarantee Google rankings. We deliver sound SEO structure and indexable pages."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
