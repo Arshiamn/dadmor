@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/clothing-shop-website-design/",
+      cover: "/covers/cover-clothing-shop-website-design-card.webp",
+      alt: "کاور مقاله: رگال گلی کوچک با سه لباس پاستلی و متر خیاطی گلی روی زمین کرم",
+      category: "قبل از سفارش سایت",
+      title: "طراحی سایت فروشگاه لباس: سایز، رنگ و تعویض را از روز اول درست بچینید",
+      excerpt: "طراحی سایت فروشگاه لباس یعنی موجودی جدا برای هر سایز و رنگ، راهنمای اندازه روشن و مسیر تعویض بی دردسر. چک لیست کامل قبل از سفارش را ببینید.",
+      date: "۵ دی ۱۴۰۵",
+      read: "۱۷ دقیقه خواندن",
+    },
+    {
+      href: "/articles/search-console-ai-clicks-report/",
+      cover: "/covers/cover-search-console-ai-clicks-report-card.webp",
+      alt: "کاور مقاله: حباب گفتگوی گلی با نمودار ستونی سه پله و لوگوی گوگل روی حباب",
+      category: "هوش مصنوعی",
+      title: "گزارش هوش مصنوعی سرچ کنسول: از پاسخ گوگل چند کلیک گرفته اید؟",
+      excerpt: "گزارش هوش مصنوعی سرچ کنسول از دسامبر ۲۰۲۶ کلیک و نرخ کلیک AI Overviews و AI Mode را نشان می دهد. یاد بگیرید عددها را چطور بخوانید و چه تصمیمی بگیرید.",
+      date: "۵ دی ۱۴۰۵",
+      read: "۱۶ دقیقه خواندن",
+    },
+    {
       href: "/articles/language-institute-website-design/",
       cover: "/covers/cover-language-institute-website-design-card.webp",
       alt: "کاور مقاله: پله های گلی سه طبقه جلوی در کلاس و زبان آموز کوچک روی پله وسط و تقویم ترم بدون نوشته",
@@ -696,6 +716,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/clothing-shop-website-design/",
+      cover: "/covers/cover-clothing-shop-website-design-card.webp",
+      alt: "Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground",
+      category: "Before you order a website",
+      title: "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One",
+      excerpt: "Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.",
+      date: "26 December 2026",
+      read: "17 min read",
+    },
+    {
+      href: "/en/articles/search-console-ai-clicks-report/",
+      cover: "/covers/cover-search-console-ai-clicks-report-card.webp",
+      alt: "Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble",
+      category: "Artificial intelligence",
+      title: "Search Console AI report: clicks from Google AI answers",
+      excerpt: "The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.",
+      date: "26 December 2026",
+      read: "15 min read",
+    },
     {
       href: "/en/articles/language-institute-website-design/",
       cover: "/covers/cover-language-institute-website-design-card.webp",

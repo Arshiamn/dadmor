@@ -1,0 +1,561 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>26 December 2026</span><span aria-hidden=\"true\">·</span><span>17 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Why selling clothes in direct messages hits a ceiling</a></li><li><a href=\"#sec-2\">Stock for every size and colour is separate, not one number for the whole product</a></li><li><a href=\"#sec-3\">What a clothing product page must tell the customer</a></li><li><a href=\"#sec-4\">Size exchange and returns: part of selling, not a failure</a></li><li><a href=\"#sec-5\">From Instagram page to shop: how a collection is launched</a></li><li><a href=\"#sec-6\">How retail and wholesale stay separate on one site</a></li><li><a href=\"#sec-7\">What to prepare before you order</a></li><li><a href=\"#sec-8\">Mistakes that make a clothing shop expensive and slow selling</a></li><li><a href=\"#sec-9\">Conclusion</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>In clothing shop website design, set up the operation first and the look second. Every size and colour combination needs its own stock count. The product page must show real measurements, garment length, fabric and photos of the garment worn. Size exchange needs a form, a status and tracking, not only a phone number at the bottom of the page.</p><p>This article does not repeat the list of pages a clothing store needs. It focuses on three things that happen after the buy click: how a size exchange is requested and tracked, how a collection pre-order runs without breaking stock, and how wholesale selling stays separate from retail. No market price is invented here. A clear price follows a written scope.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A clothing shop differs from an ordinary shop in one main way: the customer cannot try the garment on. Your site must take the place of the fitting room: separate stock for every size and colour, a size chart in centimetres beside the buy button, real photos of the garment worn and of the fabric, and clear size exchange terms before payment. If those four things are wrong, a beautiful design does not create sales. It creates returns."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Why selling clothes in direct messages hits a ceiling</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Direct messages are good for starting sales, because the customer sees the photo and writes to you in the same place. The ceiling shows when repeat questions eat your day: is medium still available, has black sold out, how long is the coat, can I exchange the size if it does not fit? Every manual answer means a sale depends on you being present. When messages pile up, answers arrive late and the customer chooses among several other pages."
+    },
+    {
+     "t": "p",
+     "html": "The second problem is stock kept in your head. In direct messages, stock per size lives in the page owner memory or in scattered notes and files. One size sells on Instagram, the same size gets promised in another messenger, and then you apologise to a customer. An online clothing shop solves this only when every size and colour combination has one stock source and every order reduces that same source at once."
+    },
+    {
+     "t": "p",
+     "html": "A website does not replace Instagram. The page is for being discovered, showing the collection and talking with customers. The site is for exact orders, payment, stock and tracking. When those two roles separate, direct messages stop being an order queue and become a conversation again. If you do not yet have repeat sales and take only a few orders a week, delay a full shop and prove the product and the audience first. The sign that you need a site is real sales and repeat questions, not only having a page."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Stock for every size and colour is separate, not one number for the whole product</h3>"
+    },
+    {
+     "t": "p",
+     "html": "One coat in three colours and four sizes has twelve separate stock counts. If the system only says twenty of this coat remain, nobody knows whether large in black exists. The customer picks her size, pays, and then learns that combination had already sold out. That error does not come from the design. It comes from the product data model, and it must be written into the scope from the start."
+    },
+    {
+     "t": "p",
+     "html": "Define these separately for every product: colour, size, stock for that combination, price for that combination if it differs from the rest, and an internal code for the stockroom. When the customer changes colour, the available sizes of that colour must show. When she picks a size, photo, price and stock must match that choice. The basket and the invoice must also state size and colour clearly, so packing does not go wrong."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What to show when only one size has sold out</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Do not hide a sold out size. Show it greyed out and not selectable, so the customer knows the product existed in her size and has sold out. If every size of one colour is gone, mark that colour sold out and bring the available colours forward. Removing the size completely makes the customer suspect her size is never produced at all."
+    },
+    {
+     "t": "p",
+     "html": "Add a notify me button for a sold out size. The customer leaves a phone number or email and gets a message when that size returns. That waiting list is also evidence of demand for you: if extra large gets requested again and again, the next production run should take it seriously. Suggest a similar available product under the same page too, but label it clearly as an alternative."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>How pre-orders and limited collections are managed</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A pre-order is not the same as selling stock on hand, and the two must not mix into one number. For a limited collection or made to order production, define pre-order capacity separately: how many pieces per size and colour are accepted, when ordering closes, from what date shipping starts, and how the customer hears about a production delay. Those four points must be visible on the product page before payment."
+    },
+    {
+     "t": "p",
+     "html": "When pre-order capacity fills, selling that size must close, even if other sizes still have room. If you later add capacity, tell the waiting list first. A pre-order with no cap creates a promise production cannot keep, and it brings refunds and lost trust. The scope must state this cap and what the system does when it fills."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What a clothing product page must tell the customer</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A clothing product page is both fitting room and salesperson. Without sending a message, the customer must understand whether the garment fits her body, what the fabric is, how it is washed, and what happens if the size is wrong. A product page with only a beautiful photo and a buy button is not enough for clothing. For the fuller guide, see our article on <a href=\"/en/articles/product-page-that-sells/\">the product page that sells</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Size chart and size choice guidance</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The size chart must be in centimetres and show bust, waist, hip and length separately for every size. Saying medium suits a size 38 is not enough, because every brand cuts differently. State clearly whether the chart numbers are the garment measurements or the body measurements that suit that size. Those are not the same thing, and mixing them creates returns."
+    },
+    {
+     "t": "p",
+     "html": "Put measurement guidance beside the chart: where to place the tape and how to hold it on the body. If the garment is loose and oversized, write that the cut is loose and a customer who wants a fitted look should take one size smaller. If the fabric stretches, explain how much in plain words. Those short sentences matter more than the chart itself, because they make the customer decision on the spot."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Photos worn, fabric and garment length</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A worn photo means the garment seen on a body, not only on a rail or the floor. State the height and size of the model wearing it, so the customer can compare herself. Front, back and side photos are needed, plus one close photo of fabric texture and stitching. True colour matters too: if the photo colour differs from the real colour, say so and also show the garment in natural light."
+    },
+    {
+     "t": "p",
+     "html": "Name the fabric honestly and describe how it feels: thin or thick, stretch or no stretch, creases easily or not, suited to warm or cold seasons. Give garment length as a number, not only with the words long and short. If the garment reaches the model knee, give the model height too, so the customer understands the proportion."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Size exchange and returns: part of selling, not a failure</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In online clothing sales, size exchange is not a failure. It is part of selling itself. A customer torn between two sizes buys when she knows exchange is clear and simple. If she cannot find the exchange terms, or finds them vague, she delays the purchase. Exchange terms must therefore show before payment, on the product page and on the returns page. Read the detail in our article on <a href=\"/en/articles/return-policy-page-shop/\">the return policy page for an online shop</a>."
+    },
+    {
+     "t": "p",
+     "html": "Write the terms with numbers and clear borders: how many days the customer has to request an exchange, what condition the garment must be in, who pays return shipping and reshipping, what happens if the replacement size has sold out, and how and within what time a refund is made. A general line saying exchanges are accepted is not enough. Every gap in this section becomes an argument with the customer after delivery."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The exchange request form and its tracking</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An exchange request needs a form, not only a direct message. The customer enters the order number, current size, requested size and reason for exchange. The system shows at once whether the requested size is available and, if it is, holds it for that customer for a stated period until the returned garment arrives. Without that hold, the replacement size sells during the return journey and the exchange turns into a refund."
+    },
+    {
+     "t": "p",
+     "html": "After the form is submitted, the request status must be visible: submitted, waiting for the garment to arrive, garment received and checked, new size shipped. Every status change should reach the customer by text message or notification. She should not have to message you every day to learn the fate of her exchange. In your panel, the exchange queue should also sit apart from new orders, so no request gets lost among them."
+    },
+    {
+     "t": "p",
+     "html": "Record and report the exchange reason too. If most customers for one model ask for one size larger, the size chart or the cut of that model has a problem. That data corrects the next production run and the product page text. Handled this way, size exchange in an online shop turns from a pure cost into a source of information."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">From Instagram page to shop: how a collection is launched</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Where should a new collection sell first? The practical answer: launch and excitement on the page, orders and stock on the site. Posts and stories take the customer to that collection page on the site, where size, colour and stock are clear. If selling starts in direct messages and reaches the site later, stock splits across two places and the old error returns."
+    },
+    {
+     "t": "p",
+     "html": "Build a separate page for every collection: collection name, launch time, products with available sizes and, if it is limited, its deadline and capacity. The link to that page goes in the bio and stories. A customer arriving from Instagram should not have to search the home page for the product. For the fuller move, see our article on <a href=\"/en/articles/instagram-to-website/\">moving from Instagram to a website</a>."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">How retail and wholesale stay separate on one site</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A clothing producer or distributor has two different customers: the retail buyer who wants one garment and the shopkeeper buying to resell. Wholesale prices must not sit in front of retail customers, and wholesale terms, such as a minimum quantity per size and colour, differ from retail. If both mix on one page at one price, both groups get confused."
+    },
+    {
+     "t": "p",
+     "html": "The right route is a separate account for wholesale buyers. The wholesale customer enters after your approval, sees wholesale prices and minimum order rules, and places an order with quantities per size. The retail customer buys the same product at the retail price without seeing wholesale prices. Stock for both comes out of one stockroom, but price and ordering rules stay separate for each group."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">What to prepare before you order</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before ordering the site, prepare these: the product list with colour, size and stock for every combination, a size chart for each category, worn photos and close fabric photos, fabric, length and washing guidance, exchange and return terms with clear numbers, delivery area and cost, and your decision on pre-orders and wholesale. Whichever of these is missing, building the site stops at that exact point."
+    },
+    {
+     "t": "p",
+     "html": "Write the scope in one sentence: a clothing shop with separate stock for every size and colour, a size chart beside the buy button, an exchange form with status tracking and a collection page, with no wholesale in the first version. A sentence that clear makes proposals comparable. To order the choices, see <a href=\"/en/tools/estimator/\">the estimator tool and needs assessment sheet</a> and use its output as the basis for discussion."
+    },
+    {
+     "t": "p",
+     "html": "Ask the designer or company these questions in writing: is stock kept separately for every size and colour, how is a sold out size shown, does the exchange form hold the replacement size, are pre-orders separate from ready stock, do wholesale prices stay hidden from retail customers, and whose name are the domain and customer data in? Do not accept general answers, and write every answer into the scope. For the full path, read our service page on <a href=\"/en/services/website-building/online-shop/\">building an online clothing shop with a clear scope</a>."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Mistakes that make a clothing shop expensive and slow selling</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is starting from the look. A beautiful template with one stock number for the whole product creates errors in the first week of selling. The second mistake is a generic copied size chart that does not match your real cut. The third is hiding exchange terms until after payment. All three end the same way: the customer either does not buy, or comes back after buying."
+    },
+    {
+     "t": "p",
+     "html": "The fourth mistake is photos with no worn view and no model height. The fifth is a pre-order with no capacity cap and no clear shipping date. The sixth is mixing wholesale and retail prices on one page. The seventh is selling in direct messages and on the site at the same time with two separate stock counts. The shared thread is simple: features were bought, but the clothing selling operation was never written down."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">Conclusion</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A good clothing shop starts from the fitting room, not the home page. Stock for every size and colour stays separate, the size chart in centimetres sits beside the buy button, worn photos and fabric notes complete the customer decision, and size exchange has a form, a status and tracking. Pre-orders need a cap and a clear date, and wholesale stays separate from retail."
+    },
+    {
+     "t": "p",
+     "html": "If selling in direct messages has hit its ceiling and repeat questions eat your day, it is time to build the shop. First write the scope with this checklist, then compare proposals against that same scope and take a clear price based on that text."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Armis Web, competitor page on clothing website design, checked 26 December 2026. Reference scope: only to show how this article angle differs from a list of pages and features. Its prices are not repeated. https://armis-web.com/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa-%d9%be%d9%88%d8%b4%d8%a7%da%a9/</li><li>Tiprino, competitor page on the pages a clothing shop needs, checked 26 December 2026. Reference scope: only to show how this article angle differs from a list of pages. Its prices are not repeated. https://tiprino.com/blog/pages-for-clothing/</li><li>Rasa Web, competitor page on boutique and fashion store website design, checked 26 December 2026. Reference scope: only to show how this article angle differs from a list of features. Its prices are not repeated. https://rasawebco.ir/free-website-design-for-boutiques-fashion-stores/</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Online shop website design",
+       "href": "/en/services/website-building/online-shop/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/return-policy-page-shop/\"><span class=\"art-card-media\"><img src=\"/covers/cover-return-policy-page-shop-card.webp\" alt=\"Article cover: a returned parcel and the route back to the shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Sales and customer trust</span><h3 class=\"art-card-title\">How should I write the return policy for an online shop? A page that builds trust and prevents loss</h3><span class=\"art-card-excerpt\">A return policy page both builds customer trust and prevents loss and arguments after a purchase. This article explains what to write clearly, where to show it, and how to set the terms so they are fair and do not burn your profit.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/instagram-to-website/\"><span class=\"art-card-media\"><img src=\"/covers/cover-migration-card.webp\" alt=\"Article cover: a phone with the Instagram glyph and a hand truck with moving boxes\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Selling online</span><h3 class=\"art-card-title\">How do I move from an Instagram shop to my own website?</h3><span class=\"art-card-excerpt\">Keep the page as the shop window and move the selling to your own home. The migration, step by step: the catalogue, the payment, the customers and the page's new role, without losing anyone.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I show stock for every size separately?</h3><p>Define a separate stock count for every size and colour combination and show that on the product page. When the customer changes colour, the available sizes of that colour should show, and a sold out size should appear greyed out and not selectable. Orders must reduce the stock of that exact combination, so a sold out size is never sold twice.</p></div><div class=\"art-faq-item\"><h3>The customer ordered the wrong size. How does exchange work?</h3><p>The customer enters the order number, current size and requested size in the exchange form. The system shows whether the requested size is available and, if it is, holds it until the returned garment arrives. The request status, from submission to shipping the new size, reaches the customer by message.</p></div><div class=\"art-faq-item\"><h3>Are phone photos enough, or do I need photography?</h3><p>Phone photos with good light, a simple background and true colour are enough to start. Worn photos from front, back and side, plus one close photo of fabric texture, are needed. Keep professional photography for the main, best selling collection and do not pay for it for every product from day one.</p></div><div class=\"art-faq-item\"><h3>Should a new collection sell first on the page or the site?</h3><p>Launch the collection on the page and take orders on the site. Posts and stories take the customer to that collection page on the site, so size, colour and stock read from one source. Selling in direct messages and on the site at the same time with two stock counts creates sold out size errors.</p></div><div class=\"art-faq-item\"><h3>As a producer, how do I hide wholesale prices from retail customers?</h3><p>Give wholesale buyers a separate account, and let them see wholesale prices and minimum order rules only after your approval. The retail customer buys the same product at the retail price and never sees wholesale prices. Stock for both groups comes out of one stockroom, while price and ordering rules stay separate.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/clothing-shop-website-design/",
+ "description": "Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/clothing-shop-website-design/",
+  "fa": "https://dadmor.com/articles/clothing-shop-website-design/",
+  "x-default": "https://dadmor.com/articles/clothing-shop-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One",
+   "image": "https://dadmor.com/covers/cover-clothing-shop-website-design.webp",
+   "description": "Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/clothing-shop-website-design/",
+   "citation": [
+    "https://armis-web.com/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa-%d9%be%d9%88%d8%b4%d8%a7%da%a9/",
+    "https://tiprino.com/blog/pages-for-clothing/",
+    "https://rasawebco.ir/free-website-design-for-boutiques-fashion-stores/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I show stock for every size separately?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Define a separate stock count for every size and colour combination and show that on the product page. When the customer changes colour, the available sizes of that colour should show, and a sold out size should appear greyed out and not selectable. Orders must reduce the stock of that exact combination, so a sold out size is never sold twice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "The customer ordered the wrong size. How does exchange work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The customer enters the order number, current size and requested size in the exchange form. The system shows whether the requested size is available and, if it is, holds it until the returned garment arrives. The request status, from submission to shipping the new size, reaches the customer by message."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are phone photos enough, or do I need photography?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Phone photos with good light, a simple background and true colour are enough to start. Worn photos from front, back and side, plus one close photo of fabric texture, are needed. Keep professional photography for the main, best selling collection and do not pay for it for every product from day one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a new collection sell first on the page or the site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Launch the collection on the page and take orders on the site. Posts and stories take the customer to that collection page on the site, so size, colour and stock read from one source. Selling in direct messages and on the site at the same time with two stock counts creates sold out size errors."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "As a producer, how do I hide wholesale prices from retail customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Give wholesale buyers a separate account, and let them see wholesale prices and minimum order rules only after your approval. The retail customer buys the same product at the retail price and never sees wholesale prices. Stock for both groups comes out of one stockroom, while price and ordering rules stay separate."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One",
+     "item": "https://dadmor.com/en/articles/clothing-shop-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.",
+  "image": "https://dadmor.com/covers/cover-clothing-shop-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/clothing-shop-website-design/"
+ },
+ "path": "en/articles/clothing-shop-website-design/index.html",
+ "title": "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One"
+}
