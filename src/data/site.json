@@ -1574,6 +1574,34 @@
    "title": "What does an AI accounting agent do? From invoice matching to your approval",
    "blocks": 15,
    "hero": false
+  },
+  {
+   "path": "articles/clothing-shop-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت فروشگاه لباس: سایز، رنگ و تعویض را از روز اول درست بچینید",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "en/articles/clothing-shop-website-design/index.html",
+   "lang": "en",
+   "title": "Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "articles/search-console-ai-clicks-report/index.html",
+   "lang": "fa",
+   "title": "گزارش هوش مصنوعی سرچ کنسول: از پاسخ گوگل چند کلیک گرفته اید؟",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/search-console-ai-clicks-report/index.html",
+   "lang": "en",
+   "title": "Search Console AI report: clicks from Google AI answers",
+   "blocks": 16,
+   "hero": false
   }
  ],
  "chrome": {
