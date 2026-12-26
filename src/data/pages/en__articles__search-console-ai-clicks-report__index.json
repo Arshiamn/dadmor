@@ -1,0 +1,544 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Search Console AI report: clicks from Google AI answers</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Search Console AI report: clicks from Google AI answers</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>26 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">What changed in December 2026</a></li><li><a href=\"#sec-2\">Open the report step by step</a></li><li><a href=\"#sec-3\">How to read the three numbers</a></li><li><a href=\"#sec-4\">How to fix a page that is seen but gets no clicks</a></li><li><a href=\"#sec-5\">What to record once a month</a></li><li><a href=\"#sec-6\">Mistakes that make these numbers meaningless</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>From 1 December 2026, the Search Console AI report also shows clicks and CTR for AI Overviews and AI Mode, and from 10 December the same data is visible in Google Analytics. Open the report under Performance, Search results, and Generative AI, read the three numbers by page, and do not add AI clicks to total clicks, because they are already counted inside them. Fix the page that has high impressions, few clicks, and buying intent, and compare the numbers with the baseline once a month. If you do not see the report, the site does not yet have enough impressions in AI answers.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Open the Search Console AI report under Performance, then Search results, then Generative AI. You will see three numbers: impressions, clicks, and click-through rate, broken down by page, country, device, and date. These clicks are already counted inside your total search clicks and must not be added to that total again. The performance report does not show each user's search query or your rank inside the answer, and it counts AI Overviews and AI Mode together. The report numbers exist for making decisions, not for guessing the user's query."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">What changed in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before December 2026, the generative AI performance report in Search Console focused on impressions. A site owner could see that a page had appeared in a Google AI answer, but not how many people clicked the link in that answer and entered the site. Being seen without clicks is not enough for a decision. A page seen often with no clicks and a page seen rarely with clicks are two different problems, and their next steps are not the same."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\">Google's official post of 1 December 2026</a> and <a href=\"https://support.google.com/analytics/answer/9164320\">the official Google Analytics changes page</a>, both read on 26 December 2026."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Three dates: 1, 9, and 10 December</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 1 December 2026, clicks and CTR were added to the generative AI reports in Search Console. On 9 December 2026, the same data reached the Search Console API: the scope parameter set to generativeAi returns clicks, impressions, and CTR, with data available from 18 May 2026 onward. On 10 December 2026, the Generative AI pages report arrived in Google Analytics. For a shop owner, the practical dates are 1 and 10 December. The API matters for someone who builds a monthly report automatically."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What this report covers and what it does not</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The Search report counts AI Overviews and AI Mode together. Its click number cannot be split to show which of the two the clicks came from. The Discover report is separate and must not be added to the Search report to build a bigger number. Read each report separately and record each one separately."
+    },
+    {
+     "t": "p",
+     "html": "The performance report does not show each user's search query. In its 1 December post, Google says AI-driven searches are longer and more conversational, and many of them are unique to each person, so individual queries are not exposed under its privacy standards. In the Search Console Insights report, queries are grouped into semantically similar query groups, and each group shows impressions and impression share. Impression share is displayed as a five-segment range, for query groups with more than 100 impressions. These groups show the general direction of the topic, not one user's exact query."
+    },
+    {
+     "t": "p",
+     "html": "Rank inside the answer is not in the report either. There is no way to know whether your link was first or third in the AI answer. So rank cannot be guessed from CTR. A low CTR can come from the link's position, from the page title, from the AI answer giving the complete answer so the user needed no click, or from your page not matching the user's question precisely. The report shows the problem. The cause has to be found in the page itself and its topic."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Open the report step by step</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The path in Search Console and in Google Analytics</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In Search Console, open Performance, then Search results, then Generative AI. Turn on the three numbers above the chart: total clicks, total impressions, and average CTR. Then read the table below by page, so it is clear which pages received impressions and clicks. Slice the same table once by country, once by device, and once by date. The device slice shows whether clicks come mostly from mobile or desktop, and the country slice shows whether impressions come from your target market or somewhere else."
+    },
+    {
+     "t": "p",
+     "html": "In Google Analytics, the Generative AI pages report shows impressions, clicks, and CTR for each page, with country and device breakdowns. Seeing it requires your Search Console property to be linked to Analytics. The value of Analytics is that the AI click number sits next to what the user did next on the site: which page they viewed after the click and whether they reached a product page or a contact page. Search Console says where the click came from. Analytics helps you see what that click led to."
+    },
+    {
+     "t": "p",
+     "html": "If Search Console itself and reading its Performance report are new to you, the article on <a href=\"https://dadmor.com/en/articles/website-analytics-search-console/\">website traffic and Search Console</a> explains the basic steps separately."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What it means if you do not see the report</h3>"
+    },
+    {
+     "t": "p",
+     "html": "If you do not see the generative AI report in your property, the usual meaning is that your site has not yet received enough impressions in the generative AI features of Google Search. Read that sentence plainly: for a small or new site, a missing report means there is no meaningful number to read yet. It does not mean the report is broken, and no hidden setting fixes it."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How to read the three numbers</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The three report numbers are simple. Impressions means how many times a link to your site was shown to a user in an AI answer. Clicks means how many times a user entered your site from that answer. CTR means clicks divided by impressions. The simplicity of the numbers is misleading. Their meaning depends on the size of the impressions and on the type of page."
+    },
+    {
+     "t": "p",
+     "html": "Few impressions and zero clicks give no verdict yet. If a page received a handful of impressions in a month and no clicks, the sample is too small to call the page broken. Let impressions accumulate first. The opposite case, high impressions and zero clicks over several weeks in a row, is a real signal and must be examined."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What high impressions and zero clicks mean</h3>"
+    },
+    {
+     "t": "p",
+     "html": "High impressions and zero clicks mean your link was seen in the AI answer but the user found no reason to click. The first cause is that the AI answer gave the complete answer and the user was done. For short informational questions, that is natural, and fixing the page will not change it. The second cause is that the page title and description do not match the user's question, so the user cannot tell from the link what is inside the page. The third cause is that decision-making information is missing from the page: price, stock, buying terms, delivery time, or a contact route. A user who came to buy will not click without that information, or will click and come straight back. The fourth cause is that the page was written for a different topic and only a fragment of it appeared in the answer. In that case, the page does not answer the user's question directly."
+    },
+    {
+     "t": "p",
+     "html": "The practical step is this: separate the pages with high impressions and zero clicks, read each page's title and opening with a customer's eyes, and ask whether it is clear within a few seconds what this page sells or which problem it solves. If it is not clear, that page is a candidate for fixing. If the page is informational and the complete answer is given inside the AI answer itself, leave it alone and spend the time on a page with buying intent."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Why AI clicks must not be added to the total</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The generative AI report data is counted inside the Search performance report data. An AI click is part of your total search clicks, not a separate number to place on top of them. If you take total clicks from the Performance report and add AI clicks to them again, you have counted one click twice, and your monthly report is wrong from the start."
+    },
+    {
+     "t": "p",
+     "html": "The correct reading is this: total search clicks are the main number. AI clicks show what share of those clicks came from AI answers. Calculate that share: AI clicks divided by total clicks. If the share grows month by month, AI answers matter more for your site, and fixing the pages seen in them has higher priority. If the share is small and stable, put the main time into ordinary search and sales pages."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to fix a page that is seen but gets no clicks</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A clear answer at the top of the page and an exact title</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The top of the page must give the main answer directly, not after several paragraphs of introduction. If the page is about a service, the opening must make clear what the service is, which business it is for, and what the next step is. If the page is a product page, the product name, its use, and the buying information must be visible at the top. A page that hides its answer loses the user and is also harder to understand correctly inside an AI answer."
+    },
+    {
+     "t": "p",
+     "html": "Write the page text for the customer, not to fill a keyword. Answer the customer's real questions on the page: how the price is determined, how long the work takes, what needs to be ready, and what happens after ordering. Those clear answers are the raw material for being understood correctly in an AI answer. For a small shop, the article on <a href=\"https://dadmor.com/en/articles/seo-for-small-shops/\">SEO for small shops</a> explains the same steps from a shop's angle."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Complete product information: price, stock, and buying terms</h3>"
+    },
+    {
+     "t": "p",
+     "html": "For a product page, incomplete information means lost clicks. The price, or the path to a specific price, stock, delivery terms, return terms, and a contact route must be clear on the page itself. A user arriving from an AI answer is comparing. If a competitor's page has complete information and yours does not, both the click and the purchase go to the competitor."
+    },
+    {
+     "t": "p",
+     "html": "Product photos, exact specifications, and answers to that product's frequent questions are also part of complete information. The article on <a href=\"https://dadmor.com/en/articles/product-page-that-sells/\">the product page that sells</a> opens up product page structure separately and is a good starting point for fixing pages that are seen in the AI report but receive no clicks."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What to record once a month</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Baseline and month-to-month comparison</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Your first record is the baseline. For each month, keep these in a simple table: the date range, AI impressions, AI clicks, CTR, total search clicks, the share of AI clicks in total clicks, and the top five pages by AI impressions with the clicks of each. Record the Discover report in a separate row."
+    },
+    {
+     "t": "p",
+     "html": "After recording, ask only three questions. One: how did impressions and clicks change compared with last month. Two: which page has high impressions, zero clicks, and buying intent. Three: how did the numbers of the page fixed last month change. The answers to these three questions set next month's work: one page gets fixed, one page gets left alone, and the rest stay untouched. Write each page change and its date in the same table too, so it stays clear whether a change in the numbers came from your fix or from Google's own fluctuation."
+    },
+    {
+     "t": "p",
+     "html": "If you hand page and content fixing to dadmor, that work sits under the <a href=\"https://dadmor.com/en/services/marketing-content/\">marketing and content service</a>, and its scope of work is written before starting: which pages, with which baseline numbers, and with which monthly measurement. A specific price and a specific proposal are given for that scope of work."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that make these numbers meaningless</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is adding AI clicks to total clicks. One click gets counted twice, and every later comparison is wrong."
+    },
+    {
+     "t": "p",
+     "html": "The second mistake is adding the Search report and the Discover report together. It merges two separate behaviors, and it stays unclear whether a click came from a customer's question or from browsing Discover."
+    },
+    {
+     "t": "p",
+     "html": "The third mistake is judging from few impressions. A handful of impressions and zero clicks is not a sign of a broken page. Do not answer a small sample with a big decision."
+    },
+    {
+     "t": "p",
+     "html": "The fourth mistake is guessing the user's query and the rank inside the answer. The report gives neither. Query groups in Insights show the direction of the topic, not the exact query. Decide from the page and its own numbers, not from a query you guessed."
+    },
+    {
+     "t": "p",
+     "html": "The fifth mistake is fixing every page at once. If you change ten pages in one month, next month there is no way to know which fix changed the numbers. One or two specific pages each month, with a change note."
+    },
+    {
+     "t": "p",
+     "html": "The sixth mistake is buying a promise of being seen. Nobody can promise that your page will appear in a Google AI answer or take a specific rank. Anyone who makes that promise either does not know the report or is selling a number that is not in their hands. The right work is a clear page, complete information, and monthly measurement."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Google, official post on generative AI reporting in Search Console and Discover, read 26 December 2026. Scope: clicks and CTR added 1 December 2026 and query groups in the Insights report. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</li><li>Google Analytics, official product changes page, read 26 December 2026. Scope: Generative AI pages report on 10 December 2026 and the Search Console linking requirement. https://support.google.com/analytics/answer/9164320</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear Scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start from the needs sheet so the scope is written from your real business needs."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Let us clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Marketing and content",
+       "href": "/en/services/marketing-content/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/website-analytics-search-console/\"><span class=\"art-card-media\"><img src=\"/covers/cover-website-analytics-search-console-card.webp\" alt=\"Article cover: a magnifying glass over a rising chart beside a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">After your site launches</span><h3 class=\"art-card-title\">How do I know how many visitors my site gets? A guide to Analytics and Search Console for shop owners</h3><span class=\"art-card-excerpt\">You have a site but do not know how many people come, where they come from, and why they do not buy? This article explains in plain language how Google Analytics and Search Console differ, why their ownership must stay with you, and which three numbers to look at every week.</span><span class=\"art-card-meta\"><span>10 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>۸ min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/seo-for-small-shops/\"><span class=\"art-card-media\"><img src=\"/covers/cover-seo-card.webp\" alt=\"Article cover: a magnifier over a page with a chart and lines of text\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">SEO and visibility</span><h3 class=\"art-card-title\">What is SEO? A starter guide for small shops</h3><span class=\"art-card-excerpt\">Your next customer is searching Google right now for something you sell. SEO is how your shop shows up among the answers. This guide gives the first steps, and says plainly, before anything else, what SEO is not.</span><span class=\"art-card-meta\"><span>25 November 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/product-page-that-sells/\"><span class=\"art-card-media\"><img src=\"/covers/cover-product-page-card.webp\" alt=\"Article cover: a phone showing a product page with a price tag and a shopping cart\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">The product page that sells: how to present a product on your site so customers buy</h3><span class=\"art-card-excerpt\">A customer arrives from Instagram, opens the product page, looks for a few seconds and leaves. This article shows how the photo, title, description, price and buy button must work together so those few seconds end in a purchase.</span><span class=\"art-card-meta\"><span>4 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I know a customer came from an AI answer?</h3><p>In Search Console, open Performance, then Search results, then Generative AI. The click number in that report is the number of entries from Google AI answers, and the page table shows which pages those clicks reached. In Google Analytics, the Generative AI pages report shows the same clicks by page, provided Search Console is linked to Analytics.</p></div><div class=\"art-faq-item\"><h3>Why do I not see the AI report in Search Console?</h3><p>The usual meaning is that your site has not yet received enough impressions in the generative AI features of Google Search. First check the right property, then check whether your important pages receive impressions in ordinary search. For a small site, a missing report means there is no meaningful number to read yet.</p></div><div class=\"art-faq-item\"><h3>Does it show the user&#x27;s search query too?</h3><p>No. The performance report does not show each user's exact query or the rank inside the answer. In the Search Console Insights report, queries appear as semantically similar groups, and each group shows impressions and impression share as a five-segment range, for groups with more than 100 impressions. The direction of the topic becomes clear. The exact query does not.</p></div><div class=\"art-faq-item\"><h3>Are AI clicks counted separately from search clicks?</h3><p>No. The generative AI report data is counted inside the Search performance report data. AI clicks are part of your total clicks. Do not add them to the total again. Calculate their share of total clicks and compare it month by month.</p></div><div class=\"art-faq-item\"><h3>My page is seen but gets no clicks. What should I do?</h3><p>First look at the size of the impressions. Few impressions and zero clicks give no verdict yet. If impressions are high and the page has buying intent, make the title exact, bring the main answer to the top of the page, and complete the decision-making information: the price or the path to a specific price, stock, delivery and return terms, and a contact route. Then wait one month and read the same three numbers again.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/search-console-ai-clicks-report/",
+ "description": "The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/search-console-ai-clicks-report/",
+  "fa": "https://dadmor.com/articles/search-console-ai-clicks-report/",
+  "x-default": "https://dadmor.com/articles/search-console-ai-clicks-report/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Search Console AI report: clicks from Google AI answers",
+   "image": "https://dadmor.com/covers/cover-search-console-ai-clicks-report.webp",
+   "description": "The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/search-console-ai-clicks-report/",
+   "citation": [
+    "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "https://support.google.com/analytics/answer/9164320"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I know a customer came from an AI answer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Search Console, open Performance, then Search results, then Generative AI. The click number in that report is the number of entries from Google AI answers, and the page table shows which pages those clicks reached. In Google Analytics, the Generative AI pages report shows the same clicks by page, provided Search Console is linked to Analytics."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do I not see the AI report in Search Console?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The usual meaning is that your site has not yet received enough impressions in the generative AI features of Google Search. First check the right property, then check whether your important pages receive impressions in ordinary search. For a small site, a missing report means there is no meaningful number to read yet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it show the user's search query too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The performance report does not show each user's exact query or the rank inside the answer. In the Search Console Insights report, queries appear as semantically similar groups, and each group shows impressions and impression share as a five-segment range, for groups with more than 100 impressions. The direction of the topic becomes clear. The exact query does not."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are AI clicks counted separately from search clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The generative AI report data is counted inside the Search performance report data. AI clicks are part of your total clicks. Do not add them to the total again. Calculate their share of total clicks and compare it month by month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My page is seen but gets no clicks. What should I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First look at the size of the impressions. Few impressions and zero clicks give no verdict yet. If impressions are high and the page has buying intent, make the title exact, bring the main answer to the top of the page, and complete the decision-making information: the price or the path to a specific price, stock, delivery and return terms, and a contact route. Then wait one month and read the same three numbers again."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Search Console AI report: clicks from Google AI answers",
+     "item": "https://dadmor.com/en/articles/search-console-ai-clicks-report/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.",
+  "image": "https://dadmor.com/covers/cover-search-console-ai-clicks-report.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Search Console AI report: clicks from Google AI answers",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/search-console-ai-clicks-report/"
+ },
+ "path": "en/articles/search-console-ai-clicks-report/index.html",
+ "title": "Search Console AI report: clicks from Google AI answers"
+}
