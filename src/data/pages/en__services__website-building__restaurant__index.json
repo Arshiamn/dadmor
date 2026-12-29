@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "Order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Online menu</th><td>Menu with photos, prices and categories</td><td>Current menu and dish photos</td></tr><tr><th scope=\"row\">Orders and booking</th><td>Online ordering or table booking by time</td><td>Delivery area and booking capacity</td></tr><tr><th scope=\"row\">Address and hours</th><td>Contact page with map and opening hours</td><td>Exact address and phone number</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/work/restaurant-cafe/\"><img src=\"/img/restaurant-cafe-menu.webp\" alt=\"The Sofreh digital menu, dishes with photos and prices\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Sofreh digital menu sample in dadmor work</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "Restaurant website price",
           "visual": 2
         },

@@ -1,7 +1,7 @@
 {
   "path": "en/articles/start-online-shop/index.html",
   "lang": "en",
-  "title": "Online shop website design: where do I start? | dadmor",
+  "title": "Guide to starting an online shop: where do I begin? | dadmor",
   "description": "Online shop website design from product and domain to payment gateway, trust symbol and first order. Read the steps and message dadmor to start.",
   "canonical": "https://dadmor.com/en/articles/start-online-shop/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Online shop website design: where do I start? | dadmor",
+    "title": "Guide to starting an online shop: where do I begin? | dadmor",
     "description": "Online shop website design from product and domain to payment gateway, trust symbol and first order. Read the steps and message dadmor to start.",
     "url": "https://dadmor.com/en/articles/start-online-shop/",
     "image": "https://dadmor.com/covers/cover-start-online-shop.webp",
@@ -382,7 +382,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Where do you start?"
         },
         {
@@ -415,7 +416,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -437,7 +439,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {

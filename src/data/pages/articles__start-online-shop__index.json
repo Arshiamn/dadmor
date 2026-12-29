@@ -1,7 +1,7 @@
 {
   "path": "articles/start-online-shop/index.html",
   "lang": "fa",
-  "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
+  "title": "راهنمای شروع فروشگاه اینترنتی: از کجا شروع کنم؟ | dadmor",
   "description": "طراحی سایت فروشگاهی از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش. قدم ها را به ترتیب بخوانید و برای شروع پیام بدهید.",
   "canonical": "https://dadmor.com/articles/start-online-shop/",
   "hreflang": {
@@ -12,7 +12,7 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "طراحی سایت فروشگاهی: از کجا شروع کنم؟ | dadmor",
+    "title": "راهنمای شروع فروشگاه اینترنتی: از کجا شروع کنم؟ | dadmor",
     "description": "طراحی سایت فروشگاهی از انتخاب محصول و دامنه تا درگاه پرداخت، نماد اعتماد و اولین سفارش. قدم ها را به ترتیب بخوانید و برای شروع پیام بدهید.",
     "url": "https://dadmor.com/articles/start-online-shop/",
     "image": "https://dadmor.com/covers/cover-start-online-shop.webp",
@@ -382,7 +382,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "از کجا شروع کنید؟"
         },
         {
@@ -415,7 +416,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مقاله های دیگر"
         },
         {
@@ -437,7 +439,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های پرتکرار"
         },
         {

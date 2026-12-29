@@ -159,7 +159,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "فرایند کار"
         },
         {
@@ -179,7 +180,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کار"
         },
         {
@@ -194,7 +196,32 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">معرفی شرکت</th><td>صفحه درباره ما و معرفی روشن خدمات</td><td>متن معرفی و لوگو</td></tr><tr><th scope=\"row\">هر خدمت یک صفحه</th><td>صفحه جدا برای هر خدمت با فرم تماس</td><td>فهرست خدمات و مخاطب هر خدمت</td></tr><tr><th scope=\"row\">اعتماد و تماس</th><td>نمونه کار، پرسش های پرتکرار و تماس روشن</td><td>نمونه کارهای قابل انتشار</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/work/\"><img src=\"/img/real-estate-home.webp\" alt=\"صفحه اصلی آشیانه، سامانه املاک با جستجوی ملک\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>نمونه آشیانه در نمونه کارهای دادمور</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
           "html": "قیمت طراحی سایت شرکتی"
         },
         {
@@ -211,7 +238,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پروژه تان را با یک Brief روشن شروع کنید"
         },
         {
@@ -244,7 +272,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های طراحی سایت شرکتی"
         },
         {

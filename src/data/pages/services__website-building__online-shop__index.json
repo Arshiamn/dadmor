@@ -159,7 +159,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "فرایند کار"
         },
         {
@@ -179,7 +180,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کار"
         },
         {
@@ -194,7 +196,32 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">محصول و موجودی</th><td>صفحه محصول، دسته بندی و پنل موجودی</td><td>فهرست محصول، عکس و قیمت ها</td></tr><tr><th scope=\"row\">پرداخت و سفارش</th><td>درگاه پرداخت، پنل سفارش و پیگیری ارسال</td><td>حساب درگاه و روش ارسال</td></tr><tr><th scope=\"row\">اتصال ترب</th><td>خوراک محصول و به روزرسانی قیمت و موجودی</td><td>حساب فروشنده ترب</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/work/\"><img src=\"/img/liana-shop.webp\" alt=\"فروشگاه لیانا، فهرست محصولات با برند، تناژ و قیمت\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>نمونه فروشگاه لیانا در نمونه کارهای دادمور</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
           "html": "قیمت طراحی سایت فروشگاهی"
         },
         {
@@ -211,7 +238,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پروژه تان را با یک Brief روشن شروع کنید"
         },
         {
@@ -244,7 +272,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های طراحی سایت فروشگاهی"
         },
         {
