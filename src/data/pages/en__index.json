@@ -59,6 +59,60 @@
           "fa",
           "en"
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is price decided?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before any price, we have a scoping conversation. After it, we send a written proposal with a clear price for a defined scope."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the scope and on content readiness. We write the schedule into the proposal as an estimate, not a guarantee."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my content is not ready?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That is fine, as long as we know from the start. Content readiness is one of the effort-band factors and is written into the scope."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after delivery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We hold a handover walkthrough and give you the handover documentation, so you or the next team can maintain the work. Each service's revision or retest rule is written into that service's scope."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who owns the site, code, domain, and content?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do. The source code, domain, hosting account and content are handed over in your name."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you guarantee SEO rankings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nobody can honestly guarantee a specific Google ranking. What we can promise is structure, speed and content readiness for search."
+            }
+          }
+        ]
       }
     ]
   ],

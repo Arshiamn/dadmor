@@ -318,6 +318,16 @@
       "t": "group"
     },
     {
+      "t": "group",
+      "class": "container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "اگر کسب و کار شما به سفارش و نوبت وابسته است، <a href=\"/services/app-development/\">ساخت اپلیکیشن و نرم افزار اختصاصی</a> قدم بعدی است."
+        }
+      ]
+    },
+    {
       "blocks": [
         {
           "html": "مقاله های دیگر",

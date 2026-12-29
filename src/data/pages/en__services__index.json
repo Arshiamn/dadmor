@@ -1,8 +1,8 @@
 {
   "path": "en/services/index.html",
   "lang": "en",
-  "title": "Website, Product & Security Services | dadmor",
-  "description": "dadmor's eight services in one format: problem, audience, deliverables, scope factors and limits, plus a finder that suggests a service from six questions.",
+  "title": "Website, app, AI agent and security services | dadmor",
+  "description": "Eight dadmor services: websites, apps, AI agents, UI/UX, content, documentation and penetration testing. See the list and start your project.",
   "canonical": "https://dadmor.com/en/services/",
   "hreflang": {
     "fa": "https://dadmor.com/services/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Website, Product & Security Services | dadmor",
-    "description": "dadmor's eight services in one format: problem, audience, deliverables, scope factors and limits, plus a finder that suggests a service from six questions.",
+    "title": "Website, app, AI agent and security services | dadmor",
+    "description": "Eight dadmor services: websites, apps, AI agents, UI/UX, content, documentation and penetration testing. See the list and start your project.",
     "url": "https://dadmor.com/en/services/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -148,7 +148,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": ""
         },
         {

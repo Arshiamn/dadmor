@@ -391,7 +391,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Close your route account with real numbers"
         },
         {
@@ -424,7 +425,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -446,7 +448,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {
@@ -459,7 +462,7 @@
     }
   ],
   "canonical": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/",
-  "description": "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+  "description": "Selling on Digikala or your own website? Compare commission, customer data and control, then see the hybrid model. Read the full account.",
   "hero": null,
   "hreflang": {
     "en": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/",
@@ -569,17 +572,17 @@
   ],
   "lang": "en",
   "og": {
-    "description": "Selling on Digikala or your own website? Digikala is faster, but commission and customer data are not yours. See both accounts and the hybrid model.",
+    "description": "Selling on Digikala or your own website? Compare commission, customer data and control, then see the hybrid model. Read the full account.",
     "image": "https://dadmor.com/covers/cover-digikala-marketplace-vs-own-site.webp",
     "image:height": "630",
     "image:width": "1200",
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "Selling on Digikala or your own site? The real account",
+    "title": "Digikala or your own online shop? Fees, data, control",
     "type": "article",
     "url": "https://dadmor.com/en/articles/digikala-marketplace-vs-own-site/"
   },
   "path": "en/articles/digikala-marketplace-vs-own-site/index.html",
-  "title": "Selling on Digikala or your own site? The real account"
+  "title": "Digikala or your own online shop? Fees, data, control"
 }

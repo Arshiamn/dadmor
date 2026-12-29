@@ -1,8 +1,8 @@
 {
   "path": "en/articles/ir-or-com-domain/index.html",
   "lang": "en",
-  "title": "Should I buy an ir or a com domain? | dadmor",
-  "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market.",
+  "title": ".ir or .com domain? Cost, trust and ownership",
+  "description": "Choosing a .ir or .com domain for your shop? Compare cost, registration, ownership and customer trust, then pick for your target market.",
   "canonical": "https://dadmor.com/en/articles/ir-or-com-domain/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/ir-or-com-domain/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Should I buy an ir or a com domain? | dadmor",
-    "description": "Should you buy an ir or a com domain? See the difference in cost, registration, ownership and customer trust, and choose for your shop's target market.",
+    "title": ".ir or .com domain? Cost, trust and ownership",
+    "description": "Choosing a .ir or .com domain for your shop? Compare cost, registration, ownership and customer trust, then pick for your target market.",
     "url": "https://dadmor.com/en/articles/ir-or-com-domain/",
     "image": "https://dadmor.com/covers/cover-ir-or-com-domain.webp",
     "image:width": "1200",
@@ -422,7 +422,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Where do you start?"
         },
         {
@@ -455,7 +456,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -477,7 +479,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {
