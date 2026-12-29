@@ -1,0 +1,540 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Checkout page security: what are chat and ad pixels doing there?</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Checkout page security: what are chat and ad pixels doing there?</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>29 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-checkout-third-party-script-security-card.webp\" alt=\"Cover: clay checkout till with colored wires from small tools and a clay hand disconnecting one wire\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The short answer: the one line rule for the checkout page</a></li><li><a href=\"#sec-2\">Three payment modes and the risk of each</a></li><li><a href=\"#sec-3\">What a third party script is and where it comes from</a></li><li><a href=\"#sec-4\">How to take a checkout script inventory</a></li><li><a href=\"#sec-5\">What stays on the checkout page and what goes</a></li><li><a href=\"#sec-6\">How a vendor script change gets noticed</a></li><li><a href=\"#sec-7\">Checklist before a sales campaign and before site delivery</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Checkout page security does not end with the gateway. Every script running on that page works in the customer browser with the privileges of that page, and if it comes from a vendor server it can change without any publish by you. The Sansec report in December 2026 showed this risk is not theoretical and reached a shopping cart through a vendor tool. The practical work is clear: take an inventory, remove the extras, move the purchase event to the confirmation page or the server, write an owner and reason for every remaining script, and review the checkout page periodically as the customer sees it. This work reduces risk, and nobody should sell it as a promise of complete security.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Checkout page security starts with one simple rule: every script that runs on the checkout page runs in the customer browser with the privileges of that page. If the customer can finish the order without live chat, an ad pixel, and session recording, those tools have no place on the checkout page. First take an inventory of every script on that page, then remove the extras, and write down an owner and a clear reason for each script that stays. A healthy payment gateway does not make a page full of vendor code healthy."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The short answer: the one line rule for the checkout page</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The rule is this: only code that is needed to finish the order stays on the checkout page. Everything else moves to another page or gets removed. This is not a matter of taste. A third party script runs in the customer browser and can access that page: it sees the forms, reads the page text, and can change buttons and the payment path. When that code comes from the vendor server, every time a customer opens the page you deliver the newest version of that code, without publishing anything yourself."
+    },
+    {
+     "t": "p",
+     "html": "This work reduces risk, but nobody can promise complete security."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What happened in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Sansec, an ecommerce security company, reported on 22 December 2026 on a group it calls QuickFetch. According to that report, the group changed a script running on the Barnes and Noble site on 21 December, and on 22 December a card skimmer was found on the DigiCert shopping cart. In the DigiCert case the malicious code came through the OneLink translation service, a vendor tool the site itself had placed on its pages, not through a direct hack of that site server."
+    },
+    {
+     "t": "p",
+     "html": "Sansec says in the same report that the group has placed card skimmers on webshops since at least June 2026, and that its method is one added line or block in a legitimate JavaScript file of a vendor. These are Sansec statements in its own report, and we cite them with that attribution, not as a fact about every shop. Source: <a href=\"https://sansec.io/research/quickfetch-supply-chain-attacks\">Sansec report on the QuickFetch supply chain attacks</a>, read on 29 December 2026."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Three payment modes and the risk of each</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most foreign texts on this topic are written for a market where the card number is typed on the shop page itself. In Iran, payment usually happens by redirecting to the payment gateway page, and the card number is not typed on the shop page. So the risk and the fix are not exactly the same. First establish which mode your shop uses, because a vendor script can see or change different things in each mode."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Full redirect to the payment gateway page</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In this mode the customer enters name, phone, and address on the shop page, confirms the order, and then goes to the gateway page. The card number is typed only on the gateway page, and scripts on the shop page have no access to that page. This is the safest mode for the card number, but it does not mean the shop checkout page is risk free."
+    },
+    {
+     "t": "p",
+     "html": "A malicious script in this mode can do three things. First, read the customer name, phone, address, and email from your page form and send them out. Second, change the redirect path to the gateway and send the customer to a page that looks like the gateway. Third, show a fake form on the shop page itself and ask the customer to enter card details there. The customer trusts your shop name and brand, and a fake form inside that page is more believable than a separate fake page."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Gateway frame form and form inside the shop page</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In the second mode, the card form is shown inside a frame from the gateway on the shop page. The customer feels they are still on your site, but the card fields live on the gateway domain and your page scripts cannot reach inside that frame. Card number risk is lower than in the third mode, but the page around the frame is still your page. A malicious script can hide the real frame and put its own fake form in its place, or send the customer down a different path before payment."
+    },
+    {
+     "t": "p",
+     "html": "In the third mode, the card form sits inside the shop page itself and card details pass through that page. This is the most sensitive mode, because every script running on that page is close to the card fields. The rule gets stricter here: no marketing or support tool should remain on that page, and script inventory and monitoring must be more precise and more regular."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What a third party script is and where it comes from</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A third party script is code that comes from a domain other than your shop domain and runs on your page. You usually place a short snippet on the site, and that snippet calls the main file from the vendor server. From that moment, the content of that file is in the vendor hands. The vendor can update it, add a feature, or fix a mistake, and you deliver that change to customers without publishing any version yourself."
+    },
+    {
+     "t": "p",
+     "html": "The OWASP guidance on third party JavaScript management names the single greatest risk as exactly this: the vendor server is compromised and malicious code is injected into the legitimate tag. The same guidance separates three risks: loss of control over page changes, arbitrary code execution in the customer browser, and disclosure of sensitive information to vendors. Source: <a href=\"https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html\">OWASP Third Party Javascript Management Cheat Sheet</a>, read on 29 December 2026."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Chat, ad pixel, analytics, session recording, and tag manager</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The usual suspects on a checkout page are live chat, the ad pixel, analytics tools, session recording and heatmaps, testing and message display tools, fonts and icons from an outside domain, and the tag manager. None of them is bad by nature. The issue is their place and their privileges. Live chat helps answer customers on the product page, but what does it do on the checkout page that the order cannot finish without? Session recording was built to understand behavior on public pages, not to sit next to the name, phone, and address form."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The script that calls another script, with no known owner</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Part of the scripts on a checkout page were never placed by you. One tool calls another tool, and that one calls a third. In the Sansec report, the malicious code also came through a translation service the customer had placed for a different job. So the inventory cannot be written from memory. The checkout page must be opened the way the customer sees it, and the domains actually called must be observed."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to take a checkout script inventory</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An inventory is a written list of every script that runs on the checkout page and the cart, with the owner and reason for each one. This list is an internal shop document and must be updated every time a tool is added or removed. Taking it is not technically complex, but it must be complete: the cart page, the customer details page, the order confirmation page, and the payment result page should each be checked separately, because tools are sometimes active on only one of them."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>For each script: where it comes from, who placed it, and why it is needed</h3>"
+    },
+    {
+     "t": "p",
+     "html": "For each inventory row write: the tool name and vendor, the domain the code comes from, which pages it runs on, who placed it and who owns it today, what job it is needed for, and what is lost if it is removed. The last column matters most. If you cannot write what specific loss removing a script causes, that script has no reason to be on the checkout page."
+    },
+    {
+     "t": "p",
+     "html": "Take the inventory from the real page, not from the plugin list. A disabled plugin, tag manager code, and a script called by another tool do not show up in a plugin list. Open the page in a browser, look at the network requests, and note every outside domain. Then match that list against the site code and tag manager settings so it is clear through which door each script entered."
+    },
+    {
+     "t": "p",
+     "html": "One note on PCI DSS: that standard is not Iranian law. It is only an example of script inventory practice in the foreign card market, not a legal requirement for an Iranian shop."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The decision for each one: remove, move to another page, or keep</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Each inventory row gets only three possible decisions. Remove: the tool is no longer needed, or its owner is unknown. Move to another page: the tool is useful, but its place is not the checkout page, like chat, session recording, and the ad pixel. Keep: it is needed to finish the order, and its owner and reason are clear, like the gateway code itself or a named anti fraud tool included in the written scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What stays on the checkout page and what goes</h3>"
+    },
+    {
+     "t": "p",
+     "html": "What stays on the checkout page: the code needed to register the order, connect to the gateway, validate the form, and, if it is in the written scope, a named anti fraud tool with a known owner. What goes: live chat, the ad pixel, session recording, heatmaps, message and discount display tools, visual tests, and any code that exists for measurement or marketing. Measuring sales matters, but its place is not next to the payment form."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Pixel and purchase event on the confirmation page or from the server</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Chat and session recording outside the payment path</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Keep live chat on the pages before payment: the product page, the cart, and help pages. If a customer gets stuck on the checkout page, a clear contact route and phone number on that page are safer and simpler than a chat that adds vendor code to the page. Session recording and heatmaps also stay outside the payment path. These tools record user behavior, and next to the customer details form they carry both data leak risk and a trust cost."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">How a vendor script change gets noticed</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Periodic review of the checkout page as the customer sees it</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Updating tools you host yourself and asking the vendor</h3>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Checklist before a sales campaign and before site delivery</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before a sales campaign and before delivery of any new shop, run this list:"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>The cart and checkout script inventory is written, and every row has a known owner.</li><li>Chat, ad pixel, session recording, and display tools are not on the checkout page.</li><li>The purchase event is sent from the confirmation page or from the server.</li><li>The tag manager is either off on the checkout page or its publishing is managed with review and limited access.</li><li>A complete test order has reached the gateway, and the customer path has been seen with human eyes.</li><li>Outside domains on the checkout page match the inventory, with no unfamiliar domain.</li><li>A clear contact route is on the checkout page, so a stuck customer does not depend on chat.</li><li>The date of the next review is in the shop calendar.</li></ul>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What belongs in the written scope for shop building and penetration testing</h3>"
+    },
+    {
+     "t": "p",
+     "html": "If you order a penetration test, write explicitly in the test scope that the checkout page and its third party scripts are included. A penetration test that only looks at the server and admin panel will not find this risk, because the malicious code runs in the customer browser and leaves no trace on your server. See the <a href=\"https://dadmor.com/en/services/penetration-testing/\">penetration testing</a> service page for how that scope is written. dadmor is the joint work of Roxana and Arshia Amani, and price is set only after a Brief and a written scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Penetration testing",
+       "href": "/en/services/penetration-testing/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/clothing-shop-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h3><span class=\"art-card-excerpt\">Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>17 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/search-console-ai-clicks-report/\"><span class=\"art-card-media\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Search Console AI report: clicks from Google AI answers</h3><span class=\"art-card-excerpt\">The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/language-institute-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Language institute website design: placement and term registration without the front desk queue</h3><span class=\"art-card-excerpt\">Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.</span><span class=\"art-card-meta\"><span>25 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>If payment happens on the gateway page, is there still risk?</h3><p>Yes, but the risk is different. The card number is typed on the gateway page and your page scripts cannot reach it. The risk on your page is reading the customer name, phone, and address, changing the redirect to the gateway, and showing a fake form inside the shop page. That is why the checkout script inventory is needed even in full redirect mode.</p></div><div class=\"art-faq-item\"><h3>Should I remove live chat from the checkout page?</h3><p>Yes. Chat is useful on the product page and the cart, but it is not needed to finish the order, and it adds vendor code to the most sensitive page of the shop. Put a clear contact route and phone number on the checkout page so a stuck customer can reach you without chat.</p></div><div class=\"art-faq-item\"><h3>Where should the ad pixel run?</h3><p>On the order confirmation page after successful payment, or send the purchase event from the shop server. Sales measurement stays and advertising code leaves the checkout page. If a tool only works by sitting on the checkout page, count that limitation in tool selection.</p></div><div class=\"art-faq-item\"><h3>How do I find out which scripts run on my site?</h3><p>Open the cart page and checkout page in a browser and look at the network requests. Every domain that is not your shop domain is one inventory row. Then match that list against the site code, plugins, and tag manager settings so it is clear where each script entered from and who owns it.</p></div><div class=\"art-faq-item\"><h3>What risk does the tag manager carry?</h3><p>A tag manager can publish a new script on pages without any site code change. If it is active on the checkout page, your inventory changes with one publish in its panel. Either turn it off on the checkout page, or limit publishing access and make review before publishing mandatory. Related articles: payment gateway and trust symbol, customer data security, and how to know if your site is hacked.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/checkout-third-party-script-security/",
+ "description": "Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/checkout-third-party-script-security/",
+  "fa": "https://dadmor.com/articles/checkout-third-party-script-security/",
+  "x-default": "https://dadmor.com/articles/checkout-third-party-script-security/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Checkout page security: what are chat and ad pixels doing there?",
+   "image": "https://dadmor.com/covers/cover-checkout-third-party-script-security.webp",
+   "description": "Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/checkout-third-party-script-security/",
+   "citation": [
+    "https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html",
+    "https://dadmor.com/en/articles/how-to-know-site-hacked/",
+    "https://dadmor.com/en/articles/payment-gateway-trust-symbol/",
+    "https://dadmor.com/en/articles/site-security-customer-data/",
+    "https://dadmor.com/en/services/penetration-testing/",
+    "https://dadmor.com/en/services/website-building/online-shop/",
+    "https://dadmor.com/en/tools/estimator/",
+    "https://sansec.io/research/quickfetch-supply-chain-attacks"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "If payment happens on the gateway page, is there still risk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, but the risk is different. The card number is typed on the gateway page and your page scripts cannot reach it. The risk on your page is reading the customer name, phone, and address, changing the redirect to the gateway, and showing a fake form inside the shop page. That is why the checkout script inventory is needed even in full redirect mode."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I remove live chat from the checkout page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Chat is useful on the product page and the cart, but it is not needed to finish the order, and it adds vendor code to the most sensitive page of the shop. Put a clear contact route and phone number on the checkout page so a stuck customer can reach you without chat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where should the ad pixel run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the order confirmation page after successful payment, or send the purchase event from the shop server. Sales measurement stays and advertising code leaves the checkout page. If a tool only works by sitting on the checkout page, count that limitation in tool selection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I find out which scripts run on my site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open the cart page and checkout page in a browser and look at the network requests. Every domain that is not your shop domain is one inventory row. Then match that list against the site code, plugins, and tag manager settings so it is clear where each script entered from and who owns it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What risk does the tag manager carry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A tag manager can publish a new script on pages without any site code change. If it is active on the checkout page, your inventory changes with one publish in its panel. Either turn it off on the checkout page, or limit publishing access and make review before publishing mandatory. Related articles: payment gateway and trust symbol, customer data security, and how to know if your site is hacked."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Checkout page security: what are chat and ad pixels doing there?",
+     "item": "https://dadmor.com/en/articles/checkout-third-party-script-security/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.",
+  "image": "https://dadmor.com/covers/cover-checkout-third-party-script-security.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Checkout page security: what are chat and ad pixels doing there?",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/checkout-third-party-script-security/"
+ },
+ "path": "en/articles/checkout-third-party-script-security/index.html",
+ "title": "Checkout page security: what are chat and ad pixels doing there?"
+}

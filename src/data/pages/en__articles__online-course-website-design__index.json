@@ -1,0 +1,576 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online Course Website Design: What Must Happen After Payment?</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Online Course Website Design: What Must Happen After Payment?</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>29 December 2026</span><span aria-hidden=\"true\">·</span><span>14 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-online-course-website-design-card.webp\" alt=\"Cover: small clay projector casting course chapter steps on a cream wall with a learner on the third step\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: what chain is a course selling site built from</a></li><li><a href=\"#sec-2\">Mistake one: buying a feature list instead of operation scenarios</a></li><li><a href=\"#sec-3\">Mistake two: the promise of complete video protection</a></li><li><a href=\"#sec-4\">Mistake three: unclear teacher money and refunds</a></li><li><a href=\"#sec-5\">Mistake four: ignoring old students and support</a></li><li><a href=\"#sec-6\">Choosing the build path without exaggeration</a></li><li><a href=\"#sec-7\">Checklist before signing and before delivery</a></li><li><a href=\"#sec-8\">Conclusion</a></li><li><a href=\"#sec-9\">External sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Most proposals for a course site start from a feature list: student panel, teacher panel, quizzes, certificates, live classes and video protection. That list alone does not make a decision. The right decision comes from the scenarios after purchase. The student paid and access did not open. The student returned the course and money went back. The subscription ended while the student is mid course. The teacher did not get their share. Old students arrived from a messaging app and do not want to pay again.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "An online course website works when buying, opening access, watching lessons, support and teacher payouts run without daily manual work. A course page and a payment gateway alone are not enough. In online course website design, the student must reach the lesson right after a successful payment, the teacher must see their share without manual bookkeeping, and you must know when access closes if a payment is refunded or a subscription ends."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: what chain is a course selling site built from</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A course selling site is a chain, not a set of separate pages. The first link is the course page where the student decides. The second is payment and automatic opening of access. The third is the student panel that shows lessons and remembers where the student stopped. The fourth is support and reporting, so when something breaks you know where it broke. The fifth is teacher payout. If one link stays manual, every new sale creates new manual work."
+    },
+    {
+     "t": "p",
+     "html": "The difference from a term based institute is clear here too. At an institute, enrolment is for a term with a start date and class capacity. In recorded course selling, purchase happens at any hour and access must open at that moment. For that model, see the article on <a href=\"/en/articles/language-institute-website-design/\">language institute website design</a>. This article is about recorded courses and subscriptions."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Course page and free preview</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The course page must answer three questions before payment: who this course is for and who it is not for, what the exact syllabus of each chapter is, and how the student reaches lessons after buying. The length of each session, prerequisites, course level and whether access is permanent or time limited must show on that page. Hiding the access period until after payment is the first reason for refund requests."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Payment and automatic opening of access</h3>"
+    },
+    {
+     "t": "p",
+     "html": "After a successful payment, three things must happen automatically: the order is recorded, access to that course opens for that student, and the receipt and entry route are sent to the student. If any of these depends on your manual approval, night sales and weekend sales turn into a support queue. The student has paid and expects to watch the lesson, not to wait for you to wake up."
+    },
+    {
+     "t": "p",
+     "html": "Define the edge cases from the start. Payment succeeded but the student closed the page. Payment returned from the bank with an unclear result. The student bought with one mobile number and signed in with another. For each case, the system must show the order status and let you fix access without editing data directly. On the gateway itself, read the article on <a href=\"/en/articles/payment-gateway-trust-symbol/\">payment gateway and trust symbol</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Student panel and continuing from the last session</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The student panel is where bought courses live: the list of courses, chapters and sessions, the last watching point, exercise files and, if quizzes or certificates are in scope, their results. Continuing from the last session is not decoration. Students watch a course over several sittings, and if they search from the start every time, they abandon the course and your support fills with repeat questions."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Mistake one: buying a feature list instead of operation scenarios</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A feature list always looks complete on paper. Trouble starts where two features meet. There is a quiz, but where is its score recorded and how does the teacher see it? There is a certificate, but what is the condition for getting it, and what happens if the subscription ends mid course? There is a live class, but where does its recording go and who can access it? A good proposal writes the full scenario for every feature."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Five scenarios to test before ordering</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Scenario one: the student pays and reaches the first session without your involvement. Scenario two: payment succeeded but access did not open, and you can see from the order report where it got stuck. Scenario three: the student asks for a refund, money returns and access closes at that moment. Scenario four: the subscription ends, the student gets a renewal message and access closes after a defined grace period. Scenario five: the teacher enters their own panel and sees their sales and share without seeing other teachers data."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Mistake two: the promise of complete video protection</h3>"
+    },
+    {
+     "t": "p",
+     "html": "No system stops every way of copying a video. A student can film the screen. Every honest proposal says this from the start. What video protection does is make direct downloading and link sharing hard, and find the source of a leak if one happens. If someone promises complete protection, they either do not know what they are saying or are selling something that does not exist."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What streaming, licensing and watermarking do and do not do</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Streaming means the video reaches the browser in pieces at the moment of watching, and the full file does not sit on the student device. The playback link is also time limited and stops working after some hours or days. This closes simple one click downloading, but it does not stop screen recording."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Where video should live, and why not on the site hosting</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Do not keep video files on the same hosting the site runs on. Video takes large space, eats hosting bandwidth and becomes downloadable through a direct link. The right place is storage and streaming separate from the site, giving time limited links with acceptable playback speed for students in different cities. The site only checks access permission and builds the playback link."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Mistake three: unclear teacher money and refunds</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Money on a course site has three paths: student money coming in, the teacher share that must be separated, and refund money that must go back. If these three paths are not written from the start, disputes begin with the first sale. The teacher asks what their share of this sale is, and you answer from memory and scattered files. That is exactly where teacher trust in you breaks."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Teacher payout, discount codes and returned courses</h3>"
+    },
+    {
+     "t": "p",
+     "html": "For every order, these items must be recorded: course, student, amount paid, discount code if used, teacher share and payout status. When a student returns a course and money goes back, the teacher share of that order must also return and show in the payout report. If that reversal is not in the system, you have paid the refund from your own pocket and also paid the teacher share."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Subscription end and renewal: when does access close</h3>"
+    },
+    {
+     "t": "p",
+     "html": "If you sell courses by subscription, write the end of subscription rules before selling. Does the subscription count from payment day or first entry day? How many days before the end does the renewal message go out? After the end, does access close at once or is there a grace period of some days? Does student progress stay after renewal or start over?"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistake four: ignoring old students and support</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most teachers do not start from zero. They have students who bought the course in a messaging app or social network and received files there. If those students must pay again to watch on the site, they either do not come or arrive angry. Moving old students must be part of the scope, not something remembered after delivery."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Moving students from messaging apps and social networks</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before the move, clean the data: duplicate numbers, a student who bought two courses and a student whose money was refunded must be separated. For every student it must be clear which courses they hold and whether access is permanent or time limited. If that list is not clean, the bulk move repeats the same errors on the site and your support spends weeks fixing access."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Answering access problems: who, and with what report</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Course site support faces one question more than any other: I paid but the course does not open. To answer it, support must see three things on one page: the student orders, the payment status of each order and the courses open for them. If finding these three means searching several places, your response time stretches and the student loses trust in the first moment."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Choosing the build path without exaggeration</h3>"
+    },
+    {
+     "t": "p",
+     "html": "There are three paths to build a course selling site and none is right for everyone: a ready platform, WordPress with a learning management plugin, and custom building. The right choice depends on course count, teacher count, sales model and how much change you will want in future. Whichever path you choose, write student data ownership and the exit route from that path from the start."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Ready platform, WordPress with LMS, and custom building: which model each fits</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A ready platform fits a fast start and one teacher with a few courses. Its starting cost is lower and technical maintenance is not yours, but money rules, page shapes and reports are whatever the platform has. If your sales model does not fit platform rules, you get stuck from day one."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Student data ownership and the exit route from each path</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Student data is your business asset: name, contact number, bought courses and payment history. On every path, ask how you can extract this data and how students and their access move if you ever change path. The site domain, gateway account, video streaming account and original course files must also be in your name."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Checklist before signing and before delivery</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before signing, clear these items in writing: the sales model of each course, permanent or subscription, the rules for opening and closing access, video protection level and where files live, teacher share and payout and discount code rules, refund rules, moving old students, roles and each role access, and ownership of domain, data and accounts. Any of these left spoken ends against you at the first dispute."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What belongs in the written scope</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Write the scope in one sentence: a recorded course selling site with automatic access after payment, a student panel continuing from the last session, streaming with time limited links, teacher payouts and bulk moving of old students, without live classes in the first version. A sentence this clear makes proposals comparable, and a clear price is given based on that text."
+    },
+    {
+     "t": "p",
+     "html": "To organise your choices, see the <a href=\"/en/tools/estimator/\">estimator tool and needs sheet</a> and use its output as the base for discussion. For the full build path, read the service page on <a href=\"/en/services/website-building/online-shop/\">online shop website design for selling courses</a>. If you still hesitate between selling in a messaging app and building a site, the article on <a href=\"/en/articles/start-online-shop/\">starting an online shop</a> is a good starting point."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Conclusion</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A course selling site does not start from the course page, it starts from the moment of successful payment. Access must open automatically, video protection must be chosen honestly and at the right level, teacher money and refunds must have written rules, and old students must arrive on the site without paying again. A feature list without these scenarios is only a list."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/en/tools/estimator/\">اول Scope را روشن کنیم</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Google, official Widevine documentation, checked 29 December 2026. Reference scope: Widevine is Google content protection system for media, and its full documentation depends on licensing and access level. https://developers.google.com/widevine</li><li>Apple, official HLS authoring specification for Apple devices, checked 29 December 2026. Reference scope: content protection of video and audio in HLS should follow the FairPlay Streaming specification. https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Build an online shop",
+       "href": "/en/services/website-building/online-shop/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/clothing-shop-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h3><span class=\"art-card-excerpt\">Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>17 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/search-console-ai-clicks-report/\"><span class=\"art-card-media\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Search Console AI report: clicks from Google AI answers</h3><span class=\"art-card-excerpt\">The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/language-institute-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Language institute website design: placement and term registration without the front desk queue</h3><span class=\"art-card-excerpt\">Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.</span><span class=\"art-card-meta\"><span>25 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does student access open automatically after payment?</h3><p>It must. After a successful payment, the order is recorded, access to that course opens for that student and the entry route is sent to them, without your manual approval. Edge cases like closing the page after payment must also show in the system so support can fix access.</p></div><div class=\"art-faq-item\"><h3>How do I stop unauthorised sharing of my course?</h3><p>You cannot stop every route, because a student can film the screen. What you can do is this: streaming with time limited links to close simple downloading, a watermark with the student name to find the leak source, and licensing for expensive courses. Choose the protection level based on course value and accept a promise of complete protection from nobody.</p></div><div class=\"art-faq-item\"><h3>How is each teacher share calculated?</h3><p>The share rule is written before building: each teacher share of each course, the effect of discount codes, splitting subscription sales and the payout period. The system records the teacher share for every order and shows it in the payout report. When a student money returns, the teacher share of that order returns too.</p></div><div class=\"art-faq-item\"><h3>How do I move my previous students?</h3><p>Prepare and clean the student list for each course with mobile numbers, then do a bulk move: accounts are created and access to that course opens. The student signs in with the same number and sees their course without paying again. Tell them before the move so they know where and how to sign in.</p></div><div class=\"art-faq-item\"><h3>What happens to access when the subscription ends?</h3><p>Its rule must be written before selling and shown on the course page: from what day the subscription counts, when the renewal message goes out, and that access closes after the end and a defined grace period. Student progress must stay after renewal. Renewal is automatic like the first purchase.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/online-course-website-design/",
+ "description": "Online course website design with automatic access after payment, video protection, teacher payouts and a checklist to clear before you order.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/online-course-website-design/",
+  "fa": "https://dadmor.com/articles/online-course-website-design/",
+  "x-default": "https://dadmor.com/articles/online-course-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Online Course Website Design: What Must Happen After Payment?",
+   "image": "https://dadmor.com/covers/cover-online-course-website-design.webp",
+   "description": "Online course website design with automatic access after payment, video protection, teacher payouts and a checklist to clear before you order.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/online-course-website-design/",
+   "citation": [
+    "https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html",
+    "https://developers.google.com/widevine"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does student access open automatically after payment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It must. After a successful payment, the order is recorded, access to that course opens for that student and the entry route is sent to them, without your manual approval. Edge cases like closing the page after payment must also show in the system so support can fix access."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop unauthorised sharing of my course?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You cannot stop every route, because a student can film the screen. What you can do is this: streaming with time limited links to close simple downloading, a watermark with the student name to find the leak source, and licensing for expensive courses. Choose the protection level based on course value and accept a promise of complete protection from nobody."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is each teacher share calculated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The share rule is written before building: each teacher share of each course, the effect of discount codes, splitting subscription sales and the payout period. The system records the teacher share for every order and shows it in the payout report. When a student money returns, the teacher share of that order returns too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I move my previous students?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Prepare and clean the student list for each course with mobile numbers, then do a bulk move: accounts are created and access to that course opens. The student signs in with the same number and sees their course without paying again. Tell them before the move so they know where and how to sign in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to access when the subscription ends?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Its rule must be written before selling and shown on the course page: from what day the subscription counts, when the renewal message goes out, and that access closes after the end and a defined grace period. Student progress must stay after renewal. Renewal is automatic like the first purchase."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Online Course Website Design: What Must Happen After Payment?",
+     "item": "https://dadmor.com/en/articles/online-course-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Online course website design with automatic access after payment, video protection, teacher payouts and a checklist to clear before you order.",
+  "image": "https://dadmor.com/covers/cover-online-course-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Online Course Website Design: What Must Happen After Payment?",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/online-course-website-design/"
+ },
+ "path": "en/articles/online-course-website-design/index.html",
+ "title": "Online Course Website Design: What Must Happen After Payment?"
+}
