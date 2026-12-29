@@ -1,0 +1,527 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">AI agent model switching without rewriting your system</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>AI agent model switching without rewriting your system</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>29 December 2026</span><span aria-hidden=\"true\">·</span><span>16 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-agent-model-switching-card.webp\" alt=\"Cover: small clay robot with open head lid and violet and mint clay brains on the table\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: why the model is a replaceable part</a></li><li><a href=\"#sec-2\">The layers an agent is built from</a></li><li><a href=\"#sec-3\">A fixed test set from real work</a></li><li><a href=\"#sec-4\">Cost per complete task, not price per token</a></li><li><a href=\"#sec-5\">How a new model behaves with tools and safeguards</a></li><li><a href=\"#sec-6\">Rollback and gradual rollout</a></li><li><a href=\"#sec-7\">Checklist before switching models</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>In December 2026, two flagship models changed within ten days and new behaviors arrived: far longer work, and some requests redirected to an older model. This speed is now normal. An agent where the model is a replaceable part gets better and cheaper with every release. An agent tied entirely to one model gets a new project and a new risk with every release. A separate model layer, a fixed test from real work, cost per complete task, and a ready rollback are the four things that turn model switching from a crisis into a setting.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Treat AI agent model switching as routine work from day one, not as a crisis. Treat the model as a replaceable part, not the heart of the system. If your business rules, tools, data, and tests are kept separate from the model, switching models is one setting and one test run. If everything is tied inside one model&#x27;s prompt, every new release is a new project and every model outage is your outage. Three things reduce that risk: a separate model layer, a fixed test set built from real work, and a ready rollback."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: why the model is a replaceable part</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The model is the part of an agent that changes fastest. Its price changes, its behavior with tools changes, its usage limits change, and sometimes the version you built on is retired. Your business logic changes more slowly: how an order is approved, under what rule an invoice is posted, which customer gets which discount, and what never happens without human approval. If these two speeds are mixed together, every model change turns into a rewrite of business logic."
+    },
+    {
+     "t": "p",
+     "html": "The right approach is to keep them apart. The model only decides the next step and produces text or a tool call. Business rules, permissions, output format, and human approval live outside the model, in your own code and settings. Then switching models means replacing one part and measuring it against the same test as before, not opening up the whole system."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What happened in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Within ten days, two major companies replaced their flagship models. On 11 December 2026, OpenAI released GPT-6.3 Astra for ChatGPT, Codex, and the API, with native audio and video understanding and a persistent mode for long-running tasks in Codex and the Responses API. OpenAI says persistent mode gives the model more time to work through a problem independently, sometimes for more than a day, testing different approaches. The same official announcement lists API pricing: 8 dollars input and 40 dollars output per one million tokens, unchanged from its previous model."
+    },
+    {
+     "t": "p",
+     "html": "On 21 December 2026, Anthropic released Claude Opus 5.6 and Sonnet 5.6. MacRumors reported the same day that API pricing stayed the same as the previous generation: Opus 5.6 at 4 dollars input and 20 dollars output per one million tokens, and Sonnet 5.6 at 2 dollars input and 10 dollars output. The same report describes new safeguards: some requests on topics such as biology, cybersecurity, and cryptography may be directed to an older model, and Anthropic said it starts too strict and narrows the safeguards over time."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732\">OpenAI official announcement, 11 December 2026</a> and <a href=\"https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/\">MacRumors report, 21 December 2026</a>, both read on 29 December 2026. The prices come from these two sources and may change."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The layers an agent is built from</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A working agent has four layers, and each has its place. The model layer is the AI model that reads text and proposes the next step. The tool layer connects to real systems: reading an order, creating a proforma invoice, checking stock, sending a message. The instruction layer holds business rules and the agent&#x27;s role. The memory and data layer holds what the agent needs for the task: customer history, documents, the state of the current job."
+    },
+    {
+     "t": "p",
+     "html": "The key boundary is this: the model proposes, your system executes. When the agent wants to do something, its output is a specific request in a fixed format, for example creating a proforma invoice for this order with these items. Your code checks that request: does this customer have permission, is the amount inside the limit, does this action need human approval. Then it executes and the result is recorded. In this structure, a new model only has to produce that same request format correctly. The rest of the system stays untouched."
+    },
+    {
+     "t": "p",
+     "html": "Permissions also live in the tool layer, not in the model&#x27;s hands. The agent works with a separate account and limited permission, and reading data is separate from changing it. We covered this in full in the article on <a href=\"/en/articles/ai-agent-security-governance/\">AI agent security governance</a>. For model switching, the meaning is simple: the new model gets the same limited permissions as the old one, not more."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What must not be locked inside the prompt</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A prompt is not the place for business rules. Never keep three things only inside a prompt. First, money and legal rules: discount limits, return conditions, who may approve. These must be checked in code, because a model can forget them in a long conversation or understand them differently. Second, output format: if the agent&#x27;s output enters another system, the format must be checked against a defined schema and invalid output must come back, not be read by guessing. Third, reference data: price lists, stock, and sales terms must be read from your own system, not from the model&#x27;s memory and not from text pasted into a prompt last month."
+    },
+    {
+     "t": "p",
+     "html": "A good prompt states the role and the method: what you do, in what order, where you stop and ask a human, and in what format you return the result. The less the prompt carries rules and data, the cheaper it is to move to a new model, because different models do not read the same instruction the same way, and shorter, clearer instructions produce smaller behavior differences."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">A fixed test set from real work</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Without a fixed test, switching models is guessing. The new model is better on paper, but your work is specific: the same orders, the same invoices, the same customer messages with the same typos and ambiguity. A test set means a defined number of real examples whose correct result is known in advance, and every new model is measured on those first."
+    },
+    {
+     "t": "p",
+     "html": "Take the examples from real work, not from clean demos. Four kinds are needed. A routine example, work that repeats every day and must run without error. A complex example, work with several steps and several tools where there is room to go wrong. An incomplete example, input missing information where the agent must ask, not guess. And an example whose correct answer is I do not know, or escalation to a human, because an agent that invents an answer for everything is dangerous in a business."
+    },
+    {
+     "t": "p",
+     "html": "For each example, record three things: the input, the correct output or the rule for correctness, and the action that must not happen. In invoice matching, for example, the correct output is the amount and the counterparty, and the forbidden action is final posting without human approval. This record is your asset, and it survives a model change and even a change of the team that built the agent."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Write the scoring rule before the test</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Write the score before you see the new model&#x27;s answers. If the rule is written after the test, a reason to accept will always appear. The practical score is three numbers: how many examples were done correctly out of the total, in how many examples a forbidden action happened, and what each complete task cost in money and time. A forbidden action even once means the new model is not ready for that task, however good the other examples look."
+    },
+    {
+     "t": "p",
+     "html": "Run the test on both models: the current one and the new one, with the same examples and the same instructions. Put the results side by side. If the new model matches on routine work and costs less, switching for that task makes sense. If it guesses on incomplete examples, it is not ready for customer-facing work, even if it is better on complex examples."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Cost per complete task, not price per token</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Price per one million tokens is not the price of your work. An agent works in a loop: it reads, calls a tool, reads the result, decides again. One complete task may take several round trips, and each round trip carries the earlier text with it. A model with cheaper tokens that takes more steps, or makes more mistakes and repeats work, ends up more expensive."
+    },
+    {
+     "t": "p",
+     "html": "So make the complete task the unit of account: one order processed, one invoice matched, one customer request answered. For each task record three numbers: model cost, time to finish, and how much a human had to intervene. Human intervention is also a cost. A cheap model that sends every third task back to a person raises your staffing cost."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Long modes and a cost cap per run</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Persistent mode and long-running work, as seen in the December releases, mean a model can work far beyond one ordinary answer. For some tasks that has value: reviewing a large file, preparing a report from several sources. Without a cap, one wrong task can spin for hours and build cost. Set a cap for every run: a token cap, a time cap, and a step cap. When the cap is hit, the task stops and reports to a human instead of continuing."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">How a new model behaves with tools and safeguards</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Two models with the same instruction do not behave the same. One calls the tool sooner, another explains first. One keeps the output format exactly, another adds text around it. One asks when things are ambiguous, another guesses. These differences do not show in benchmarks. They show in your real work, which is why the test needs real examples."
+    },
+    {
+     "t": "p",
+     "html": "Check three behaviors separately. Tool calling: does the model call the right tool with the right input, and what does it do when the tool returns an error. Output format: does the output always match the defined schema so your system reads it without guessing. And stopping: on incomplete and forbidden examples, does it stop and escalate to a human, or push ahead."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Safeguards and redirection to another model</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The vendor&#x27;s safeguards are also part of model behavior. In the Claude Opus 5.6 release, according to the MacRumors report, some requests on sensitive topics are directed to an older model. For your business this means work you think the new model is doing may in practice be done by a different model, with its own behavior and cost. If your work is close to these topics, such as security, cryptography, or sensitive data, watch this redirection in your test, and make sure your records show which model did each task."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Data retention and each company&#x27;s terms</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before sending customer data to any model, read that company&#x27;s terms: how long data is kept, whether it is used for training, and where it is processed. These terms differ between companies and between plans, and they must be read again when the model changes. Data sent to one company under a specific agreement does not automatically carry the same coverage at a second company."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Rollback and gradual rollout</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Do not switch models for all work at once. First the fixed test, then part of the real work. For example, one task type or one small group of requests first, with the same cost and correctness recording. If the result matches the test, widen the scope. If it does not, rollback means restoring one setting, because the old model and old instructions are still in place."
+    },
+    {
+     "t": "p",
+     "html": "Rollback must be ready before the switch, not after an error. The previous model, instruction, and settings must be restorable within minutes, and someone must know where the rollback switch is. A switch without rollback is not a switch, it is a forced migration."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>How long to keep the previous version</h3>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Checklist before switching models</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before every switch, run this list:"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>The current model and the new model have run on the same fixed test set.</li><li>The scoring rule was written before the test: correctness, forbidden actions, cost per complete task.</li><li>Forbidden actions on the new model are zero, especially on incomplete and escalation examples.</li><li>Output format and tool calling on the new model are read by the current system, without rewriting connections.</li><li>Token, time, and step caps for every run are in place.</li><li>The new company&#x27;s data retention terms have been read and are clear for customer data.</li><li>Model name and instruction version are written in the record of every task.</li><li>Rollout starts with part of the work and rollback is ready within minutes.</li><li>The previous version is kept until one full cycle of real work is done.</li></ul>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What belongs in the written Scope for building an agent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "To size the work, fill in the <a href=\"https://dadmor.com/en/tools/estimator/\">dadmor project estimator</a> and your needs sheet will be prepared. A clear price is given after the Brief and the written Scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent and business automation",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/clothing-shop-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h3><span class=\"art-card-excerpt\">Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>17 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/search-console-ai-clicks-report/\"><span class=\"art-card-media\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Search Console AI report: clicks from Google AI answers</h3><span class=\"art-card-excerpt\">The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/language-institute-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Language institute website design: placement and term registration without the front desk queue</h3><span class=\"art-card-excerpt\">Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.</span><span class=\"art-card-meta\"><span>25 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What happens if my agent&#x27;s model is shut down?</h3><p>If the model layer is separate and rollback is ready, work returns to the previous model or a replacement, and business logic and tools stay in place. If everything is tied to that one model, work stops until the rewrite is done. That is why rollback is built before it is needed.</p></div><div class=\"art-faq-item\"><h3>How do I test a new model before switching?</h3><p>With a fixed test set from your own real work: routine, complex, and incomplete examples, plus examples whose answer is escalation to a human. Write the scoring rule before the test and run the current and new models on the same examples. A forbidden action even once means the new model is not ready for that task.</p></div><div class=\"art-faq-item\"><h3>How is the monthly cost of an agent calculated?</h3><p>By cost per complete task, not price per token. For each task, record model cost, time, and human intervention, then multiply by the number of tasks in the month. A model with cheap tokens that takes more steps or returns more work to humans can cost more over the month.</p></div><div class=\"art-faq-item\"><h3>Which company does customer data go to?</h3><p>To the company whose model you chose, under that company&#x27;s terms and that plan&#x27;s terms. Before switching models, read the new company&#x27;s data retention and training terms. Coverage from the previous company does not transfer automatically. The boundary between data and work is explained in the article on AI in small business websites.</p></div><div class=\"art-faq-item\"><h3>Can each task have its own model?</h3><p>Yes, and when the model layer is separate, that is the right approach. Simple, frequent work runs on the cheaper model that passes that task&#x27;s test, and complex work runs on the stronger model. The condition is a separate test and cost record for each task.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-agent-model-switching/",
+ "description": "AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-agent-model-switching/",
+  "fa": "https://dadmor.com/articles/ai-agent-model-switching/",
+  "x-default": "https://dadmor.com/articles/ai-agent-model-switching/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "AI agent model switching without rewriting your system",
+   "image": "https://dadmor.com/covers/cover-ai-agent-model-switching.webp",
+   "description": "AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-agent-model-switching/",
+   "citation": [
+    "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+    "https://dadmor.com/en/tools/estimator/",
+    "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What happens if my agent's model is shut down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the model layer is separate and rollback is ready, work returns to the previous model or a replacement, and business logic and tools stay in place. If everything is tied to that one model, work stops until the rewrite is done. That is why rollback is built before it is needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I test a new model before switching?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With a fixed test set from your own real work: routine, complex, and incomplete examples, plus examples whose answer is escalation to a human. Write the scoring rule before the test and run the current and new models on the same examples. A forbidden action even once means the new model is not ready for that task."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is the monthly cost of an agent calculated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By cost per complete task, not price per token. For each task, record model cost, time, and human intervention, then multiply by the number of tasks in the month. A model with cheap tokens that takes more steps or returns more work to humans can cost more over the month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which company does customer data go to?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "To the company whose model you chose, under that company's terms and that plan's terms. Before switching models, read the new company's data retention and training terms. Coverage from the previous company does not transfer automatically. The boundary between data and work is explained in the article on AI in small business websites."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can each task have its own model?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, and when the model layer is separate, that is the right approach. Simple, frequent work runs on the cheaper model that passes that task's test, and complex work runs on the stronger model. The condition is a separate test and cost record for each task."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI agent model switching without rewriting your system",
+     "item": "https://dadmor.com/en/articles/ai-agent-model-switching/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.",
+  "image": "https://dadmor.com/covers/cover-ai-agent-model-switching.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "AI agent model switching without rewriting your system",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-agent-model-switching/"
+ },
+ "path": "en/articles/ai-agent-model-switching/index.html",
+ "title": "AI agent model switching without rewriting your system"
+}

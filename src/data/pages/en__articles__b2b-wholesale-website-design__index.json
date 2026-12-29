@@ -1,0 +1,579 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>29 December 2026</span><span aria-hidden=\"true\">·</span><span>16 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-b2b-wholesale-website-design-card.webp\" alt=\"Cover: small clay forklift carrying a pallet of colored cartons toward three shelves with blank labels\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">The short answer: three wholesale website paths and who each one fits</a></li><li><a href=\"#sec-2\">Why an ordinary shop falls short for wholesale selling</a></li><li><a href=\"#sec-3\">The heart of the portal: group pricing, credit and settlement</a></li><li><a href=\"#sec-4\">Fast ordering for the wholesale buyer</a></li><li><a href=\"#sec-5\">Stock and accounting, where projects break</a></li><li><a href=\"#sec-6\">Mistakes that keep ordering on the phone</a></li><li><a href=\"#sec-7\">Checklist before signing and before delivery</a></li><li><a href=\"#sec-8\">External sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>In B2B wholesale website design, ask the right question first: should we build a portal at all. The answer depends on three things. Is each customer group price known in advance, or negotiated on every order. Does the customer repeat the same order, or buy something new each time. Is settlement cash, or does it carry credit and a payment term. When those three answers are clear, the path is clear too.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If every customer price and term is settled by negotiation, a catalog with quote requests is enough. If you have fixed customers with agreed prices and repeat orders, you need a wholesale ordering portal. An ordinary retail shop does neither job well, because it is built for one public price and one cash payment by an unknown buyer."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">The short answer: three wholesale website paths and who each one fits</h3>"
+    },
+    {
+     "t": "p",
+     "html": "There are three paths, and the most expensive one is not always the right one. A catalog with quotes fits selling where price is negotiated. A wholesale shop with customer accounts fits fixed customers and repeat orders. A hybrid path fits a business where some products have a clear price and others are quoted. A wrong choice costs money in every direction: a portal for negotiated selling stays unused, and a catalog for repeat orders never takes the phone out of the process."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Catalog with price quotes</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A catalog shows the product, its specifications, the sales unit and the general terms, but the final price comes from a quote. This path is right when price depends on volume, destination city, settlement terms or a special agreement with each customer and cannot be published in advance. The customer finds the product, sends a quote request and the seller answers with a proforma invoice."
+    },
+    {
+     "t": "p",
+     "html": "A good catalog is not only a product gallery. It needs search by product code, filters by category and technical specification, a quote form with quantity and destination city, and every request recorded with a follow up status. If quote requests land in an ownerless inbox, the catalog is the old phone with a new look. A <a href=\"/en/services/website-building/corporate/\">corporate website for producers and distributors</a> is built for this level of presence, while orders still close outside the site."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Wholesale shop with customer accounts and group pricing</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An ordering portal is needed when you have fixed customers, each group price is known in advance and orders repeat. The dealer or wholesaler signs in, sees their own group price, respects the minimum order for each product, places the order and receives a proforma invoice. The seller approves a ready order instead of typing a phone order. This is where <a href=\"/en/services/website-building/online-shop/\">online shop website design</a> becomes a wholesale ordering tool."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The hybrid path, part standard and part quoted</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most producers and distributors sit in this group. Some products are standard with a clear group price. Others are custom, project based or dependent on daily stock, and their price comes from a quote. The hybrid path means both behaviours on one site: standard products are ordered at account prices and quoted products carry a request price button."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Why an ordinary shop falls short for wholesale selling</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A retail shop is built for a buyer who sees a public price, pays cash and is done. Wholesale selling is the opposite: the buyer is known, their price differs from another buyer, settlement carries a term and the next order looks like the previous one. All four differences are missing in an ordinary shop, or built with patches and plugins, and those patches break in daily use."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>One price for everyone and leaking trade prices</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In an ordinary shop every product has one price and everyone sees it. For wholesale that means either you publish the trade price publicly and retail customers and competitors see it, or you show the retail price and the wholesale customer must phone for every order to ask their own price. Both are bad. The first leaks your margin and the second keeps the site out of the ordering cycle."
+    },
+    {
+     "t": "p",
+     "html": "Wholesale prices belong behind an approved customer account. A guest sees a catalog without prices, or the retail price if you also sell retail. An approved customer sees only their own group price list. That separation must hold everywhere: product page, search, exported files, proforma invoice and even notification messages. Price leaks usually come from one forgotten place, such as a price list spreadsheet sent to everyone."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Carton units, minimum orders and volume tiers</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The wholesale buyer does not buy single units. Their sales unit is a carton, a pallet or a pack, and every product has a minimum order. An ordinary shop leaves quantity free, so a customer can order one unit of a wholesale product. The result is a rejected order, or a warehouse forced to open cartons."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The heart of the portal: group pricing, credit and settlement</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A wholesale ordering portal is not judged by its look. It is judged by its pricing and credit engine. If those two do not work, the rest of the features are decoration. The three main scenarios of this article are tested here: each group sees only its own price, an order over the credit limit stops, and settlement terms on the proforma invoice match what was agreed."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Customer groups, price lists and cash discount against terms</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Group your customers first, then build price lists. A provincial dealer, a wholesaler, a retail chain and a corporate customer usually behave in four different ways. Each group has one price list and each customer belongs to one group. Changing one group price must not move another group price, and the previous price history must be kept so past orders stay reviewable. The difference between a cash discount and payment terms is calculated in the same engine and shown clearly on the proforma invoice, not worked out by hand with a fresh dispute every time."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Credit limits and the order that must stop</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A credit customer can order up to a set limit. That limit is measured against their current debt and uncleared cheques, not only against the new order amount. An order that takes the customer over the limit must not register quietly and then get stuck in the warehouse or in accounting. It must stop at that moment and move to an approval path: the sales or finance manager approves it, asks for part payment, or returns the order."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Fast ordering for the wholesale buyer</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The wholesale buyer does not come to browse. They know the product code, they know the quantity and they want the order registered in a few minutes so they can get back to work. A portal that forces them to walk page by page like a retail customer will not be used in practice, and ordering returns to messaging apps."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Ordering by product code and spreadsheet file</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A quick order form means the customer enters product codes and quantities in one table, or uploads an order spreadsheet, and the system checks every row against their group price and today stock. A wrong row, a missing code and a quantity below the minimum must be marked there with a clear reason so the customer can fix it, instead of the whole order being rejected."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Repeating the previous order at today price and stock</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most wholesale orders look like the same customer previous order. The repeat order button must rebuild the previous order items at today group price and today warehouse stock, not at the price and stock of the previous order day. Sold out or removed products must be marked separately so the customer can choose a substitute or drop that row."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Stock and accounting, where projects break</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most wholesale projects do not break on the product page. They break on the difference between site stock and warehouse stock, and between the site proforma invoice and the accounting software. The customer orders a product the warehouse does not have, or the proforma amount does not match the official invoice. Both differences destroy the trust of a fixed customer and send ordering back to the phone."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Stock synchronisation and preventing sold out sales</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Sellable stock needs one source. If stock is kept in accounting or warehouse software, the site must read from there, or update at a fixed and known interval. Stock updated by hand once a day is not enough for a fast moving product and creates sold out sales. The reservation rule must also be clear: a confirmed order holds its stock, and cancelling the order or passing the payment deadline releases the reservation. The details of this connection are in the article on <a href=\"/en/articles/online-shop-inventory-sync/\">online shop inventory management</a>."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Proforma invoice, official invoice and accounting connection</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The site proforma invoice must show the same number that later appears on the official invoice: the customer group price, the cash or terms discount, delivery cost if the customer pays it, and value added tax under the current law. Any difference between those two documents creates accounting trouble for a corporate customer and an official dealer."
+    },
+    {
+     "t": "p",
+     "html": "Connecting to accounting software means a confirmed order moves to the finance system without retyping, and the customer balance and credit limit come back to the site from there. That connection is not the same for every software and every version, and it must be checked before the contract with the exact software you have, not with a general promise of accounting integration. How to check that connection is explained in the article on <a href=\"/en/articles/connect-online-shop-accounting-software/\">connecting an online shop to accounting software</a>. The official invoice and sending it to the taxpayer system follow current regulations, and that path, from the site itself, from the accounting software or through a trusted company, must be clear in the written scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Mistakes that keep ordering on the phone</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The portal gets built and ordering still stays on the phone. The reason is usually operational, not technical. Customer accounts are not approved, group prices are not kept current, or the customer must pass extra steps for every small order. The mistakes below create that result more than the rest."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Account approval and who sees the price</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Registering on a wholesale portal is not like registering on a retail shop. Not everyone should reach trade prices with one simple form. The customer requests an account, their business details are checked, their price group and credit limit are set, and only then is the account activated. If that path is undefined, either trade prices leak or account approval takes weeks and the customer gives up at the start."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Starting with every feature instead of one customer group</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The second mistake is starting with every group and every rule on day one. The project grows, delivery slips and in the end no group launches completely. The right start is the opposite: one customer group with repeat orders and clear prices. Launch the portal with that group, take real orders, fix the differences, then add the next group."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Checklist before signing and before delivery</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before signing, settle the path with the three questions in this article: is pricing negotiated or group based, are orders repeated or new each time, is settlement cash or credit. The answers decide whether you want a catalog, a portal or the hybrid path. Compare every team proposal against that path, not against a longer feature list."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What belongs in the written scope</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Write these items explicitly in the written scope: customer groups and each group price list, sales unit, minimum order and volume tiers, credit limit and the approval path for orders over the limit, ordering by product code and spreadsheet with a fixed template, repeating the previous order at today price and stock, the stock source and reservation rule, the accounting connection with the exact software name and version, the official invoice and taxpayer system path, and who approves customer accounts."
+    },
+    {
+     "t": "p",
+     "html": "Before delivery, test the three scenarios of this article with your own real data. A dealer signs in with their own account and sees only their group price. An order over the credit limit is placed and moves to the approval path. Last month order is repeated and produces a proforma invoice at today price and stock. If any of the three tests fails, delivery is not complete."
+    },
+    {
+     "t": "p",
+     "html": "If you are torn between the three paths, first write the scope with this checklist and get a dedicated estimate. The dadmor estimator gives its output as a needs assessment sheet, so you can compare proposals against one text and get a clear price based on that same text. dadmor is the joint work of Roxana and Arshia Amani, and price is set only after a Brief and a written scope."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/en/tools/estimator/\">اول Scope را روشن کنیم</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Motmaen, technical guide to a capillary distribution and wholesale portal, checked on 29 December 2026. Reference scope: only to show how this article angle differs from a technical architecture guide. Its price and percentage figures are not repeated. https://mtmn.ir/blog/b2b-wholesale-distribution-portal-website-design</li><li>DMHouse, B2B website design service page, checked on 29 December 2026. Reference scope: only to show how this article angle differs from a service page and feature list. Its starting price is not repeated. https://dmhouse.agency/website-design-services/b2b/</li><li>WebAura, headless B2B shop article with tiered pricing and ERP connection, checked on 29 December 2026. Reference scope: only to show how this article angle differs from a technical architecture piece. Its numeric claims are not repeated. https://webaura.site/fa/blog/foroshgah-b2b-headless-nextjs-erp-gheymat-pelekani</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Build an online shop",
+       "href": "/en/services/website-building/online-shop/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/clothing-shop-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h3><span class=\"art-card-excerpt\">Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>17 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/search-console-ai-clicks-report/\"><span class=\"art-card-media\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Search Console AI report: clicks from Google AI answers</h3><span class=\"art-card-excerpt\">The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/language-institute-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Language institute website design: placement and term registration without the front desk queue</h3><span class=\"art-card-excerpt\">Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.</span><span class=\"art-card-meta\"><span>25 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How do I hide wholesale prices from retail customers?</h3><p>Put wholesale prices behind an approved customer account. A guest sees a catalog without prices or the retail price, and an approved customer sees only their own group price list. That separation must hold on the product page, in search, in exported files and on the proforma invoice, and account requests must be checked before activation.</p></div><div class=\"art-faq-item\"><h3>How is the minimum order for each product set?</h3><p>Define the sales unit, minimum quantity and volume tiers for every product. Those rules show on the product page and also apply in the basket, so the customer cannot register below the minimum. If the minimum differs between groups, that difference belongs in the same product and group definition.</p></div><div class=\"art-faq-item\"><h3>How does a credit customer place an order?</h3><p>The credit customer registers the order in their own account and the system measures their current debt and uncleared cheques against their credit limit. An order inside the limit is confirmed and a proforma invoice with a payment term is issued. An order over the limit moves to the sales or finance manager approval path and the result is reported to the customer.</p></div><div class=\"art-faq-item\"><h3>How does a dealer repeat last month order?</h3><p>With the repeat order button in their own account. The previous order items are rebuilt at today group price and today warehouse stock, and sold out products are marked separately. The dealer adjusts quantities and registers the new order without selecting every item from the start.</p></div><div class=\"art-faq-item\"><h3>Does the site connect to accounting software?</h3><p>The connection depends on the software and version you have, and it must be checked before the contract with that exact software. A correct connection means a confirmed order moves to the finance system without retyping, and the customer balance and credit limit come back to the site. A general promise of accounting integration, without the software name and connection method, is not acceptable in a written scope.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/b2b-wholesale-website-design/",
+ "description": "B2B wholesale website design with group pricing, minimum orders, credit limits and repeat orders. First decide: catalog or ordering portal.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/b2b-wholesale-website-design/",
+  "fa": "https://dadmor.com/articles/b2b-wholesale-website-design/",
+  "x-default": "https://dadmor.com/articles/b2b-wholesale-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+   "image": "https://dadmor.com/covers/cover-b2b-wholesale-website-design.webp",
+   "description": "B2B wholesale website design with group pricing, minimum orders, credit limits and repeat orders. First decide: catalog or ordering portal.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/b2b-wholesale-website-design/",
+   "citation": [
+    "https://dmhouse.agency/website-design-services/b2b/",
+    "https://mtmn.ir/blog/b2b-wholesale-distribution-portal-website-design",
+    "https://webaura.site/fa/blog/foroshgah-b2b-headless-nextjs-erp-gheymat-pelekani"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I hide wholesale prices from retail customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Put wholesale prices behind an approved customer account. A guest sees a catalog without prices or the retail price, and an approved customer sees only their own group price list. That separation must hold on the product page, in search, in exported files and on the proforma invoice, and account requests must be checked before activation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is the minimum order for each product set?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Define the sales unit, minimum quantity and volume tiers for every product. Those rules show on the product page and also apply in the basket, so the customer cannot register below the minimum. If the minimum differs between groups, that difference belongs in the same product and group definition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a credit customer place an order?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The credit customer registers the order in their own account and the system measures their current debt and uncleared cheques against their credit limit. An order inside the limit is confirmed and a proforma invoice with a payment term is issued. An order over the limit moves to the sales or finance manager approval path and the result is reported to the customer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a dealer repeat last month order?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With the repeat order button in their own account. The previous order items are rebuilt at today group price and today warehouse stock, and sold out products are marked separately. The dealer adjusts quantities and registers the new order without selecting every item from the start."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the site connect to accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The connection depends on the software and version you have, and it must be checked before the contract with that exact software. A correct connection means a confirmed order moves to the finance system without retyping, and the customer balance and credit limit come back to the site. A general promise of accounting integration, without the software name and connection method, is not acceptable in a written scope."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+     "item": "https://dadmor.com/en/articles/b2b-wholesale-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "B2B wholesale website design with group pricing, minimum orders, credit limits and repeat orders. First decide: catalog or ordering portal.",
+  "image": "https://dadmor.com/covers/cover-b2b-wholesale-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/b2b-wholesale-website-design/"
+ },
+ "path": "en/articles/b2b-wholesale-website-design/index.html",
+ "title": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?"
+}
