@@ -1644,6 +1644,90 @@
    "title": "Search Console AI report: clicks from Google AI answers",
    "blocks": 16,
    "hero": false
+  },
+  {
+   "path": "articles/online-course-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/online-course-website-design/index.html",
+   "lang": "en",
+   "title": "Online Course Website Design: What Must Happen After Payment?",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "articles/mcp-server-security-business/index.html",
+   "lang": "fa",
+   "title": "امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/mcp-server-security-business/index.html",
+   "lang": "en",
+   "title": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "articles/b2b-wholesale-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/b2b-wholesale-website-design/index.html",
+   "lang": "en",
+   "title": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-agent-model-switching/index.html",
+   "lang": "fa",
+   "title": "تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-agent-model-switching/index.html",
+   "lang": "en",
+   "title": "AI agent model switching without rewriting your system",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "articles/real-estate-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/real-estate-website-design/index.html",
+   "lang": "en",
+   "title": "Real Estate Website Design: Stale Listings and Lost Leads Make a Site Useless",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "articles/checkout-third-party-script-security/index.html",
+   "lang": "fa",
+   "title": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟",
+   "blocks": 20,
+   "hero": false
+  },
+  {
+   "path": "en/articles/checkout-third-party-script-security/index.html",
+   "lang": "en",
+   "title": "Checkout page security: what are chat and ad pixels doing there?",
+   "blocks": 20,
+   "hero": false
   }
  ],
  "chrome": {

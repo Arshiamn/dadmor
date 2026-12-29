@@ -1,0 +1,544 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">MCP server security: what to lock down before connecting an agent to accounting and CRM</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>MCP server security: what to lock down before connecting an agent to accounting and CRM</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>29 December 2026</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-mcp-server-security-business-card.webp\" alt=\"Cover: clay switchboard with colored cables to small tool boxes and a large red stop lever\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: what MCP is and what it connects</a></li><li><a href=\"#sec-2\">Why this mattered in December 2026</a></li><li><a href=\"#sec-3\">Four real connection risks</a></li><li><a href=\"#sec-4\">A secure connection checklist for a small business</a></li><li><a href=\"#sec-5\">Where to start and where not to start</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>MCP server security starts at the connection point, not at the model. Manage every connection like a separate user account: a separate identity, least permission per task, reading kept apart from writing, human approval for payments, deletions, and outbound sending, a complete action log, and a tested stop switch. Start with low-risk work, and connect sensitive data only after testing.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "MCP server security rests on three things: least access for each task, human approval for sensitive actions, and a reviewable record of everything the agent does. An MCP server is the standard way to connect an AI agent to business tools and data, such as a CRM, accounting software, files, and forms. That connection sets the ceiling on the damage an agent can do. An agent that only reads carries one kind of risk. An agent that posts documents, sends messages, and deletes records carries another. Without those three locks, do not connect it to real data."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: what MCP is and what it connects</h3>"
+    },
+    {
+     "t": "p",
+     "html": "MCP stands for Model Context Protocol: the standard way for an agent to reach tools outside itself, such as searching a CRM, reading a file, building a form, or preparing an accounting document. One MCP server offers the agent a defined set of tools, each with a clear name, input, and output, and the agent calls the tool it needs while it works."
+    },
+    {
+     "t": "p",
+     "html": "The point that matters for a business owner is this: the MCP server does not decide. It is the road that carries a decision into a real system. The model proposes what to do. The MCP server delivers that action to the CRM or the accounting software. If permissions are open, one wrong decision by the model becomes a real change in your data. That is why MCP server security matters more than the model itself. A model can be replaced. Open access to accounting cannot be undone after an incident."
+    },
+    {
+     "t": "p",
+     "html": "Treat every connection like a separate user account: a defined job, the data it needs, an approval boundary, and a place where its work is recorded. An agent does not get tired and can perform many actions in a few seconds. That speed is a reason for stricter limits, not looser ones."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A connected agent is not an answering chatbot</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An answering chatbot produces text. If its answer is wrong, a wrong text appears and the user ignores it. A connected agent performs actions: it creates records, changes an order status, sends a message to a customer, or prepares a document. Its output is not only text. It is a change in a system. That is why the line between reading and writing is the most important line in this article. Reading customer data and changing it are not the same thing, and permission for the two must never be granted together."
+    },
+    {
+     "t": "p",
+     "html": "This article is the practical companion to the article on <a href=\"https://dadmor.com/en/articles/ai-agent-security-governance/\">AI agent security governance</a>. That article set the general policy: the agent prepares and the human approves. This article opens up the connection point itself: the MCP server, the permission on each tool, and the checklist to close before connecting to real data."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Why this mattered in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In December 2026, cyber security agencies revised their joint guidance, software companies shipped MCP servers for everyday tools, and a catalog of reviewed MCP servers was launched. MCP reached business forms and workflows. The easier a connection becomes, the more important it is to lock down its permissions."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://labs.cloudsecurityalliance.org/research/csa-research-note-five-eyes-agentic-ai-guidance-dec-revision/\">the Cloud Security Alliance research note on the revised joint guidance</a>, <a href=\"https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html\">the FormAssembly announcement of 2 December 2026</a>, and <a href=\"https://www.morningstar.com/news/accesswire/1551000msn/jetstream-security-launches-free-verified-mcp-catalog-to-reduce-ai-supply-chain-risk\">the JetStream Security announcement of 9 December 2026</a>, all read on 29 December 2026."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What the joint cyber security guidance said</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The joint guidance Careful Adoption of Agentic AI Services, from CISA, the NSA, and the cyber security agencies of the United Kingdom, Australia, Canada, and New Zealand, was revised in December 2026. CISA lists a revision date of 11 December 2026, and NCSC New Zealand lists a publication date of 14 December 2026. The main message did not change: start small and low risk, never give an agent broad or unrestricted access, and keep monitoring and human approval in place."
+    },
+    {
+     "t": "p",
+     "html": "The new part of the guidance carries one clear lesson: the lock must be enforced outside the model. The agent itself does not decide where the human approval boundary sits. An instruction inside a prompt is not a lock, because a new piece of text can talk around it. A permission that does not exist in the system cannot be talked around."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>New MCP releases for forms and a reviewed catalog</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 2 December 2026, FormAssembly launched its MCP server so teams can build and manage forms and workflows with AI tools. The security point in the company&#x27;s own announcement is this: the agent performs only the actions the user has authorized, every workflow is evaluated against the organization&#x27;s policies before it is published, and agent actions are recorded in the audit trail. Those three sentences are the three locks from the start of this article: limited permission, approval before publishing, and a reviewable record."
+    },
+    {
+     "t": "p",
+     "html": "On 9 December 2026, JetStream Security launched a free catalog of reviewed MCP servers with more than 100 hardened images. The company claimed that nearly 96 percent of the servers it scanned contained known vulnerabilities. That number is JetStream Security&#x27;s own claim about its own scan, not a measured fact about the whole market. The practical lesson for you is not the number. It is the method: an MCP server is software, and like any software it can be vulnerable. Before installing one, its source, version, and update path must be known."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Four real connection risks</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>More access than the task needs, and permission that outlives the work</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first risk is permission granted for a small task that stays forever. For a weekly report, read access to all customers is granted. For preparing one document, permission to post and delete documents is opened. Then the project ends and the permission is still there. Every extra permission is a road that gets used on the day of an incident."
+    },
+    {
+     "t": "p",
+     "html": "The rule is simple: write permission separately for each task. A reporting agent reads only the data the report needs. An agent that prepares documents builds drafts, and final posting stays with a human. Permissions carry an end date and get reviewed once a month."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Hidden instructions in files, tickets, and web pages</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An agent does not read only your instructions. It also reads customer files, support ticket text, email, and web pages. Inside that text there can be a hidden instruction that pulls the agent toward a different action: send the data out, change a record, message another customer. This risk is called indirect prompt injection, and the way to close it is not trust in the model&#x27;s intelligence."
+    },
+    {
+     "t": "p",
+     "html": "The practical defense has two parts. First, external text is always data, never an instruction. The agent must not take new permission from inside a file or a ticket. Second, sensitive actions always require human approval, even if the agent says the customer&#x27;s file asked for it. With a human approval step in the middle, a hidden instruction becomes at most a suspicious request that a human rejects, not a completed change in the system."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Unknown servers and the supply chain</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Where does your MCP server come from? An unknown repository, a ready-made package, or the official server of the software itself? Every server is code that reaches your data and acts with your permission. An unknown server can read more data than it needs, send it somewhere else, or change its behavior in the next update. This is the supply chain risk that the JetStream Security catalog was built for."
+    },
+    {
+     "t": "p",
+     "html": "Before installing any server, the maker, code source, version, and update path must be clear. A server with no known maker and no update path does not get installed on real data. Updates go to a test environment first, then to real data."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>No stop switch and no audit trail</h3>"
+    },
+    {
+     "t": "p",
+     "html": "If the agent makes a mistake, how do you stop it? If that question has no answer, the connection is not ready. A stop switch means one clear and fast way to close all of the agent&#x27;s permissions, without needing the system&#x27;s builder and without hunting through settings. Test that path before you start, not on the day of an incident."
+    },
+    {
+     "t": "p",
+     "html": "An audit trail means a reviewable record of every action: when the agent called which tool, with what permission, what data it read, what it changed, and who approved it. Without that record, only guesswork remains after an incident. With it, you can establish what happened, which records changed, and how the wrong action gets reversed."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">A secure connection checklist for a small business</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Close this checklist before connecting an agent to a CRM, accounting software, and forms. Any line without an answer postpones the connection."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A separate identity, and read permission separate from write permission</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Build a separate identity and account for the agent. The agent does not work under an admin account or an employee account.</li><li>Grant read permission and write permission separately. Every connection starts with reading.</li><li>Give each tool its own permission. Permission to search customers is not permission to delete customers.</li><li>Define the data each task needs: which part of the CRM, which date range, which document type.</li><li>Give permissions an end date, and close them when the work ends.</li><li>Keep the agent&#x27;s credentials separate and instantly revocable. For human accounts, the article on <a href=\"https://dadmor.com/en/articles/admin-password-two-factor/\">admin passwords and two-factor sign-in</a> covers the basic steps.</li></ul>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Human approval for payments, deletions, and outbound sending</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Payments and final posting of financial documents do not happen without human approval. The agent prepares, the human posts.</li><li>Deleting records, changing prices, and changing a customer&#x27;s bank details always require approval.</li><li>Messages and email sent to customers outside the company are seen and approved before sending.</li><li>The approval screen shows the action itself: what, for whom, and for how much. A general approval with no detail is not approval.</li><li>Set amount limits. An action above the limit does not run even with ordinary approval, and goes to a manager instead.</li></ul>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Logging, alerts, and reversing a wrong action</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Log every tool call: time, tool, input, output, and approver.</li><li>Send an immediate alert for sensitive actions: deletions, payments, outbound sending, and reading large volumes of data.</li><li>Know the path for reversing a wrong action: a backup, a record recycle bin, or a reversal document.</li><li>Test the stop switch, and make sure at least two people know how to use it.</li><li>Review the action log and active permissions once a month, and close any permission with no owner.</li></ul>"
+    },
+    {
+     "t": "p",
+     "html": "The article on <a href=\"https://dadmor.com/en/articles/site-security-customer-data/\">customer data security on your website</a> opens up the same thinking for a website and its forms."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Where to start and where not to start</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A low-risk task first, sensitive data after testing</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The right start is one low-risk, measurable task: summarizing support tickets, preparing draft replies, a weekly report from readable data, or classifying incoming forms. At this stage the agent only reads and builds drafts. Its errors are visible and do no damage to real data. When several weeks of action logs are clean, add one limited write action, with human approval."
+    },
+    {
+     "t": "p",
+     "html": "The wrong start is a direct connection to accounting with permission to post documents. Sensitive data is the last stage, not the first step. Every new stage needs new permission and new testing."
+    },
+    {
+     "t": "p",
+     "html": "Building an agent inside these boundaries is its own service. The page on <a href=\"https://dadmor.com/en/services/ai-agent/\">building a business AI agent with limited access</a> explains the scope of work: a real agent that performs work, not an answering chatbot, with limited permission and human approval from day one."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>When penetration testing and an access review are needed, and how the test scope is written</h3>"
+    },
+    {
+     "t": "p",
+     "html": "When an agent connects to financial data or customer data with write permission, an access review and penetration testing are needed. The test questions are clear: can the agent step outside its own permission? Does a hidden instruction in a file pull it into a different action? Does the stop switch really close every path? Is the action log complete?"
+    },
+    {
+     "t": "p",
+     "html": "This test does not happen without a written scope. The test scope states which MCP server, which tools, which data, and which scenarios are tested, and what stays outside the test. Penetration testing is never performed without the system owner&#x27;s written authorization, and complete security is never promised. The <a href=\"https://dadmor.com/en/services/penetration-testing/\">penetration testing</a> page explains the method and the test scope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "Clarify the Scope first",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent and business automation",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/clothing-shop-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-clothing-shop-website-design-card.webp\" alt=\"Article cover: a small clay clothing rack with three pastel garments and a clay tailor measuring tape on cream ground\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Clothing Shop Website Design: Get Size, Colour and Exchanges Right From Day One</h3><span class=\"art-card-excerpt\">Clothing shop website design needs stock per size and colour, a clear size guide and easy exchanges. See the full checklist before you order.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>17 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/search-console-ai-clicks-report/\"><span class=\"art-card-media\"><img src=\"/covers/cover-search-console-ai-clicks-report-card.webp\" alt=\"Article cover: a clay speech bubble with a three step bar chart and the Google logo on the bubble\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">Search Console AI report: clicks from Google AI answers</h3><span class=\"art-card-excerpt\">The Search Console AI report now shows clicks and CTR from AI Overviews and AI Mode. Learn how to read the numbers and decide what to fix first.</span><span class=\"art-card-meta\"><span>26 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/language-institute-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-language-institute-website-design-card.webp\" alt=\"Article cover: three clay steps in front of a classroom door, a small learner on the middle step and a blank term calendar\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Language institute website design: placement and term registration without the front desk queue</h3><span class=\"art-card-excerpt\">Language institute website design with placement, a term calendar and online registration. Settle the pages, common mistakes and scope before you order.</span><span class=\"art-card-meta\"><span>25 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>What is MCP in plain language?</h3><p>MCP is a standard way to connect an AI agent to tools and data. An MCP server offers the agent defined tools, such as searching a CRM or reading a file, and the agent calls the tool it needs while it works. Its security depends on the permission granted to each tool.</p></div><div class=\"art-faq-item\"><h3>What is the risk of connecting an agent to accounting?</h3><p>The main risk is a real change in a financial document: a wrong document posted, an amount changed, or a record deleted. The way to close it is for the agent to prepare drafts only, with final posting under human approval. Permission to read accounting and permission to post documents are not the same thing and must not be granted together.</p></div><div class=\"art-faq-item\"><h3>Can any employee install an MCP server?</h3><p>No. An MCP server is code that reaches company data. Installing one requires defined permission, a known source, and an entry in the list of connections. An unknown server does not get installed on real data, and every active connection has an owner, a reason, and an end date.</p></div><div class=\"art-faq-item\"><h3>How do I stop the agent if it makes a mistake?</h3><p>With the stop switch: one clear way to close all permissions and the agent&#x27;s access credentials immediately. Test that path before you start, and make sure at least two people know it. After stopping, the action log shows what changed and how it gets reversed.</p></div><div class=\"art-faq-item\"><h3>What is the difference between reading data and changing it?</h3><p>Reading sees the data and builds a report or a draft. Changing alters a real record, and its effect stays in the business. That is why permission for the two is granted separately, and every connection starts with reading. And how do you know what the agent has done? From the action log: the time, tool, input, output, and approver of every action must be reviewable.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/mcp-server-security-business/",
+ "description": "MCP server security means least access, human approval, and a full audit trail. A checklist before connecting an agent to CRM and accounting.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/mcp-server-security-business/",
+  "fa": "https://dadmor.com/articles/mcp-server-security-business/",
+  "x-default": "https://dadmor.com/articles/mcp-server-security-business/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+   "image": "https://dadmor.com/covers/cover-mcp-server-security-business.webp",
+   "description": "MCP server security means least access, human approval, and a full audit trail. A checklist before connecting an agent to CRM and accounting.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/mcp-server-security-business/",
+   "citation": [
+    "https://dadmor.com/en/articles/admin-password-two-factor/",
+    "https://dadmor.com/en/articles/ai-agent-security-governance/",
+    "https://dadmor.com/en/articles/site-security-customer-data/",
+    "https://dadmor.com/en/services/ai-agent/",
+    "https://dadmor.com/en/services/penetration-testing/",
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-five-eyes-agentic-ai-guidance-dec-revision/",
+    "https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html",
+    "https://www.morningstar.com/news/accesswire/1551000msn/jetstream-security-launches-free-verified-mcp-catalog-to-reduce-ai-supply-chain-risk"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is MCP in plain language?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "MCP is a standard way to connect an AI agent to tools and data. An MCP server offers the agent defined tools, such as searching a CRM or reading a file, and the agent calls the tool it needs while it works. Its security depends on the permission granted to each tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the risk of connecting an agent to accounting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The main risk is a real change in a financial document: a wrong document posted, an amount changed, or a record deleted. The way to close it is for the agent to prepare drafts only, with final posting under human approval. Permission to read accounting and permission to post documents are not the same thing and must not be granted together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can any employee install an MCP server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. An MCP server is code that reaches company data. Installing one requires defined permission, a known source, and an entry in the list of connections. An unknown server does not get installed on real data, and every active connection has an owner, a reason, and an end date."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop the agent if it makes a mistake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With the stop switch: one clear way to close all permissions and the agent's access credentials immediately. Test that path before you start, and make sure at least two people know it. After stopping, the action log shows what changed and how it gets reversed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between reading data and changing it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reading sees the data and builds a report or a draft. Changing alters a real record, and its effect stays in the business. That is why permission for the two is granted separately, and every connection starts with reading. And how do you know what the agent has done? From the action log: the time, tool, input, output, and approver of every action must be reviewable."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+     "item": "https://dadmor.com/en/articles/mcp-server-security-business/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "MCP server security means least access, human approval, and a full audit trail. A checklist before connecting an agent to CRM and accounting.",
+  "image": "https://dadmor.com/covers/cover-mcp-server-security-business.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/mcp-server-security-business/"
+ },
+ "path": "en/articles/mcp-server-security-business/index.html",
+ "title": "MCP server security: what to lock down before connecting an agent to accounting and CRM"
+}
