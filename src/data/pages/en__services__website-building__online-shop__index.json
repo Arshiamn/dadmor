@@ -151,7 +151,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Process"
         },
         {
@@ -171,7 +172,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Work"
         },
         {
@@ -186,7 +188,32 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
+          "html": "Order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Products and stock</th><td>Product pages, categories and stock panel</td><td>Product list, photos and prices</td></tr><tr><th scope=\"row\">Payment and orders</th><td>Payment gateway, order panel and delivery tracking</td><td>Gateway account and shipping method</td></tr><tr><th scope=\"row\">Torob connection</th><td>Product feed with price and stock updates</td><td>Torob seller account</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/work/\"><img src=\"/img/liana-shop.webp\" alt=\"The Liana shop, product grid with brands, shades and prices\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Liana shop sample in dadmor work</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
           "html": "Ecommerce website price"
         },
         {
@@ -203,7 +230,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Start your project with a clear Brief"
         },
         {
@@ -236,7 +264,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Ecommerce website questions"
         },
         {

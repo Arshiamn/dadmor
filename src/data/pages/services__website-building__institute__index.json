@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">دوره و ترم</th><td>صفحه دوره با سطح، زمان و ظرفیت</td><td>فهرست دوره ها و تقویم ترم</td></tr><tr><th scope=\"row\">ثبت نام آنلاین</th><td>فرم ثبت نام و پرداخت شهریه</td><td>قوانین ثبت نام و ظرفیت کلاس</td></tr><tr><th scope=\"row\">تعیین سطح</th><td>درخواست تعیین سطح و پیگیری پذیرش</td><td>روش تعیین سطح آموزشگاه</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/work/language-institute/\"><img src=\"/samples/documentation/language-institute.webp\" alt=\"جلد مستندسازی کسب و کار آموزشگاه زبان گویش: تحلیل بازار، مدل مالی و نقشه راه\" width=\"1560\" height=\"1233\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>نمونه مستندسازی آموزشگاه زبان گویش</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "قیمت طراحی سایت آموزشگاه",
           "visual": 2
         },

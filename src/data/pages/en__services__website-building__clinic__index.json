@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "Order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Doctors and services</th><td>A separate page for each doctor and treatment</td><td>Doctor names and service list</td></tr><tr><th scope=\"row\">Online booking</th><td>Choosing doctor, day and free time slot</td><td>Doctor schedules</td></tr><tr><th scope=\"row\">Reminders</th><td>Tracking code and appointment reminder</td><td>Cancellation and rescheduling rules</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/work/dental-clinic/\"><img src=\"/img/dental-clinic-booking.webp\" alt=\"Online booking in Labkhand, choosing a doctor and a free time slot\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Labkhand clinic online booking sample</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "Clinic website price",
           "visual": 2
         },
