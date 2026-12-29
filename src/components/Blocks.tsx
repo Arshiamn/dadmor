@@ -127,7 +127,7 @@ export function renderBlock(b: Block, key: number, lang: Lang): React.ReactNode 
            are back, «خیلی خوب بودن»). The v7 removal had fixed the
            Finder-heading double-vision, but the owner prefers the glitch;
            it stays on h1, eyebrow, lion AND section headings. */
-        return <h2 key={key} className="glitchable" dangerouslySetInnerHTML={{ __html: html }} />
+        return <h2 key={key} className={b.visual === 2 ? 'glitchable seo-h2-visual' : 'glitchable'} dangerouslySetInnerHTML={{ __html: html }} />
       }
       return <h3 key={key} className={b.visual === 2 ? 'glitchable seo-h2-visual' : 'glitchable'} dangerouslySetInnerHTML={{ __html: html }} />
     }

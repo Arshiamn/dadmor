@@ -19,6 +19,9 @@ const stripIds = (svg: string) =>
        crawlers (multiple title / title outside head on every page).
        The wrapper span already carries aria-hidden or aria-label. */
     .replace(/<title>[^<]*<\/title>/g, '')
+    /* Halftone dot coordinates carry 2 decimals; 1 decimal is subpixel
+       at hero size and trims ~7 KB from the homepage HTML. */
+    .replace(/\d+\.\d+/g, (v) => parseFloat(v).toFixed(1).replace(/\.0$/, ''))
 
 const HERO = { d3: stripIds(heroD3Raw) } as const
 

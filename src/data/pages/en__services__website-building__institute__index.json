@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "Order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Courses and terms</th><td>Course pages with level, schedule and capacity</td><td>Course list and term calendar</td></tr><tr><th scope=\"row\">Online registration</th><td>Registration form and tuition payment</td><td>Registration rules and class capacity</td></tr><tr><th scope=\"row\">Placement</th><td>Placement request and admissions follow up</td><td>Your placement method</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/work/language-institute/\"><img src=\"/samples/documentation/language-institute.webp\" alt=\"Cover of the Goyesh language institute business documentation: market analysis, financial model and roadmap\" width=\"1560\" height=\"1233\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Goyesh language institute documentation sample</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "Language institute website price",
           "visual": 2
         },

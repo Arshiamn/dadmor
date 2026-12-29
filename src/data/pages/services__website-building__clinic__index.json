@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">پزشک و خدمت</th><td>صفحه جدا برای هر پزشک و خدمت درمانی</td><td>نام پزشکان و فهرست خدمات</td></tr><tr><th scope=\"row\">نوبت دهی آنلاین</th><td>انتخاب پزشک، روز و ساعت خالی</td><td>برنامه حضور پزشکان</td></tr><tr><th scope=\"row\">یادآوری و پیگیری</th><td>کد پیگیری و یادآوری نوبت</td><td>قوانین لغو و جابه جایی نوبت</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/work/dental-clinic/\"><img src=\"/img/dental-clinic-booking.webp\" alt=\"نوبت دهی آنلاین در لبخند، انتخاب پزشک و ساعت خالی\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>نمونه نوبت دهی آنلاین کلینیک لبخند</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "قیمت طراحی سایت کلینیک",
           "visual": 2
         },

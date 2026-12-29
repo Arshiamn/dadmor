@@ -87,7 +87,15 @@ export default function Hero({ page, lang }: { page: PageData; lang: Lang; dark:
             (between the .w spans), NOT inside a wrapper span: a trailing
             space inside an inline-block wrapper is trimmed by CSS, so the
             DOM/accessible text read "Astructurethatlasts." (QA FAIL). */}
-        <h1 className="glitchable" aria-label={hero.h1_text}>
+        <h1
+          className="glitchable"
+          aria-label={`${lang === 'fa' ? 'طراحی سایت فروشگاهی و شرکتی دادمور: ' : 'Ecommerce and corporate website design by dadmor: '}${hero.h1_text}`}
+        >
+          <span className="visually-hidden">
+            {lang === 'fa'
+              ? 'طراحی سایت فروشگاهی و شرکتی دادمور: '
+              : 'Ecommerce and corporate website design by dadmor: '}
+          </span>
           {words.map((w, i) => (
             <Fragment key={i}>
               {/* The accent phrase is the verb: «می ماند» / "lasts." is

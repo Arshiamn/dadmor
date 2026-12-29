@@ -227,6 +227,30 @@
         {
           "t": "heading",
           "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">منوی آنلاین</th><td>منو با عکس، قیمت و دسته بندی</td><td>منوی فعلی و عکس غذاها</td></tr><tr><th scope=\"row\">سفارش و رزرو</th><td>سفارش آنلاین یا رزرو میز با ساعت</td><td>محدوده ارسال و ظرفیت رزرو</td></tr><tr><th scope=\"row\">آدرس و ساعت کاری</th><td>صفحه تماس با نقشه و ساعت کاری</td><td>آدرس دقیق و شماره تماس</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/work/restaurant-cafe/\"><img src=\"/img/restaurant-cafe-menu.webp\" alt=\"منوی دیجیتال سفره، غذاها با عکس و قیمت\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>نمونه منوی دیجیتال سفره در نمونه کارهای دادمور</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
           "html": "قیمت طراحی سایت رستوران",
           "visual": 2
         },

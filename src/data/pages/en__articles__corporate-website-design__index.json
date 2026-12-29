@@ -20,7 +20,7 @@
           "t": "raw",
           "tag": "h1",
           "class": "",
-          "html": "<h1>Corporate website design: pages, cost and Scope</h1>"
+          "html": "<h1>Corporate website guide: pages, cost and Scope</h1>"
         },
         {
           "t": "raw",
@@ -363,7 +363,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Take the next step with a clear Scope"
         },
         {
@@ -396,7 +397,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -418,7 +420,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {
@@ -547,10 +550,10 @@
     "locale": "en_US",
     "locale:alternate": "fa_IR",
     "site_name": "dadmor",
-    "title": "Corporate website design: pages, cost and Scope",
+    "title": "Corporate website guide: pages, cost and Scope | dadmor",
     "type": "article",
     "url": "https://dadmor.com/en/articles/corporate-website-design/"
   },
   "path": "en/articles/corporate-website-design/index.html",
-  "title": "Corporate website design: pages, cost and Scope"
+  "title": "Corporate website guide: pages, cost and Scope | dadmor"
 }

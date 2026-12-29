@@ -151,7 +151,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Process"
         },
         {
@@ -171,7 +172,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Work"
         },
         {
@@ -186,7 +188,32 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
+          "html": "Order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Company profile</th><td>About page and clear service introduction</td><td>Company text and logo</td></tr><tr><th scope=\"row\">One page per service</th><td>A separate page for each service with a contact form</td><td>Service list and audience per service</td></tr><tr><th scope=\"row\">Trust and contact</th><td>Work samples, FAQ and clear contact routes</td><td>Publishable work samples</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/work/\"><img src=\"/img/real-estate-home.webp\" alt=\"Ashiane home page, a real estate platform with property search\" width=\"1280\" height=\"800\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Ashiane sample in dadmor work</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
           "html": "Corporate website price"
         },
         {
@@ -203,7 +230,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Start your project with a clear Brief"
         },
         {
@@ -236,7 +264,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Corporate website questions"
         },
         {
