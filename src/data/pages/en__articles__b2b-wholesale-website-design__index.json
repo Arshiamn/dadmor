@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">B2B Wholesale Website Design: Catalog or Ordering Portal?</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?</h1>"
+     "html": "<h1>B2B Wholesale Website Design: Catalog or Ordering Portal?</h1>"
     },
     {
      "t": "raw",
@@ -464,7 +464,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+   "headline": "B2B Wholesale Website Design: Catalog or Ordering Portal?",
    "image": "https://dadmor.com/covers/cover-b2b-wholesale-website-design.webp",
    "description": "B2B wholesale website design with group pricing, minimum orders, credit limits and repeat orders. First decide: catalog or ordering portal.",
    "author": {
@@ -555,7 +555,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+     "name": "B2B Wholesale Website Design: Catalog or Ordering Portal?",
      "item": "https://dadmor.com/en/articles/b2b-wholesale-website-design/"
     }
    ]
@@ -570,10 +570,10 @@
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?",
+  "title": "B2B Wholesale Website Design: Catalog or Ordering Portal?",
   "type": "article",
   "url": "https://dadmor.com/en/articles/b2b-wholesale-website-design/"
  },
  "path": "en/articles/b2b-wholesale-website-design/index.html",
- "title": "B2B Wholesale Website Design: Is a Catalog With Quotes Enough, or Do You Need an Ordering Portal?"
+ "title": "B2B Wholesale Website Design: Catalog or Ordering Portal?"
 }

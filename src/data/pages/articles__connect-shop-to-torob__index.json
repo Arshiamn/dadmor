@@ -395,7 +395,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "از کجا شروع کنید؟"
         },
         {
@@ -428,7 +429,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مقاله های دیگر"
         },
         {
@@ -446,11 +448,30 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "چک لیست اتصال سایت به ترب"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">خوراک محصول</th><td>خروجی محصول با قیمت و موجودی به روز</td><td>حساب فروشنده ترب</td></tr><tr><th scope=\"row\">صفحه محصول</th><td>قیمت و موجودی یکسان در سایت و ترب</td><td>قیمت های نهایی و موجودی واقعی</td></tr><tr><th scope=\"row\">تست اتصال</th><td>بررسی نمایش محصول و به روزرسانی بعد از تغییر</td><td>تایید نمایش در پنل ترب</td></tr></tbody></table></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container art-section art-faq faq-section",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های پرتکرار"
         },
         {

@@ -172,7 +172,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Honestly, skip us if"
         },
         {
@@ -192,7 +193,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "How a build runs"
         },
         {
@@ -214,7 +216,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Deliverables"
         },
         {
@@ -236,7 +239,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "What makes it bigger or smaller"
         },
         {
@@ -257,7 +261,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "What the effort band means"
         },
         {
@@ -279,7 +284,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Price"
         },
         {
@@ -296,7 +302,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "The fine print"
         },
         {
@@ -319,7 +326,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Find out what yours would take"
         },
         {
@@ -352,7 +360,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Proof"
         },
         {
@@ -363,11 +372,36 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "App development order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Product and users</th><td>Main user flow, screens and admin panel</td><td>Product goal and main user</td></tr><tr><th scope=\"row\">Integrations</th><td>Payment gateway, SMS and needed APIs</td><td>Service accounts and access</td></tr><tr><th scope=\"row\">Delivery</th><td>Documentation, training and 3 months free support</td><td>Feedback on the test version</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/articles/shopping-app-development-cost/\"><img src=\"/covers/cover-shopping-app-development-cost.webp\" alt=\"Shopping app development, from written scope to delivery\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>App development with a written scope and fixed price</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "FAQs"
         },
         {

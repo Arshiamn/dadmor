@@ -412,6 +412,16 @@
     },
     {
       "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "اگر فروشگاهتان آماده است، راهنمای <a href=\"/articles/connect-shop-to-torob/\">اتصال سایت به ترب</a> قدم بعدی است."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {

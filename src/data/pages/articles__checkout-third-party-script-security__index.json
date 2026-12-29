@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟</h1>"
+     "html": "<h1>امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ</h1>"
     },
     {
      "t": "raw",
@@ -436,7 +436,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟",
+   "headline": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ",
    "image": "https://dadmor.com/covers/cover-checkout-third-party-script-security.webp",
    "description": "امنیت صفحه پرداخت فروشگاه اینترنتی فقط درگاه نیست. هر اسکریپت چت و تبلیغ در آن صفحه در مرورگر مشتری اجرا می شود. موجودی بگیرید و اضافه ها را بردارید.",
    "author": {
@@ -532,7 +532,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟",
+     "name": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ",
      "item": "https://dadmor.com/articles/checkout-third-party-script-security/"
     }
    ]
@@ -547,10 +547,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟",
+  "title": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ",
   "type": "article",
   "url": "https://dadmor.com/articles/checkout-third-party-script-security/"
  },
  "path": "articles/checkout-third-party-script-security/index.html",
- "title": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ آنجا چه کار می کنند؟"
+ "title": "امنیت صفحه پرداخت فروشگاه اینترنتی: چت و پیکسل تبلیغ"
 }

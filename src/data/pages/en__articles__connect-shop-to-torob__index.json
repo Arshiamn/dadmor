@@ -395,7 +395,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Where do you start?"
         },
         {
@@ -428,7 +429,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -446,11 +448,30 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "Torob connection checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor builds</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Product feed</th><td>Product output with current price and stock</td><td>Torob seller account</td></tr><tr><th scope=\"row\">Product page</th><td>Same price and stock on site and Torob</td><td>Final prices and real stock</td></tr><tr><th scope=\"row\">Connection test</th><td>Checking product display and updates after changes</td><td>Confirming display in the Torob panel</td></tr></tbody></table></div>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container art-section art-faq faq-section",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {

@@ -313,6 +313,16 @@
    "t": "group"
   },
   {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "برای بررسی دستی امنیت، صفحه <a href=\"/services/penetration-testing/\">تست نفوذ</a> را ببینید."
+    }
+   ]
+  },
+  {
    "blocks": [
     {
      "html": "مقاله های دیگر",
