@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند</h1>"
+     "html": "<h1>طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده</h1>"
     },
     {
      "t": "raw",
@@ -470,7 +470,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند",
+   "headline": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده",
    "image": "https://dadmor.com/covers/cover-real-estate-website-design.webp",
    "description": "طراحی سایت مشاور املاک فقط فهرست فایل نیست. فایل تازه، صفحه محله درست و رساندن درخواست بازدید به مشاور درست، سه شرط سایت املاک است.",
    "author": {
@@ -560,7 +560,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند",
+     "name": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده",
      "item": "https://dadmor.com/articles/real-estate-website-design/"
     }
    ]
@@ -575,10 +575,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند",
+  "title": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده",
   "type": "article",
   "url": "https://dadmor.com/articles/real-estate-website-design/"
  },
  "path": "articles/real-estate-website-design/index.html",
- "title": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده، دو اشتباهی که سایت را بی اثر می کند"
+ "title": "طراحی سایت مشاور املاک: فایل کهنه و سرنخ گمشده"
 }

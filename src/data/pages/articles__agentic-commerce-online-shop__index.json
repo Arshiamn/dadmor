@@ -368,7 +368,8 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 3,"visual":2,
+     "level": 3,
+     "visual": 2,
      "html": "قدم بعدی را با محدوده کار روشن بردارید"
     },
     {
@@ -397,11 +398,22 @@
   },
   {
    "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "برای دیده شدن محصول در جستجوی خرید، <a href=\"/articles/connect-shop-to-torob/\">اتصال سایت به ترب</a> را هم ببینید."
+    }
+   ]
+  },
+  {
+   "t": "group",
    "class": "container art-related",
    "blocks": [
     {
      "t": "heading",
-     "level": 3,"visual":2,
+     "level": 3,
+     "visual": 2,
      "html": "مقاله های دیگر"
     },
     {
@@ -423,7 +435,8 @@
    "blocks": [
     {
      "t": "heading",
-     "level": 3,"visual":2,
+     "level": 3,
+     "visual": 2,
      "html": "پرسش های پرتکرار"
     },
     {

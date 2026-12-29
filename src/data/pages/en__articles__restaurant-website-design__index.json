@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>Restaurant website guide: is a digital menu enough or do you need online ordering?</h1>"
+     "html": "<h1>Restaurant Website Guide: Digital Menu or Ordering?</h1>"
     },
     {
      "t": "raw",
@@ -44,7 +44,7 @@
      "t": "raw",
      "tag": "div",
      "class": "",
-     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-<a href=\"/en/services/website-building/restaurant/\">restaurant</a>-website-design-card.webp\" alt=\"Article cover: a clay serving cloche on a cream table beside a blank menu card and a small cafe chair\" width=\"600\" height=\"400\"></figure>"
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-restaurant-website-design-card.webp\" alt=\"Article cover: a clay serving cloche on a cream table beside a blank menu card and a small cafe chair\" width=\"600\" height=\"400\"></figure>"
     }
    ]
   },
@@ -584,10 +584,10 @@
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "Restaurant website guide: is a digital menu enough or do you need online ordering?",
+  "title": "Restaurant Website Guide: Digital Menu or Ordering?",
   "type": "article",
   "url": "https://dadmor.com/en/articles/restaurant-website-design/"
  },
  "path": "en/articles/restaurant-website-design/index.html",
- "title": "Restaurant website guide: is a digital menu enough or do you need online ordering?"
+ "title": "Restaurant Website Guide: Digital Menu or Ordering?"
 }

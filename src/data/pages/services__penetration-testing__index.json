@@ -182,7 +182,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مناسب برای چه کسی است"
         },
         {
@@ -202,7 +203,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مناسب چه کسی نیست"
         },
         {
@@ -223,7 +225,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "رویکرد ما"
         },
         {
@@ -245,7 +248,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "خروجی ها"
         }
       ]
@@ -256,7 +260,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "عوامل موثر بر محدوده کار و زمان بندی"
         },
         {
@@ -276,7 +281,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "باند تلاش"
         },
         {
@@ -294,7 +300,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "قیمت"
         },
         {
@@ -311,7 +318,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "محدودیت ها و ریسک ها"
         },
         {
@@ -332,7 +340,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": ""
         },
         {
@@ -371,7 +380,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کار"
         },
         {
@@ -382,11 +392,36 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش تست نفوذ"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور انجام می دهد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">محدوده آزمون</th><td>محدوده مکتوب و امضاشده قبل از شروع</td><td>مجوز کتبی و آدرس های مجاز</td></tr><tr><th scope=\"row\">آزمون دستی</th><td>بررسی دستی مسیرهای حساس، نه فقط اسکنر</td><td>حساب تست و پنجره زمانی آزمون</td></tr><tr><th scope=\"row\">گزارش و بازتست</th><td>گزارش با اولویت رفع و بازتست بعد از اصلاح</td><td>رفع موارد گزارش شده</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/articles/penetration-test-cost/\"><img src=\"/covers/cover-penetration-test-cost.webp\" alt=\"تست نفوذ دستی وب سایت با محدوده آزمون امضاشده\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>تست نفوذ با گزارش اولویت دار و بازتست</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های این خدمت"
         },
         {

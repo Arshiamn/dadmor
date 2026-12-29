@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟</h1>"
+     "html": "<h1>طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟</h1>"
     },
     {
      "t": "raw",
@@ -460,7 +460,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟",
+   "headline": "طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟",
    "image": "https://dadmor.com/covers/cover-b2b-wholesale-website-design.webp",
    "description": "طراحی سایت فروش عمده با قیمت گروهی، حداقل سفارش، سقف اعتبار و سفارش تکراری. اول مشخص کنید کاتالوگ کافی است یا پرتال سفارش لازم دارید.",
    "author": {
@@ -551,7 +551,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟",
+     "name": "طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟",
      "item": "https://dadmor.com/articles/b2b-wholesale-website-design/"
     }
    ]
@@ -566,10 +566,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟",
+  "title": "طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟",
   "type": "article",
   "url": "https://dadmor.com/articles/b2b-wholesale-website-design/"
  },
  "path": "articles/b2b-wholesale-website-design/index.html",
- "title": "طراحی سایت فروش عمده: کاتالوگ با استعلام کافی است یا پرتال سفارش لازم دارید؟"
+ "title": "طراحی سایت فروش عمده: کاتالوگ یا پرتال سفارش؟"
 }

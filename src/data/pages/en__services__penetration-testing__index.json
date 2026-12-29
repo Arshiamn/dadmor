@@ -182,7 +182,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Who it is for"
         },
         {
@@ -202,7 +203,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Who it is not for"
         },
         {
@@ -223,7 +225,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Approach"
         },
         {
@@ -245,7 +248,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Deliverables"
         }
       ]
@@ -256,7 +260,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Scope and timeline factors"
         },
         {
@@ -276,7 +281,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Effort band"
         },
         {
@@ -294,7 +300,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Price"
         },
         {
@@ -311,7 +318,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Limits and risks"
         },
         {
@@ -332,7 +340,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": ""
         },
         {
@@ -371,7 +380,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Proof"
         },
         {
@@ -382,11 +392,36 @@
     },
     {
       "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "Penetration testing order checklist"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">dadmor does</th><th scope=\"col\">You prepare</th></tr></thead><tbody><tr><th scope=\"row\">Test scope</th><td>Written signed scope before starting</td><td>Written authorization and allowed addresses</td></tr><tr><th scope=\"row\">Manual testing</th><td>Manual review of sensitive flows, not scanner only</td><td>Test account and testing window</td></tr><tr><th scope=\"row\">Report and retest</th><td>Prioritized report and retest after fixes</td><td>Fixing the reported items</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/en/articles/penetration-test-cost/\"><img src=\"/covers/cover-penetration-test-cost.webp\" alt=\"Manual website penetration testing with a signed test scope\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>Penetration testing with a prioritized report and retest</figcaption></figure>"
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "service-section container faq-section",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "FAQs"
         },
         {

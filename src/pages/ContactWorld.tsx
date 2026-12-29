@@ -107,7 +107,7 @@ export default function ContactWorld({ page, lang }: { page: PageData; lang: Lan
           <div className="island-panel-head">
             <h2 id="island-station-title">{copy.stationTitle}</h2>
             <span className="island-panel-badge">
-              <img src="/img/dadmor-halftone-icon.svg" alt="" width={38} height={34} loading="lazy" />
+              <img src="/img/dadmor-halftone-icon.svg" alt="dadmor" width={38} height={34} loading="lazy" />
               <span className="island-stamp">{copy.stamp}</span>
             </span>
           </div>

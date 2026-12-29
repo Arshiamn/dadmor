@@ -172,7 +172,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "کِی سراغش نروید"
         },
         {
@@ -192,7 +193,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "راه ما تا تحویل"
         },
         {
@@ -214,7 +216,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "چه تحویل می گیرید"
         },
         {
@@ -236,7 +239,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "عوامل موثر بر محدوده کار و زمان"
         },
         {
@@ -257,7 +261,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "باند تلاش یعنی چه"
         },
         {
@@ -279,7 +284,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "قیمت"
         },
         {
@@ -296,7 +302,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "محدودیت ها، از اول روشن"
         },
         {
@@ -319,7 +326,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "اول محدوده کار نرم افزارتان را بسنجید"
         },
         {
@@ -352,12 +360,37 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "نمونه کار زنده"
         },
         {
           "t": "p",
-          "html": "[نمونه زنده بعداً اضافه شود]"
+          "html": "نمونه کارهای زنده ما در صفحه <a href=\"/work/\">نمونه کار</a> منتشر است."
+        }
+      ]
+    },
+    {
+      "t": "group",
+      "class": "service-section container",
+      "blocks": [
+        {
+          "t": "heading",
+          "level": 3,
+          "visual": 2,
+          "html": "چک لیست سفارش ساخت اپلیکیشن"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">بخش</th><th scope=\"col\">دادمور می سازد</th><th scope=\"col\">شما آماده می کنید</th></tr></thead><tbody><tr><th scope=\"row\">محصول و کاربر</th><td>جریان اصلی کاربر، صفحه ها و پنل مدیریت</td><td>هدف محصول و کاربر اصلی</td></tr><tr><th scope=\"row\">اتصال ها</th><td>درگاه پرداخت، پیامک و API های لازم</td><td>حساب ها و دسترسی های سرویس ها</td></tr><tr><th scope=\"row\">تحویل</th><td>مستند، آموزش و سه ماه پشتیبانی رایگان</td><td>بازخورد روی نسخه آزمایشی</td></tr></tbody></table></div>"
+        },
+        {
+          "t": "raw",
+          "class": "",
+          "tag": "div",
+          "html": "<figure><a href=\"/articles/shopping-app-development-cost/\"><img src=\"/covers/cover-shopping-app-development-cost.webp\" alt=\"ساخت اپلیکیشن فروشگاهی، از محدوده کار تا تحویل\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:16px\" /></a><figcaption>ساخت اپلیکیشن با محدوده کار مکتوب و قیمت ثابت</figcaption></figure>"
         }
       ]
     },
@@ -367,7 +400,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های همین خدمت"
         },
         {
