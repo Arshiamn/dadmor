@@ -1,8 +1,8 @@
 {
   "path": "en/articles/website-design-timeline/index.html",
   "lang": "en",
-  "title": "How long does a website take? | dadmor",
-  "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds.",
+  "title": "How long does website design take? Real stages",
+  "description": "How long does a website take? Brief, scope, design, development, content and handover, stage by stage. See what sets your timeline.",
   "canonical": "https://dadmor.com/en/articles/website-design-timeline/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/website-design-timeline/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "How long does a website take? | dadmor",
-    "description": "How long does a website take? From Brief and Scope to design, development, content and handover: see how long each stage usually takes and what holds.",
+    "title": "How long does website design take? Real stages",
+    "description": "How long does a website take? Brief, scope, design, development, content and handover, stage by stage. See what sets your timeline.",
     "url": "https://dadmor.com/en/articles/website-design-timeline/",
     "image": "https://dadmor.com/covers/cover-website-design-timeline.webp",
     "image:width": "1200",
@@ -377,7 +377,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Where do you start?"
         },
         {
@@ -410,7 +411,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -432,7 +434,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {

@@ -1,8 +1,8 @@
 {
   "path": "en/articles/abandoned-cart/index.html",
   "lang": "en",
-  "title": "How do I win back abandoned carts?",
-  "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
+  "title": "Abandoned cart recovery: win back lost sales",
+  "description": "Why shoppers abandon carts and how to win them back: reminders, simpler checkout, trust signals. Read the practical recovery playbook.",
   "canonical": "https://dadmor.com/en/articles/abandoned-cart/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/abandoned-cart/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "How do I win back abandoned carts?",
-    "description": "Why do customers abandon their carts, and how do you win them back? Reminders, a simpler checkout.",
+    "title": "Abandoned cart recovery: win back lost sales",
+    "description": "Why shoppers abandon carts and how to win them back: reminders, simpler checkout, trust signals. Read the practical recovery playbook.",
     "url": "https://dadmor.com/en/articles/abandoned-cart/",
     "image": "https://dadmor.com/covers/cover-cart.webp",
     "image:width": "1200",
@@ -369,7 +369,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Win the abandoned carts back"
         },
         {
@@ -402,7 +403,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -424,7 +426,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {

@@ -317,6 +317,16 @@
       "t": "group"
     },
     {
+      "t": "group",
+      "class": "container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "پاسخگویی سریع در کنار نوبت دهی آنلاین معنا پیدا می کند، جزئیاتش در صفحه <a href=\"/services/website-building/clinic/\">سایت کلینیک و نوبت دهی</a> آمده است."
+        }
+      ]
+    },
+    {
       "blocks": [
         {
           "html": "مقاله های دیگر",

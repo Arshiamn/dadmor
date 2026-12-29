@@ -394,7 +394,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "فروشگاه خودت را بساز"
         },
         {
@@ -423,11 +424,22 @@
     },
     {
       "t": "group",
+      "class": "container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "اگر آماده اید فروش از دایرکت به سایت منتقل شود، صفحه <a href=\"/services/website-building/online-shop/\">طراحی سایت فروشگاهی دادمور</a> مسیر شروع را نشان می دهد."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مقاله های دیگر"
         },
         {
@@ -449,7 +461,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های پرتکرار"
         },
         {

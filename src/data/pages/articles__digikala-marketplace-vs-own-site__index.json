@@ -395,7 +395,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "حساب مسیرتان را با عدد واقعی ببندید"
         },
         {
@@ -424,11 +425,22 @@
     },
     {
       "t": "group",
+      "class": "container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "اگر فروشگاه خودتان را راه انداختید، قدم بعدی <a href=\"/articles/connect-shop-to-torob/\">اتصال فروشگاه به ترب</a> است تا محصول ها در جستجوی قیمت هم دیده شوند."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مقاله های دیگر"
         },
         {
@@ -450,7 +462,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های پرتکرار"
         },
         {

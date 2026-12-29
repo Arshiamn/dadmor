@@ -1,8 +1,8 @@
 {
   "path": "en/articles/site-not-indexed-google/index.html",
   "lang": "en",
-  "title": "Why is my site not showing on Google? | dadmor",
-  "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing.",
+  "title": "Site not on Google? Find where it is stuck",
+  "description": "Is your site not showing on Google? Use Search Console to find if the page is stuck in crawling, indexing or showing. Start the check.",
   "canonical": "https://dadmor.com/en/articles/site-not-indexed-google/",
   "hreflang": {
     "fa": "https://dadmor.com/articles/site-not-indexed-google/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "article",
-    "title": "Why is my site not showing on Google? | dadmor",
-    "description": "Is your site not showing on Google? Use Google's own tools to find where the page is stuck: crawling, indexing or showing.",
+    "title": "Site not on Google? Find where it is stuck",
+    "description": "Is your site not showing on Google? Use Search Console to find if the page is stuck in crawling, indexing or showing. Start the check.",
     "url": "https://dadmor.com/en/articles/site-not-indexed-google/",
     "image": "https://dadmor.com/covers/cover-site-not-indexed-google.webp",
     "image:width": "1200",
@@ -387,7 +387,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Where do you start?"
         },
         {
@@ -420,7 +421,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -442,7 +444,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {
