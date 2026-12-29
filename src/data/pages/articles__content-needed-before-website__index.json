@@ -297,6 +297,16 @@
    "t": "group"
   },
   {
+    "t": "group",
+    "class": "container art-section",
+    "blocks": [
+      {
+        "t": "p",
+        "html": "برای رستوران، منو و عکس غذا همان محتوای اصلی است، جزئیاتش را در <a href=\"/services/website-building/restaurant/\">طراحی سایت رستوران</a> ببینید."
+      }
+    ]
+  },
+  {
    "blocks": [
     {
      "html": "مقاله های دیگر",

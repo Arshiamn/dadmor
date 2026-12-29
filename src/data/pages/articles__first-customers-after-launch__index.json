@@ -306,6 +306,16 @@
    "t": "group"
   },
   {
+    "t": "group",
+    "class": "container art-section",
+    "blocks": [
+      {
+        "t": "p",
+        "html": "مشتری اول پیش از تماس اعتبار شما را می سنجد، صفحه <a href=\"/services/website-building/corporate/\">طراحی سایت شرکتی دادمور</a> برای همین اعتماد ساخته می شود."
+      }
+    ]
+  },
+  {
    "blocks": [
     {
      "html": "مقاله های دیگر",

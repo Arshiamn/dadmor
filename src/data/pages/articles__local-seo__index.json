@@ -415,7 +415,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "سایتت را برای شهر خودت آماده کن"
         },
         {
@@ -444,11 +445,22 @@
     },
     {
       "t": "group",
+      "class": "container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "آموزشگاه ها در کنار سئوی محلی به صفحه ثبت نام روشن نیاز دارند، در صفحه <a href=\"/services/website-building/institute/\">طراحی سایت آموزشگاه</a> ببینید چه چیزهایی ساخته می شود."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "مقاله های دیگر"
         },
         {
@@ -470,7 +482,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "پرسش های پرتکرار"
         },
         {

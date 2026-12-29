@@ -1,8 +1,8 @@
 {
   "path": "en/services/documentation/index.html",
   "lang": "en",
-  "title": "Product, API and handover documentation | dadmor",
-  "description": "Product docs, API docs, handover guides and decision logs, each with a named audience, format and update rule.",
+  "title": "Software and API documentation services | dadmor",
+  "description": "Product, API and handover documentation with a named audience and update rule. See what dadmor delivers and message us to start your docs.",
   "canonical": "https://dadmor.com/en/services/documentation/",
   "hreflang": {
     "fa": "https://dadmor.com/services/documentation/",
@@ -12,8 +12,8 @@
   "og": {
     "site_name": "dadmor",
     "type": "website",
-    "title": "Product, API and handover documentation | dadmor",
-    "description": "Product docs, API docs, handover guides and decision logs, each with a named audience, format and update rule.",
+    "title": "Software and API documentation services | dadmor",
+    "description": "Product, API and handover documentation with a named audience and update rule. See what dadmor delivers and message us to start your docs.",
     "url": "https://dadmor.com/en/services/documentation/",
     "image": "https://dadmor.com/og.png",
     "image:width": "1200",
@@ -164,7 +164,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Who it is not for"
         },
         {
@@ -184,7 +185,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Artefacts we write"
         }
       ]
@@ -195,7 +197,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Approach"
         },
         {
@@ -216,7 +219,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Scope and timeline factors"
         },
         {
@@ -236,7 +240,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Effort band"
         },
         {
@@ -258,7 +263,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Price"
         },
         {
@@ -275,7 +281,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Limits and risks"
         },
         {
@@ -295,7 +302,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Sample business plans"
         },
         {
@@ -334,7 +342,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": ""
         },
         {
@@ -367,7 +376,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Proof"
         },
         {
@@ -382,7 +392,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "FAQs"
         },
         {
