@@ -161,7 +161,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 2,
+          "visual": 2,
           "html": "کارهایی که می توانید ببینید"
         },
         {
@@ -215,7 +216,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 2,
+          "visual": 2,
           "html": "دو ابزار رایگان که در مرورگر خودتان کار می کنند"
         },
         {
@@ -255,7 +257,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 2,
+          "visual": 2,
           "html": "پرسش هایی که پیش از شروع می پرسند"
         },
         {
@@ -311,7 +314,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 2,
+          "visual": 2,
           "html": "پروژه تان را در چند خط بنویسید"
         },
         {
