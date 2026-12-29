@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟</h1>"
+     "html": "<h1>طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟</h1>"
     },
     {
      "t": "raw",
@@ -466,7 +466,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟",
+   "headline": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟",
    "image": "https://dadmor.com/covers/cover-online-course-website-design.webp",
    "description": "طراحی سایت فروش دوره آموزشی با دسترسی خودکار بعد از پرداخت، حفاظت ویدیو، تسویه مدرس و چک لیست اشتباه هایی که قبل از سفارش باید روشن شود.",
    "author": {
@@ -556,7 +556,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟",
+     "name": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟",
      "item": "https://dadmor.com/articles/online-course-website-design/"
     }
    ]
@@ -571,10 +571,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟",
+  "title": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟",
   "type": "article",
   "url": "https://dadmor.com/articles/online-course-website-design/"
  },
  "path": "articles/online-course-website-design/index.html",
- "title": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه اتفاقی باید بیفتد؟"
+ "title": "طراحی سایت فروش دوره آموزشی: بعد از پرداخت چه می شود؟"
 }

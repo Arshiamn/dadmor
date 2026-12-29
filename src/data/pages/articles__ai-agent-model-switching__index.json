@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟</h1>"
+     "html": "<h1>تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو</h1>"
     },
     {
      "t": "raw",
@@ -424,7 +424,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟",
+   "headline": "تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو",
    "image": "https://dadmor.com/covers/cover-ai-agent-model-switching.webp",
    "description": "تعویض مدل ایجنت هوش مصنوعی نباید پروژه تازه باشد. لایه مدل جدا، مجموعه آزمون ثابت و راه برگشت، سه چیزی که قبل از ساخت باید روشن شود.",
    "author": {
@@ -515,7 +515,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟",
+     "name": "تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو",
      "item": "https://dadmor.com/articles/ai-agent-model-switching/"
     }
    ]
@@ -530,10 +530,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟",
+  "title": "تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو",
   "type": "article",
   "url": "https://dadmor.com/articles/ai-agent-model-switching/"
  },
  "path": "articles/ai-agent-model-switching/index.html",
- "title": "تعویض مدل ایجنت هوش مصنوعی: چطور ایجنت را بسازید که با هر مدل تازه از نو نوشته نشود؟"
+ "title": "تعویض مدل ایجنت هوش مصنوعی بدون بازنویسی از نو"
 }

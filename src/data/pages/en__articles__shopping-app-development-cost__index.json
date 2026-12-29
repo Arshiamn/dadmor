@@ -366,7 +366,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Take the next step with a clear Scope"
         },
         {
@@ -395,11 +396,22 @@
     },
     {
       "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "To order, see the <a href=\"/en/services/app-development/\">app development</a> page."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "More articles"
         },
         {
@@ -421,7 +433,8 @@
       "blocks": [
         {
           "t": "heading",
-          "level": 3,"visual":2,
+          "level": 3,
+          "visual": 2,
           "html": "Frequently asked questions"
         },
         {

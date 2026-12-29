@@ -412,6 +412,16 @@
     },
     {
       "t": "group",
+      "class": "service-section container art-section",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "If your shop is ready, the <a href=\"/en/articles/connect-shop-to-torob/\">connecting your shop to Torob</a> guide is the next step."
+        }
+      ]
+    },
+    {
+      "t": "group",
       "class": "container art-related",
       "blocks": [
         {

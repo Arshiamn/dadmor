@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/\">خانه</a></li><li><a href=\"/articles/\">مقالات</a></li><li aria-current=\"page\">امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟</h1>"
+     "html": "<h1>امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM</h1>"
     },
     {
      "t": "raw",
@@ -440,7 +440,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟",
+   "headline": "امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM",
    "image": "https://dadmor.com/covers/cover-mcp-server-security-business.webp",
    "description": "امنیت سرور MCP یعنی دسترسی حداقلی، هویت جدا برای ایجنت، تایید انسانی و ثبت کامل کارها. چک لیست عملی قبل از اتصال به CRM و حسابداری.",
    "author": {
@@ -536,7 +536,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟",
+     "name": "امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM",
      "item": "https://dadmor.com/articles/mcp-server-security-business/"
     }
    ]
@@ -551,10 +551,10 @@
   "locale": "fa_IR",
   "locale:alternate": "en_US",
   "site_name": "dadmor",
-  "title": "امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟",
+  "title": "امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM",
   "type": "article",
   "url": "https://dadmor.com/articles/mcp-server-security-business/"
  },
  "path": "articles/mcp-server-security-business/index.html",
- "title": "امنیت سرور MCP: قبل از وصل کردن ایجنت به حسابداری و CRM چه چیزهایی را ببندید؟"
+ "title": "امنیت سرور MCP قبل از اتصال ایجنت به حسابداری و CRM"
 }

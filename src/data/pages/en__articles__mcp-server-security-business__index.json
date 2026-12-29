@@ -4,7 +4,7 @@
    "t": "raw",
    "tag": "nav",
    "class": "breadcrumb container",
-   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">MCP server security: what to lock down before connecting an agent to accounting and CRM</li></ol></nav>"
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">MCP Server Security Before Connecting an Agent to CRM</li></ol></nav>"
   },
   {
    "t": "group",
@@ -20,7 +20,7 @@
      "t": "raw",
      "tag": "h1",
      "class": "",
-     "html": "<h1>MCP server security: what to lock down before connecting an agent to accounting and CRM</h1>"
+     "html": "<h1>MCP Server Security Before Connecting an Agent to CRM</h1>"
     },
     {
      "t": "raw",
@@ -424,7 +424,7 @@
   {
    "@context": "https://schema.org",
    "@type": "Article",
-   "headline": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+   "headline": "MCP Server Security Before Connecting an Agent to CRM",
    "image": "https://dadmor.com/covers/cover-mcp-server-security-business.webp",
    "description": "MCP server security means least access, human approval, and a full audit trail. A checklist before connecting an agent to CRM and accounting.",
    "author": {
@@ -520,7 +520,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+     "name": "MCP Server Security Before Connecting an Agent to CRM",
      "item": "https://dadmor.com/en/articles/mcp-server-security-business/"
     }
    ]
@@ -535,10 +535,10 @@
   "locale": "en_US",
   "locale:alternate": "fa_IR",
   "site_name": "dadmor",
-  "title": "MCP server security: what to lock down before connecting an agent to accounting and CRM",
+  "title": "MCP Server Security Before Connecting an Agent to CRM",
   "type": "article",
   "url": "https://dadmor.com/en/articles/mcp-server-security-business/"
  },
  "path": "en/articles/mcp-server-security-business/index.html",
- "title": "MCP server security: what to lock down before connecting an agent to accounting and CRM"
+ "title": "MCP Server Security Before Connecting an Agent to CRM"
 }
