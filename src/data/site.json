@@ -1728,6 +1728,34 @@
    "title": "Checkout page security: what are chat and ad pixels doing there?",
    "blocks": 20,
    "hero": false
+  },
+  {
+   "path": "articles/dental-clinic-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت کلینیک دندانپزشکی: از دندان درد تا نوبت قطعی",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "en/articles/dental-clinic-website-design/index.html",
+   "lang": "en",
+   "title": "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment",
+   "blocks": 19,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-agent-bulk-product-edit-online-shop/index.html",
+   "lang": "fa",
+   "title": "ایجنت هوش مصنوعی برای مدیریت فروشگاه اینترنتی: ویرایش دسته ای کاتالوگ بدون خرابکاری",
+   "blocks": 16,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-agent-bulk-product-edit-online-shop/index.html",
+   "lang": "en",
+   "title": "AI agent for online store management: bulk catalog edits without the damage",
+   "blocks": 15,
+   "hero": false
   }
  ],
  "chrome": {
