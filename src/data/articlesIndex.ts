@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/dental-clinic-website-design/",
+      cover: "/covers/cover-dental-clinic-website-design-card.webp",
+      alt: "کاور مقاله: صندلی دندانپزشکی گلی کوچک با تقویم نوبت باز روی آن و دندان سفید گلی کنار صندلی روی زمین کرم",
+      category: "قبل از سفارش سایت",
+      title: "طراحی سایت کلینیک دندانپزشکی: از دندان درد تا نوبت قطعی",
+      excerpt: "طراحی سایت کلینیک دندانپزشکی با مسیر جدا برای درد فوری و درمان برنامه ریزی شده، نوبت دهی روشن و آزمون پذیرش قبل از تحویل.",
+      date: "۹ دی ۱۴۰۵",
+      read: "۱۴ دقیقه خواندن",
+    },
+    {
+      href: "/articles/ai-agent-bulk-product-edit-online-shop/",
+      cover: "/covers/cover-ai-agent-bulk-product-edit-online-shop-card.webp",
+      alt: "کاور مقاله: قفسه گلی سه طبقه پر از جعبه های محصول و بازوی رباتیک گلی که یک جعبه را بالای سینی بررسی نگه داشته است",
+      category: "هوش مصنوعی",
+      title: "ایجنت هوش مصنوعی برای مدیریت فروشگاه اینترنتی: ویرایش دسته ای کاتالوگ بدون خرابکاری",
+      excerpt: "ایجنت هوش مصنوعی برای مدیریت فروشگاه اینترنتی چطور کاتالوگ را دسته ای ویرایش می کند و چرا پیش نمایش و تایید و بازگشت لازم است.",
+      date: "۹ دی ۱۴۰۵",
+      read: "۱۳ دقیقه خواندن",
+    },
+    {
       href: "/articles/online-course-website-design/",
       cover: "/covers/cover-online-course-website-design-card.webp",
       alt: "کاور مقاله: پروژکتور گلی کوچک که پله های فصل های دوره را روی دیوار کرم پخش می کند و هنرجو روی پله سوم ایستاده است",
@@ -776,6 +796,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/dental-clinic-website-design/",
+      cover: "/covers/cover-dental-clinic-website-design-card.webp",
+      alt: "Article cover: a small clay dental chair with an open appointment calendar on it and a white clay tooth beside the chair on cream ground",
+      category: "Before you order a website",
+      title: "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment",
+      excerpt: "Dental clinic website design with separate paths for urgent pain and planned treatment, clear booking and an acceptance test before delivery.",
+      date: "30 December 2026",
+      read: "13 min read",
+    },
+    {
+      href: "/en/articles/ai-agent-bulk-product-edit-online-shop/",
+      cover: "/covers/cover-ai-agent-bulk-product-edit-online-shop-card.webp",
+      alt: "Article cover: a three shelf clay rack of product boxes and a clay robotic arm holding one box above a review tray",
+      category: "Artificial intelligence",
+      title: "AI agent for online store management: bulk catalog edits without the damage",
+      excerpt: "How an AI agent for online store management edits your catalog in bulk, and why preview, approval, and rollback are not optional.",
+      date: "30 December 2026",
+      read: "12 min read",
+    },
     {
       href: "/en/articles/online-course-website-design/",
       cover: "/covers/cover-online-course-website-design-card.webp",

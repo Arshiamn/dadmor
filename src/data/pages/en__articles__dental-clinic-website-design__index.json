@@ -1,0 +1,624 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>30 December 2026</span><span aria-hidden=\"true\">·</span><span>13 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-dental-clinic-website-design-card.webp\" alt=\"Article cover: a small clay dental chair with an open appointment calendar on it and a white clay tooth beside the chair on cream ground\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: a good clinic site is a booking path first, a shop window second</a></li><li><a href=\"#sec-2\">You have two different patients: urgent pain and planned treatment</a></li><li><a href=\"#sec-3\">Three site levels and the boundary of each level</a></li><li><a href=\"#sec-4\">What every treatment page must make clear</a></li><li><a href=\"#sec-5\">Before and after photos and patient files: consent and privacy</a></li><li><a href=\"#sec-6\">The receptionist job after the site launches</a></li><li><a href=\"#sec-7\">Acceptance test before delivery</a></li><li><a href=\"#sec-8\">Mistakes that turn a clinic site into an expensive brochure</a></li><li><a href=\"#sec-9\">Conclusion</a></li><li><a href=\"#sec-10\">External sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a price package. It follows the patient from the moment of pain or treatment research to a confirmed appointment, reminder, cancellation, attendance and follow up after treatment, and ends with an acceptance test: scenarios the clinic owner runs personally before delivery.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A good dental clinic website is a booking path first and a shop window second. The patient in urgent pain must find today hours, the address, a phone number and the nearest open slot within seconds. The implant or veneer patient must compare treatment steps, number of sessions, cost factors and the dentist credentials without inflated claims. In dental clinic website design, receptionist confirmation, cancellation, no shows, deposits and patient files are settled before building starts, not after delivery."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: a good clinic site is a booking path first, a shop window second</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A shop window shows clinic photos and a treatment list and waits for the patient to call. A booking path does three jobs every day: it takes the right patient to the right action, records the appointment with a clear owner and status, and frees the receptionist from the phone, the paper diary and scattered messages. The difference between the two is not site colour or template. The difference is the operation behind the site."
+    },
+    {
+     "t": "p",
+     "html": "Before ordering, ask three questions: what does the patient in pain see on a phone at night, what does the implant patient compare, and what does the receptionist do with bookings, cancellations and no shows? The answers set the site level. See our <a href=\"/en/services/website-building/clinic/\">clinic and practice website design</a> page."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">You have two different patients: urgent pain and planned treatment</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Most dental websites are written for an imaginary patient who calmly reads the homepage and then fills in a form. In practice you have two patients whose behaviour has nothing in common, and one path for both loses both."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What the urgent pain patient must find on a phone within seconds</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The urgent patient searches on a phone with tooth pain, swelling or a broken tooth. That patient does not read your clinic introduction. Four things matter: are you open now, where are you, how to call, and when is the nearest open slot. If today hours, the exact address with a map, a call button and urgent slot status are not visible at the top of the mobile page, the patient moves to the next result. Here page speed and mobile readability are the service itself, not decoration."
+    },
+    {
+     "t": "p",
+     "html": "Build a separate path for this patient: an urgent pain and dental emergency page or section with same day hours, landline and mobile numbers, address and directions, and a short urgent callback form with three fields, name, phone number and a brief description of the pain. A long form with date of birth, insurance and treatment history drives the patient in pain away. The receptionist collects full details during the call."
+    },
+    {
+     "t": "p",
+     "html": "If you are closed at night and on holidays, say so with the next opening time. A patient in pain who gets no answer does not return."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What the implant, veneer and orthodontics patient compares before calling</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The planned treatment patient is in no hurry and compares. Researching implants, veneers, orthodontics or prosthetics, that patient wants to know before calling how many sessions the treatment takes, how long each session lasts, what moves the cost up or down, what credentials and experience the dentist has, and how the first step, examination and treatment plan, works. Your treatment page must answer those questions, not only say that a beautiful smile is your right."
+    },
+    {
+     "t": "p",
+     "html": "This patient returns several times. The treatment page needs a clear heading and one specific action: request an examination and treatment plan, not a generic contact us."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three site levels and the boundary of each level</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Choose the site level before talking to any vendor. Most disputes after delivery come from this point: the client wanted a booking system and the vendor delivered a brochure site, or the reverse, a full system was sold to a single dentist practice."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Brochure site with contact and map</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level one is the brochure site: dentist and clinic introduction, treatments, opening hours, address and map, phone number and a simple contact form. For a single dentist practice whose appointments are managed by phone with a fixed receptionist, and which wants the site for credibility and local search visibility, this level is enough. The condition is that hours, address and phone number are consistent everywhere and every treatment page is written for real."
+    },
+    {
+     "t": "p",
+     "html": "At this level, <a href=\"/en/articles/local-seo/\">local SEO</a> and a correct <a href=\"/en/articles/google-maps-business-listing/\">Google Maps business listing</a> matter more than the site, because the patient sees the nearest credible option first."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Site with appointment requests and receptionist confirmation</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level two is the appointment request site: the patient picks the treatment, day and preferred time range, the request is recorded, and the receptionist confirms or moves it and a confirmation message goes to the patient. This level suits a clinic where dentist schedules change, treatment durations differ, and the receptionist must see the complaint and time needed before the appointment becomes final."
+    },
+    {
+     "t": "p",
+     "html": "The advantage is receptionist control and the risk is a late reply. Write in the scope who receives the request, when it is answered, and who is alerted if it is not. See our <a href=\"/en/articles/booking-site-salon-clinic/\">salon and clinic booking site</a> article."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Online booking with deposit payment and cancellation rules</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Level three is full online booking: the patient sees real open slots, chooses one, pays a deposit and the appointment is confirmed. Automatic reminders, cancellation and rescheduling with clear rules, and no show reporting also belong to this level. This level pays off when appointment volume is high, you have several dentists and units, and patient no shows cost you real money."
+    },
+    {
+     "t": "p",
+     "html": "The deposit is a clinic decision. A middle path: deposit only for long treatments and high demand slots, request without deposit for the first examination, and the cancellation and refund rule written on the same page before payment."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What every treatment page must make clear</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The implant page, veneer page and orthodontics page are the money pages of your site, but not through slogans. Through clear answers to the questions the patient has before calling."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Treatment steps, number of sessions and cost factors without invented numbers</h3>"
+    },
+    {
+     "t": "p",
+     "html": "For every treatment, write who it suits and who it does not, the steps, number and length of sessions, aftercare and cost factors. In implants, units, bone grafting, prosthesis type, imaging and lab work move the cost. A final number needs examination, but hiding everything behind call for price loses the comparing patient."
+    },
+    {
+     "t": "p",
+     "html": "A clear site price follows the same logic: it is set after the Brief and the written scope, not before."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Insurance, dentist credentials and the limits of treatment claims</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Make three things clear: contracted insurers and required documents, dentist credentials only as licensed, and the limits of treatment claims. Never promise a guaranteed result, zero pain or permanent durability."
+    },
+    {
+     "t": "p",
+     "html": "On medical advertising rules, this article makes no legal claim, because we did not verify a readable official source while writing. This is a question for the clinic itself: before publishing any treatment claim, before and after photo or specialty title, check the current rules with the relevant official authority and match the final text to those rules. The site vendor does not do this check in your place and must not promise to."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Before and after photos and patient files: consent and privacy</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Smile photos and X rays are patient data, not ready made advertising content. Two separate decisions live here: publication consent and file storage location."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Publication consent is not treatment consent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A patient who consented to treatment has not consented to publication of a smile photo on the site and Instagram. Publication consent must be separate, written and specific: which photo, where it is published, and how the patient can withdraw it. A photo without publication consent does not belong on the site, even with eyes covered. Write this rule into the scope so the content team and the site vendor both know it."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Where smile photos and X rays are sent and stored</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Patient files in personal messengers cannot be found or deleted, and nobody knows who saw them. The submission path must be a secure form with limited access, recorded submission time and a retention and deletion rule, stated on the privacy page."
+    },
+    {
+     "t": "p",
+     "html": "See the shape of this path in our <a href=\"/en/work/dental-clinic/\">dental clinic sample work</a>. This is sample work, not a real client, built only to show the page skeleton and booking path."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">The receptionist job after the site launches</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A booking site does not remove the receptionist job. It turns that job from repetitive phone answering into appointment queue management. If this change is not in the scope, the receptionist will bypass the site and return to the paper diary."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Confirmation, reminder, rescheduling, cancellation and no shows</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The panel must show at a glance new requests, today appointments per dentist and unit, cancellations, freed slots and unanswered reminders. Reminders with confirm and cancel buttons reduce no shows. The no show rule, and when the next booking needs a deposit or phone confirmation, is written before building."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>When two people want the same slot</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A correct system has three rules: the slot locks for others during payment or confirmation, phone bookings go in the same calendar so no slot is sold twice, and dentist delay triggers a rescheduling message with alternative slots."
+    },
+    {
+     "t": "p",
+     "html": "If the site vendor does not write these three rules into the scope, do not buy online booking. Level two, appointment requests with receptionist confirmation, is safer for you."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Acceptance test before delivery</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before final delivery and settlement, run these tests yourself. A good vendor does not fear this test, because the scenarios were in the scope from the start."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Seven test scenarios from patient phone to receptionist panel</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ol><li>On a phone, without logging in, walk the urgent pain path: are today hours, calling and the urgent callback request findable within seconds?</li><li>Submit an appointment request and check that it reaches a named receptionist, receives a confirmation message and appears in the unanswered requests report.</li><li>Cancel an appointment and check that the slot frees up, the patient receives a cancellation message, and the deposit rule runs exactly as written on the payment page.</li><li>Choose the same slot at the same time on two phones and check that only one person gets it and the second person sees a clear message and alternative slots.</li><li>Record a phone booking from the receptionist panel and check that the same slot no longer shows as open on the site.</li><li>Send a test photo through the patient form and check that only the receptionist and responsible dentist see it and that deleting it from the panel is possible.</li><li>Change the opening hours of a holiday and check that the site, contact page and structured data show the new hours.</li></ol>"
+    },
+    {
+     "t": "p",
+     "html": "Name, address and hours must match across the site, Google Business Profile and structured data. Both Google sources are at the end of this article."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Mistakes that turn a clinic site into an expensive brochure</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Mistake one: buying a beautiful template with no booking path. The patient sees clinic photos and finds no way to act. Mistake two: one long form for everyone. The urgent pain patient and the implant patient see the same form and both abandon it half finished. Mistake three: a treatment page with slogans and no steps, sessions or cost factors. The comparing patient gets answers from another clinic. Mistake four: before and after photos without separate publication consent, and patient files in personal messengers. Mistake five: online booking with no conflict, cancellation or no show rule. The first double sold slot destroys receptionist trust in the system. Mistake six: different opening hours and address on the site, map and Instagram. The patient goes to the old address, and that is where your patient ends."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">Conclusion</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A dental clinic website works when it takes two different patients through two separate paths to a confirmed appointment, the receptionist sees the appointment queue in one panel, patient files have clear consent and storage, and the clinic owner has tested the system with seven real scenarios before delivery. First write the site level and the booking, cancellation and deposit rules into the scope, then compare proposals against that same text."
+    },
+    {
+     "t": "p",
+     "html": "A clear price is set after the Brief and the written scope. To start, fill in the needs assessment sheet so your scope becomes clear."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/en/tools/estimator/\">اول Scope را روشن کنیم</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-10\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Google, Local Business structured data documentation in Search Central, checked on 30 December 2026. Scope of reference: local business structured data can tell Google about business hours and different departments, and name, address and hours must match the site page. https://developers.google.com/search/docs/appearance/structured-data/local-business</li><li>Google, guidelines for representing your business on Google Business Profile, checked on 30 December 2026. Scope of reference: the real and consistent business name, an accurate address and one profile per business. https://support.google.com/business/answer/3038177</li></ul>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "اول Scope را روشن کنیم",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Clinic website design",
+       "href": "/en/services/website-building/clinic/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/real-estate-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-real-estate-website-design-card.webp\" alt=\"Cover: clay apartment building with lit windows and a small agent removing a blank sign\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Real Estate Website Design: Stale Listings and Lost Leads Make a Site Useless</h3><span class=\"art-card-excerpt\">Real estate website design is more than a listing feed. Fresh listings, real neighbourhood pages and viewing requests routed to a named agent.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/checkout-third-party-script-security/\"><span class=\"art-card-media\"><img src=\"/covers/cover-checkout-third-party-script-security-card.webp\" alt=\"Cover: clay checkout till with colored wires from small tools and a clay hand disconnecting one wire\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">Checkout page security: what are chat and ad pixels doing there?</h3><span class=\"art-card-excerpt\">Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-agent-model-switching/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-agent-model-switching-card.webp\" alt=\"Cover: small clay robot with open head lid and violet and mint clay brains on the table\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">AI agent model switching without rewriting your system</h3><span class=\"art-card-excerpt\">AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does a single dentist practice also need online booking?</h3><p>Not necessarily. If appointments are managed by phone with one fixed receptionist, a correct brochure site with consistent hours and real treatment pages is enough. Online booking pays off when request volume is high, you have several dentists and units, or patient no shows create real cost. The middle level, appointment requests with receptionist confirmation, is a safer starting point for most practices.</p></div><div class=\"art-faq-item\"><h3>Should I take a deposit or will it drive patients away?</h3><p>Both are possible, and the decision belongs to your clinic. A deposit for long treatments and high demand slots reduces no shows, and for a first examination and a new patient it can become a barrier. The middle path: deposit only for long and high demand appointments, and request without deposit for the first examination. The cancellation and deposit refund rule must be written on the same page before payment.</p></div><div class=\"art-faq-item\"><h3>Should I write implant and veneer prices on the site or not?</h3><p>Do not write a final number without examination, because cost depends on the number of units, bone grafting, prosthesis type, imaging and lab work. Instead of an invented number, write the cost factors, treatment steps and number of sessions, and state clearly that the final cost is set after examination and treatment plan. Hiding everything behind call us also loses the comparing patient.</p></div><div class=\"art-faq-item\"><h3>With what permission can I publish before and after photos?</h3><p>With separate written publication consent from the patient, not with treatment consent. The publication consent states which photo, where it is published, and how the patient withdraws it. On medical advertising rules, check with the relevant official authority before publishing. This article makes no legal claim.</p></div><div class=\"art-faq-item\"><h3>How should the patient send X ray photos safely?</h3><p>Through the secure site form with access limited to the receptionist and responsible dentist, not a personal messenger. The submission time is recorded, the retention and deletion rule is written on the privacy page, and the patient has a deletion request path. In the acceptance test, send a test photo yourself and check who sees it and whether deletion is possible.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/dental-clinic-website-design/",
+ "description": "Dental clinic website design with separate paths for urgent pain and planned treatment, clear booking and an acceptance test before delivery.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/dental-clinic-website-design/",
+  "fa": "https://dadmor.com/articles/dental-clinic-website-design/",
+  "x-default": "https://dadmor.com/articles/dental-clinic-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment",
+   "image": "https://dadmor.com/covers/cover-dental-clinic-website-design.webp",
+   "description": "Dental clinic website design with separate paths for urgent pain and planned treatment, clear booking and an acceptance test before delivery.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/dental-clinic-website-design/",
+   "citation": [
+    "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+    "https://support.google.com/business/answer/3038177"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does a single dentist practice also need online booking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. If appointments are managed by phone with one fixed receptionist, a correct brochure site with consistent hours and real treatment pages is enough. Online booking pays off when request volume is high, you have several dentists and units, or patient no shows create real cost. The middle level, appointment requests with receptionist confirmation, is a safer starting point for most practices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I take a deposit or will it drive patients away?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are possible, and the decision belongs to your clinic. A deposit for long treatments and high demand slots reduces no shows, and for a first examination and a new patient it can become a barrier. The middle path: deposit only for long and high demand appointments, and request without deposit for the first examination. The cancellation and deposit refund rule must be written on the same page before payment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I write implant and veneer prices on the site or not?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do not write a final number without examination, because cost depends on the number of units, bone grafting, prosthesis type, imaging and lab work. Instead of an invented number, write the cost factors, treatment steps and number of sessions, and state clearly that the final cost is set after examination and treatment plan. Hiding everything behind call us also loses the comparing patient."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "With what permission can I publish before and after photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With separate written publication consent from the patient, not with treatment consent. The publication consent states which photo, where it is published, and how the patient withdraws it. On medical advertising rules, check with the relevant official authority before publishing. This article makes no legal claim."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should the patient send X ray photos safely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Through the secure site form with access limited to the receptionist and responsible dentist, not a personal messenger. The submission time is recorded, the retention and deletion rule is written on the privacy page, and the patient has a deletion request path. In the acceptance test, send a test photo yourself and check who sees it and whether deletion is possible."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment",
+     "item": "https://dadmor.com/en/articles/dental-clinic-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Dental clinic website design with separate paths for urgent pain and planned treatment, clear booking and an acceptance test before delivery.",
+  "image": "https://dadmor.com/covers/cover-dental-clinic-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/dental-clinic-website-design/"
+ },
+ "path": "en/articles/dental-clinic-website-design/index.html",
+ "title": "Dental Clinic Website Design: From Tooth Pain to a Confirmed Appointment"
+}

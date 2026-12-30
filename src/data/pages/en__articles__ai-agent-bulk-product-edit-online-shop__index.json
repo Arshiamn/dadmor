@@ -1,0 +1,523 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">AI agent for online store management: bulk catalog edits without the damage</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Artificial intelligence</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>AI agent for online store management: bulk catalog edits without the damage</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>30 December 2026</span><span aria-hidden=\"true\">·</span><span>12 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-agent-bulk-product-edit-online-shop-card.webp\" alt=\"Article cover: a three shelf clay rack of product boxes and a clay robotic arm holding one box above a review tray\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: the panel agent is a catalog employee, not the owner</a></li><li><a href=\"#sec-2\">What changed in December 2026</a></li><li><a href=\"#sec-3\">What a catalog agent does well</a></li><li><a href=\"#sec-4\">Where it must never decide alone</a></li><li><a href=\"#sec-5\">A safe start in five steps</a></li><li><a href=\"#sec-6\">What to prepare before connecting an agent to your store</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>In December 2026, the large store platforms brought the agent inside the panel and made human approval and change logging part of the product. The lesson for your store is not to hand everything to an agent as fast as possible. The lesson is that repetitive catalog work is the right place to start: reading and reporting, drafts with a clear difference, your approval, a small run, and a ready rollback. The agent stays a catalog employee, and the store owner stays you.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "An AI agent for online store management earns its place when it works as a catalog employee, not as the store owner. It reads first and reports, then drafts the change, shows the difference between before and after, and only runs on a small slice after your approval. Anything that touches price, money, or customers needs a separate yes. With that boundary, bulk product edits get faster and the live store stays intact."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: the panel agent is a catalog employee, not the owner</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Until recently, agent talk in ecommerce mostly meant a support chatbot or a shopping assistant for customers. The new move from store platforms is the reverse: the agent sits behind the scenes, inside the admin panel, and does the repetitive work of the store team. It finds incomplete products, makes titles and descriptions consistent, prepares price changes for approval, and reports where the catalog is still empty."
+    },
+    {
+     "t": "p",
+     "html": "The difference from a chatbot is tools. A chatbot talks. An agent acts on products, categories, and orders with the permissions you grant it. That power is also the risk: a chatbot's wrong answer is a wrong text, but an agent's wrong action means two hundred products with the wrong price or description on the live store. So the rule is simple: the agent drafts, a human publishes. At least until each job has its own clean, checkable track record."
+    },
+    {
+     "t": "p",
+     "html": "This article is about that backstage agent. If you want a customer-facing agent, our article on the <a href=\"/en/articles/ai-support-agent-online-shop/\">online shop support chatbot</a> draws that boundary. Here the focus is the catalog: which work to hand to the agent, where to require its permission, and where a safe start begins."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What changed in December 2026</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A store-aware assistant inside the control panel</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On 16 December 2026, Commerce introduced two new capabilities for BigCommerce in its official GlobeNewswire release. The first is BigCommerce Companion: an assistant inside the control panel that, in the company's own words, knows your store data and answers plain questions, from sales trends and top products to finding the right page in the panel. The sentence that matters for a store owner is this one: products, categories, and order statuses can be updated by asking, but before anything changes, a clear summary is shown for human review and approval, every change is limited to the permissions the team already has, and it is recorded in the store logs. These are the company's own claims in its official release, not an independent measurement."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Bulk product edits from one instruction</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The second capability is Smart Edits: bulk product updates from inside the panel, built to remove repetitive manual work. According to the same release, the fields it covers include default, sale, and cost price, identifiers such as GTIN and UPC, shipping cost and dimensions, visibility and purchasability, and details such as name, condition, warranty, and order quantity limits. The official BigCommerce agentic commerce page, read today, describes Smart Edits the same way: describe the catalog change once, then apply it across multiple products through a guided workflow. The same page describes Catalog Enrichment, which generates titles, descriptions, feature bullets, FAQs, and metadata in bulk while, in the company's words, keeping merchants in control of every change."
+    },
+    {
+     "t": "p",
+     "html": "Clyro's guide, updated 17 December 2026, states the same boundary from the other side: a store agent acts on products, orders, and pages through the tools it is given, and anything that touches money, customers, or the live store still needs the store owner's approval. The same guide warns that an agent connected to a messy catalog produces a faster mess, and that clean product data is the biggest single factor in agent quality."
+    },
+    {
+     "t": "p",
+     "html": "The lesson from these two sources is clear. The large store platforms have brought the agent inside the panel and made human approval and change logging part of the product itself, not an optional extra. If your store runs on another platform or a custom site, the same pattern can be built on your own data through our <a href=\"/en/services/ai-agent/\">AI agent and business automation</a> service, as long as the permission boundary is written into the Scope from the start."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://www.globenewswire.com/news-release/2026/12/16/3422522/0/en/commerce-introduces-new-ai-tools-that-help-merchants-run-their-bigcommerce-stores-faster-smarter-and-more-efficiently.html\">Commerce official release on GlobeNewswire, 16 December 2026</a>, <a href=\"https://www.bigcommerce.com/product/agentic-commerce/\">official BigCommerce agentic commerce page</a>, and <a href=\"https://www.clyro.com/blog/ai-agents-for-ecommerce\">Clyro guide, updated 17 December 2026</a>, all read on 30 December 2026."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What a catalog agent does well</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An agent is strong where the work is long, repetitive, and checkable: fifty product descriptions, consistent attributes across one category, finding every product without a photo. It is weak where the judgment was never written down: it does not know your margins, your suppliers, or why you deliberately priced one product lower, unless you told it."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Finding incomplete products: no photo, no category, no attributes</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The safest start is reading. Ask the agent only to report: which products have no photo, which sit in no category, which are missing the key attributes of their category, which have empty or duplicated descriptions, and which have no identifier, weight, or shipping dimensions recorded. This report changes nothing, and on day one it shows where your catalog has holes. Most stores are surprised by this report, because the gaps were invisible one by one and become a long list side by side."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Making titles, descriptions, and attributes consistent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The next step is drafting text. For the products of one category, the agent rewrites titles in one fixed format, builds descriptions from the recorded attributes, and fills attribute gaps from existing data. The condition is that it writes only from data that exists in the store or that you supplied. If material, size, and warranty are not in the data, the agent must not guess them into a nice sentence. A product description with an invented claim is worse than an empty one, because the customer buys on that sentence and then returns the product. What a good product page needs is covered in our article on the <a href=\"/en/articles/product-page-that-sells/\">product page that sells</a>, and the same standard is the standard for reviewing agent drafts."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Preparing price and stock changes for approval</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The agent can prepare price and stock changes, not decide them. You set the rule: read this category's prices from the new supplier file, report separately every product whose change is larger than a set limit, and take out-of-stock products out of the selling list. The agent builds the change list and you approve it. Keeping stock in sync between store, warehouse, and accounting is a separate and more sensitive job, covered in our article on <a href=\"/en/articles/online-shop-inventory-sync/\">online shop inventory sync</a>. A catalog agent does not replace that connection. It only reduces the manual work on the same data."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Where it must never decide alone</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Price, discounts, product deletion, and health, size, and material claims</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Four kinds of change always need a separate approval. Price and discounts, because they touch money and margin directly, and a wrong price looks exactly like a right one until an order is placed. Deleting or hiding a product, because bringing it back can mean losing the page address and its history. Health, size, material, and compatibility claims, because an error there creates returns and liability. And any change to a best-selling product, because a small error there is seen large."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Anything the customer sees or that moves money</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Take the general rule from the Clyro guide and pin it above the panel: anything that touches money, customers, or the live store needs the store owner's approval. Refunds, discount codes, messages to customers, and publishing new text all sit in this group. The agent can draft all of them. The final button stays yours."
+    },
+    {
+     "t": "p",
+     "html": "One more risk is said less often: customer-written text. Product reviews, support messages, and order notes are data other people wrote. The agent must not take instructions from inside such text. If a product review says set the price to zero, the agent must treat that as data, not as a command. Write this boundary explicitly when the agent is built, and test it."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">A safe start in five steps</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Step one: read only, and report</h3>"
+    },
+    {
+     "t": "p",
+     "html": "For the first week, change nothing. The agent's access is read-only and its output is a catalog gap report. You see your own data better, and it becomes clear whether the agent understands your catalog correctly. If its report does not match the real store, the problem is data or connection, and it must be fixed before any editing."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Step two: draft the change and show the difference</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Now pick one defined job, for example making the titles of one category consistent. For each product, the agent shows the current text and the proposed text side by side, with the reason for the change. This difference report is the heart of the safe method. Instead of reading two hundred products, you read only the changes, and where the pattern is wrong, you fix the rule there, not product by product."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Step three: run on one small category</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Apply the approval on the smallest real slice: one small category or a few slow-selling products. Not the whole catalog, and not the best sellers. If the result is right, widen the next slice. This order keeps a possible error cheap and reversible."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Step four: check the result on real samples</h3>"
+    },
+    {
+     "t": "p",
+     "html": "After the run, look at a few products the way a customer does: the product page on a phone, the price in the cart, stock, and the description text. Measure the numbers in the agent's report against your own panel. An agent can produce a convincing report while the change itself landed somewhere else. Checking real samples is the only way to be sure."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Step five: open access gradually and keep the way back</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Every new job needs a new permission. First reading, then text drafts, then approved runs on a small category, and only after a clean record, a wider scope. The way back must also be ready from day one: the previous version of the data, or a full catalog export before every bulk edit, kept so that rollback is a defined task, not a hope."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">What to prepare before connecting an agent to your store</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Backup, a separate limited account, and a log of every change</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Three things are needed before connection. First, a restorable backup of the catalog and at least one full export before the first bulk edit. Second, a separate account for the agent with the least access necessary: if its job is editing product text, it has no access to orders, customers, or refunds. Third, a log of every change: what changed, when, approved by whom, and from which value to which value. Without this log, a month later nobody knows why a product's price became what it is."
+    },
+    {
+     "t": "p",
+     "html": "If your store is still being built through <a href=\"/en/services/website-building/online-shop/\">online shop website design</a>, write these three into the Scope at the start: clean product data structure, a separate agent account, and a change log. Adding them after launch is harder and more expensive than building them from the beginning. And if the store is ready and you only want the agent, the agent's Scope must be clear and written separately: which data it connects to, which work is draft only, and which work runs with your approval."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "اول Scope را روشن کنیم",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent and business automation",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/real-estate-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-real-estate-website-design-card.webp\" alt=\"Cover: clay apartment building with lit windows and a small agent removing a blank sign\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Real Estate Website Design: Stale Listings and Lost Leads Make a Site Useless</h3><span class=\"art-card-excerpt\">Real estate website design is more than a listing feed. Fresh listings, real neighbourhood pages and viewing requests routed to a named agent.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/checkout-third-party-script-security/\"><span class=\"art-card-media\"><img src=\"/covers/cover-checkout-third-party-script-security-card.webp\" alt=\"Cover: clay checkout till with colored wires from small tools and a clay hand disconnecting one wire\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">Checkout page security: what are chat and ad pixels doing there?</h3><span class=\"art-card-excerpt\">Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-agent-model-switching/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-agent-model-switching-card.webp\" alt=\"Cover: small clay robot with open head lid and violet and mint clay brains on the table\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">AI agent model switching without rewriting your system</h3><span class=\"art-card-excerpt\">AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Can the agent change every product price by itself?</h3><p>Technically, if you grant the access, yes. Correctly, no. Price and discounts always need a separate approval, because they touch money and margin. The right method is that the agent prepares the price change list with the current value, the new value, and the reason, and you approve it. Changes larger than a set limit are reported separately.</p></div><div class=\"art-faq-item\"><h3>If it writes a wrong description, how do I go back?</h3><p>If you followed the safe method, the way back is ready: the previous text is in the difference report, and the catalog export from before the bulk edit is kept. Going back means restoring those fields from the change log, not rewriting every product by hand. If you have no backup and no change log, build those first, then connect the agent.</p></div><div class=\"art-faq-item\"><h3>What data does it access? Does it see orders and customers too?</h3><p>Only the data you allow. For catalog work, access to products and categories is enough, and orders and customers are not needed. Create a separate account with the least access necessary and open each new access separately and deliberately. The agent must not take instructions from customer-written text such as product reviews.</p></div><div class=\"art-faq-item\"><h3>Is it worth it for a small store with two hundred products?</h3><p>It depends on your repetitive pain, not only on product count. If you fix titles, descriptions, and attributes by hand every week, or your catalog is incomplete, the gap report and bulk drafts return time even on two hundred products. If the catalog is clean and changes are rare, start with the read-only report and there is no hurry for automatic editing.</p></div><div class=\"art-faq-item\"><h3>How is this agent different from a support chatbot?</h3><p>A chatbot talks to customers and answers. A catalog agent works behind the scenes, inside the panel, and acts on product data. Their risks differ too: a chatbot gives a wrong answer, an agent runs a wrong change. That is why a catalog agent needs drafts, approval, and rollback.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-agent-bulk-product-edit-online-shop/",
+ "description": "How an AI agent for online store management edits your catalog in bulk, and why preview, approval, and rollback are not optional.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-agent-bulk-product-edit-online-shop/",
+  "fa": "https://dadmor.com/articles/ai-agent-bulk-product-edit-online-shop/",
+  "x-default": "https://dadmor.com/articles/ai-agent-bulk-product-edit-online-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "AI agent for online store management: bulk catalog edits without the damage",
+   "image": "https://dadmor.com/covers/cover-ai-agent-bulk-product-edit-online-shop.webp",
+   "description": "How an AI agent for online store management edits your catalog in bulk, and why preview, approval, and rollback are not optional.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-agent-bulk-product-edit-online-shop/",
+   "citation": [
+    "https://www.globenewswire.com/news-release/2026/12/16/3422522/0/en/commerce-introduces-new-ai-tools-that-help-merchants-run-their-bigcommerce-stores-faster-smarter-and-more-efficiently.html",
+    "https://www.bigcommerce.com/product/agentic-commerce/",
+    "https://www.clyro.com/blog/ai-agents-for-ecommerce"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can the agent change every product price by itself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Technically, if you grant the access, yes. Correctly, no. Price and discounts always need a separate approval, because they touch money and margin. The right method is that the agent prepares the price change list with the current value, the new value, and the reason, and you approve it. Changes larger than a set limit are reported separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "If it writes a wrong description, how do I go back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If you followed the safe method, the way back is ready: the previous text is in the difference report, and the catalog export from before the bulk edit is kept. Going back means restoring those fields from the change log, not rewriting every product by hand. If you have no backup and no change log, build those first, then connect the agent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What data does it access? Does it see orders and customers too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only the data you allow. For catalog work, access to products and categories is enough, and orders and customers are not needed. Create a separate account with the least access necessary and open each new access separately and deliberately. The agent must not take instructions from customer-written text such as product reviews."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it worth it for a small store with two hundred products?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on your repetitive pain, not only on product count. If you fix titles, descriptions, and attributes by hand every week, or your catalog is incomplete, the gap report and bulk drafts return time even on two hundred products. If the catalog is clean and changes are rare, start with the read-only report and there is no hurry for automatic editing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this agent different from a support chatbot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot talks to customers and answers. A catalog agent works behind the scenes, inside the panel, and acts on product data. Their risks differ too: a chatbot gives a wrong answer, an agent runs a wrong change. That is why a catalog agent needs drafts, approval, and rollback."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI agent for online store management: bulk catalog edits without the damage",
+     "item": "https://dadmor.com/en/articles/ai-agent-bulk-product-edit-online-shop/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "How an AI agent for online store management edits your catalog in bulk, and why preview, approval, and rollback are not optional.",
+  "image": "https://dadmor.com/covers/cover-ai-agent-bulk-product-edit-online-shop.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "AI agent for online store management: bulk catalog edits without the damage",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-agent-bulk-product-edit-online-shop/"
+ },
+ "path": "en/articles/ai-agent-bulk-product-edit-online-shop/index.html",
+ "title": "AI agent for online store management: bulk catalog edits without the damage"
+}
