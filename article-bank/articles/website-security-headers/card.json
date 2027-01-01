@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/website-security-headers/",
+  "cover": "/covers/cover-website-security-headers-card.webp",
+  "alt": "کاور مقاله: امنیت هدرهای سایت روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت هدرهای سایت: تنظیم ساده ای که جلوی چند حمله را می گیرد",
+  "excerpt": "امنیت هدرهای سایت: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۲۱ اسفند ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/website-security-headers/",
+  "cover": "/covers/cover-website-security-headers-card.webp",
+  "alt": "Article cover: clay browser header bar with shield icons on cream ground",
+  "category": "Website security",
+  "title": "Website security headers: simple settings that block several attacks",
+  "excerpt": "Website security headers: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "12 March 2027",
+  "read": "7 min read"
+ }
+}

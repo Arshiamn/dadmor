@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/ai-agent-restaurant-reservations/",
+  "cover": "/covers/cover-ai-agent-restaurant-reservations-card.webp",
+  "alt": "کاور مقاله: ایجنت هوش مصنوعی رزرو رستوران روی زمین کرم",
+  "category": "هوش مصنوعی",
+  "title": "ایجنت هوش مصنوعی رزرو رستوران: میز، ساعت و لغو را مدیریت کنید",
+  "excerpt": "ایجنت هوش مصنوعی رزرو رستوران: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۱۲ بهمن ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/ai-agent-restaurant-reservations/",
+  "cover": "/covers/cover-ai-agent-restaurant-reservations-card.webp",
+  "alt": "Article cover: clay restaurant table with a reserved sign on cream ground",
+  "category": "Artificial intelligence",
+  "title": "AI restaurant reservation agent: tables, times and cancellations",
+  "excerpt": "AI restaurant reservation agent: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "1 February 2027",
+  "read": "7 min read"
+ }
+}
