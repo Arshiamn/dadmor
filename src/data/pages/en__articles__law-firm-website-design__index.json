@@ -1,0 +1,618 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Law Firm Website Design: Pages, Consultation Form and Delivery Tests</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Law Firm Website Design: Pages, Consultation Form and Delivery Tests</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>1 January 2027</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-law-firm-website-design-card.webp\" alt=\"Article cover: a small clay wooden desk with a closed case folder and an old desk telephone, an empty client chair facing the desk on cream ground\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: a law firm site starts with practice pages and a short form, not a crowded homepage</a></li><li><a href=\"#sec-2\">What the client checks before calling</a></li><li><a href=\"#sec-3\">The pages the firm actually needs</a></li><li><a href=\"#sec-4\">Mistakes that damage trust and confidentiality</a></li><li><a href=\"#sec-5\">When online consultation booking is needed and when it is extra</a></li><li><a href=\"#sec-6\">How to write the scope before work starts</a></li><li><a href=\"#sec-7\">Delivery tests for a law firm website</a></li><li><a href=\"#sec-8\">Conclusion</a></li><li><a href=\"#sec-9\">External sources</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a package list or a price list. It comes from confidentiality and delivery: what not to ask in the first form, where not to collect case documents, how each lawyer title and licence should be written correctly, and which tests on delivery day prove that the form, the contact path and the access rights actually work.</p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A law firm website starts with practice pages and a short form, not a crowded homepage. Before contacting you, a client checks three things: does this firm work on my kind of matter, who is the lawyer and what is the licence, and is the next step a call, a form or a booking. In law firm website design, the first form asks only for a name, a phone number and a short description of the matter. Case documents are not collected at step one. Every lawyer title is the real title, and no page promises a case outcome."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: a law firm site starts with practice pages and a short form, not a crowded homepage</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A crowded homepage shows a building photo and large sentences about justice, and leaves the client with one question: does this firm work on my matter at all? The client arrived with a specific problem, divorce, a contract, a cheque, property, a company or a criminal case. That client is looking for a page that names the same matter, explains the process clearly and gives one specific next step."
+    },
+    {
+     "t": "p",
+     "html": "So build the site structure in reverse. First a separate page for each main practice area, then a page for each lawyer with the correct title and licence, then a short consultation form and a clear contact path. The homepage only connects these three. For a multi lawyer firm, this is the structure of a service company, covered on our <a href=\"/en/services/website-building/corporate/\">corporate website design</a> page. The overall service structure is on the <a href=\"/en/services/website-building/\">website design and building</a> page."
+    },
+    {
+     "t": "p",
+     "html": "One point to settle at the start. This article does not define the advertising and information rules for lawyers. Before publishing any introduction text, get the current rule from the bar association or body you belong to and check the site text against that rule. This article is about site structure, form confidentiality and delivery tests, not about interpreting the rule."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What the client checks before calling</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A legal client usually searches in a bad situation. A court notice has arrived, a contract has broken down or a deadline is close. That client reads your page like a document: carefully, with doubt, looking for a sign that this firm is real and responsive. Answer the three checks on every page."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Does this firm work on my kind of matter</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first check is matter fit. If your firm works in family matters and contracts, those two areas need separate pages, with a clear statement of what is done and what is not done. A long list of every possible dispute, from inheritance to narcotics, is not a sign of expertise to a client. It is a sign that the firm does everything for everyone."
+    },
+    {
+     "t": "p",
+     "html": "Each practice page should carry: the main topics of that area in client language, the first step of the firm process, the documents the client should prepare for the first meeting, and what becomes clear in the consultation session. Name the documents, but do not collect the documents themselves in the site form. The reason comes in the mistakes section."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Who is this lawyer and what is the licence</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The second check is lawyer identity. The client wants to know who they are dealing with: full name, licence grade and number, city of practice, real education and practice areas. Write this information exactly as it appears on the licence and degree, not one grade higher and not with a title that has no basis."
+    },
+    {
+     "t": "p",
+     "html": "Name, address and working hours should match on the site and the Google profile. Google says in its Business Profile guidelines that a business should be represented as it is consistently represented and recognised in the real world, the address should be accurate and precise, and there should be one profile per business. The source is at the end of this article. For the firm being found in local search, see our <a href=\"/en/articles/local-seo/\">local SEO</a> article."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What is the next step, a call, a form or a booking</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The third check is the next step. Each page should have one main action: call the firm, a short consultation form, or book a consultation. Do not place all three side by side with the same size and colour. A hesitant client chooses none of them."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">The pages the firm actually needs</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A law firm website does not need many pages. It needs the right pages. These three groups of pages are the structure of the work, and other pages are added only when there is a real reason."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A separate page for each main practice area</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Build a separate page for each main practice area. On each page: the matter explained in client language, the process from consultation to action, the documents needed for the first meeting, the factors that affect cost without invented numbers, and the frequent questions of that area. Legal fees depend on the matter and the stage of the case, and a definite number on the site, without seeing the case, is either misleading or binds the firm to a number it cannot hold in practice."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A separate page for each lawyer in a multi lawyer firm</h3>"
+    },
+    {
+     "t": "p",
+     "html": "In a multi lawyer firm, each lawyer page carries the full name, licence grade and number, education, practice areas and the firm contact route. If a trainee lawyer is on the team, the title is written as trainee, not as a first grade lawyer. The correct title is both a professional rule and client trust. When the client learns in the meeting that the title on the site differed from reality, the whole firm comes under question."
+    },
+    {
+     "t": "p",
+     "html": "The lawyer page is not a place for case winning claims and success lists. Write the real work history, the focus areas and the response process. If the firm is a registered legal institute, its name, registration number and main members belong on the about page."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A consultation process and fee page, without an outcome promise</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Build a separate page for the consultation process: is the consultation in person, by phone or online, how long it lasts, which documents the client should bring, how the consultation fee is calculated and what the next step is after the consultation. If the first consultation has a fee, write that clearly. Hiding the consultation fee behind the form surprises the client in the office."
+    },
+    {
+     "t": "p",
+     "html": "Give no promise about the case outcome on this page. Not in the heading, not in the text, not in the button. Explain the process, not the result. The lawyer does not decide the outcome, and a sensible client reads that honesty as a sign of professionalism."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Mistakes that damage trust and confidentiality</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Three mistakes appear in legal websites more than others, and all three can be prevented before building starts."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>A long form and collecting case documents at step one</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The first mistake is the long form. A consultation form that asks for full name, national code, address, a full description of the case and document upload has two problems. At step one, before trusting the firm, the client does not give this information and abandons the form half finished. And if the client does give it, the firm now holds the case documents of someone who is not yet a client, with all the responsibility of storing and deleting them."
+    },
+    {
+     "t": "p",
+     "html": "The first form should be short: name, phone number, the matter area from a list, and a short description in a few sentences. Under the form, write where the information goes, who sees it and what it is used for. Case documents are collected after the first contact, through the firm defined route, not through the public site form."
+    },
+    {
+     "t": "p",
+     "html": "Access to received forms should also be limited: only a named person in the firm, with a separate account and a strong password. Forms should not be forwarded to the personal email of several people. In the delivery test, send a test form yourself and see exactly who receives it. No system has complete security and this article makes no such promise. What can be done is collecting less data and limiting access."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>An unsupported specialist title and case winning claims</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The second mistake is the unsupported title and claim: specialist, best, guaranteed, one hundred percent. Each lawyer title should be the real grade and education, and the practice area should be what the lawyer actually does. Case winning claims and success percentages should not appear on the site either. They mislead the client and they collide with the professional rule. Get the current rule from your own bar association and check the introduction text against it before publishing."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The lawyer personal number instead of the firm contact route</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The third mistake is the personal contact route. The lawyer personal mobile number on the site means calls at unsuitable hours, messages in a personal messenger, case documents in a phone gallery and no record or follow up in the firm. When the lawyer is in a court session or on leave, the client goes unanswered and nobody in the firm knows about the contact."
+    },
+    {
+     "t": "p",
+     "html": "The contact route should be the firm: a landline, a short form with a named owner and clear response hours. Even for a solo firm, a separate number for the firm and defined response hours are better than a personal number. The client should know where the message is recorded and when the reply comes."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">When online consultation booking is needed and when it is extra</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Online consultation booking pays off when request volume is high, you have several lawyers with separate schedules and clients want a specific time. In that case the client sees a real open slot, chooses it and receives a confirmation message, and the firm sees the day schedule in one panel."
+    },
+    {
+     "t": "p",
+     "html": "For a solo firm, or a firm whose consultation is first screened with a short call, a request form with firm confirmation is enough: the client writes the preferred day and time range, and the firm confirms or moves it. Definite booking without screening fills the firm schedule with matters that are not in your practice area at all."
+    },
+    {
+     "t": "p",
+     "html": "Settle the difference between a booking request and a definite booking before ordering. That difference, and the cancellation and no show rules, are covered in our <a href=\"/en/articles/booking-site-salon-clinic/\">booking site versus online shop</a> article, and the same logic holds for legal consultation: a slot sold twice, silent cancellation and client absence need rules from the start."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">How to write the scope before work starts</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before building starts, the scope should be written. Write in it: which pages the site has, which fields the consultation form carries and who receives it, whether there is online booking or a request with firm confirmation, who writes each page text and who checks it against the professional rule, and which tests delivery includes."
+    },
+    {
+     "t": "p",
+     "html": "A clear price is set after the Brief and a written scope, not from a template feature list. Compare vendor proposals against that same scope. For reading the contract before signing, see our <a href=\"/en/articles/web-design-contract/\">reading a website design contract before signing</a> article."
+    },
+    {
+     "t": "p",
+     "html": "Ownership should also be settled in the scope: the domain, hosting and site accounts are registered in the name of the firm or the responsible lawyer, not in the vendor name. Site management access, the Google profile and the forms are handed to the firm on delivery day, and vendor access after delivery is defined and limited. A firm whose domain is in the vendor hands is a hostage for every small change."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Delivery tests for a law firm website</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Site delivery does not end with looking at the homepage. Before final settlement, run these tests yourself. A good vendor does not fear this test, because the scenarios were in the scope from the start."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Sending a test form and it reaching the right person</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Send a test consultation form from a phone. Check that a confirmation message reaches the sender, the form reaches the named person in the firm and it appears in the unanswered forms report. Then ask another person in the firm whether they also see the form. If the whole firm sees the client form, access is not set correctly."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Testing contact, map and response hours on a phone</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On a phone, start from a practice page: the call button works, the correct number is dialled, the address and map show the right firm and the response hours match reality. Name, address and hours should match on the site, the Google profile and the structured data. Both Google sources are at the end of this article."
+    },
+    {
+     "t": "p",
+     "html": "Check each lawyer page too: name, grade, licence number and practice area are what you approved, and no title higher than reality has been written."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Handing over domain, hosting and management access in the firm name</h3>"
+    },
+    {
+     "t": "p",
+     "html": "On delivery day, receive these and log into them the same day: the domain in the firm name, hosting, site management access, the Google profile, the official firm email and form access. Change the passwords the same day and turn on two step verification for the main accounts."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Conclusion</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A law firm website works when each practice page and each lawyer page is correct and real, the first form is short and carries no case documents, the firm contact route has a named owner and clear response hours, and on delivery day a real test proves that the form, the contact path and the access rights are in the firm hands. First write the scope, check the introduction text against your own bar association rule, then compare proposals."
+    },
+    {
+     "t": "p",
+     "html": "To start, fill in the needs assessment sheet so your scope becomes clear."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/en/tools/estimator/\">اول Scope را روشن کنیم</a>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">External sources</h3>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>Google, guidelines for representing your business on Google, Google Business Profile Help, checked on 1 January 2027. Scope of reference: a business should be represented as it is recognised in the real world, the address should be precise and there should be one profile per business. https://support.google.com/business/answer/3038177</li><li>Google, Local Business structured data documentation in Search Central, checked on 1 January 2027. Scope of reference: local business structured data can tell Google about business hours and different departments, and name, address and hours should match the site page. https://developers.google.com/search/docs/appearance/structured-data/local-business</li></ul>"
+    },
+    {
+     "t": "p",
+     "html": "No rule claim about lawyer information and advertising is made in this article. Get the current rule text from the bar association or body you belong to and check the site introduction text against that text before publishing."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "اول Scope را روشن کنیم",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "Corporate website design",
+       "href": "/en/services/website-building/corporate/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/real-estate-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-real-estate-website-design-card.webp\" alt=\"Cover: clay apartment building with lit windows and a small agent removing a blank sign\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Real Estate Website Design: Stale Listings and Lost Leads Make a Site Useless</h3><span class=\"art-card-excerpt\">Real estate website design is more than a listing feed. Fresh listings, real neighbourhood pages and viewing requests routed to a named agent.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/checkout-third-party-script-security/\"><span class=\"art-card-media\"><img src=\"/covers/cover-checkout-third-party-script-security-card.webp\" alt=\"Cover: clay checkout till with colored wires from small tools and a clay hand disconnecting one wire\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">Checkout page security: what are chat and ad pixels doing there?</h3><span class=\"art-card-excerpt\">Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-agent-model-switching/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-agent-model-switching-card.webp\" alt=\"Cover: small clay robot with open head lid and violet and mint clay brains on the table\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">AI agent model switching without rewriting your system</h3><span class=\"art-card-excerpt\">AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Which pages does a law firm website need?</h3><p>A separate page for each main practice area, a separate page for each lawyer in a multi lawyer firm, a consultation process and fee page, a contact page with address, map and response hours, and a short consultation form. The homepage connects these. More pages are added only when there is a real reason, not to fill the menu.</p></div><div class=\"art-faq-item\"><h3>What should the consultation form ask so the client is not afraid?</h3><p>Name, phone number, the matter area from a list and a short description in a few sentences. Under the form, write who receives the information and what it is used for. A national code, a full address and a detailed case description are not needed at step one and they stop the client from completing the form.</p></div><div class=\"art-faq-item\"><h3>Should case documents be collected on the site or not?</h3><p>Not in the public site form. Documents are collected after the first contact, through the firm defined route, with access limited to the person responsible for the case. The firm should not hold the documents of someone who is not yet a client. Name the documents needed for the first meeting on the practice page so the client arrives prepared.</p></div><div class=\"art-faq-item\"><h3>Where should the licence number and lawyer grade be written?</h3><p>On the lawyer own page, next to the full name, education and practice areas. The title should be the lawyer real grade, and for a trainee the trainee title is written. Before publishing, check the introduction text against the current rule of the bar association or body you belong to.</p></div><div class=\"art-faq-item\"><h3>Is online consultation booking needed or is a phone call enough?</h3><p>For a solo firm and a consultation that is screened first, a request form with firm confirmation or a phone call is enough. Online booking pays off when request volume is high and several lawyers have separate schedules. In both cases, the cancellation and no show rules and the response hours should be clear from the start.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/law-firm-website-design/",
+ "description": "Law firm website design with separate practice pages, a short consultation form and a clear contact path. See the common mistakes and delivery tests.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/law-firm-website-design/",
+  "fa": "https://dadmor.com/articles/law-firm-website-design/",
+  "x-default": "https://dadmor.com/articles/law-firm-website-design/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Law Firm Website Design: Pages, Consultation Form and Delivery Tests",
+   "image": "https://dadmor.com/covers/cover-law-firm-website-design.webp",
+   "description": "Law firm website design with separate practice pages, a short consultation form and a clear contact path. See the common mistakes and delivery tests.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/law-firm-website-design/",
+   "citation": [
+    "https://support.google.com/business/answer/3038177",
+    "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which pages does a law firm website need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A separate page for each main practice area, a separate page for each lawyer in a multi lawyer firm, a consultation process and fee page, a contact page with address, map and response hours, and a short consultation form. The homepage connects these. More pages are added only when there is a real reason, not to fill the menu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should the consultation form ask so the client is not afraid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Name, phone number, the matter area from a list and a short description in a few sentences. Under the form, write who receives the information and what it is used for. A national code, a full address and a detailed case description are not needed at step one and they stop the client from completing the form."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should case documents be collected on the site or not?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the public site form. Documents are collected after the first contact, through the firm defined route, with access limited to the person responsible for the case. The firm should not hold the documents of someone who is not yet a client. Name the documents needed for the first meeting on the practice page so the client arrives prepared."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where should the licence number and lawyer grade be written?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the lawyer own page, next to the full name, education and practice areas. The title should be the lawyer real grade, and for a trainee the trainee title is written. Before publishing, check the introduction text against the current rule of the bar association or body you belong to."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is online consultation booking needed or is a phone call enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a solo firm and a consultation that is screened first, a request form with firm confirmation or a phone call is enough. Online booking pays off when request volume is high and several lawyers have separate schedules. In both cases, the cancellation and no show rules and the response hours should be clear from the start."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Law Firm Website Design: Pages, Consultation Form and Delivery Tests",
+     "item": "https://dadmor.com/en/articles/law-firm-website-design/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Law firm website design with separate practice pages, a short consultation form and a clear contact path. See the common mistakes and delivery tests.",
+  "image": "https://dadmor.com/covers/cover-law-firm-website-design.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Law Firm Website Design: Pages, Consultation Form and Delivery Tests",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/law-firm-website-design/"
+ },
+ "path": "en/articles/law-firm-website-design/index.html",
+ "title": "Law Firm Website Design: Pages, Consultation Form and Delivery Tests"
+}

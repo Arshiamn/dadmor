@@ -35,6 +35,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
     ],
     articles: [
     {
+      href: "/articles/law-firm-website-design/",
+      cover: "/covers/cover-law-firm-website-design-card.webp",
+      alt: "کاور مقاله: میز چوبی گلی کوچک با پوشه پرونده بسته و تلفن رومیزی قدیمی و صندلی مراجع خالی رو به روی میز روی زمین کرم",
+      category: "قبل از سفارش سایت",
+      title: "طراحی سایت دفتر وکالت: صفحه ها، فرم مشاوره و آزمون های تحویل",
+      excerpt: "طراحی سایت دفتر وکالت با صفحه تخصص جدا، فرم مشاوره کوتاه و مسیر تماس روشن. اشتباه های رایج و آزمون تحویل را قبل از سفارش ببینید.",
+      date: "۱۱ دی ۱۴۰۵",
+      read: "14 دقیقه خواندن",
+    },
+    {
+      href: "/articles/ai-agent-human-approval-gate/",
+      cover: "/covers/cover-ai-agent-human-approval-gate-card.webp",
+      alt: "کاور مقاله: دروازه گلی کوچک وسط مسیر با دست گلی بالای اهرم آن و سه چراغ کوچک قرمز و زرد و سبز کنار مسیر روی زمین کرم",
+      category: "امنیت سایت",
+      title: "تایید انسانی قبل از اقدام ایجنت هوش مصنوعی: مجاز، بپرس، ممنوع",
+      excerpt: "تایید انسانی قبل از اقدام ایجنت هوش مصنوعی یعنی پول، حذف و ارسال بیرونی بدون اجازه شما انجام نشود. جدول مجاز، بپرس و ممنوع را ببینید.",
+      date: "۱۱ دی ۱۴۰۵",
+      read: "15 دقیقه خواندن",
+    },
+    {
       href: "/articles/dental-clinic-website-design/",
       cover: "/covers/cover-dental-clinic-website-design-card.webp",
       alt: "کاور مقاله: صندلی دندانپزشکی گلی کوچک با تقویم نوبت باز روی آن و دندان سفید گلی کنار صندلی روی زمین کرم",
@@ -796,6 +816,26 @@ export const ARTICLES_INDEX: Record<'fa' | 'en', ArticlesIndexData> = {
       { value: "0", label: "ranking promises or guaranteed results in these articles" },
     ],
     articles: [
+    {
+      href: "/en/articles/law-firm-website-design/",
+      cover: "/covers/cover-law-firm-website-design-card.webp",
+      alt: "Article cover: a small clay wooden desk with a closed case folder and an old desk telephone, an empty client chair facing the desk on cream ground",
+      category: "Before you order a website",
+      title: "Law Firm Website Design: Pages, Consultation Form and Delivery Tests",
+      excerpt: "Law firm website design with separate practice pages, a short consultation form and a clear contact path. See the common mistakes and delivery tests.",
+      date: "1 January 2027",
+      read: "15 min read",
+    },
+    {
+      href: "/en/articles/ai-agent-human-approval-gate/",
+      cover: "/covers/cover-ai-agent-human-approval-gate-card.webp",
+      alt: "Article cover: a small clay gate in the middle of a path with a clay hand above its lever and three small red, yellow and green lights beside the path on cream ground",
+      category: "Website security",
+      title: "Human approval before AI agent actions: allow, ask, deny",
+      excerpt: "Human approval before AI agent actions means money, deletion, and outbound sends never happen without your permission. See the allow, ask, deny table.",
+      date: "1 January 2027",
+      read: "15 min read",
+    },
     {
       href: "/en/articles/dental-clinic-website-design/",
       cover: "/covers/cover-dental-clinic-website-design-card.webp",
