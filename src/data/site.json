@@ -1756,6 +1756,34 @@
    "title": "AI agent for online store management: bulk catalog edits without the damage",
    "blocks": 15,
    "hero": false
+  },
+  {
+   "path": "articles/law-firm-website-design/index.html",
+   "lang": "fa",
+   "title": "طراحی سایت دفتر وکالت: صفحه ها، فرم مشاوره و آزمون های تحویل",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/law-firm-website-design/index.html",
+   "lang": "en",
+   "title": "Law Firm Website Design: Pages, Consultation Form and Delivery Tests",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "articles/ai-agent-human-approval-gate/index.html",
+   "lang": "fa",
+   "title": "تایید انسانی قبل از اقدام ایجنت هوش مصنوعی: مجاز، بپرس، ممنوع",
+   "blocks": 18,
+   "hero": false
+  },
+  {
+   "path": "en/articles/ai-agent-human-approval-gate/index.html",
+   "lang": "en",
+   "title": "Human approval before AI agent actions: allow, ask, deny",
+   "blocks": 17,
+   "hero": false
   }
  ],
  "chrome": {

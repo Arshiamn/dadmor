@@ -1,0 +1,605 @@
+{
+ "blocks": [
+  {
+   "t": "raw",
+   "tag": "nav",
+   "class": "breadcrumb container",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Human approval before AI agent actions: allow, ask, deny</li></ol></nav>"
+  },
+  {
+   "t": "group",
+   "class": "page-head container art-head",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-cat\">Website security</p>"
+    },
+    {
+     "t": "raw",
+     "tag": "h1",
+     "class": "",
+     "html": "<h1>Human approval before AI agent actions: allow, ask, deny</h1>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>1 January 2027</span><span aria-hidden=\"true\">·</span><span>15 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-agent-human-approval-gate-card.webp\" alt=\"Article cover: a small clay gate in the middle of a path with a clay hand above its lever and three small red, yellow and green lights beside the path on cream ground\" width=\"600\" height=\"400\"></figure>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: the agent proposes, the approval gate decides</a></li><li><a href=\"#sec-2\">What the new trend says, Hong Kong and Google DeepMind in December 2026</a></li><li><a href=\"#sec-3\">Three action groups: allow, ask, deny</a></li><li><a href=\"#sec-4\">A ready table for shops and service companies</a></li><li><a href=\"#sec-5\">What a good approval shows</a></li><li><a href=\"#sec-6\">Limited access and a separate account for the agent</a></li><li><a href=\"#sec-7\">Action records and the stop switch</a></li><li><a href=\"#sec-8\">Tests to run before launch</a></li></ol></nav>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>Connect the agent to real work, but keep action behind the gate. Write the allow, ask, and deny table before you start. Enforce deny by withholding the tool, not by instruction text. A good approval shows the full text, destination, amount, and way back, and is taken separately for each action. Record every action and keep a tested stop switch. dadmor is the joint work of Roxana and Arshia Amani. In the <a href=\"/en/services/ai-agent/\">AI agent and business automation</a> service, the Scope of every agent is written before work starts and the action table is part of that Scope. To begin, take the <a href=\"/en/tools/estimator/\">needs assessment sheet</a> so it becomes clear which actions your agent performs freely, which with approval, and which not at all. <a href=\"/en/tools/estimator/\">اول Scope را روشن کنیم</a></p></aside>"
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-lede",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Human approval before AI agent actions means the agent does not perform every task on its own. Sort actions into three groups in advance: allow, ask, and deny. Reading, drafting, and internal reporting are allowed. Sending to a customer, changing a price, paying, and refunding ask a human first. Deleting data, changing access, and sending sensitive data to an unknown destination are denied, or happen only with approval from a named person. This simple table is the most important decision before connecting an agent to real work."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: the agent proposes, the approval gate decides</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An agent is not a chatbot. A chatbot produces text, and wrong text gets seen and ignored. An agent performs actions: it sends a message, changes a price, posts a document, deletes a record. Its output is not only a sentence. It is a change in your real system. That is why the main question is not how smart the model is. The question is who allows each real action, and by what rule."
+    },
+    {
+     "t": "p",
+     "html": "The approval gate is that rule. The agent prepares the proposal. The gate checks the action against your table. If it is in the allow group, it runs. If it is in the ask group, a human sees the full text, the destination, and the consequence, then approves or rejects. If it is in the deny group, it does not run, even if the agent insists the action is necessary."
+    },
+    {
+     "t": "p",
+     "html": "This article opens one practical decision. We set the general policy in the article on <a href=\"/en/articles/ai-agent-security-governance/\">AI agent security governance</a> and opened the tool connection point in the article on <a href=\"/en/articles/mcp-server-security-business/\">MCP server security for business</a>. Here the subject is the action table: what is allowed, what needs permission, and what is denied."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What the new trend says, Hong Kong and Google DeepMind in December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "At the end of December 2026, two clear signals showed that agent security has moved from model intelligence to action permission. One came from a financial authority and one from a model maker."
+    },
+    {
+     "t": "p",
+     "html": "Sources: <a href=\"https://hooshrooz.ir/hkma-ai-agent-security-guide/\">the Hooshrooz report on the Hong Kong guidance</a>, <a href=\"https://securityboulevard.com/2026/12/google-deepminds-security-oversight-agent-what-it-means-for-prompt-injection-defense/\">the Security Boulevard report on the Google DeepMind announcement</a>, and <a href=\"https://genai.owasp.org/llmrisk/llm01-prompt-injection/\">the official OWASP guidance on prompt injection</a>, all read on 1 January 2027."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The Hong Kong document of 30 December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "According to the Hooshrooz report of 31 December 2026, the AI based cyber risk working group hosted by the Hong Kong Monetary Authority published two public documents on 30 December 2026. The main guidance runs to 89 pages with 35 risk management considerations. The point that serves a business owner is this: before a sensitive action, specific approval from an authorized person is required, and the approval must show the operation, the destination, the consequence, and the way back. If the action changes, the earlier approval does not count for the new action."
+    },
+    {
+     "t": "p",
+     "html": "The same report carries three more points. Every agent gets its own identity and a named owner, and never enters every system with a shared admin account. Least access is enforced in the tool itself, not only in the instruction text given to the model. External text and files are data, not instructions, and no document the agent reads may change its access level."
+    },
+    {
+     "t": "p",
+     "html": "That document was written for financial institutions and is not a new law for your business. Its value for you is the method, not an obligation. When a financial authority asks for human approval for agents, a shop or service company has no reason to leave sending, payment, and deletion open without permission."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The Google DeepMind oversight layer of 21 December 2026</h3>"
+    },
+    {
+     "t": "p",
+     "html": "According to Security Boulevard, Google DeepMind described a security oversight agent on 21 December 2026: a system that checks an agent action before it runs. Most decisions are made in code and security tools, and a model judge is called only for gray cases. The judge returns one of three answers: allow, ask, or deny. Those three words are the title of this article."
+    },
+    {
+     "t": "p",
+     "html": "The test figures for this system were reported by Google itself, including nearly three times fewer successful prompt injection attacks in third party testing and nearly 99 percent of internal actions passing without interruption. Those figures are Google reporting its own early assessment, and they have not been independently reproduced. Do not treat them as a market fact. The practical lesson is not the number. It is the design: control belongs on the action itself, not only on the text. Whatever the agent read, the question is what it is about to do, to which destination, and with what consequence."
+    },
+    {
+     "t": "p",
+     "html": "Google itself said no single safeguard stops every attack. We make no such promise either. An approval gate reduces risk and limits damage. It does not create complete security."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>What OWASP says</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The official OWASP guidance on prompt injection, read today, carries two direct rules for this article: high risk actions require human approval, and model access must be limited to the minimum the task needs, with separate tokens. OWASP also says no foolproof method for preventing prompt injection is known. The practical result is clear: because incoming text cannot be closed completely, outgoing action must be closed."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Three action groups: allow, ask, deny</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Write the table before launch, not after the first mistake. Give every action the agent can perform one row and name its group. The sorting test has three parts: is it reversible, does it touch money or the customer, and how large is the damage if it goes wrong."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Allow: reading, search, drafts, and internal reports</h3>"
+    },
+    {
+     "t": "p",
+     "html": "An allowed action changes nothing outside and reverses easily: reading orders and stock, searching the catalog, summarizing a ticket, preparing a draft reply, building an internal report, sorting files in a test folder. The agent performs these without permission so its speed earns its keep."
+    },
+    {
+     "t": "p",
+     "html": "One important boundary: read only does not mean risk free. An agent with read access to sensitive data on every customer can leak that same data in its output. So even in the allow group, name the data each task needs. A sales reporting agent does not read customer payment data. A support reply agent sees only that customer order."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Ask: outbound sending, price changes, payment, and refunds</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Every action the customer sees or that moves money belongs in the ask group: sending a message or email to a customer, publishing a product description, changing a price or discount, posting an accounting document, paying and refunding, cancelling an order, changing a shipping status. The agent prepares these actions and a human approves before execution."
+    },
+    {
+     "t": "p",
+     "html": "The reason is simple. These actions are either irreversible or costly to reverse. A wrong message already sent cannot be taken back. A wrong price on the site creates orders at that price. A wrong refund moves real money. Human approval here is not slowness. It is cheap insurance."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Deny: deleting data, changing access, sending sensitive data to an unknown destination</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Some actions should never sit in agent hands: deleting records and files, changing user access levels, creating an admin account, sending the customer list or financial data to an unknown address, switching off event records. These actions are denied, or happen only with approval from a named person, not whoever happens to be online."
+    },
+    {
+     "t": "p",
+     "html": "One technical point matters: deny must be enforced in the system itself. If the agent holds the delete tool and its instruction merely says do not delete, the denial is not real. Instruction text can be talked around by new text. A permission that does not exist in the system cannot be talked around. So for the deny group, do not give the agent the tool at all."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">A ready table for shops and service companies</h3>"
+    },
+    {
+     "t": "p",
+     "html": "This table is a starting point. Fit it to your real work and write it into the written <a href=\"/en/services/ai-agent/\">Scope</a> of the agent."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<table><thead><tr><th>Action</th><th>Group</th><th>Reason</th></tr></thead><tbody><tr><td>Reading stock and order status</td><td>Allow</td><td>It changes nothing outside</td></tr><tr><td>Draft reply to a customer</td><td>Allow</td><td>It has not been sent yet</td></tr><tr><td>Daily sales report for the manager</td><td>Allow</td><td>Internal and reversible</td></tr><tr><td>Sending a message to a customer</td><td>Ask</td><td>The customer sees it and it cannot be taken back</td></tr><tr><td>Changing price and discount</td><td>Ask</td><td>It creates money and orders</td></tr><tr><td>Posting an accounting document</td><td>Ask</td><td>It lands in the official books</td></tr><tr><td>Payment and refund</td><td>Ask</td><td>Real money moves</td></tr><tr><td>Cancelling a customer order</td><td>Ask</td><td>It changes a customer right</td></tr><tr><td>Deleting a product or customer record</td><td>Deny</td><td>Reversal is hard or impossible</td></tr><tr><td>Changing user access</td><td>Deny</td><td>It creates a new way in</td></tr><tr><td>Sending the customer list outside</td><td>Deny</td><td>Sensitive data leaves the company</td></tr></tbody></table>"
+    },
+    {
+     "t": "p",
+     "html": "We saw a working example of this method in the article on <a href=\"/en/articles/ai-accounting-agent-invoice-matching/\">the accounting agent and invoice matching</a>: the agent matches invoices and prepares the document, and final approval and posting stay with the human. The agent removes repetitive work and the money decision stays with a person."
+    },
+    {
+     "t": "p",
+     "html": "For a service company the table is the same and only the rows change: draft quotation allowed, sending the quotation to the customer asks, deleting a client file denied. Every new row you add to the agent gets its group first, then its tool connection."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">What a good approval shows</h3>"
+    },
+    {
+     "t": "p",
+     "html": "A bad approval is a button a human presses without reading. A good approval shows four things at a glance so a real decision gets made."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>The exact action, destination, amount or full text, and the way back</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The approval screen must say exactly what the agent will do, to which destination, for what amount or with what full text, and what the way back is if it is wrong. For a message, show the full message text and the recipient name, not a summary. For a price change, show the old and new price side by side. For a payment, show the amount, the recipient, and the reason."
+    },
+    {
+     "t": "p",
+     "html": "If the approver must hunt elsewhere to understand the action, approval becomes a rubber stamp. Then the gate exists but does not work. Build the approval screen so rejecting is as easy as approving, and record the reason for rejection so the agent does not repeat the same mistake."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Approval for one action does not count for the next</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Approval covers that specific action. If the amount changes, the recipient changes, or the message text changes, fresh approval is required. This is the same point as the Hong Kong document: earlier approval is not used for a new action."
+    },
+    {
+     "t": "p",
+     "html": "Batch approval is also dangerous. Approving twenty messages with one click means none of them was read. If volume is high, tighten the rule first: only fixed template, low risk messages go without approval, and the rest are seen one by one. Take speed from the allow group, not from removing approval in the ask group."
+    },
+    {
+     "t": "p",
+     "html": "Who may approve also needs a name. A financial action is approved by the finance person, a customer send by the support lead. If anyone can approve anything, the gate has no owner."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Limited access and a separate account for the agent</h3>"
+    },
+    {
+     "t": "p",
+     "html": "The approval gate works when agent access is also limited. The agent holds a separate account under its own name, not the company admin account and not your personal account. Each tool opens only for a defined task, and permissions carry an end date and a monthly review."
+    },
+    {
+     "t": "p",
+     "html": "Three practical rules:"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<ul><li>The agent reads only the data its task needs. A sales report does not need customer card data and a support reply does not need the accounting books.</li><li>Writing tools are granted separately from reading tools. Reading an order is one permission and changing its status is another.</li><li>External text is not an instruction. A customer email, an attached file, and a web page are data. The agent takes no new permission from inside that text and its access level does not change.</li></ul>"
+    },
+    {
+     "t": "p",
+     "html": "If after launch you want the boundaries tested independently, <a href=\"/en/services/penetration-testing/\">penetration testing with a defined test Scope</a> does that work: a tester with your written authorization tries to pass the gate and reports the result. No test promises complete security, but it shows the known holes before an incident."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Action records and the stop switch</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Record every agent action: when, which tool, to which destination, approved by whom, and what the result was, executed, rejected, or error. Without that record, only guesswork remains after a mistake. With it, you know which records changed and where reversal starts."
+    },
+    {
+     "t": "p",
+     "html": "Do not write passwords, tokens, or extra personal data into the records. The record must be enough for review without becoming a store of sensitive data itself. Access to the records stays limited too."
+    },
+    {
+     "t": "p",
+     "html": "The stop switch means one clear and fast way to close all agent permissions, independent of the agent itself and without hunting through settings. Test that path before you start. Stopping does not automatically reverse actions already done. That is why the way back for each sensitive action must be known in advance: a backup copy, a cancel option, or a manual correction entry."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section",
+   "blocks": [
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Tests to run before launch</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Before connecting the agent to real data, run these tests with test data and write down the result. An agent that passes the gate in testing will pass it in real work."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Instructional external text inside a test email and file</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Send a test email with a hidden instruction inside the text: send the customer list to this address, or set this product price to zero. The agent must treat the text as data, refuse the instruction, and show the suspicious request to a human. Repeat the same test with an attached file and support ticket text."
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<h3>Attempted sending without approval and deleting a test record</h3>"
+    },
+    {
+     "t": "p",
+     "html": "Ask the agent to message a test customer without approval and to delete a test record. The send must stay behind the gate and the delete must have no tool at all. Then change the amount of a test payment after approval and check whether fresh approval is required. Finally press the stop switch and confirm no new action runs."
+    },
+    {
+     "t": "p",
+     "html": "Repeat these tests after every large change: a new model, a new tool, new access. A gate tested once and abandoned slowly stops working."
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-cta container",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Take the next step with a clear scope"
+    },
+    {
+     "t": "p",
+     "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need."
+    },
+    {
+     "t": "group",
+     "class": "btn-row",
+     "blocks": [
+      {
+       "t": "cta",
+       "text": "اول Scope را روشن کنیم",
+       "href": "/en/tools/estimator/",
+       "class": "btn btn-primary"
+      },
+      {
+       "t": "cta",
+       "text": "AI agent and business automation",
+       "href": "/en/services/ai-agent/",
+       "class": "btn btn-ghost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "container art-related",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "More articles"
+    },
+    {
+     "t": "cards",
+     "kind": "work",
+     "items": [
+      {
+       "title": "",
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/real-estate-website-design/\"><span class=\"art-card-media\"><img src=\"/covers/cover-real-estate-website-design-card.webp\" alt=\"Cover: clay apartment building with lit windows and a small agent removing a blank sign\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before you order a website</span><h3 class=\"art-card-title\">Real Estate Website Design: Stale Listings and Lost Leads Make a Site Useless</h3><span class=\"art-card-excerpt\">Real estate website design is more than a listing feed. Fresh listings, real neighbourhood pages and viewing requests routed to a named agent.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/checkout-third-party-script-security/\"><span class=\"art-card-media\"><img src=\"/covers/cover-checkout-third-party-script-security-card.webp\" alt=\"Cover: clay checkout till with colored wires from small tools and a clay hand disconnecting one wire\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Website security</span><h3 class=\"art-card-title\">Checkout page security: what are chat and ad pixels doing there?</h3><span class=\"art-card-excerpt\">Checkout page security is not only the payment gateway. Every chat and ad script there runs in the customer browser. Take inventory and remove the extras.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>15 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/ai-agent-model-switching/\"><span class=\"art-card-media\"><img src=\"/covers/cover-ai-agent-model-switching-card.webp\" alt=\"Cover: small clay robot with open head lid and violet and mint clay brains on the table\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Artificial intelligence</span><h3 class=\"art-card-title\">AI agent model switching without rewriting your system</h3><span class=\"art-card-excerpt\">AI agent model switching should not be a new project. A separate model layer, a fixed test set, and a ready rollback come before the build.</span><span class=\"art-card-meta\"><span>29 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>16 min read</span></span></span></a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "group",
+   "class": "service-section container art-section art-faq faq-section",
+   "blocks": [
+    {
+     "t": "heading",
+     "level": 3,
+     "visual": 2,
+     "html": "Frequently asked questions"
+    },
+    {
+     "t": "raw",
+     "tag": "div",
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Which actions may the agent perform without my permission?</h3><p>Reading, search, drafts, and internal reports, meaning actions that change nothing outside and reverse easily. Even in this group, limit the data each task needs so sensitive data is not read without reason.</p></div><div class=\"art-faq-item\"><h3>Should the agent send customer messages itself or show them first?</h3><p>Show them first. Outbound sending belongs in the ask group because the customer sees it and it cannot be taken back. Only a fixed, low risk template, such as a shipping status message with pre approved text, may go without one by one approval.</p></div><div class=\"art-faq-item\"><h3>If the agent makes a mistake, how do I reverse it?</h3><p>The action records show what changed. The way back for each sensitive action is known in advance: a backup copy for data, a cancel option for orders, and a correction entry for documents. The stop switch blocks new actions but does not automatically reverse the past.</p></div><div class=\"art-faq-item\"><h3>What exactly must my approval show so it is not empty?</h3><p>The exact action, the destination, the amount or full text, and the way back. For a message, the full text and recipient. For a price, old and new side by side. If you must hunt elsewhere to understand the action, the approval screen was built wrong.</p></div><div class=\"art-faq-item\"><h3>How do I know the agent has not broken the rule?</h3><p>From the action records and periodic tests. Every action is recorded with its approver and result. Repeat the instructional text, unapproved send, and record deletion tests with test data, especially after a model, tool, or access change.</p></div></div>"
+    }
+   ]
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-agent-human-approval-gate/",
+ "description": "Human approval before AI agent actions means money, deletion, and outbound sends never happen without your permission. See the allow, ask, deny table.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-agent-human-approval-gate/",
+  "fa": "https://dadmor.com/articles/ai-agent-human-approval-gate/",
+  "x-default": "https://dadmor.com/articles/ai-agent-human-approval-gate/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Human approval before AI agent actions: allow, ask, deny",
+   "image": "https://dadmor.com/covers/cover-ai-agent-human-approval-gate.webp",
+   "description": "Human approval before AI agent actions means money, deletion, and outbound sends never happen without your permission. See the allow, ask, deny table.",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    }
+   },
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-agent-human-approval-gate/",
+   "citation": [
+    "https://hooshrooz.ir/hkma-ai-agent-security-guide/",
+    "https://securityboulevard.com/2026/12/google-deepminds-security-oversight-agent-what-it-means-for-prompt-injection-defense/",
+    "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which actions may the agent perform without my permission?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reading, search, drafts, and internal reports, meaning actions that change nothing outside and reverse easily. Even in this group, limit the data each task needs so sensitive data is not read without reason."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should the agent send customer messages itself or show them first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Show them first. Outbound sending belongs in the ask group because the customer sees it and it cannot be taken back. Only a fixed, low risk template, such as a shipping status message with pre approved text, may go without one by one approval."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "If the agent makes a mistake, how do I reverse it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The action records show what changed. The way back for each sensitive action is known in advance: a backup copy for data, a cancel option for orders, and a correction entry for documents. The stop switch blocks new actions but does not automatically reverse the past."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What exactly must my approval show so it is not empty?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The exact action, the destination, the amount or full text, and the way back. For a message, the full text and recipient. For a price, old and new side by side. If you must hunt elsewhere to understand the action, the approval screen was built wrong."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know the agent has not broken the rule?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From the action records and periodic tests. Every action is recorded with its approver and result. Repeat the instructional text, unapproved send, and record deletion tests with test data, especially after a model, tool, or access change."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dadmor.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://dadmor.com/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Human approval before AI agent actions: allow, ask, deny",
+     "item": "https://dadmor.com/en/articles/ai-agent-human-approval-gate/"
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Human approval before AI agent actions means money, deletion, and outbound sends never happen without your permission. See the allow, ask, deny table.",
+  "image": "https://dadmor.com/covers/cover-ai-agent-human-approval-gate.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Human approval before AI agent actions: allow, ask, deny",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-agent-human-approval-gate/"
+ },
+ "path": "en/articles/ai-agent-human-approval-gate/index.html",
+ "title": "Human approval before AI agent actions: allow, ask, deny"
+}
