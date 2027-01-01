@@ -1,0 +1,7 @@
+/journal /articles/ 301
+/journal/* /articles/:splat 301
+/en/journal /en/articles/ 301
+/en/journal/* /en/articles/:splat 301
+/خدمات /services/ 301
+/خدمات/ /services/ 301
+https://www.dadmor.com/* https://dadmor.com/:splat 301
