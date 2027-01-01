@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/website-api-security-business/",
+  "cover": "/covers/cover-website-api-security-business-card.webp",
+  "alt": "کاور مقاله: امنیت API سایت و اپلیکیشن روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت API سایت و اپلیکیشن: کلید، دسترسی و ثبت رخداد",
+  "excerpt": "امنیت API سایت و اپلیکیشن: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۱۱ بهمن ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/website-api-security-business/",
+  "cover": "/covers/cover-website-api-security-business-card.webp",
+  "alt": "Article cover: clay API plug locked with a padlock on cream ground",
+  "category": "Site security",
+  "title": "Website and app API security: keys, access and logging",
+  "excerpt": "Website and app API security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "31 January 2027",
+  "read": "7 min read"
+ }
+}

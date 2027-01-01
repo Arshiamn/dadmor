@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online shop catalog upload checklist: photos, attributes and stock</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Online shop</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>Online shop catalog upload checklist: photos, attributes and stock</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>26 January 2027</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-product-catalog-upload-checklist-card.webp\" alt=\"Article cover: clay product boxes entering a catalog grid on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">What must be ready before starting</a></li><li><a href=\"#sec-3\">What to control during the work</a></li><li><a href=\"#sec-4\">What test to run before final delivery</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of Online shop catalog upload checklist, first make the real work and its rules clear, then move to building and buying. The reason is simple, because most failures come from things nobody wrote down before starting, while in the middle of the work each side held a different assumption. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With Online shop catalog upload checklist the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/documentation/\">documentation</a> page, and for a nearby example, read the article on <a href=\"/en/articles/corporate-website-redesign-checklist/\">corporate website redesign checklist</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What must be ready before starting</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "First write the goal and the audience in one sentence. If that sentence is not clear, the rest of the checklist becomes a matter of taste. Then prepare the content: texts, photos and exact details, each with a named owner and deadline.",
+     "t": "p"
+    },
+    {
+     "html": "Settle access at the very start: in whose name are the domain, hosting and needed accounts, and who can reach them. Half of mid work stoppages come from access whose owner is unknown.",
+     "t": "p"
+    },
+    {
+     "html": "Close the scope of work in writing: what is inside the work, what is not, and how a scope change is agreed. That one page prevents most later disputes.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">What to control during the work</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "During the work, measure each stage against the same checklist, not against a general feeling. A ready page means final text, final photos and a tested contact path, not only a good look in one image.",
+     "t": "p"
+    },
+    {
+     "html": "Write changes down at the moment they happen. A decision taken in a messenger and recorded nowhere is debated again two weeks later. One simple decision file is enough, as long as everyone returns to it.",
+     "t": "p"
+    },
+    {
+     "html": "See the mobile version separately. Most customers arrive by phone, and a page that looks good on desktop can hide the contact path on mobile. Open every stage on a phone first.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">What test to run before final delivery</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before delivery, run the real scenarios from start to finish: a complete request or order, changing one piece of information, and finding the contact route from the home page. Wherever you get stuck, that is where the fix belongs.",
+     "t": "p"
+    },
+    {
+     "html": "Take over access and ownership and test them: panel login, domain and hosting in your name, and a backup that actually works. Delivery without this test is not complete delivery.",
+     "t": "p"
+    },
+    {
+     "html": "At the end, write the post delivery jobs with an owner and a time: who checks requests, who updates content and what support exactly includes.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Goal and audience are written in one sentence</li><li>Content has a named owner and preparation deadline</li><li>The scope of work is written and its boundary is clear</li><li>Access and the owner of each account are known</li><li>Every stage has been seen and tested on a phone</li><li>Real scenarios have been run before delivery</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Starting without a clear goal and audience</li><li>Texts and photos not ready, stopping the work halfway</li><li>A spoken scope of work and a different assumption on each side</li><li>Seeing only the desktop version and not the phone</li><li>Not recording mid work decisions</li><li>Accepting delivery without testing access and backup</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With Online shop catalog upload checklist, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/documentation/",
+       "t": "cta",
+       "text": "documentation"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Who should work through this checklist?</h3><p>The business owner and the builder together. Goal, content and access are on your side, building and technical testing on the builder side. Every item needs a named owner, otherwise it does not get done.</p></div><div class=\"art-faq-item\"><h3>If one item is not ready, should we not start?</h3><p>Start, but write that item with a deadline and an owner in the scope of work so a possible stoppage has a known source. Unclarity is the problem, not unreadiness.</p></div><div class=\"art-faq-item\"><h3>How long does the checklist take?</h3><p>The checklist itself is short. The main time goes to preparing content and decisions, and that time, if not spent at the start, is spent mid work at a higher cost.</p></div><div class=\"art-faq-item\"><h3>Is a checklist needed after delivery too?</h3><p>Yes, a shorter one: checking requests, updating content, backups and reviewing access. Post delivery work needs a named owner and a fixed time.</p></div><div class=\"art-faq-item\"><h3>What if the builder does not accept the checklist?</h3><p>Ask for the reason. A builder who refuses a written scope of work and a delivery test raises the risk of a mid work dispute. That itself is a selection measure.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/product-catalog-upload-checklist/",
+ "description": "Online shop catalog upload checklist: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/product-catalog-upload-checklist/",
+  "fa": "https://dadmor.com/articles/product-catalog-upload-checklist/",
+  "x-default": "https://dadmor.com/articles/product-catalog-upload-checklist/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-01-26",
+   "datePublished": "2027-01-26",
+   "description": "Online shop catalog upload checklist: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "Online shop catalog upload checklist: photos, attributes and stock",
+   "image": "https://dadmor.com/covers/cover-product-catalog-upload-checklist.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/product-catalog-upload-checklist/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The business owner and the builder together. Goal, content and access are on your side, building and technical testing on the builder side. Every item needs a named owner, otherwise it does not get done."
+     },
+     "name": "Who should work through this checklist?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start, but write that item with a deadline and an owner in the scope of work so a possible stoppage has a known source. Unclarity is the problem, not unreadiness."
+     },
+     "name": "If one item is not ready, should we not start?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The checklist itself is short. The main time goes to preparing content and decisions, and that time, if not spent at the start, is spent mid work at a higher cost."
+     },
+     "name": "How long does the checklist take?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, a shorter one: checking requests, updating content, backups and reviewing access. Post delivery work needs a named owner and a fixed time."
+     },
+     "name": "Is a checklist needed after delivery too?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask for the reason. A builder who refuses a written scope of work and a delivery test raises the risk of a mid work dispute. That itself is a selection measure."
+     },
+     "name": "What if the builder does not accept the checklist?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/product-catalog-upload-checklist/",
+     "name": "Online shop catalog upload checklist: photos, attributes and stock",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Online shop catalog upload checklist: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-product-catalog-upload-checklist.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Online shop catalog upload checklist: photos, attributes and stock",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/product-catalog-upload-checklist/"
+ },
+ "path": "en/articles/product-catalog-upload-checklist/index.html",
+ "title": "Online shop catalog upload checklist: photos, attributes and stock"
+}

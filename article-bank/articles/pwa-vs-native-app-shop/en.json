@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">PWA vs native shop app: install, notifications and cost</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Online shop</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>PWA vs native shop app: install, notifications and cost</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>14 January 2027</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-pwa-vs-native-app-shop-card.webp\" alt=\"Article cover: clay phone with two app doors on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">What the money actually buys</a></li><li><a href=\"#sec-3\">Costs that continue after delivery</a></li><li><a href=\"#sec-4\">How to compare proposals on one measure</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of PWA vs native shop app, first make the real work and its rules clear, then move to building and buying. The reason is simple, because numbers without a scope of work cannot be compared, and the cheapest proposal has usually removed exactly the thing that becomes necessary in the middle of the project. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With PWA vs native shop app the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/website-building/\">website design and building</a> page, and for a nearby example, read the article on <a href=\"/en/articles/project-scope/\">project scope of work</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">What the money actually buys</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The build cost is made of separate parts: page design, building and programming, producing or preparing content, integrations such as a payment gateway and SMS, and training and handover. When a proposal gives only one total number, nobody knows which parts are inside it and which are not.",
+     "t": "p"
+    },
+    {
+     "html": "Page count alone is not the measure. One page with a form and a panel takes more work than several introduction pages. A second language, a shop, booking and reporting each enlarge the scope and must be named separately so no dispute appears later.",
+     "t": "p"
+    },
+    {
+     "html": "Do not underestimate content. Page texts, product or service photos and exact business details, if not ready, stop the project halfway. Write in the scope of work who prepares each piece of content and by when.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Costs that continue after delivery</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "After delivery, the domain and hosting, security certificate renewal, support and updates continue. These costs are small, but if they are not known from the start, they surprise you every year. Ask who owns each one and in whose name the domain and accounts are registered.",
+     "t": "p"
+    },
+    {
+     "html": "Support must mean something exact. Fixing a fault, changing text and photos, adding a new page and training a new team member are four different jobs. Write in the contract which of them are inside support and how the rest is charged.",
+     "t": "p"
+    },
+    {
+     "html": "The other hidden cost is your team time. Answering requests, keeping content current and learning the panel are real work. A site with no owner for that work ends up expensive, however cheaply it was bought.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">How to compare proposals on one measure</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "For a fair comparison, give everyone one written scope of work and ask for the proposal priced part by part. Then the source of the price difference becomes visible: fewer pages, a simpler panel, content on your side, or shorter support.",
+     "t": "p"
+    },
+    {
+     "html": "Ask every proposer what is not inside this number. The answer matters more than the number itself, because mid project disputes almost always come from things nobody said were outside the work.",
+     "t": "p"
+    },
+    {
+     "html": "Settle ownership at the same stage: domain, hosting, files and access in your name, with their handover written into the end of the project. A site whose access stays with the builder is not your asset.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>The written scope of work covers pages, forms, panel and integrations</li><li>Every page content has a named owner and a preparation deadline</li><li>Post delivery costs and the owner of each are written down</li><li>Support is defined exactly and its boundary is clear</li><li>Each proposal is priced part by part and exclusions are named</li><li>Domain, hosting and access ownership is registered in your name</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Comparing total numbers without one shared scope of work</li><li>Not asking what is not inside the price</li><li>Texts and photos not ready, stopping the project halfway</li><li>Domain, hosting and support costs unclear after delivery</li><li>Domain and accounts registered to the builder instead of the business owner</li><li>Buying features your team has no time to use</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With PWA vs native shop app, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "website design and building"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Why do prices differ so much for work that looks the same?</h3><p>Because the work is not the same. Page count, panel, integrations, content and support differ in each proposal but stay hidden inside the total number. Give one written scope of work so the real difference becomes visible.</p></div><div class=\"art-faq-item\"><h3>Should I pick the cheapest proposal?</h3><p>Only when its scope matches the others and you know its exclusions. The cheapest number has usually removed something that becomes necessary later, and then its cost is paid mid project and in a hurry.</p></div><div class=\"art-faq-item\"><h3>How much cost continues after delivery?</h3><p>Domain, hosting, the security certificate and support continue, and the amount depends on your choices. Ask the proposer to write it part by part and to name the owner of each account.</p></div><div class=\"art-faq-item\"><h3>Should I prepare the content or should the builder?</h3><p>Both are possible, but it must be written in the scope of work. You know the exact service text and business details best. If preparation is on your side, set a realistic deadline so the project does not stall.</p></div><div class=\"art-faq-item\"><h3>When can the final price be stated firmly?</h3><p>After the written scope of work is clear. Before that, every number is a guess. First let us clarify the Scope, then the price is given on that scope and scope changes are agreed separately.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/pwa-vs-native-app-shop/",
+ "description": "PWA vs native shop app: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/pwa-vs-native-app-shop/",
+  "fa": "https://dadmor.com/articles/pwa-vs-native-app-shop/",
+  "x-default": "https://dadmor.com/articles/pwa-vs-native-app-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-01-14",
+   "datePublished": "2027-01-14",
+   "description": "PWA vs native shop app: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "PWA vs native shop app: install, notifications and cost",
+   "image": "https://dadmor.com/covers/cover-pwa-vs-native-app-shop.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/pwa-vs-native-app-shop/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the work is not the same. Page count, panel, integrations, content and support differ in each proposal but stay hidden inside the total number. Give one written scope of work so the real difference becomes visible."
+     },
+     "name": "Why do prices differ so much for work that looks the same?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only when its scope matches the others and you know its exclusions. The cheapest number has usually removed something that becomes necessary later, and then its cost is paid mid project and in a hurry."
+     },
+     "name": "Should I pick the cheapest proposal?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Domain, hosting, the security certificate and support continue, and the amount depends on your choices. Ask the proposer to write it part by part and to name the owner of each account."
+     },
+     "name": "How much cost continues after delivery?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are possible, but it must be written in the scope of work. You know the exact service text and business details best. If preparation is on your side, set a realistic deadline so the project does not stall."
+     },
+     "name": "Should I prepare the content or should the builder?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "After the written scope of work is clear. Before that, every number is a guess. First let us clarify the Scope, then the price is given on that scope and scope changes are agreed separately."
+     },
+     "name": "When can the final price be stated firmly?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/pwa-vs-native-app-shop/",
+     "name": "PWA vs native shop app: install, notifications and cost",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "PWA vs native shop app: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-pwa-vs-native-app-shop.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "PWA vs native shop app: install, notifications and cost",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/pwa-vs-native-app-shop/"
+ },
+ "path": "en/articles/pwa-vs-native-app-shop/index.html",
+ "title": "PWA vs native shop app: install, notifications and cost"
+}

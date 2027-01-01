@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/ai-agent-clinic-reminders/",
+  "cover": "/covers/cover-ai-agent-clinic-reminders-card.webp",
+  "alt": "کاور مقاله: ایجنت هوش مصنوعی یادآوری نوبت کلینیک روی زمین کرم",
+  "category": "هوش مصنوعی",
+  "title": "ایجنت هوش مصنوعی یادآوری نوبت کلینیک: غیبت بیمار را کم کنید",
+  "excerpt": "ایجنت هوش مصنوعی یادآوری نوبت کلینیک: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۵ بهمن ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/ai-agent-clinic-reminders/",
+  "cover": "/covers/cover-ai-agent-clinic-reminders-card.webp",
+  "alt": "Article cover: clay clinic phone with a reminder bell on cream ground",
+  "category": "AI",
+  "title": "AI clinic reminder agent: reduce patient no shows",
+  "excerpt": "AI clinic reminder agent: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "25 January 2027",
+  "read": "7 min read"
+ }
+}

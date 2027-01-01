@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/fake-payment-gateway-fraud/",
+  "cover": "/covers/cover-fake-payment-gateway-fraud-card.webp",
+  "alt": "کاور مقاله: امنیت پرداخت آنلاین روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت پرداخت آنلاین: درگاه جعلی مشتری را کجا فریب می دهد",
+  "excerpt": "امنیت پرداخت آنلاین: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۷ بهمن ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/fake-payment-gateway-fraud/",
+  "cover": "/covers/cover-fake-payment-gateway-fraud-card.webp",
+  "alt": "Article cover: clay payment card facing a fake gateway door on cream ground",
+  "category": "Site security",
+  "title": "Online payment security: where fake gateways trick customers",
+  "excerpt": "Online payment security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "27 January 2027",
+  "read": "7 min read"
+ }
+}

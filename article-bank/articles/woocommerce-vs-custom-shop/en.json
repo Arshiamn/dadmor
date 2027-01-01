@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">WooCommerce vs custom shop: plugins, speed and data ownership</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Online sales</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>WooCommerce vs custom shop: plugins, speed and data ownership</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>17 January 2027</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-woocommerce-vs-custom-shop-card.webp\" alt=\"Article cover: clay cart beside a custom shop building on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">Take the comparison measure from real work</a></li><li><a href=\"#sec-3\">Cost and maintenance of each option over time</a></li><li><a href=\"#sec-4\">Close the decision with a small test</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of WooCommerce vs custom shop, first make the real work and its rules clear, then move to building and buying. The reason is simple, because the wrong choice usually comes from comparing features, while the right decision comes from the daily work of the team and the customer path. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With WooCommerce vs custom shop the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/ui-ux-design/\">UI and UX design</a> page, and for a nearby example, read the article on <a href=\"/en/articles/wordpress-or-custom-site/\">WordPress or a custom site</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Take the comparison measure from real work</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before comparing two options, write the three main jobs done every day or every week: for example recording a request, changing a price, replying to a customer or taking a report. The right option is the one that does those three jobs more simply and with fewer mistakes for your team.",
+     "t": "p"
+    },
+    {
+     "html": "Bring the customer into the measure too. How many steps does the buying or request path have in each option, and how clear is it on a phone. Features the customer never sees weigh less in the decision than the path travelled every day.",
+     "t": "p"
+    },
+    {
+     "html": "Write your real limits honestly: how many people will use the system, how much training time you have and who owns updates. The stronger option on paper is the weaker option if your team cannot maintain it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">Cost and maintenance of each option over time</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The starting price is only part of the cost. Put subscription, add ons, support, training a new team member and the future cost of moving side by side. An option that is cheap today but hard to leave becomes expensive over time.",
+     "t": "p"
+    },
+    {
+     "html": "Ask about data and access ownership in each option. How is customer and product information exported, and if you move one day, what comes with you. Ask this question before starting, not at leaving time.",
+     "t": "p"
+    },
+    {
+     "html": "Count daily maintenance too: who handles updates, backups and fixing faults. If the answer is unclear in one option, that unclarity is itself a cost.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Close the decision with a small test</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Instead of a long debate, run one real scenario in both options: one complete request or order from start to finish, with the same data you use every day. See the time and the mistakes of each path, then decide.",
+     "t": "p"
+    },
+    {
+     "html": "Write the test result and keep the reason for the choice. Six months later, when a new team member arrives or the need changes, that note shows what the decision rested on and what should change.",
+     "t": "p"
+    },
+    {
+     "html": "If you are still unsure, choose the option that is simpler to reverse. A small reversible start is safer than a large locked commitment, especially while the real need is not yet known.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>The three main daily team jobs are written and are the comparison measure</li><li>The customer path on a phone is counted and seen in each option</li><li>Subscription, support and future moving costs sit beside the starting price</li><li>Data ownership and the exit route of each option are known</li><li>One real scenario has been run in both options</li><li>The reason for the choice is written and kept</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Comparing feature lists instead of the daily team work</li><li>Seeing the starting price and missing maintenance and exit cost</li><li>Choosing the stronger option with nobody to maintain it</li><li>Not asking about data ownership and the moving route</li><li>Deciding on a seller opinion instead of a real scenario test</li><li>A large locked commitment before the real need is known</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With WooCommerce vs custom shop, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/ui-ux-design/",
+       "t": "cta",
+       "text": "UI and UX design"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Which option is better for a small business?</h3><p>The option that does your three main daily jobs more simply and that your team can maintain. Business size alone does not answer it. Real work and available people answer it.</p></div><div class=\"art-faq-item\"><h3>If I change my mind later, how hard is moving?</h3><p>It depends on data and access ownership. Before starting, ask how customer and product information is exported and what comes with you. Get the answer in writing.</p></div><div class=\"art-faq-item\"><h3>Does a lower starting price mean the more economical choice?</h3><p>Not necessarily. Put subscription, add ons, support and exit cost beside the starting price. The total over time is the measure, not the first day number.</p></div><div class=\"art-faq-item\"><h3>How is the small test done?</h3><p>Run one complete real scenario, for example one order or request from start to finish, in both options with your own real data, and compare time and mistakes.</p></div><div class=\"art-faq-item\"><h3>Do you promise a result in this comparison?</h3><p>No. No option by itself guarantees sales or a Google ranking. We give a measure and a test so your decision rests on your own real work, not on a seller promise.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/woocommerce-vs-custom-shop/",
+ "description": "WooCommerce vs custom shop: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/woocommerce-vs-custom-shop/",
+  "fa": "https://dadmor.com/articles/woocommerce-vs-custom-shop/",
+  "x-default": "https://dadmor.com/articles/woocommerce-vs-custom-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-01-17",
+   "datePublished": "2027-01-17",
+   "description": "WooCommerce vs custom shop: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "WooCommerce vs custom shop: plugins, speed and data ownership",
+   "image": "https://dadmor.com/covers/cover-woocommerce-vs-custom-shop.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/woocommerce-vs-custom-shop/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The option that does your three main daily jobs more simply and that your team can maintain. Business size alone does not answer it. Real work and available people answer it."
+     },
+     "name": "Which option is better for a small business?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on data and access ownership. Before starting, ask how customer and product information is exported and what comes with you. Get the answer in writing."
+     },
+     "name": "If I change my mind later, how hard is moving?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. Put subscription, add ons, support and exit cost beside the starting price. The total over time is the measure, not the first day number."
+     },
+     "name": "Does a lower starting price mean the more economical choice?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Run one complete real scenario, for example one order or request from start to finish, in both options with your own real data, and compare time and mistakes."
+     },
+     "name": "How is the small test done?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No option by itself guarantees sales or a Google ranking. We give a measure and a test so your decision rests on your own real work, not on a seller promise."
+     },
+     "name": "Do you promise a result in this comparison?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/woocommerce-vs-custom-shop/",
+     "name": "WooCommerce vs custom shop: plugins, speed and data ownership",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "WooCommerce vs custom shop: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-woocommerce-vs-custom-shop.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "WooCommerce vs custom shop: plugins, speed and data ownership",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/woocommerce-vs-custom-shop/"
+ },
+ "path": "en/articles/woocommerce-vs-custom-shop/index.html",
+ "title": "WooCommerce vs custom shop: plugins, speed and data ownership"
+}

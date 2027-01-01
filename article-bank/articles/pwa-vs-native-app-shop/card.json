@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/pwa-vs-native-app-shop/",
+  "cover": "/covers/cover-pwa-vs-native-app-shop-card.webp",
+  "alt": "کاور مقاله: PWA یا اپلیکیشن موبایل فروشگاه روی زمین کرم",
+  "category": "فروشگاه اینترنتی",
+  "title": "PWA یا اپلیکیشن موبایل فروشگاه: نصب، اعلان و هزینه",
+  "excerpt": "PWA یا اپلیکیشن موبایل فروشگاه: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۲۴ دی ۱۴۰۵",
+  "read": "12 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/pwa-vs-native-app-shop/",
+  "cover": "/covers/cover-pwa-vs-native-app-shop-card.webp",
+  "alt": "Article cover: clay phone with two app doors on cream ground",
+  "category": "Online shop",
+  "title": "PWA vs native shop app: install, notifications and cost",
+  "excerpt": "PWA vs native shop app: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "14 January 2027",
+  "read": "8 min read"
+ }
+}
