@@ -1,0 +1,600 @@
+{
+ "blocks": [
+ {
+  "class": "breadcrumb container",
+  "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Gym Website Design: Membership and Classes, No Notebook</li></ol></nav>",
+  "t": "raw",
+  "tag": "nav"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<p class=\"art-cat\">Before you order a website</p>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<h1>Gym Website Design: Membership and Classes, No Notebook</h1>",
+   "t": "raw",
+   "tag": "h1"
+  },
+  {
+   "class": "",
+   "html": "<p class=\"art-hook\"></p>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<p class=\"art-meta-row\"><span>1 January 2027</span><span aria-hidden=\"true\">·</span><span>17 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+   "t": "raw",
+   "tag": "div"
+  }
+  ],
+  "class": "page-head container art-head",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-gym-fitness-website-design-card.webp\" alt=\"Article cover: a large clay dumbbell with mint and violet weight plates and an open weekly calendar as its handle, coloured beads on the calendar cells on cream ground\" width=\"600\" height=\"400\"></figure>",
+   "t": "raw",
+   "tag": "div"
+  }
+  ],
+  "class": "container",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: a good gym site is a membership desk first, a showcase second</a></li><li><a href=\"#sec-2\">The three levels of a gym site and the boundary of each level</a></li><li><a href=\"#sec-3\">How the class schedule and sessions should be shown</a></li><li><a href=\"#sec-4\">Membership is not only a purchase: freezing, transfer and remaining sessions</a></li><li><a href=\"#sec-5\">Reception work after the site launches</a></li><li><a href=\"#sec-6\">Gym photos and video and member privacy</a></li><li><a href=\"#sec-7\">Acceptance test before delivery</a></li><li><a href=\"#sec-8\">Mistakes that turn a gym site into an expensive brochure</a></li><li><a href=\"#sec-9\">Conclusion and next step</a></li><li><a href=\"#sec-10\">External sources</a></li></ol></nav>",
+   "t": "raw",
+   "tag": "div"
+  }
+  ],
+  "class": "container",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the member from finding a session and a trial class to buying a membership, booking a class, missing it, freezing, renewing and ending the membership, and it shows the reception work beside that path. It ends with an acceptance test: scenarios the gym manager runs before delivery to prove that capacity, the waiting list and remaining sessions are counted correctly.</p></aside>",
+   "t": "raw",
+   "tag": "div"
+  }
+  ],
+  "class": "container",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "html": "A good gym website is a membership desk first and a showcase second. In gym website design, the member should see the class schedule and the real capacity of every session on a phone, take a trial class or a membership without sending a direct message, and reception should know at the same moment who is coming, who did not show up and whose membership is about to end. If those three jobs do not happen on the site, the site is only a brochure, however good its photos are. This article sets out the boundary between the three levels of a gym site, the rules for capacity and freezing, the daily work of reception, and an acceptance test at the end. It makes no promise of a Google ranking and no promise of new members, and it gives no price, because the price depends on the scope of work.",
+   "t": "p"
+  }
+  ],
+  "class": "container art-lede",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: a good gym site is a membership desk first, a showcase second</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "A gym manager usually wants a site for new members, but the daily pain is something else: the membership notebook on the reception desk, class bookings in direct messages, session capacity in the trainer memory and renewals that are remembered after the member has left. A site that only shows the hall and the machines reduces none of that pain. The new member also asks the same site what hours the women sessions run, how a trial class is booked and how a membership is renewed, and if the answer is not there, that person sends a message or leaves.",
+   "t": "p"
+  },
+  {
+   "html": "So the right order is reversed. First build the member path and the reception work on the site: a class schedule with real capacity, a clear booking or booking request, membership and renewal with written rules, and a panel that reception uses every day. Then build the showcase: hall photos, trainer introductions and disciplines. The showcase convinces the member, the membership desk keeps the member. Building that structure is the work of our <a href=\"/en/services/website-building/\">website design and building</a> page, and the gym example is listed in the work section labelled as a work sample: <a href=\"/en/work/gym-fitness/\">gym website work sample</a>. That sample is not a real client and must not be read as client history.",
+   "t": "p"
+  },
+  {
+   "html": "Settle one decision at the start: which level is your site. An introduction level, a booking request level, or an online membership and booking level. Each level has its own reception work and maintenance cost, and mixing all three is the most common reason these projects fail. The next section gives the boundary of each level so that before ordering you know what you are buying and what you are not buying.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">The three levels of a gym site and the boundary of each level</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Not every gym needs online membership. A single branch gym with a few fixed sessions and a reception that answers the phone works fine with an introduction site and a request form. The opposite gym, with group classes that fill and empty, several trainers and monthly and session memberships, returns to the notebook and direct messages with a request form alone. Choose the level from the real pain, not from a vendor feature list.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Level one: introduction site with class schedule and contact</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "At this level the site shows the disciplines, the trainers, the session hours, the address and the contact route, and the member calls or fills a short form for a trial class or a membership. Class capacity is not on the site and reception does everything by hand. This level is right when classes rarely fill, the weekly schedule is fixed and one person answers calls and messages. Its risk is also clear: the class schedule on the site goes stale and the member arrives at the door at the wrong hour. So write in the scope who changes the class schedule, from where, and how long a change takes to appear on the site.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Level two: booking request with reception confirmation</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "At this level the member chooses a session and a class and sends a request, but the booking is final only when reception confirms it. That difference between a booking request and a confirmed booking must be written on the same page and in the confirmation message, in a clear sentence, not held in the manager head. The member should know the request arrived, by what hour an answer comes and what to do if no answer comes. Reception should also see today requests in one place, not in three messaging apps. This level suits a gym that still holds capacity by hand but wants requests out of direct messages so they stop getting lost. The logic of appointments and capacity is also covered in our article on <a href=\"/en/articles/booking-site-salon-clinic/\">booking sites for salons and clinics</a>, and the same difference between a request and a confirmed booking is the backbone there too.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Level three: online membership and booking with real capacity and payment</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "At this level the member buys or renews a membership, books a class against real capacity and sees a waiting list when the class is full. Capacity must come from one source: every booking, cancellation and walk in changes the capacity at the same moment, otherwise the site shows one number and the hall is something else. Online payment also brings obligations: receipts, refunds, membership cancellation and remaining sessions need written rules before the first member pays. This level pays off when member and class volume is high enough that manual reception work creates errors. If reception is still comfortable with the notebook, do not buy level three by force, because its maintenance is also yours.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How the class schedule and sessions should be shown</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "The class schedule is the heart of a gym site and most members open it first. A good schedule reads on a phone without zooming and without horizontal scrolling: day, start and end hour, discipline, trainer, class level and remaining capacity at one glance. If the member must turn three pages to understand the women sessions, the schedule has not done its job.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Discipline, trainer, level, hour and women and men sessions on mobile</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "For every class show these: the discipline name in the member language, the trainer name, the class level if you run levels, the start and end hour, the hall or space if you have several spaces, and whether the session is for women, for men or mixed. A simple filter by day, discipline and session matters more than a crowded coloured calendar. The new member takes the trial class from that same class row, not from a separate form that asks the discipline and hour again. If a class is only for active members, write that in the same row so a new member does not book a trial by mistake.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>What reaches the member when a class is full, cancelled or the trainer changes</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Design three daily events from the start. The class filled: the member either sees a waiting list with their place in the queue, or is offered the nearest next session, and when a place opens they get a message with a clear deadline to confirm. The class is cancelled: the booked member must hear before leaving home, by text message or a message inside the account, and the session returns automatically. The trainer changes: if the trainer is the reason the member comes, the trainer change must appear on the schedule, not be discovered at the class. Write all three events in the scope and run them in the acceptance test, because these three events are what build or break member trust in the site.",
+   "t": "p"
+  },
+  {
+   "html": "One simple rule: whatever reception tells the member on the phone, the site must also say. If the morning session runs only with a prior booking or classes do not run on public holidays, that same sentence belongs on the schedule. If the site and reception say two different things, the member believes reception and puts the site aside.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Membership is not only a purchase: freezing, transfer and remaining sessions</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Most disputes between a gym and a member are not about the purchase, they are about after the purchase: from which day the membership started, how the freeze was counted, how many personal trainer sessions remain and whether the membership can move to another person. A system that only takes money and does not hold these rules has moved the dispute from the notebook to the site. Write the rules before building, short and in writing, and show that same text on the membership page.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>From which day the start and end of the period are counted</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Settle these points: the period starts on the payment day or on the first visit, freezing is possible for how many days and how many times in each period, the member activates the freeze or reception does it on request, and during freeze days the end date moves back or not. Early renewal counts from the end of the previous period or from the renewal day, and what happens if the member changes discipline or session in the middle of a period. These are the gym manager decisions, not the site builder decisions. The builder must run that same decision without adding a private interpretation, and the reception panel must show why each membership has that end date.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>How personal trainer and group class sessions are deducted</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "A session membership needs its own account: what effect each visit, each no show without timely cancellation and each cancellation by the gym has on the remaining sessions. Write the cancellation rule with a clear hour, for example cancelling up to a set number of hours before the class returns the session and after that it does not, and repeat that same rule in the booking message. The member should see the remaining sessions and the end date inside their own account, not message reception to ask every time. The reminder for membership end and low sessions should also arrive before they run out, with enough time to renew, not the day after the cut off.",
+   "t": "p"
+  },
+  {
+   "html": "Whether to write the membership price on the site is your decision, but if the price is not on the site, know the reason: a hidden price means every new member messages first and reception writes the same answer a hundred times. If you write the price, write beside it exactly which disciplines and sessions each membership includes and what is charged separately, such as a personal trainer session or extra freeze days. A number without an explanation creates disputes.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Reception work after the site launches</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Reception keeps a gym site alive, not the manager and not the builder. If the reception panel is slow and crowded, reception returns to the notebook and the site falls behind reality in the first week. So design the panel through reception eyes: today list, the bookings of every session, the no shows, the waiting list and the memberships about to end on one page, with fast search by name and mobile number.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Waiting list, no shows, walk ins and late renewals</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "The system must lighten four daily reception jobs. Waiting list: when a place opens, the first person in the queue gets a message and reception sees who confirmed and who did not. No show: the member who booked and did not come is marked in the session list so the session rule and any no show rule you have runs without argument. Walk in: if there is a place, reception adds that person to the list at the same moment and the site capacity drops at the same moment. Late renewal: the list of memberships ending in the next few days sits in front of reception so the call happens before the cut off. If any of these four jobs happens outside the system, the capacity and the member history become false.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Who changes the schedule and capacity, and where the change is recorded</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Give every change a clear owner: who changes the class schedule and the trainer, who raises and lowers session capacity, who confirms freezing and transfer, and whose hand holds refunds. Reception, trainer and manager access should be separate, and every important change recorded with the name of the person and the time, so that when a member objects it is clear what happened. A shared password for all staff means no change has an owner. That simple record prevents most arguments about capacity and sessions.",
+   "t": "p"
+  },
+  {
+   "html": "Being found in local search comes from the same order: the name, address and working hours on the site, the map profile and the social page should be one and the same. The guide is in our <a href=\"/en/articles/local-seo/\">local SEO</a> article and address listing is in our article on <a href=\"/en/articles/google-maps-business-listing/\">listing a business on Google Maps</a>. If the session hours on the map do not match the site schedule, the new member loses trust in the first week.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Gym photos and video and member privacy</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<h3>Real hall photos without showing member faces without permission</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Real photos of the hall and the machines are better than stock photos from the internet, because the member wants to see their own space, but member faces are a red line. Photos and video from women sessions and from any member who has not given written permission do not go on the site or the social page. Photograph the empty hall, the machines, the changing room from outside and the trainers who have given permission, and know the date of the photos so a hall that has changed is not introduced with old photos.",
+   "t": "p"
+  },
+  {
+   "html": "The same rule holds for member data. The mobile number, visit history and payment status of a member sit in the panel and access is limited to the staff who need it. The trial class form takes only the name, contact number and the discipline of interest, not extra information with no use. If you send reminder and renewal messages to members, the way to stop marketing messages should also be clear. Member trust in the gym is built from these two places: their face and their number are held by you in trust.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-7\">Acceptance test before delivery</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Delivery of a gym site does not end with looking at the homepage. Before final settlement, the manager or reception runs these scenarios on their own phone. A good vendor is not afraid of this test and shows the result of each scenario on the spot. A scenario that fails is fixed before delivery, not after membership sales start.",
+   "t": "p"
+  },
+  {
+   "class": "",
+   "html": "<h3>Seven test scenarios from the member phone to the reception panel</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<ol><li>A new member opens today schedule on a phone, filters the women or men sessions and takes a trial class for one class. The request appears in the reception panel with the correct name and number.</li><li>Book a class up to full capacity. The next person must see a waiting list, not a confirmed booking. Cancel one booking and check that the first person in the queue gets a message and that confirming it fills the capacity again.</li><li>Cancel one class from the panel. Booked members receive the cancellation message and their session returns to their account, without manual reception work.</li><li>Buy a membership and activate a freeze. The period end date must move back according to your written rule and reception must be able to show why it became that date.</li><li>With a session membership, attend once, cancel in time once and miss once. The remaining sessions must drop or return each time according to your cancellation rule.</li><li>Create a membership about to end and check that the renewal reminder arrives before the cut off and that renewal starts the new period from the correct date.</li><li>Sign in with reception access and try to change the price or the capacity of the whole gym. If your rule is that reception does not hold that access, the system must stop it, and the allowed changes of reception are recorded under their own name.</li></ol>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "Judge these seven scenarios against your own written rules, not against delivery day taste. If the freeze or cancellation rule is not written yet, write it first, then run the test. A test without a written rule is only a show.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-8\">Mistakes that turn a gym site into an expensive brochure</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<ul><li>Buying the online membership level for a gym whose reception is still comfortable with the notebook and where nobody opens the panel every day.</li><li>The class schedule as a photo or a fixed file on the site, which goes stale with the first trainer change and brings the member at the wrong hour.</li><li>Display capacity: the capacity number is on the site but phone bookings and walk ins do not change it, and the hall is fuller than the site number.</li><li>The difference between a booking request and a confirmed booking is not written, and the member arrives at the class with an unconfirmed request.</li><li>The freeze, transfer and remaining session rules are not written and reception makes a fresh decision every time.</li><li>Photos of member faces without permission on the site and the social page, especially from women sessions.</li><li>A membership price with no explanation of which disciplines and sessions it includes and what is charged separately.</li><li>Taking delivery of the site without running the acceptance scenarios and discovering the waiting list and freeze faults in the middle of membership sales.</li></ul>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "None of these mistakes is solved by a more expensive template. All of them are decisions and rules, and the place for the decision is before building, in the written scope. The scope of a gym site should name the site level, the capacity, freeze and cancellation rules, the reception access levels and the acceptance test scenarios. What is not in the scope is not there on delivery day either.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-9\">Conclusion and next step</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "A gym site works when the member sees the schedule and real capacity on a phone, booking and renewal happen without direct messages, the freeze and remaining session rules are written and on the site, and reception works with the panel every day, not with the notebook. First choose the site level from the real pain, write the rules, then compare proposals against that same scope.",
+   "t": "p"
+  },
+  {
+   "html": "To start, fill the needs sheet so your scope becomes clear: the site level, the disciplines and sessions, the capacity and freeze rules and the daily reception work. A clear price is given after the scope is clear, not before it.",
+   "t": "p"
+  },
+  {
+   "html": "<a href=\"/en/tools/estimator/\">Let us clarify the Scope first</a>",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "class": "",
+   "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-10\">External sources</h3>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "class": "",
+   "html": "<ul><li>Google, guidelines for representing your business on Google, Google Business Profile Help, checked on 1 January 2027. Scope of reference: represent the business as it is known in the real world, keep the address exact and keep one profile per business. https://support.google.com/business/answer/3038177</li><li>Google, local business structured data documentation in Search Central, checked on 1 January 2027. Scope of reference: local business structured data can tell Google the working hours and departments of a business, and the name, address and hours must match the site page. https://developers.google.com/search/docs/appearance/structured-data/local-business</li></ul>",
+   "t": "raw",
+   "tag": "div"
+  },
+  {
+   "html": "This article invents no statistics, prices or client history. The gym example in the work section is labelled as a work sample and is not a real client.",
+   "t": "p"
+  }
+  ],
+  "class": "service-section container art-section",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "html": "Take the next step with a clear scope",
+   "level": 3,
+   "t": "heading",
+   "visual": 2
+  },
+  {
+   "html": "Let us clarify the Scope first. Start with the needs sheet so the scope is written from your real business need.",
+   "t": "p"
+  },
+  {
+   "blocks": [
+   {
+    "class": "btn btn-primary",
+    "href": "/en/tools/estimator/",
+    "t": "cta",
+    "text": "Let us clarify the Scope first"
+   },
+   {
+    "class": "btn btn-ghost",
+    "href": "/en/services/website-building/",
+    "t": "cta",
+    "text": "Website design and building"
+   }
+   ],
+   "class": "btn-row",
+   "t": "group"
+  }
+  ],
+  "class": "service-cta container",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "html": "More articles",
+   "level": 3,
+   "t": "heading",
+   "visual": 2
+  },
+  {
+   "items": [
+   {
+    "href": "",
+    "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+    "title": ""
+   }
+   ],
+   "kind": "work",
+   "t": "cards"
+  }
+  ],
+  "class": "container art-related",
+  "t": "group"
+ },
+ {
+  "blocks": [
+  {
+   "html": "Frequently asked questions",
+   "level": 3,
+   "t": "heading",
+   "visual": 2
+  },
+  {
+   "class": "",
+   "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Does a single branch gym also need online membership, or is a request form enough?</h3><p>If classes rarely fill, the weekly schedule is fixed and one person answers calls and messages, an introduction site with a class schedule and a request form is enough. Online membership and booking become necessary when group classes fill and empty, you have several trainers and sessions, and manual reception work creates errors. Choose the level from the real pain, not from a feature list.</p></div><div class=\"art-faq-item\"><h3>If a class is full, how does the waiting list work?</h3><p>The member sees their place in the queue. When a booking is cancelled, the first person in the queue gets a message and has a clear deadline to confirm. If they do not confirm, the turn passes to the next person. Reception also sees in the panel who confirmed, and the capacity updates at the same moment after every cancellation and confirmation.</p></div><div class=\"art-faq-item\"><h3>How does the system count membership freezing and remaining sessions?</h3><p>By your own written rule, not by the site builder rule. Before building, write how many freeze days and how many freezes are possible, how far the end date moves back, cancelling up to how many hours before returns the session, and what effect a no show has. The system runs that same rule and the member sees the remaining sessions and the end date in their own account.</p></div><div class=\"art-faq-item\"><h3>Should I write the membership price on the site or not?</h3><p>The decision is yours, but a hidden price means every new member messages first and reception writes the same answer many times. If you write the price, write beside it exactly which disciplines and sessions each membership includes and what is charged separately. A number without an explanation creates disputes.</p></div><div class=\"art-faq-item\"><h3>If a member booked and did not come, what happens?</h3><p>The no show is recorded in that session list and the rule you wrote from the start runs: the session drops or does not drop, and what limit applies to repeated no shows. That same rule should also be written in the booking message so running it creates no argument. A walk in, if there is a place, is also recorded in the panel at the same moment so the site capacity stays correct.</p></div></div>",
+   "t": "raw",
+   "tag": "div"
+  }
+  ],
+  "class": "service-section container art-section art-faq faq-section",
+  "t": "group"
+ }
+ ],
+ "canonical": "https://dadmor.com/en/articles/gym-fitness-website-design/",
+ "description": "Gym website design with a clear class schedule, real capacity, membership renewal and a delivery acceptance test, with no promise of members.",
+ "hero": null,
+ "hreflang": {
+ "en": "https://dadmor.com/en/articles/gym-fitness-website-design/",
+ "fa": "https://dadmor.com/articles/gym-fitness-website-design/",
+ "x-default": "https://dadmor.com/articles/gym-fitness-website-design/"
+ },
+ "jsonld": [
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "author": {
+  "@type": "Organization",
+  "name": "dadmor",
+  "url": "https://dadmor.com/"
+  },
+  "citation": [
+  "https://support.google.com/business/answer/3038177",
+  "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+  ],
+  "dateModified": "2027-01-01",
+  "datePublished": "2027-01-01",
+  "description": "Gym website design with a clear class schedule, real capacity, membership renewal and a delivery acceptance test, with no promise of members.",
+  "headline": "Gym Website Design: Membership and Classes, No Notebook",
+  "image": "https://dadmor.com/covers/cover-gym-fitness-website-design.webp",
+  "inLanguage": "en-US",
+  "mainEntityOfPage": "https://dadmor.com/en/articles/gym-fitness-website-design/",
+  "publisher": {
+  "@type": "Organization",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+  },
+  "name": "dadmor"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+  {
+   "@type": "Question",
+   "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "If classes rarely fill, the weekly schedule is fixed and one person answers calls and messages, an introduction site with a class schedule and a request form is enough. Online membership and booking become necessary when group classes fill and empty, you have several trainers and sessions, and manual reception work creates errors. Choose the level from the real pain, not from a feature list."
+   },
+   "name": "Does a single branch gym also need online membership, or is a request form enough?"
+  },
+  {
+   "@type": "Question",
+   "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "The member sees their place in the queue. When a booking is cancelled, the first person in the queue gets a message and has a clear deadline to confirm. If they do not confirm, the turn passes to the next person. Reception also sees in the panel who confirmed, and the capacity updates at the same moment after every cancellation and confirmation."
+   },
+   "name": "If a class is full, how does the waiting list work?"
+  },
+  {
+   "@type": "Question",
+   "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "By your own written rule, not by the site builder rule. Before building, write how many freeze days and how many freezes are possible, how far the end date moves back, cancelling up to how many hours before returns the session, and what effect a no show has. The system runs that same rule and the member sees the remaining sessions and the end date in their own account."
+   },
+   "name": "How does the system count membership freezing and remaining sessions?"
+  },
+  {
+   "@type": "Question",
+   "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "The decision is yours, but a hidden price means every new member messages first and reception writes the same answer many times. If you write the price, write beside it exactly which disciplines and sessions each membership includes and what is charged separately. A number without an explanation creates disputes."
+   },
+   "name": "Should I write the membership price on the site or not?"
+  },
+  {
+   "@type": "Question",
+   "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "The no show is recorded in that session list and the rule you wrote from the start runs: the session drops or does not drop, and what limit applies to repeated no shows. That same rule should also be written in the booking message so running it creates no argument. A walk in, if there is a place, is also recorded in the panel at the same moment so the site capacity stays correct."
+   },
+   "name": "If a member booked and did not come, what happens?"
+  }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+  {
+   "@type": "ListItem",
+   "item": "https://dadmor.com/en/",
+   "name": "Home",
+   "position": 1
+  },
+  {
+   "@type": "ListItem",
+   "item": "https://dadmor.com/en/articles/",
+   "name": "Articles",
+   "position": 2
+  },
+  {
+   "@type": "ListItem",
+   "item": "https://dadmor.com/en/articles/gym-fitness-website-design/",
+   "name": "Gym Website Design: Membership and Classes, No Notebook",
+   "position": 3
+  }
+  ]
+ }
+ ],
+ "lang": "en",
+ "og": {
+ "description": "Gym website design with a clear class schedule, real capacity, membership renewal and a delivery acceptance test, with no promise of members.",
+ "image": "https://dadmor.com/covers/cover-gym-fitness-website-design.webp",
+ "image:height": "630",
+ "image:width": "1200",
+ "locale": "en_US",
+ "locale:alternate": "fa_IR",
+ "site_name": "dadmor",
+ "title": "Gym Website Design: Membership and Classes, No Notebook",
+ "type": "article",
+ "url": "https://dadmor.com/en/articles/gym-fitness-website-design/"
+ },
+ "path": "en/articles/gym-fitness-website-design/index.html",
+ "title": "Gym Website Design: Membership and Classes, No Notebook"
+}
