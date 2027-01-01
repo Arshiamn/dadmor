@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Business email security: SPF, DKIM and DMARC in plain language</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Site security</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>Business email security: SPF, DKIM and DMARC in plain language</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>14 April 2027</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-email-spoofing-spf-dkim-dmarc-card.webp\" alt=\"Article cover: clay envelope with three wax seals on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">Close access and passwords first</a></li><li><a href=\"#sec-3\">How updates and backups should be kept</a></li><li><a href=\"#sec-4\">If something happens, how we notice and what we do</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of Business email security, first make the real work and its rules clear, then move to building and buying. The reason is simple, because most intrusions come through an open door: a weak password, extra access and delayed updates, not through a complex attack. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With Business email security the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/penetration-testing/\">penetration testing</a> page, and for a nearby example, read the article on <a href=\"/en/articles/admin-password-two-factor/\">admin password and two factor approval</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Close access and passwords first</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Write the list of all accounts and access: who, to what, and why. The access of someone who no longer works with you is closed the same day. A shared account with a shared password means nobody knows who did what.",
+     "t": "p"
+    },
+    {
+     "html": "Give every important account its own password and two factor approval, especially the admin panel, the main email and the domain and hosting account. Do not send passwords in a messenger and do not keep them in a text file.",
+     "t": "p"
+    },
+    {
+     "html": "Each person access should match the size of their job. Someone who publishes content does not need payment settings and user deletion access. Extra access enlarges both human error and intrusion.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How updates and backups should be kept</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Do not postpone system and add on updates, but take a backup before each update and test the main customer path after it. An update without a backup is itself a risk.",
+     "t": "p"
+    },
+    {
+     "html": "A backup has value only when restoring it has been tested. Once a month, restore one backup in a separate place and see that it really works. An untested backup is only a file.",
+     "t": "p"
+    },
+    {
+     "html": "Put the security certificate and domain with their renewal dates in a calendar and name their owner. A healthy site with an expired certificate is a broken site to the customer and loses trust right there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">If something happens, how we notice and what we do</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Know the unusual signs in advance: a login from an unknown place, a change without your knowledge, sudden slowness and a customer message about a strange page. Each of these is a reason to check the same day, not next week.",
+     "t": "p"
+    },
+    {
+     "html": "If you suspect something, first change access and renew passwords, then look for the cause. The reverse order means the door stays open while you investigate. Ask the builder or support for help at the same moment.",
+     "t": "p"
+    },
+    {
+     "html": "After every incident, write the cause and the fix. Complete security does not exist and nobody can guarantee it. But a repeated incident through one door means the door is still open.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>The account and access list is written with the owner of each</li><li>Important accounts have separate passwords and two factor approval</li><li>Each person access is limited to the size of their job</li><li>Updates happen with a prior backup and a test afterwards</li><li>Restoring a backup is tested once a month</li><li>Domain and security certificate renewal dates are in a calendar</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>A shared account with a shared password for the whole team</li><li>Access left open for someone who no longer works with you</li><li>Delayed updates, or updates without a backup</li><li>Backups without testing the restore</li><li>Sending passwords in a messenger and keeping them in a text file</li><li>A seller promise of complete security, and believing it</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With Business email security, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/penetration-testing/",
+       "t": "cta",
+       "text": "penetration testing"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is complete security possible?</h3><p>No, and anyone who guarantees it is not being honest. The right work is reducing open doors, limiting access and being ready for an incident. Risk does not reach zero, it is managed.</p></div><div class=\"art-faq-item\"><h3>Where do I start first?</h3><p>With the access and password list. Close important accounts with separate passwords and two factor approval and remove extra access. That is the cheapest and most effective first step.</p></div><div class=\"art-faq-item\"><h3>How often should backups be taken?</h3><p>It depends on how much your data changes. A simple rule: if losing one day of data hurts, take daily backups and test restoring once a month.</p></div><div class=\"art-faq-item\"><h3>When is a penetration test needed?</h3><p>When customer data and payment live on your system and you want to know where the open doors are. A penetration test is done with written permission and a defined scope, not without the system owner knowledge.</p></div><div class=\"art-faq-item\"><h3>If the site is hacked, what do I do first?</h3><p>Change access and passwords, restore from a healthy backup and ask the builder or support for help at the same moment. Then find and fix the cause so the same door does not stay open.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/email-spoofing-spf-dkim-dmarc/",
+ "description": "Business email security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/email-spoofing-spf-dkim-dmarc/",
+  "fa": "https://dadmor.com/articles/email-spoofing-spf-dkim-dmarc/",
+  "x-default": "https://dadmor.com/articles/email-spoofing-spf-dkim-dmarc/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-04-14",
+   "datePublished": "2027-04-14",
+   "description": "Business email security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "Business email security: SPF, DKIM and DMARC in plain language",
+   "image": "https://dadmor.com/covers/cover-email-spoofing-spf-dkim-dmarc.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/email-spoofing-spf-dkim-dmarc/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, and anyone who guarantees it is not being honest. The right work is reducing open doors, limiting access and being ready for an incident. Risk does not reach zero, it is managed."
+     },
+     "name": "Is complete security possible?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With the access and password list. Close important accounts with separate passwords and two factor approval and remove extra access. That is the cheapest and most effective first step."
+     },
+     "name": "Where do I start first?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on how much your data changes. A simple rule: if losing one day of data hurts, take daily backups and test restoring once a month."
+     },
+     "name": "How often should backups be taken?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When customer data and payment live on your system and you want to know where the open doors are. A penetration test is done with written permission and a defined scope, not without the system owner knowledge."
+     },
+     "name": "When is a penetration test needed?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Change access and passwords, restore from a healthy backup and ask the builder or support for help at the same moment. Then find and fix the cause so the same door does not stay open."
+     },
+     "name": "If the site is hacked, what do I do first?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/email-spoofing-spf-dkim-dmarc/",
+     "name": "Business email security: SPF, DKIM and DMARC in plain language",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Business email security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-email-spoofing-spf-dkim-dmarc.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Business email security: SPF, DKIM and DMARC in plain language",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/email-spoofing-spf-dkim-dmarc/"
+ },
+ "path": "en/articles/email-spoofing-spf-dkim-dmarc/index.html",
+ "title": "Business email security: SPF, DKIM and DMARC in plain language"
+}

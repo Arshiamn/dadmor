@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/database-exposure-website/",
+  "cover": "/covers/cover-database-exposure-website-card.webp",
+  "alt": "کاور مقاله: clay database cylinder with a sealed lid روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت دیتابیس سایت: اطلاعات مشتری کجا بیرون می ریزد",
+  "excerpt": "امنیت دیتابیس سایت: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۵ فروردین ۱۴۰۶",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/database-exposure-website/",
+  "cover": "/covers/cover-database-exposure-website-card.webp",
+  "alt": "Article cover: clay database cylinder with a sealed lid on cream ground",
+  "category": "Site security",
+  "title": "Website database security: where customer data leaks",
+  "excerpt": "Website database security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "25 March 2027",
+  "read": "7 min read"
+ }
+}

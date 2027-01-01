@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/domain-hijacking-dns-security/",
+  "cover": "/covers/cover-domain-hijacking-dns-security-card.webp",
+  "alt": "کاور مقاله: clay domain signpost with a padlock روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت دامنه و DNS سایت: مالکیت و تغییر رکورد را قفل کنید",
+  "excerpt": "امنیت دامنه و DNS سایت: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۱۹ فروردین ۱۴۰۶",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/domain-hijacking-dns-security/",
+  "cover": "/covers/cover-domain-hijacking-dns-security-card.webp",
+  "alt": "Article cover: clay domain signpost with a padlock on cream ground",
+  "category": "Site security",
+  "title": "Domain and DNS security: lock ownership and record changes",
+  "excerpt": "Domain and DNS security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "8 April 2027",
+  "read": "7 min read"
+ }
+}

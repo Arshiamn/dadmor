@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">AI supplier email agent: orders and delivery follow up</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">هوش مصنوعی</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>AI supplier email agent: orders and delivery follow up</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>20 April 2027</span><span aria-hidden=\"true\">·</span><span>7 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-ai-agent-supplier-emails-card.webp\" alt=\"Article cover: clay envelope exchanged between warehouses on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">Which work suits an agent and which does not</a></li><li><a href=\"#sec-3\">How access, data and human approval should be closed</a></li><li><a href=\"#sec-4\">Testing before real work is handed to the agent</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of AI supplier email agent, first make the real work and its rules clear, then move to building and buying. The reason is simple, because an agent has value when it does real repeated work under a clear rule, not when it only produces chat replies. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With AI supplier email agent the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/ai-agent/\">AI agents and business automation</a> page, and for a nearby example, read the article on <a href=\"/en/articles/ai-agent-human-approval-gate/\">human approval before an agent acts</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Which work suits an agent and which does not</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Work that suits an agent has three signs: it repeats, its input and output are known, and its correctness can be checked. For example sorting requests, preparing a draft document from existing data, or matching two lists. Work that needs fresh judgement every time is not right for the start.",
+     "t": "p"
+    },
+    {
+     "html": "Start with one small repeated job, not with the whole business. When that one job is correct and reliable, add the next job. An agent that does everything from day one is reliable at nothing.",
+     "t": "p"
+    },
+    {
+     "html": "The agent output needs a known place: a draft ready for approval, a tidy report, or a categorised request. If nobody knows where the output goes and who sees it, the agent only produces text.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How access, data and human approval should be closed</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Limit the agent access to the size of that job. An agent that prepares drafts does not need delete or external sending access. Write the allowed, ask, forbidden table before building: what it does itself, where it asks first and what it never does.",
+     "t": "p"
+    },
+    {
+     "html": "Money, deletion and sending outside are three red lines and do not happen without human approval. Approval must also be real: the person sees the output and then allows it, instead of pressing a button out of habit.",
+     "t": "p"
+    },
+    {
+     "html": "The data the agent reads must be known and limited. Access to all files and accounts for one small job is needless risk. Agree each new access separately and record it.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">Testing before real work is handed to the agent</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Before real work, test the agent on your own past samples: the same inputs that were done by hand before and whose correct answer is known. Compare the output with the manual answer and write the mistakes down.",
+     "t": "p"
+    },
+    {
+     "html": "Test the edge cases separately: incomplete data, a duplicate request, an unusual number and an unclear text. The agent works well in the normal case. Trust is built from its behaviour in the abnormal case.",
+     "t": "p"
+    },
+    {
+     "html": "Sampling continues after launch. Every week, check a few outputs by hand, and if you see a mistake, fix the rule. An agent without review slowly drifts away from your rule.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>One repeated job with known input and output is chosen</li><li>The allowed, ask, forbidden table is written before building</li><li>Money, deletion and external sending never happen without human approval</li><li>Agent access is limited to the size of that job</li><li>Testing on past samples and edge cases is done</li><li>Weekly output review has a named owner</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Starting with an everything agent instead of one small job</li><li>Full access to files and accounts for a limited job</li><li>Sending and deleting without human approval</li><li>Having no correct sample to compare output against</li><li>Formal approval without seeing the output</li><li>Leaving the agent after launch with no review</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With AI supplier email agent, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/ai-agent/",
+       "t": "cta",
+       "text": "AI agents and business automation"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>How is an agent different from a chatbot?</h3><p>A chatbot answers. An agent does work: it reads data, prepares drafts, categorises and delivers checkable output. If the output is not real work, whatever it is called, it is a chatbot.</p></div><div class=\"art-faq-item\"><h3>Which job should we start with?</h3><p>The most repeated job whose input and output are known and whose mistake is seen quickly. One small successful job builds the right measure for the next job.</p></div><div class=\"art-faq-item\"><h3>What happens if the agent makes a mistake?</h3><p>That is why human approval and review exist. Sensitive actions do not happen without permission, and outputs are sampled so a mistake is seen and the rule fixed before it grows.</p></div><div class=\"art-faq-item\"><h3>Where does our data go?</h3><p>It must be known in writing before building: what data the agent reads, where it is processed and what is kept. Limit access to the size of the job and agree each new access separately.</p></div><div class=\"art-faq-item\"><h3>What does building an agent cost?</h3><p>It depends on the job, the data and the integrations, and there is no honest number without a scope of work. First close one specific job in a written scope of work, then the price is given on that.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/ai-agent-supplier-emails/",
+ "description": "AI supplier email agent: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/ai-agent-supplier-emails/",
+  "fa": "https://dadmor.com/articles/ai-agent-supplier-emails/",
+  "x-default": "https://dadmor.com/articles/ai-agent-supplier-emails/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-04-20",
+   "datePublished": "2027-04-20",
+   "description": "AI supplier email agent: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "AI supplier email agent: orders and delivery follow up",
+   "image": "https://dadmor.com/covers/cover-ai-agent-supplier-emails.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/ai-agent-supplier-emails/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot answers. An agent does work: it reads data, prepares drafts, categorises and delivers checkable output. If the output is not real work, whatever it is called, it is a chatbot."
+     },
+     "name": "How is an agent different from a chatbot?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The most repeated job whose input and output are known and whose mistake is seen quickly. One small successful job builds the right measure for the next job."
+     },
+     "name": "Which job should we start with?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That is why human approval and review exist. Sensitive actions do not happen without permission, and outputs are sampled so a mistake is seen and the rule fixed before it grows."
+     },
+     "name": "What happens if the agent makes a mistake?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It must be known in writing before building: what data the agent reads, where it is processed and what is kept. Limit access to the size of the job and agree each new access separately."
+     },
+     "name": "Where does our data go?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the job, the data and the integrations, and there is no honest number without a scope of work. First close one specific job in a written scope of work, then the price is given on that."
+     },
+     "name": "What does building an agent cost?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/ai-agent-supplier-emails/",
+     "name": "AI supplier email agent: orders and delivery follow up",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "AI supplier email agent: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-ai-agent-supplier-emails.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "AI supplier email agent: orders and delivery follow up",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/ai-agent-supplier-emails/"
+ },
+ "path": "en/articles/ai-agent-supplier-emails/index.html",
+ "title": "AI supplier email agent: orders and delivery follow up"
+}

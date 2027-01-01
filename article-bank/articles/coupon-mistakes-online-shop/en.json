@@ -1,0 +1,432 @@
+{
+ "blocks": [
+  {
+   "class": "breadcrumb container",
+   "t": "raw",
+   "tag": "nav",
+   "html": "<nav class=\"breadcrumb container\" aria-label=\"breadcrumb\"><ol><li><a href=\"/en/\">Home</a></li><li><a href=\"/en/articles/\">Articles</a></li><li aria-current=\"page\">Online shop coupon mistakes: control profit and abuse</li></ol></nav>"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<p class=\"art-cat\">Before you order a website</p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<h1>Online shop coupon mistakes: control profit and abuse</h1>",
+     "t": "raw",
+     "tag": "h1"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-hook\"></p>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<p class=\"art-meta-row\"><span>5 April 2027</span><span aria-hidden=\"true\">·</span><span>8 min read</span><span aria-hidden=\"true\">·</span><span>dadmor team</span></p>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "page-head container art-head",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<figure class=\"art-cover\"><img src=\"/covers/cover-coupon-mistakes-online-shop-card.webp\" alt=\"Article cover: clay coupon ticket with a leaking coin jar on cream ground\" width=\"600\" height=\"400\"></figure>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<nav class=\"art-toc\" aria-label=\"In this article\"><h3 class=\"seo-h2-visual\">In this article</h3><ol><li><a href=\"#sec-1\">Short answer: real work first, tool second</a></li><li><a href=\"#sec-2\">Pages the customer must see before contacting you</a></li><li><a href=\"#sec-3\">How the request and contact path should be built</a></li><li><a href=\"#sec-4\">The panel and the daily work after launch</a></li><li><a href=\"#sec-5\">Mistakes that make this decision expensive</a></li><li><a href=\"#sec-6\">Conclusion and next step</a></li></ol></nav>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<aside class=\"art-summary\"><h3 class=\"seo-h2-visual\">Summary</h3><p>This article is not a feature list or a package price list. It follows the decision path from the real pain to a written scope of work, a delivery test and the daily work after it, so before ordering you know what you are buying and what you are not buying.</p></aside>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "The short answer is this: on the subject of Online shop coupon mistakes, first make the real work and its rules clear, then move to building and buying. The reason is simple, because the customer first looks on a phone for the service, the opening hours and a way to contact you, and if the answer is not clear, that person moves to the next competitor or asks the same question again in a direct message. This article gives the steps in order, names the common mistakes and ends with a checklist and a delivery test. It invents no statistics, no prices, no client history and no Google ranking promise, because price and result depend on the scope of work and your own conditions.",
+     "t": "p"
+    }
+   ],
+   "class": "container art-lede",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-1\">Short answer: real work first, tool second</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "Most wrong decisions come from a wrong start: the tool or template is chosen first, and only later does the real work become clear. With Online shop coupon mistakes the right order is reversed. First write what your customer or your team does every day, where it gets stuck and what a correct output looks like. That simple note becomes the measure for every later decision.",
+     "t": "p"
+    },
+    {
+     "html": "When the real work is clear, the choices become clear too. Building that structure is the work of our <a href=\"/en/services/website-building/\">website design and building</a> page, and for a nearby example, read the article on <a href=\"/en/articles/booking-site-salon-clinic/\">booking site for a salon and clinic</a>. Examples and articles exist to understand the path, not as a promise that the same result repeats for your business.",
+     "t": "p"
+    },
+    {
+     "html": "At the same start, write one success measure that can be seen with the eye: for example a complete request recorded without an extra call, or an output ready for approval placed in a known location. A visible measure prevents a taste based debate on delivery day, because both sides know from the start what finished work means and the delivery test is taken on that basis.",
+     "t": "p"
+    },
+    {
+     "html": "Keep one boundary from the start: whatever is not in the written scope of work is not there on delivery day either. So name every need you have at the beginning, even if it looks small. Adding it mid work changes both time and price, and most disputes start exactly there.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-2\">Pages the customer must see before contacting you</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The home page must say within seconds what service you offer, for whom and where. After that, each main service needs its own page, because the customer arrives with a specific question and wants the answer to that question, not a general text about us. The contact page must show the address, opening hours and contact route without a search.",
+     "t": "p"
+    },
+    {
+     "html": "Real photos of the workplace and the team, with permission from the people in them, carry more trust than stock photos. But a photo does not replace information. Before contacting you, the customer wants to know how the service works, how long it takes and what the next step is. Those three answers belong on the service page itself.",
+     "t": "p"
+    },
+    {
+     "html": "If you have several branches or several specialists, each one needs its own page or section so the customer does not contact the wrong place. Mixing everything into one long page makes reading harder and updates harder. Settle the page structure on paper before design starts.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-3\">How the request and contact path should be built</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The request form should be short: name, phone number and a brief description of the need. Every extra field is one more reason to abandon the form. After sending, the customer must learn that the request arrived and what the next step is, otherwise the same request arrives again in a messenger.",
+     "t": "p"
+    },
+    {
+     "html": "State the difference between a request and a confirmed booking in plain words. If the time or the service becomes final only after your review, say so, so the customer does not arrive with the wrong expectation. That one simple sentence prevents most first day disputes.",
+     "t": "p"
+    },
+    {
+     "html": "A second contact route is also needed, because not everyone fills in a form. Put the phone number and the work messenger in a fixed place and write your reply hours. Do not promise an instant reply if your team cannot keep that promise.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-4\">The panel and the daily work after launch</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "The site works when one named person checks new requests every day and replies. The panel should separate new requests, waiting requests and closed requests so no customer gets lost between messages.",
+     "t": "p"
+    },
+    {
+     "html": "Updating opening hours, a new service and a changed address should not need a developer. If every small change means a ticket and a fee, the site goes stale quickly and customers arrive with wrong information.",
+     "t": "p"
+    },
+    {
+     "html": "Before delivery, run the real scenarios yourself: send a new request, change the opening hours, close a service temporarily and see what the customer sees. Whatever is not seen in the delivery test will be found in the middle of real work.",
+     "t": "p"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>Each main service has its own page with a clear description and next step</li><li>Address, opening hours and contact route are visible on a phone without searching</li><li>The request form is short and the customer is told the request arrived</li><li>The difference between a request and a confirmed booking is written on the site</li><li>One named person owns new requests on every working day</li><li>Hours and services can be changed without a developer</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-5\">Mistakes that make this decision expensive</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "class": "",
+     "html": "<ul><li>A home page full of general text with no answer to the specific customer question</li><li>All services on one long page with no separate sections</li><li>A long form with fields that are not needed to start the work</li><li>A price or a time with no note on what it includes and what is charged separately</li><li>Photos of people on the site and social media without permission</li><li>Accepting delivery without running the real request and contact scenarios</li></ul>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "None of these mistakes is fixed by buying something more expensive. All of them are decisions and rules, and the place for a decision is before building, inside the written scope of work. If you see one of these in a proposal or in your own plan, stop there and make it clear.",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "class": "",
+     "html": "<h3 class=\"seo-h2-visual art-h2\" id=\"sec-6\">Conclusion and next step</h3>",
+     "t": "raw",
+     "tag": "div"
+    },
+    {
+     "html": "With Online shop coupon mistakes, the right decision starts from real work: write the pain, put the rules in writing, close the scope of work on paper and test delivery with real scenarios. After that, proposals are compared on one measure and a price difference starts to mean something.",
+     "t": "p"
+    },
+    {
+     "html": "To start, fill in the needs form so your scope of work becomes clear. A firm price is given after the scope of work is clear, not before it, and this article invents no statistics, no prices and no client history.",
+     "t": "p"
+    },
+    {
+     "html": "<a href=\"/en/tools/estimator/\">First, let us clarify the Scope</a>",
+     "t": "p"
+    }
+   ],
+   "class": "service-section container art-section",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Take the next step with a clear scope of work",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "html": "First, let us clarify the Scope. Start from the needs form so the scope of work is written from the real need of your business.",
+     "t": "p"
+    },
+    {
+     "blocks": [
+      {
+       "class": "btn btn-primary",
+       "href": "/en/tools/estimator/",
+       "t": "cta",
+       "text": "First, let us clarify the Scope"
+      },
+      {
+       "class": "btn btn-ghost",
+       "href": "/en/services/website-building/",
+       "t": "cta",
+       "text": "website design and building"
+      }
+     ],
+     "class": "btn-row",
+     "t": "group"
+    }
+   ],
+   "class": "service-cta container",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "More articles",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "items": [
+      {
+       "href": "",
+       "html": "<a class=\"art-card\" href=\"/en/articles/booking-site-salon-clinic/\"><span class=\"art-card-media\"><img src=\"/covers/cover-booking-site-salon-clinic-card.webp\" alt=\"Article cover: an appointment calendar and a salon chair\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Before ordering a site</span><h3 class=\"art-card-title\">How is a booking site for a salon and clinic different from a shop?</h3><span class=\"art-card-excerpt\">A booking site is not a shop: it does not sell goods, it sells time. This article explains how the calendar, service selection, and deposit work.</span><span class=\"art-card-meta\"><span>9 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>8 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/local-seo/\"><span class=\"art-card-media\"><img src=\"/covers/cover-local-seo-card.webp\" alt=\"Article cover: a big violet location pin beside small neighbourhood houses\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Local SEO</span><h3 class=\"art-card-title\">Local SEO: how do customers in your own city find you?</h3><span class=\"art-card-excerpt\">When someone in your own city looks for what you sell, why should they find you? Local SEO is a complete profile and the same details everywhere.</span><span class=\"art-card-meta\"><span>12 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>10 min read</span></span></span></a><a class=\"art-card\" href=\"/en/articles/google-maps-business-listing/\"><span class=\"art-card-media\"><img src=\"/covers/cover-google-maps-business-listing-card.webp\" alt=\"Article cover: a city map with a location pin over a shop\" loading=\"lazy\" width=\"900\" height=\"600\"></span><span class=\"art-card-body\"><span class=\"art-card-cat\">Growth and sales</span><h3 class=\"art-card-title\">Listing Your Business on Google Maps and Iranian Maps: How to Reach Nearby Customers</h3><span class=\"art-card-excerpt\">A local customer looks for you on the map first, not on Instagram. This guide explains how to list and complete your business on Google Maps.</span><span class=\"art-card-meta\"><span>11 December 2026</span><span class=\"art-card-dot\" aria-hidden=\"true\">·</span><span>7 min read</span></span></span></a>",
+       "title": ""
+      }
+     ],
+     "kind": "work",
+     "t": "cards"
+    }
+   ],
+   "class": "container art-related",
+   "t": "group"
+  },
+  {
+   "blocks": [
+    {
+     "html": "Frequently asked questions",
+     "level": 3,
+     "t": "heading",
+     "visual": 2
+    },
+    {
+     "class": "",
+     "html": "<div class=\"art-faq-list\"><div class=\"art-faq-item\"><h3>Is an introduction site enough to start, or is an online request needed too?</h3><p>If the customer must first get advice and your capacity is limited, an introduction site with a short request form is enough. A full online request becomes necessary when call volume grows and manual work starts making mistakes. Start from the real pain, not from a feature list.</p></div><div class=\"art-faq-item\"><h3>Should I write service prices on the site?</h3><p>That is your decision, but a hidden price means every customer messages first and you write the same answer many times. If you write a price, write beside it exactly what it includes and what is charged separately. A number without that note creates disputes.</p></div><div class=\"art-faq-item\"><h3>Stock photos or real photos of the workplace?</h3><p>Real photos, if the quality is acceptable and you have permission from the people, build more trust. Stock photos are fine for general sections, but they should not replace photos of your team and workplace or mislead the customer about the real space.</p></div><div class=\"art-faq-item\"><h3>How much daily work does the site need after launch?</h3><p>Checking new requests, replying within the stated hours and keeping hours and services current. If that work has no named owner, even the best site goes stale after a few months. Name the owner before ordering.</p></div><div class=\"art-faq-item\"><h3>What does building such a site cost?</h3><p>There is no honest fixed number without seeing the scope of work. Page count, form and panel, a second language and integrations change the price. First set the scope of work in writing, then compare proposals against that same scope.</p></div></div>",
+     "t": "raw",
+     "tag": "div"
+    }
+   ],
+   "class": "service-section container art-section art-faq faq-section",
+   "t": "group"
+  }
+ ],
+ "canonical": "https://dadmor.com/en/articles/coupon-mistakes-online-shop/",
+ "description": "Online shop coupon mistakes: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+ "hero": null,
+ "hreflang": {
+  "en": "https://dadmor.com/en/articles/coupon-mistakes-online-shop/",
+  "fa": "https://dadmor.com/articles/coupon-mistakes-online-shop/",
+  "x-default": "https://dadmor.com/articles/coupon-mistakes-online-shop/"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "author": {
+    "@type": "Organization",
+    "name": "dadmor",
+    "url": "https://dadmor.com/"
+   },
+   "dateModified": "2027-04-05",
+   "datePublished": "2027-04-05",
+   "description": "Online shop coupon mistakes: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+   "headline": "Online shop coupon mistakes: control profit and abuse",
+   "image": "https://dadmor.com/covers/cover-coupon-mistakes-online-shop.webp",
+   "inLanguage": "en-US",
+   "mainEntityOfPage": "https://dadmor.com/en/articles/coupon-mistakes-online-shop/",
+   "publisher": {
+    "@type": "Organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://dadmor.com/img/dadmor-halftone-logo.svg"
+    },
+    "name": "dadmor"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the customer must first get advice and your capacity is limited, an introduction site with a short request form is enough. A full online request becomes necessary when call volume grows and manual work starts making mistakes. Start from the real pain, not from a feature list."
+     },
+     "name": "Is an introduction site enough to start, or is an online request needed too?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That is your decision, but a hidden price means every customer messages first and you write the same answer many times. If you write a price, write beside it exactly what it includes and what is charged separately. A number without that note creates disputes."
+     },
+     "name": "Should I write service prices on the site?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Real photos, if the quality is acceptable and you have permission from the people, build more trust. Stock photos are fine for general sections, but they should not replace photos of your team and workplace or mislead the customer about the real space."
+     },
+     "name": "Stock photos or real photos of the workplace?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Checking new requests, replying within the stated hours and keeping hours and services current. If that work has no named owner, even the best site goes stale after a few months. Name the owner before ordering."
+     },
+     "name": "How much daily work does the site need after launch?"
+    },
+    {
+     "@type": "Question",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no honest fixed number without seeing the scope of work. Page count, form and panel, a second language and integrations change the price. First set the scope of work in writing, then compare proposals against that same scope."
+     },
+     "name": "What does building such a site cost?"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/",
+     "name": "Articles",
+     "position": 2
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://dadmor.com/en/articles/coupon-mistakes-online-shop/",
+     "name": "Online shop coupon mistakes: control profit and abuse",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "og": {
+  "description": "Online shop coupon mistakes: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "image": "https://dadmor.com/covers/cover-coupon-mistakes-online-shop.webp",
+  "image:height": "630",
+  "image:width": "1200",
+  "locale": "en_US",
+  "locale:alternate": "fa_IR",
+  "site_name": "dadmor",
+  "title": "Online shop coupon mistakes: control profit and abuse",
+  "type": "article",
+  "url": "https://dadmor.com/en/articles/coupon-mistakes-online-shop/"
+ },
+ "path": "en/articles/coupon-mistakes-online-shop/index.html",
+ "title": "Online shop coupon mistakes: control profit and abuse"
+}

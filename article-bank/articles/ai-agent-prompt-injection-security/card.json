@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/ai-agent-prompt-injection-security/",
+  "cover": "/covers/cover-ai-agent-prompt-injection-security-card.webp",
+  "alt": "کاور مقاله: clay robot reading a poisoned instruction note روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت ایجنت هوش مصنوعی در برابر تزریق دستور: متن مشتری فرمان نشود",
+  "excerpt": "امنیت ایجنت هوش مصنوعی در برابر تزریق دستور: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۸ اردیبهشت ۱۴۰۶",
+  "read": "12 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/ai-agent-prompt-injection-security/",
+  "cover": "/covers/cover-ai-agent-prompt-injection-security-card.webp",
+  "alt": "Article cover: clay robot reading a poisoned instruction note on cream ground",
+  "category": "Site security",
+  "title": "AI agent prompt injection security: customer text must not become a command",
+  "excerpt": "AI agent prompt injection security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "28 April 2027",
+  "read": "7 min read"
+ }
+}

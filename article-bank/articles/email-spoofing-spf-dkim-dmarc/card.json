@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/email-spoofing-spf-dkim-dmarc/",
+  "cover": "/covers/cover-email-spoofing-spf-dkim-dmarc-card.webp",
+  "alt": "کاور مقاله: clay envelope with three wax seals روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت ایمیل کسب وکار: SPF و DKIM و DMARC به زبان ساده",
+  "excerpt": "امنیت ایمیل کسب وکار: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۲۵ فروردین ۱۴۰۶",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/email-spoofing-spf-dkim-dmarc/",
+  "cover": "/covers/cover-email-spoofing-spf-dkim-dmarc-card.webp",
+  "alt": "Article cover: clay envelope with three wax seals on cream ground",
+  "category": "Site security",
+  "title": "Business email security: SPF, DKIM and DMARC in plain language",
+  "excerpt": "Business email security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "14 April 2027",
+  "read": "7 min read"
+ }
+}

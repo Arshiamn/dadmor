@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/mobile-app-security-business/",
+  "cover": "/covers/cover-mobile-app-security-business-card.webp",
+  "alt": "کاور مقاله: clay smartphone inside a glass shield روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت اپلیکیشن کسب وکار: داده کاربر روی گوشی و سرور",
+  "excerpt": "امنیت اپلیکیشن کسب وکار: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۲ اردیبهشت ۱۴۰۶",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/mobile-app-security-business/",
+  "cover": "/covers/cover-mobile-app-security-business-card.webp",
+  "alt": "Article cover: clay smartphone inside a glass shield on cream ground",
+  "category": "Site security",
+  "title": "Business mobile app security: user data on phone and server",
+  "excerpt": "Business mobile app security: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "22 April 2027",
+  "read": "7 min read"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "fa": {
+  "href": "/articles/secure-file-upload-website/",
+  "cover": "/covers/cover-secure-file-upload-website-card.webp",
+  "alt": "کاور مقاله: clay upload arrow passing through a scanner روی زمین کرم",
+  "category": "امنیت سایت",
+  "title": "امنیت آپلود فایل در سایت: عکس و مدرک مشتری خطرناک نشود",
+  "excerpt": "امنیت آپلود فایل در سایت: قدم ها، اشتباه های رایج، چک لیست و آزمون تحویل قبل از سفارش، بدون قول رتبه گوگل و بدون قیمت ساخته شده.",
+  "date": "۲۸ اسفند ۱۴۰۵",
+  "read": "11 دقیقه خواندن"
+ },
+ "en": {
+  "href": "/en/articles/secure-file-upload-website/",
+  "cover": "/covers/cover-secure-file-upload-website-card.webp",
+  "alt": "Article cover: clay upload arrow passing through a scanner on cream ground",
+  "category": "Site security",
+  "title": "Secure file upload on websites: customer photos and documents",
+  "excerpt": "Secure file upload on websites: steps, common mistakes, a checklist and a delivery test before ordering, with no ranking promise and no invented price.",
+  "date": "19 March 2027",
+  "read": "7 min read"
+ }
+}
