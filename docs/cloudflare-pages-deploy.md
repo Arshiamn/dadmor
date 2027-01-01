@@ -8,7 +8,9 @@ inbox. `public/_redirects` and `public/_headers` ship with every build.
 
 ## Automatic deploy
 
-`.github/workflows/cloudflare-pages.yml` runs on pushes to `main` only
+`.github/workflows/cloudflare-pages.yml` (to be added: the Muse GitHub App
+lacks the Workflows permission, so this one file must be committed by the
+repo owner, content prepared by Jackie) runs on pushes to `main` only
 (plus manual dispatch from `main`). It builds with Node 24
 (`npm ci`, `npm run build:all`) and deploys `dist/` with
 `scripts/deploy-cloudflare-pages.py`. Pull requests and the `updates`
